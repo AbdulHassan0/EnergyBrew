@@ -262,7 +262,10 @@
         "world_context:us"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-27T19:54:04.021644+00:00"
+      "first_collector_observed_utc": "2026-11-27T19:54:04.021644+00:00",
+      "discovery_providers": [
+        "GDELT GAL RSS"
+      ]
     },
     {
       "url": "https://www.al-monitor.com/originals/2026/11/how-foreign-navies-could-reshape-irans-grip-hormuz-after-war",
@@ -2461,30 +2464,6 @@
       "first_collector_observed_utc": "2026-11-21T23:56:58.797771+00:00"
     },
     {
-      "url": "https://abcnews.com/Business/wireStory/iran-strikes-3-tankers-shows-off-missile-launchers-138345075",
-      "title": "Iran strikes 3 tankers as it shows off missile launchers, and other Mideast news",
-      "domain": "abcnews.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:47:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 90,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_hook:tankers",
-        "geopolitical_event:strikes",
-        "world_context:iran"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
       "url": "https://maritime-executive.com/corporate/bass-wins-bw-lng-contract-for-bassnet-neo-cloud-native-solution",
       "title": "BASS Wins BW LNG Contract for BASSnet Neo Cloud-Native Solution",
       "domain": "maritime-executive.com",
@@ -3310,29 +3289,6 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-11-22T20:05:00.728993+00:00"
-    },
-    {
-      "url": "http://www.haberport.com/piyasa/BRENT",
-      "title": "Brent Crude Oil Last Day Financ | Piyasa | Haberport",
-      "domain": "www.haberport.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 69,
-      "category": "Oil & Energy",
-      "relevance_evidence": [
-        "brent",
-        "crude oil"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
     },
     {
       "url": "https://www.southerngazette.ca/zelensky-says-counter-offensive-measures-are-underway-against-russia-russia-ukraine-war-news",
@@ -9407,174 +9363,6 @@
       "first_collector_observed_utc": "2026-11-21T21:43:25.473269+00:00"
     },
     {
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2626048/iran-showdown-u-s-and-israel-considering-new-strikes-on-iran-within-days-cbs-reports.html",
-      "title": "IRAN SHOWDOWN: U.S. And Israel Considering New Strikes On Iran Within Days, CBS Reports",
-      "domain": "www.theyeshivaworld.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:47:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:strikes",
-        "world_context:iran/israel"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
-      "url": "https://www.digbycourier.ca/zhankoy-crimea-ukraines-defense-ministry-says-russian-kalibre-missiles-were-destroyed-in-the-attack",
-      "title": "Zhankoy, Crimea: Ukraine's Defense Ministry says Russian 'Kalibre' missiles were destroyed in the attack.",
-      "domain": "www.digbycourier.ca",
-      "gdelt_first_seen_utc": "2026-11-21T19:46:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:attack",
-        "world_context:russia/ukraine"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
-      "url": "https://bdnews24.com/aviation/ylyignbzij",
-      "title": "US denies Iranian account that missile damaged F-16 over Gulf",
-      "domain": "bdnews24.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:missile",
-        "world_context:iran/united states"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "http://www.iranherald.com/news/279447293/iran-army-says-air-defense-missile-damages-us-f-16-fighter-jet-over-gulf-as-us-denies-claim",
-      "title": "Iran's army says air defense missile damages U.S. F-16 fighter jet over Gulf as U.S. denies claim",
-      "domain": "www.iranherald.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:missile",
-        "world_context:iran/united states"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://thefrontierpost.com/us-denies-iranian-account-that-missile-damaged-f-16-over-gulf",
-      "title": "US denies Iranian account that missile damaged F-16 over Gulf",
-      "domain": "thefrontierpost.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:missile",
-        "world_context:iran/united states"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://www.pakistantimes.com/us-denies-irans-claim-that-missile-damaged-f-16-over-gulf-16754",
-      "title": "US denies Iran’s claim that missile damaged F-16 over Gulf - Pakistan Times",
-      "domain": "www.pakistantimes.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:missile",
-        "world_context:iran/united states"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://www.dailykos.com/stories/2026/11/21/800131623/community/russian-stuff-blowing-up",
-      "title": "Russian stuff blowing up: Ukraine strikes Russian weapons ship near Finland",
-      "domain": "www.dailykos.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:strikes",
-        "world_context:russia/ukraine"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
       "url": "https://mignews.com.ua/rizne/cziny-na-naftu-24-lystopada-2026-roku-skilky-koshtuyut-brent-wti-ta-urals-sogodni.html",
       "title": "Ціни на нафту 24 листопада 2026 року: скільки коштують Brent, WTI та Urals сьогодні",
       "domain": "mignews.com.ua",
@@ -9964,6 +9752,28 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-11-22T20:05:00.728993+00:00"
+    },
+    {
+      "url": "https://oilreviewafrica.com/gas/gas/can-the-east-african-ruvuma-rufiji-gas-basin-help-quench-growing-global-lng-demand",
+      "title": "Can the East African Ruvuma-Rufiji Gas Basin help quench growing global LNG demand?",
+      "domain": "oilreviewafrica.com",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 45,
+      "category": "LNG",
+      "relevance_evidence": [
+        "lng"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
     },
     {
       "url": "https://www.segye.com:443/newsView/20261128504509",
@@ -10533,50 +10343,6 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-11-22T12:53:40.757928+00:00"
-    },
-    {
-      "url": "https://www.hellenicshippingnews.com/asia-lng-moc-performance-deliveries-conclude-for-record-volume-of-148-5-tbtu-during-august-moc-2",
-      "title": "ASIA LNG MOC PERFORMANCE: Deliveries conclude for record volume of 148.5 TBtu during August MOC",
-      "domain": "www.hellenicshippingnews.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:46:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 45,
-      "category": "LNG",
-      "relevance_evidence": [
-        "lng"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
-      "url": "http://www.critica.com.mx/vernoticias.php?artid=120571&mas=1",
-      "title": "Juzgado federal modifica suspensión y permite a AMIGO LNG reanudar trámites y obras en Guaymas",
-      "domain": "www.critica.com.mx",
-      "gdelt_first_seen_utc": "2026-11-21T19:46:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 45,
-      "category": "LNG",
-      "relevance_evidence": [
-        "lng"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
     },
     {
       "url": "https://peakoil.com/production/iran-faces-a-deepening-natural-gas-crisis-ahead-of-winter",
@@ -11259,6 +11025,72 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-11-25T10:28:34.096214+00:00"
+    },
+    {
+      "url": "https://news.mail.ru/incident/73275310",
+      "title": "На НПЗ Chevron в Калифорнии из-за землетрясения сработала факельная установка",
+      "domain": "news.mail.ru",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 33,
+      "category": "Oil & Energy",
+      "relevance_evidence": [
+        "chevron"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
+    },
+    {
+      "url": "https://news.mail.ru/incident/73275333",
+      "title": "Chevron объяснила появление пламени на НПЗ в Калифорнии после землетрясения",
+      "domain": "news.mail.ru",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 33,
+      "category": "Oil & Energy",
+      "relevance_evidence": [
+        "chevron"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
+    },
+    {
+      "url": "https://cedarnews.net/bulgarski-novini/1209124/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80-%D1%80%D0%B0%D1%84%D0%B8%D0%BD%D0%B5%D1%80%D0%B8%D1%8F-chevron-%D0%BB%D0%BE%D1%81-%D0%B0%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B8%D1%81-%D0%B7%D0%B5%D0%BC%D0%B5%D1%82%D1%80",
+      "title": "Пожар в рафинерия на Chevron в Лос Анджелис след земетресение с магнитуд 5,0 | Cedar News",
+      "domain": "cedarnews.net",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 33,
+      "category": "Oil & Energy",
+      "relevance_evidence": [
+        "chevron"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
     },
     {
       "url": "https://english.news.cn/20261129/e7fe5e53dd274ff7b5e4db2cf590b1ed/c.html",
@@ -14351,10 +14183,10 @@
       "first_collector_observed_utc": "2026-11-21T21:43:25.473269+00:00"
     },
     {
-      "url": "https://www.nigerianeye.com/2026/11/i-guarantee-you-improvement-in.html",
-      "title": "I guarantee you improvement in electricity, Tinubu tells Nigerians",
+      "url": "https://www.nigerianeye.com/2026/11/tinubu-approves-eastern-gas-pipeline.html",
+      "title": "Tinubu approves eastern gas pipeline, rail line",
       "domain": "www.nigerianeye.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:47:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
       "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
       "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
       "publisher_published_utc": null,
@@ -14364,13 +14196,13 @@
       "topics": [
         "gal_rolling_sample"
       ],
-      "relevance_score": 33,
-      "category": "Power & Electricity",
+      "relevance_score": 30,
+      "category": "Natural Gas",
       "relevance_evidence": [
-        "electricity"
+        "gas pipeline"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
     },
     {
       "url": "https://edmontonjournal.com/opinion/varcoe-cross-canada-ripple-effect-jobs-oil-gas-sector-report",
@@ -17676,10 +17508,10 @@
       "first_collector_observed_utc": "2026-11-21T21:43:25.473269+00:00"
     },
     {
-      "url": "https://en.shafaqna.com/492695/shares-of-chip-and-data-center-firms-tumble",
-      "title": "Shares of chip and data center firms tumble - Shafaqna English | International Shia News & Fatwas",
-      "domain": "en.shafaqna.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:46:00+00:00",
+      "url": "https://www.wbaltv.com/article/2-year-old-boy-hospitalized-after-being-shot-in-the-foot-friday/74554051",
+      "title": "BPD: 2-year-old boy hospitalized after being shot in the foot Friday evening",
+      "domain": "www.wbaltv.com",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
       "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
       "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
       "publisher_published_utc": null,
@@ -17689,129 +17521,19 @@
       "topics": [
         "gal_rolling_sample"
       ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
-      "url": "https://www.ilgiorno.it/milano/cronaca/corteo-contro-data-center-dznbscs2",
-      "title": "Milano, corteo contro i Data center: “Un pericolo per ambiente e salute, si preferisce la legge di mercato”",
-      "domain": "www.ilgiorno.it",
-      "gdelt_first_seen_utc": "2026-11-21T19:46:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:54:02.760562+00:00"
-    },
-    {
-      "url": "https://www.meteoweb.eu/2026/11/data-center-nello-spazio-google-sceglie-blue-origin-i-satelliti-ai-partiranno-nel-2029/1002006389",
-      "title": "Data center nello spazio, Google sceglie Blue Origin: i satelliti AI partiranno nel 2029",
-      "domain": "www.meteoweb.eu",
-      "gdelt_first_seen_utc": "2026-11-21T19:32:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://www.businessinsider.com/loudoun-county-virginia-data-center-alley-ai-boom-pause-2026-11",
-      "title": "The county at the heart of America's data center boom hits pause on new projects",
-      "domain": "www.businessinsider.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://www.foreignpolicyjournal.com/2026/11/21/chronoscale-nasdaq-chrn-ceos-new-7-5-billion-data-center-deal-funnels-200-million-to-supermicro-smci-amid-chip-smuggling-fallout",
-      "title": "ChronoScale (NASDAQ: CHRN) CEO's New $7.5 Billion Data Center Deal Funnels $200 Million To Supermicro (SMCI) Amid Chip Smuggling Fallout",
-      "domain": "www.foreignpolicyjournal.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
-    },
-    {
-      "url": "https://www.ganderbeacon.ca/saudi-arabia-extends-opec-deal-to-2024-to-cut-oil-output-in-july",
-      "title": "Saudi Arabia extends OPEC deal to 2024 to cut oil output in July",
-      "domain": "www.ganderbeacon.ca",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
+      "relevance_score": 27,
       "category": "Oil & Energy",
       "relevance_evidence": [
-        "opec"
+        "bpd"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
     },
     {
-      "url": "https://www.foreignpolicyjournal.com/2026/11/21/banned-chinese-telecoms-still-hold-data-center-footholds-prompting-1m-a-day-penalty-bill",
-      "title": "Banned Chinese Telecoms Still Hold Data Center Footholds, Prompting $1M-A-Day Penalty Bill",
-      "domain": "www.foreignpolicyjournal.com",
-      "gdelt_first_seen_utc": "2026-11-21T19:31:00+00:00",
+      "url": "https://www.boerse-express.com/news/articles/siemens-energy-aktie-gasturbine-schafft-den-wasserstoff-test-967689",
+      "title": "Siemens Energy Aktie: Gasturbine schafft den Wasserstoff-Test",
+      "domain": "www.boerse-express.com",
+      "gdelt_first_seen_utc": "2026-11-28T20:31:00+00:00",
       "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
       "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
       "publisher_published_utc": null,
@@ -17821,13 +17543,13 @@
       "topics": [
         "gal_rolling_sample"
       ],
-      "relevance_score": 30,
+      "relevance_score": 27,
       "category": "Power & Electricity",
       "relevance_evidence": [
-        "data center"
+        "siemens energy"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-11-21T19:44:36.805901+00:00"
+      "first_collector_observed_utc": "2026-11-28T20:36:56.963324+00:00"
     },
     {
       "url": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
@@ -23050,6 +22772,18 @@
       "feed_newest_index_utc": "2026-11-28T18:17:00+00:00",
       "feed_index_lag_minutes": 13.3,
       "feed_payload_sha256": "c9b3fe8ed94f5d02",
+      "identical_payload_to_previous_success": false
+    },
+    {
+      "run_utc": "2026-11-28T20:36:53.116065+00:00",
+      "completed_utc": "2026-11-28T20:36:56.963324+00:00",
+      "status": "ok",
+      "raw_feed_items": 3196,
+      "high_signal_items": 8,
+      "new_unique_links": 8,
+      "feed_newest_index_utc": "2026-11-28T20:32:00+00:00",
+      "feed_index_lag_minutes": 4.9,
+      "feed_payload_sha256": "2018e847c8d3d937",
       "identical_payload_to_previous_success": false
     }
   ],
