@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-11-28T00:06:27.967483+00:00
-Distinct relevant URLs in retained data: **1030**
+Generated (UTC): 2026-11-28T13:13:40.663431+00:00
+Distinct relevant URLs in retained data: **1043**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **1**
-Specialist-publisher timestamped links within 24h: **8**
+Specialist-publisher timestamped links within 24h: **4**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **18**
 Discovery publisher dates verified: **0**
@@ -25,20 +25,20 @@ Discovery publisher dates verified: **0**
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T13:01:00+00:00). Editorial status: **unapproved**.
 6. **[Global electricity generation more than doubled from 2000 to 2025](https://www.eia.gov/todayinenergy/detail.php?id=68525)** — Power & Electricity | official_rss | score 33
    - Timestamp basis: publisher_feed_publication_time (2026-11-27T14:00:00+00:00). Editorial status: **unapproved**.
-7. **[Russia Extends Jet Fuel Export Ban as Ukrainian Strikes Hit Refineries](https://www.kyivpost.com/post/91444)** — Geopolitics | global_discovery | score 90
+7. **[Yemen airstrikes wound 15 as power plant burns, cargo ship hijacked](https://www.dailysabah.com/world/mid-east/yemen-airstrikes-wound-15-as-power-plant-burns-cargo-ship-hijacked)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T13:02:00+00:00). Editorial status: **unapproved**.
+8. **[Energy site damaged in Russian strike on Bila Tserkva / News.az](https://news.az/news/energy-site-damaged-in-russian-strike-on-bila-tserkva)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T12:31:00+00:00). Editorial status: **unapproved**.
+9. **[Russia Extends Jet Fuel Export Ban as Ukrainian Strikes Hit Refineries](https://www.kyivpost.com/post/91444)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T00:02:00+00:00). Editorial status: **unapproved**.
-8. **[Norse Atlantic's Norwegian unit files for bankruptcy amid soaring fuel costs linked to Iran war](https://aninews.in/news/world/europe/norse-atlantics-norwegian-unit-files-for-bankruptcy-amid-soaring-fuel-costs-linked-to-iran-war20261128023225)** — Geopolitics | global_discovery | score 90
+10. **[Norse Atlantic's Norwegian unit files for bankruptcy amid soaring fuel costs linked to Iran war](https://aninews.in/news/world/europe/norse-atlantics-norwegian-unit-files-for-bankruptcy-amid-soaring-fuel-costs-linked-to-iran-war20261128023225)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T00:02:00+00:00). Editorial status: **unapproved**.
-9. **[As Europe Calls For America To Sabotage Its Own Energy Industry It Can’t Keep It’s Own Promises With Deadline Approaching](https://dailycaller.com/2026/11/27/european-union-commission-climate-change-green-energy-donald-trump-paris-accord-united-nations-teresa-ribera)** — Geopolitics | global_discovery | score 90
+11. **[As Europe Calls For America To Sabotage Its Own Energy Industry It Can’t Keep It’s Own Promises With Deadline Approaching](https://dailycaller.com/2026/11/27/european-union-commission-climate-change-green-energy-donald-trump-paris-accord-united-nations-teresa-ribera)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T00:02:00+00:00). Editorial status: **unapproved**.
-10. **[Senior IRGC officials vow to break US blockade on Strait of Hormuz / The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-916347)** — Geopolitics | global_discovery | score 90
+12. **[Senior IRGC officials vow to break US blockade on Strait of Hormuz / The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-916347)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-28T00:01:00+00:00). Editorial status: **unapproved**.
-11. **[Ukraine proposes Black Sea ceasefire as Russia demands halt to oil attacks](http://www.bgnes.com/conflicts/ukraine-proposes-black-sea-ceasefire-as-russia-demands-halt-to-oil-attacks)** — Geopolitics | global_discovery | score 90
+13. **[Ukraine proposes Black Sea ceasefire as Russia demands halt to oil attacks](http://www.bgnes.com/conflicts/ukraine-proposes-black-sea-ceasefire-as-russia-demands-halt-to-oil-attacks)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T22:01:00+00:00). Editorial status: **unapproved**.
-12. **[Iraq reclaims No. 2 spot in India's oil imports as Gulf supplies recover despite Iran attacks](https://economictimes.indiatimes.com/industry/energy/oil-gas/iraq-reclaims-no-2-spot-in-indias-oil-imports-as-gulf-supplies-recover-despite-iran-attacks/articleshow/136232273.cms)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:47:00+00:00). Editorial status: **unapproved**.
-13. **[Indian textile exporters rush US shipments to beat proposed 25% tariff](https://economictimes.indiatimes.com/news/economy/foreign-trade/indian-textile-exporters-rush-us-shipments-to-beat-proposed-25-tariff/articleshow/136232544.cms)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:47:00+00:00). Editorial status: **unapproved**.
 14. **[Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom](https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html)** — Natural Gas | official_rss | score 72
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-25T06:45:00+00:00). Editorial status: **unapproved**.
 15. **[BASS Wins BW LNG Contract for BASSnet Neo Cloud-Native Solution](https://maritime-executive.com/corporate/bass-wins-bw-lng-contract-for-bassnet-neo-cloud-native-solution)** — LNG | global_discovery | score 87

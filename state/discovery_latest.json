@@ -1,16 +1,28 @@
 {
-  "run_utc": "2026-11-28T00:06:19.461970+00:00",
+  "run_utc": "2026-11-28T13:13:23.021637+00:00",
   "provider": "GDELT DOC 2.0",
-  "status": "provider_cooldown",
+  "status": "degraded",
   "topics_configured": 15,
-  "topics_attempted": 0,
+  "topics_attempted": 1,
   "topics_succeeded": 0,
-  "topics_pending_or_unsearched": 15,
+  "topics_pending_or_unsearched": 14,
   "new_discovered_urls": 0,
-  "leads_in_last_24h_first_seen": 170,
-  "leads_in_7d_state": 947,
-  "provider_cooldown_until_utc": "2026-11-28T01:59:06.073605+00:00",
-  "provider_throttle_streak": 5,
-  "topic_attempts": [],
+  "leads_in_last_24h_first_seen": 112,
+  "leads_in_7d_state": 956,
+  "provider_cooldown_until_utc": "2026-11-29T01:13:23.021637+00:00",
+  "provider_throttle_streak": 6,
+  "topic_attempts": [
+    {
+      "topic": "energy_investment",
+      "attempted_utc": "2026-11-28T13:13:23.021637+00:00",
+      "status": "rate_limited",
+      "raw_results": 0,
+      "new_urls": 0,
+      "http_status": 429,
+      "error": "HTTP 429",
+      "backoff_seconds": 43200,
+      "throttle_streak": 6
+    }
+  ],
   "notice": "Discovery index timestamps are NOT original article publication dates. All leads need publisher verification before newsletter use."
 }

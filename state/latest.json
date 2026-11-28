@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-11-28T00:06:18.083857+00:00",
-  "completed_utc": "2026-11-28T00:06:19.365071+00:00",
+  "run_utc": "2026-11-28T13:13:21.905780+00:00",
+  "completed_utc": "2026-11-28T13:13:22.942789+00:00",
   "scan_state": "degraded",
   "connection_ratio": 0.933,
   "feeds_failed": 1,
@@ -9,13 +9,13 @@
   "feeds_connected": 14,
   "feeds_checked": 15,
   "fresh_entries": 16,
-  "new_article_links": 10,
+  "new_article_links": 0,
   "relevant_fresh_entries": 7,
   "distinct_article_links_7d": 182,
   "approx_distinct_titles_7d": 176,
   "date_only_entries": 5,
   "editorial_candidate_links_7d": 68,
-  "editorial_candidates_24h": 9,
+  "editorial_candidates_24h": 5,
   "regulatory_watch_links_7d": 5,
   "sources": [
     {
@@ -24,7 +24,7 @@
       "connected": true,
       "items_seen": 33,
       "fresh": 1,
-      "new": 1,
+      "new": 0,
       "request_attempts": 1,
       "transient_retry_count": 0,
       "recovered_after_retry": false,
@@ -286,12 +286,12 @@
       "relevant": 0,
       "rejected": {
         "undated": 0,
-        "old": 129,
-        "future": 0,
+        "old": 124,
+        "future": 5,
         "invalid_link": 0,
         "homepage_link": 0
       },
-      "newest_feed_published_utc": "2026-11-27T05:00:00+00:00"
+      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00"
     },
     {
       "source": "Offshore Energy News",
@@ -311,7 +311,7 @@
       "connected": true,
       "items_seen": 15,
       "fresh": 15,
-      "new": 9,
+      "new": 0,
       "request_attempts": 1,
       "transient_retry_count": 0,
       "recovered_after_retry": false,
@@ -383,11 +383,11 @@
   ],
   "source_health": {
     "EIA Today in Energy": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 33,
       "newest_feed_published_utc": "2026-11-27T14:00:00+00:00",
       "last_error_type": null,
@@ -400,11 +400,11 @@
       "total_recoveries": 0
     },
     "EIA Press Releases": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 13,
       "newest_feed_published_utc": "2026-11-10T17:00:00+00:00",
       "last_error_type": null,
@@ -417,11 +417,11 @@
       "total_recoveries": 0
     },
     "EIA Congressional Testimony": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 1,
       "newest_feed_published_utc": "2021-11-16T14:00:00+00:00",
       "last_error_type": null,
@@ -434,11 +434,11 @@
       "total_recoveries": 0
     },
     "EIA Presentations": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 1,
       "newest_feed_published_utc": "2026-03-04T14:00:00+00:00",
       "last_error_type": null,
@@ -451,11 +451,11 @@
       "total_recoveries": 0
     },
     "DOE Energy News": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
       "last_error_type": null,
@@ -468,11 +468,11 @@
       "total_recoveries": 0
     },
     "DOE Grid Deployment": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
       "last_error_type": null,
@@ -485,11 +485,11 @@
       "total_recoveries": 0
     },
     "US NRC Nuclear News": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 174,
       "newest_feed_published_utc": "2026-11-25T10:00:00+00:00",
       "last_error_type": null,
@@ -502,11 +502,11 @@
       "total_recoveries": 0
     },
     "DOE Hydrocarbons Releases": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
       "last_error_type": null,
@@ -519,11 +519,11 @@
       "total_recoveries": 0
     },
     "DOE Hydrocarbons Blog": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-10-29T20:16:57+00:00",
       "last_error_type": null,
@@ -536,11 +536,11 @@
       "total_recoveries": 0
     },
     "European Commission DG Energy": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 30,
       "newest_feed_published_utc": "2026-11-25T23:00:00+00:00",
       "last_error_type": null,
@@ -553,13 +553,13 @@
       "total_recoveries": 0
     },
     "Federal Register notices": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 134,
-      "newest_feed_published_utc": "2026-11-27T05:00:00+00:00",
+      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
       "last_error_type": null,
       "last_request_attempts": 1,
       "last_fallback_used": false,
@@ -570,10 +570,10 @@
       "total_recoveries": 0
     },
     "Offshore Energy News": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "last_failure_utc": "2026-11-28T00:06:18.083857+00:00",
-      "consecutive_failures": 6,
+      "last_failure_utc": "2026-11-28T13:13:21.905780+00:00",
+      "consecutive_failures": 7,
       "consecutive_successes": 0,
       "last_items_seen": 50,
       "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
@@ -587,11 +587,11 @@
       "total_recoveries": 0
     },
     "OilPrice.com News": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 15,
       "newest_feed_published_utc": "2026-11-28T00:00:00+00:00",
       "last_error_type": null,
@@ -604,11 +604,11 @@
       "total_recoveries": 0
     },
     "Utility Dive News": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": null,
       "consecutive_failures": 0,
-      "consecutive_successes": 52,
+      "consecutive_successes": 53,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-11-25T16:12:22+00:00",
       "last_error_type": null,
@@ -621,11 +621,11 @@
       "total_recoveries": 0
     },
     "PJM Inside Lines": {
-      "last_attempt_utc": "2026-11-28T00:06:18.083857+00:00",
-      "last_success_utc": "2026-11-28T00:06:18.083857+00:00",
+      "last_attempt_utc": "2026-11-28T13:13:21.905780+00:00",
+      "last_success_utc": "2026-11-28T13:13:21.905780+00:00",
       "last_failure_utc": "2026-11-27T00:40:08.045676+00:00",
       "consecutive_failures": 0,
-      "consecutive_successes": 2,
+      "consecutive_successes": 3,
       "last_items_seen": 10,
       "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
       "last_error_type": null,
