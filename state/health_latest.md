@@ -1,10 +1,10 @@
 # EnergyBrew Newsroom Collection Health
 
-Audit time: 2026-11-28T22:30:45.946223+00:00
+Audit time: 2026-11-29T13:32:32.494836+00:00
 Status: **degraded**
 Official feeds connected: **14/15**
 Timestamped high-signal editorial leads (24h): **1** / target 12 (agency: 0, grid operator: 0, specialist RSS: 1)
-GDELT links first seen (24h): **79**, of which **79** headline-score as high signal
+GDELT links first seen (24h): **72**, of which **72** headline-score as high signal
 GDELT publisher-verified times: **0** (requires a separate check)
 Company/newswire release leads (last 24h feed date): **1**
 Company release provider status: **ok**

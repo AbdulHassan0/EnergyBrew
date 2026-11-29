@@ -1,9 +1,9 @@
 # EnergyBrew energy company announcements (unverified)
 
 Provider: Press Release Feed. This source aggregates company and newswire press releases.
-Run: 2026-11-28T22:30:40.822951+00:00 | Status: **ok**
-Feed records: **100** | Energy-score matches: **6**
-New unique original-source links: **0**
+Run: 2026-11-29T13:32:28.036499+00:00 | Status: **ok**
+Feed records: **100** | Energy-score matches: **5**
+New unique original-source links: **1**
 Release research leads in the 24-hour feed-date window: **1**
 
 Newswire/creator labels are not verified issuer identities.
