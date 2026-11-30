@@ -1,72 +1,118 @@
 {
-  "generated_utc": "2026-11-29T22:43:49.860394+00:00",
+  "generated_utc": "2026-11-30T15:43:30.541731+00:00",
   "status": "source_gap_triage_not_a_verified_recall_score",
-  "publisher_dated_direct_rss_links_24h": 1,
+  "publisher_dated_direct_rss_links_24h": 9,
   "publisher_dated_direct_source_classes_24h": {
-    "specialist_publisher": 1
+    "specialist_publisher": 9
   },
-  "gdelt_observed_unique_urls_24h": 129,
+  "gdelt_observed_unique_urls_24h": 157,
   "gdelt_publisher_date_verified": 0,
   "cross_origin_classifications": {
-    "discovery_only_needs_source_verification": 129
+    "discovery_only_needs_source_verification": 154,
+    "possible_same_event_as_direct_publisher_link": 2,
+    "exact_direct_publisher_link": 1
   },
   "direct_publisher_category_counts_24h": {
     "Natural Gas": 0,
-    "LNG": 1,
-    "Power & Electricity": 0,
-    "Oil & Energy": 0,
+    "LNG": 2,
+    "Power & Electricity": 1,
+    "Oil & Energy": 5,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 0
+    "Geopolitics": 1
   },
   "indexed_candidate_category_counts_24h": {
-    "Natural Gas": 2,
-    "LNG": 2,
-    "Power & Electricity": 45,
-    "Oil & Energy": 16,
-    "Infrastructure & Investment": 0,
-    "Geopolitics": 64
+    "Natural Gas": 8,
+    "LNG": 7,
+    "Power & Electricity": 61,
+    "Oil & Energy": 41,
+    "Infrastructure & Investment": 1,
+    "Geopolitics": 39
   },
   "high_priority_discovery_only_leads_for_review": [
     {
-      "title": "Houthis claim attacks on Riyadh airport and energy sites in Saudi Arabia",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia",
-      "domain": "www.irishtimes.com",
+      "title": "US military fires at a ship that violated blockade of Iranian ports | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+      "domain": "www.hellenicshippingnews.com",
       "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-11-29T01:31:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T00:16:00+00:00",
       "relevance_score": 90,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Houthi Movement Claims Strikes on Saudi Airport, Oil and Power Sites | EconoTimes",
-      "url": "https://econotimes.com/Houthi-Movement-Claims-Strikes-on-Saudi-Airport-Oil-and-Power-Sites-1781428",
-      "domain": "econotimes.com",
+      "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+      "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+      "domain": "www.foxnews.com",
       "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-11-29T01:32:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T08:46:00+00:00",
       "relevance_score": 90,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Middle East tensions: Iran warns over Hormuz; Saudi Arabia-Houthi trade strikes; Israel eyes coalition talks",
-      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
-      "domain": "gulfnews.com",
+      "title": "Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms",
+      "url": "https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms",
+      "domain": "www.winnipegfreepress.com",
       "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-11-29T04:46:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T12:32:00+00:00",
       "relevance_score": 90,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Peco customers will see electric supply rate increase Dec. 1 because of surge on power grid by data centers",
-      "url": "https://www.inquirer.com/business/energy/peco-electricity-rate-increase-data-centers-20261123.html",
-      "domain": "www.inquirer.com",
+      "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
+      "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
+      "domain": "aa.com.tr",
       "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-11-29T13:16:00+00:00",
-      "relevance_score": 57,
+      "gdelt_first_seen_utc": "2026-11-30T15:32:00+00:00",
+      "relevance_score": 87,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
+      "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
+      "domain": "londonlovesbusiness.com",
+      "category": "Power & Electricity",
+      "gdelt_first_seen_utc": "2026-11-30T15:32:00+00:00",
+      "relevance_score": 84,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project",
+      "url": "https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project",
+      "domain": "tradearabia.com",
+      "category": "LNG",
+      "gdelt_first_seen_utc": "2026-11-30T15:32:00+00:00",
+      "relevance_score": 81,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
+      "url": "https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html",
+      "domain": "www.teleborsa.it",
+      "category": "Oil & Energy",
+      "gdelt_first_seen_utc": "2026-11-30T08:47:00+00:00",
+      "relevance_score": 69,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears",
+      "url": "https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears",
+      "domain": "pragativadi.com",
+      "category": "Oil & Energy",
+      "gdelt_first_seen_utc": "2026-11-30T15:32:00+00:00",
+      "relevance_score": 63,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -83,23 +129,12 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Dangote Refinery, DR Congo Sign MoU For Direct Petroleum Supplies",
-      "url": "https://leadership.ng/dangote-refinery-dr-congo-sign-mou-for-direct-petroleum-supplies",
-      "domain": "leadership.ng",
-      "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-11-29T18:02:00+00:00",
-      "relevance_score": 57,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Norway Pauses Data Center Grid Reservations As Requests Top Peak Demand",
-      "url": "http://www.zerohedge.com/energy/norway-pauses-data-center-grid-reservations-requests-top-peak-demand",
-      "domain": "www.zerohedge.com",
+      "title": "U.S. Army Seeks Power Generation and Data Center Development at Nine Bases",
+      "url": "https://natlawreview.com/article/us-army-seeks-power-generation-and-data-center-development-nine-bases",
+      "domain": "natlawreview.com",
       "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-11-29T13:16:00+00:00",
-      "relevance_score": 54,
+      "gdelt_first_seen_utc": "2026-11-30T08:46:00+00:00",
+      "relevance_score": 57,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -116,55 +151,55 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Oman LNG outlines new growth, expansion plans",
-      "url": "https://tradearabia.com:443/News/490552/Oman-LNG-outlines-new-growth-expansion-plans/OGN",
-      "domain": "tradearabia.com",
+      "title": "OGRA raises imported LNG prices for Nov",
+      "url": "https://www.samaa.tv/2087361305-ogra-raises-imported-lng-prices-for-nov",
+      "domain": "www.samaa.tv",
       "category": "LNG",
-      "gdelt_first_seen_utc": "2026-11-29T18:01:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T12:31:00+00:00",
       "relevance_score": 45,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Oil prices fell to a 3-month low on rising demand",
-      "url": "https://www.digbycourier.ca/oil-prices-fell-to-a-3-month-low-on-rising-demand",
-      "domain": "www.digbycourier.ca",
-      "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-11-28T23:46:00+00:00",
-      "relevance_score": 33,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "December Electricity Bills face Fresh Hike as Govt pushes Fuel Price Adjustment",
-      "url": "https://en.dailypakistan.com.pk/29-Nov-2026/december-electricity-bills-face-fresh-hike-as-govt-pushes-fuel-price-adjustment",
-      "domain": "en.dailypakistan.com.pk",
-      "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-11-29T04:46:00+00:00",
-      "relevance_score": 33,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "With Hawaii gas prices near record, use of domestic fuel shipping waiver is unclear | Honolulu Star-Advertiser",
-      "url": "https://www.staradvertiser.com/2026/11/29/hawaii-news/with-hawaii-gas-prices-near-record-use-of-domestic-fuel-shipping-waiver-is-unclear",
-      "domain": "www.staradvertiser.com",
+      "title": "TMK Energy turns drill bit on eighth Mongolian gas production well",
+      "url": "https://www.theage.com.au/business/companies/tmk-energy-turns-drill-bit-on-eighth-mongolian-gas-production-well-20261130-p61ifw.html",
+      "domain": "www.theage.com.au",
       "category": "Natural Gas",
-      "gdelt_first_seen_utc": "2026-11-29T13:46:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T02:46:00+00:00",
       "relevance_score": 33,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Tinubu bags Enugu chieftaincy title, vows interest-free loans for farmers, Eastern rail, gas pipeline",
-      "url": "https://nationalaccordnewspaper.com/tinubu-bags-enugu-chieftaincy-title-vows-interest-free-loans-for-farmers-eastern-rail-gas-pipeline",
-      "domain": "nationalaccordnewspaper.com",
+      "title": "Gas Prices Continue to Fall Across Iowa | 1430 KASI",
+      "url": "https://1430kasi.iheart.com/content/2026-11-30-gas-prices-continue-to-fall-across-iowa",
+      "domain": "1430kasi.iheart.com",
       "category": "Natural Gas",
-      "gdelt_first_seen_utc": "2026-11-29T13:16:00+00:00",
+      "gdelt_first_seen_utc": "2026-11-30T12:31:00+00:00",
+      "relevance_score": 33,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Gas prices hit lowest level since March as national average falls",
+      "url": "https://cnycentral.com/news/local/gas-prices-hit-lowest-level-since-march-as-national-average-falls",
+      "domain": "cnycentral.com",
+      "category": "Natural Gas",
+      "gdelt_first_seen_utc": "2026-11-30T12:31:00+00:00",
+      "relevance_score": 33,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Alberta-to-B.C. pipeline project to increase flow has been completed",
+      "url": "https://www.bnnbloomberg.ca/business/2026/11/27/project-to-increase-trans-mountain-pipeline-flows-starts-up-ahead-of-schedule",
+      "domain": "www.bnnbloomberg.ca",
+      "category": "Infrastructure & Investment",
+      "gdelt_first_seen_utc": "2026-11-30T12:32:00+00:00",
       "relevance_score": 30,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
@@ -178,17 +213,27 @@
       "feed_url": "https://www.offshore-energy.biz/feed",
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
       "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "hours_since_newest_publisher_item": 127.1,
+      "hours_since_newest_publisher_item": 144.1,
       "timestamped_article_links_24h": 0,
-      "consecutive_failures": 10,
+      "consecutive_failures": 11,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "PJM Inside Lines",
+      "feed_url": "https://insidelines.pjm.com/feed/",
+      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
+      "hours_since_newest_publisher_item": 165.2,
+      "timestamped_article_links_24h": 0,
+      "consecutive_failures": 1,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "DOE Energy News",
       "feed_url": "https://www.energy.gov/rss/energygov/2193718",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
-      "hours_since_newest_publisher_item": 215.9,
+      "hours_since_newest_publisher_item": 232.9,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -196,9 +241,9 @@
     {
       "source": "DOE Grid Deployment",
       "feed_url": "https://www.energy.gov/rss/oe/4819948",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
-      "hours_since_newest_publisher_item": 728.0,
+      "hours_since_newest_publisher_item": 745.0,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -206,9 +251,9 @@
     {
       "source": "DOE Hydrocarbons Blog",
       "feed_url": "https://www.energy.gov/rss/hgeo/2283029",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-10-29T20:16:57+00:00",
-      "hours_since_newest_publisher_item": 746.4,
+      "hours_since_newest_publisher_item": 763.4,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -216,9 +261,9 @@
     {
       "source": "DOE Hydrocarbons Releases",
       "feed_url": "https://www.energy.gov/rss/hgeo/2282977",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
-      "hours_since_newest_publisher_item": 617.7,
+      "hours_since_newest_publisher_item": 634.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -226,9 +271,9 @@
     {
       "source": "EIA Congressional Testimony",
       "feed_url": "https://www.eia.gov/rss/testimony.xml",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2021-11-16T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 44144.7,
+      "hours_since_newest_publisher_item": 44161.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -236,9 +281,9 @@
     {
       "source": "EIA Presentations",
       "feed_url": "https://www.eia.gov/rss/presentations.xml",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-03-04T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 6488.7,
+      "hours_since_newest_publisher_item": 6505.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -246,9 +291,9 @@
     {
       "source": "EIA Press Releases",
       "feed_url": "https://www.eia.gov/rss/press_rss.xml",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-10T17:00:00+00:00",
-      "hours_since_newest_publisher_item": 461.7,
+      "hours_since_newest_publisher_item": 478.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
@@ -256,9 +301,9 @@
     {
       "source": "EIA Today in Energy",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-27T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 56.7,
+      "hours_since_newest_publisher_item": 73.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -266,9 +311,9 @@
     {
       "source": "European Commission DG Energy",
       "feed_url": "https://energy.ec.europa.eu/node/2/rss_en",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-25T23:00:00+00:00",
-      "hours_since_newest_publisher_item": 95.7,
+      "hours_since_newest_publisher_item": 112.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -276,19 +321,9 @@
     {
       "source": "Federal Register notices",
       "feed_url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "hours_since_newest_publisher_item": -6.3,
-      "timestamped_article_links_24h": 0,
-      "consecutive_failures": 0,
-      "activity": "future_publisher_date_anomaly"
-    },
-    {
-      "source": "PJM Inside Lines",
-      "feed_url": "https://insidelines.pjm.com/feed/",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
-      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
-      "hours_since_newest_publisher_item": 148.2,
+      "hours_since_newest_publisher_item": 10.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -296,9 +331,9 @@
     {
       "source": "US NRC Nuclear News",
       "feed_url": "https://www.nrc.gov/public-involve/rss?feed=news",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "newest_feed_published_utc": "2026-11-25T10:00:00+00:00",
-      "hours_since_newest_publisher_item": 108.7,
+      "hours_since_newest_publisher_item": 125.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -306,20 +341,20 @@
     {
       "source": "Utility Dive News",
       "feed_url": "https://www.utilitydive.com/feeds/news/",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
-      "newest_feed_published_utc": "2026-11-25T16:12:22+00:00",
-      "hours_since_newest_publisher_item": 102.5,
-      "timestamped_article_links_24h": 0,
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
+      "hours_since_newest_publisher_item": 5.7,
+      "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "OilPrice.com News",
       "feed_url": "https://oilprice.com/rss.xml",
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
-      "newest_feed_published_utc": "2026-11-29T22:00:00+00:00",
-      "hours_since_newest_publisher_item": 0.7,
-      "timestamped_article_links_24h": 1,
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "newest_feed_published_utc": "2026-11-30T15:30:00+00:00",
+      "hours_since_newest_publisher_item": 0.2,
+      "timestamped_article_links_24h": 8,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     }
