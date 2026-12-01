@@ -5,14 +5,14 @@ As of 2026-12-01T04:20:31.776793+00:00 (UTC). Research only; no editorial approv
 
 Daily feeds: 14; reference-only: 13; parked rate-limited: 1
 
-| Beat | Qualified 24h links | Original sources | Independent editorial publishers | Gate |
-|---|---:|---:|---:|---|
-| Natural Gas | 2 | 1 | 1 | single_publisher_dependency |
-| LNG | 3 | 2 | 2 | publisher_diverse_research_only |
-| Power & Electricity | 28 | 9 | 8 | publisher_diverse_research_only |
-| Oil & Energy | 23 | 5 | 4 | publisher_diverse_research_only |
-| Infrastructure & Investment | 3 | 3 | 3 | publisher_diverse_research_only |
-| Geopolitics | 3 | 2 | 2 | publisher_diverse_research_only |
+| Beat | Qualified links/24h | Original sources | Independent editorial publishers | Distinct editorial events | Possible reposts | Gate |
+|---|---:|---:|---:|---:|---:|---|
+| Natural Gas | 2 | 1 | 1 | 2 | 0 | single_publisher_dependency |
+| LNG | 3 | 2 | 2 | 3 | 0 | publisher_diverse_research_only |
+| Power & Electricity | 28 | 9 | 8 | 27 | 0 | publisher_diverse_research_only |
+| Oil & Energy | 23 | 5 | 4 | 21 | 0 | publisher_diverse_research_only |
+| Infrastructure & Investment | 3 | 3 | 3 | 3 | 0 | publisher_diverse_research_only |
+| Geopolitics | 3 | 2 | 2 | 3 | 0 | publisher_diverse_research_only |
 
 Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.
 Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.
