@@ -14,6 +14,13 @@ DAILY_SOURCES = (
     # Hosted probe 2026-12-01: 2 fresh independent URLs over last 24h.
     # This is metadata/link research ONLY, not permission to republish articles.
     ("Renewable Energy World", "https://www.renewableenergyworld.com/feed/"),
+    ("Offshore Technology", "https://www.offshore-technology.com/feed/"),
+    ("Power Technology", "https://www.power-technology.com/feed/"),
+    ("pv magazine Global", "https://www.pv-magazine.com/feed/"),
+    ("Carbon Brief", "https://www.carbonbrief.org/feed/"),
+    ("CleanTechnica", "https://cleantechnica.com/feed/"),
+    ("Oil & Gas 360", "https://www.oilandgas360.com/feed/"),
+    ("World Nuclear News", "https://world-nuclear-news.org/rss"),
 )
 
 # Poll only weekly in an isolated regulatory/reference state file. No article
@@ -116,18 +123,20 @@ SOURCE_CANDIDATES = {
 }
 
 SECTOR_SOURCE_PLAN = {
-    "Natural Gas": ("OilPrice.com News", "EIA Today in Energy"),
-    "LNG": ("OilPrice.com News",),
-    "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "OilPrice.com News"),
-    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy"),
-    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "OilPrice.com News"),
-    "Geopolitics": ("OilPrice.com News",),
+    "Natural Gas": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360"),
+    "LNG": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360"),
+    "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "Power Technology", "pv magazine Global", "World Nuclear News", "CleanTechnica", "Carbon Brief", "OilPrice.com News"),
+    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360"),
+    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "Offshore Technology", "Power Technology", "pv magazine Global", "World Nuclear News", "Oil & Gas 360"),
+    "Geopolitics": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Carbon Brief"),
 }
 # Original editorial reporting != a government statistical/agency publication.
 # EIA Today in Energy remains useful, but cannot satisfy a second independent
 # newsroom requirement alongside OilPrice.com.
 INDEPENDENT_EDITORIAL_PUBLISHERS = frozenset({
     "OilPrice.com News", "Utility Dive News", "Renewable Energy World",
+    "Offshore Technology", "Power Technology", "pv magazine Global",
+    "Carbon Brief", "CleanTechnica", "Oil & Gas 360", "World Nuclear News",
 })
 SECTOR_MIN_INDEPENDENT_PUBLISHERS = 2
 

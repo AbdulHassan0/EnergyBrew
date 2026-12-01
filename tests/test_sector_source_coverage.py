@@ -24,7 +24,7 @@ def story(source="OilPrice.com News",beat="Natural Gas",i=1,age=2):
 class DailySourceCoverageTests(unittest.TestCase):
     def test_tiers_do_not_count_reference_or_throttled_providers_as_daily(self):
         a=set(dict(DAILY_SOURCES));b=set(dict(REFERENCE_SOURCES))
-        self.assertEqual(len(a),4)
+        self.assertEqual(len(a),11)
         self.assertTrue(a.isdisjoint(b))
         self.assertNotIn("Offshore Energy News",a)
         self.assertIn("Offshore Energy News",PARKED_SOURCES)

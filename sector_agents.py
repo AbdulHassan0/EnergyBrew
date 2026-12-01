@@ -25,7 +25,9 @@ PROFILE_DATA = [
     "beat": "Natural Gas",
     "preferred_sources": [
       "OilPrice.com News",
-      "EIA Today in Energy"
+      "EIA Today in Energy",
+      "Offshore Technology",
+      "Oil & Gas 360"
     ],
     "discovery_topics": [
       "us_natural_gas",
@@ -47,7 +49,9 @@ PROFILE_DATA = [
     "slug": "lng",
     "beat": "LNG",
     "preferred_sources": [
-      "OilPrice.com News"
+      "OilPrice.com News",
+      "Offshore Technology",
+      "Oil & Gas 360"
     ],
     "discovery_topics": [
       "lng_exports",
@@ -71,6 +75,11 @@ PROFILE_DATA = [
     "preferred_sources": [
       "Utility Dive News",
       "Renewable Energy World",
+      "Power Technology",
+      "pv magazine Global",
+      "World Nuclear News",
+      "CleanTechnica",
+      "Carbon Brief",
       "OilPrice.com News"
     ],
     "discovery_topics": [
@@ -94,7 +103,9 @@ PROFILE_DATA = [
     "beat": "Oil & Energy",
     "preferred_sources": [
       "OilPrice.com News",
-      "EIA Today in Energy"
+      "EIA Today in Energy",
+      "Offshore Technology",
+      "Oil & Gas 360"
     ],
     "discovery_topics": [
       "oil_prices_supply",
@@ -118,7 +129,11 @@ PROFILE_DATA = [
     "preferred_sources": [
       "Utility Dive News",
       "Renewable Energy World",
-      "OilPrice.com News"
+      "Offshore Technology",
+      "Power Technology",
+      "pv magazine Global",
+      "World Nuclear News",
+      "Oil & Gas 360"
     ],
     "discovery_topics": [
       "gas_pipelines",
@@ -140,7 +155,10 @@ PROFILE_DATA = [
     "slug": "geopolitics",
     "beat": "Geopolitics",
     "preferred_sources": [
-      "OilPrice.com News"
+      "OilPrice.com News",
+      "Offshore Technology",
+      "Oil & Gas 360",
+      "Carbon Brief"
     ],
     "discovery_topics": [
       "geo_energy_shipping",
