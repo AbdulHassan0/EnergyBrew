@@ -229,21 +229,33 @@
     article.append(body);
     return article;
   }
+  const MORNING_MAX_AGE_HOURS = 48;
   function morningCut(stories) {
-    // Short, evidence-backed market briefings only. Avoid covering an event
-    // twice as though it were two independent market developments. Readers
-    // can still open both source perspectives in the full research desk.
+    // Reader time and the saved scan must BOTH be respected. An old briefing
+    // cannot become "today's" news merely because its URL remains in a new
+    // research shortlist, or because the visitor keeps a tab open overnight.
+    const scanTime = Date.parse(model.snapshot_utc || "");
+    const asOf = Math.max(Date.now(), Number.isFinite(scanTime) ? scanTime : 0);
+    const selected = [];
     const usedEvents = new Set();
-    return CATEGORIES.flatMap((category) =>
-      stories.filter((s) => s.category === category &&
-        s.brief_status === BRIEF_STATUS && s.evidence_url === s.url)
-        .filter((s) => {
-          const eventKey = s.event_group || s.url;
-          if (usedEvents.has(eventKey)) return false;
-          usedEvents.add(eventKey);
-          return true;
-        }).slice(0, 3)
-    );
+    for (const category of CATEGORIES) {
+      let count = 0;
+      for (const s of stories) {
+        if (count >= 3) break;
+        if (s.category !== category || s.brief_status !== BRIEF_STATUS ||
+            s.evidence_url !== s.url) continue;
+        const observed = Date.parse(s.observed_time_utc || "");
+        const ageHours = (asOf - observed) / 3600000;
+        if (!Number.isFinite(ageHours) || ageHours < 0 ||
+            ageHours > MORNING_MAX_AGE_HOURS) continue;
+        const eventKey = s.event_group || s.url;
+        if (usedEvents.has(eventKey)) continue;
+        usedEvents.add(eventKey);
+        selected.push(s);
+        count += 1;
+      }
+    }
+    return selected;
   }
   function estimatedReadMinutes(stories) {
     // Estimate only from displayed source-read content; not a measured reader
@@ -395,6 +407,15 @@
       .find((node) => node.dataset[action] === id);
     if (candidate) candidate.focus({ preventScroll: true });
     else $("saved-filter").focus({ preventScroll: true });
+  }
+  function refreshMorningAge() {
+    if (!model.stories.length) return;
+    const current = morningCut(model.stories);
+    if (current.length !== model.morning.length ||
+        current.some((story, i) => story.url !== model.morning[i].url)) {
+      model.morning = current;
+      render();
+    }
   }
   function resetFilters() {
     model.category = "All";
@@ -659,6 +680,9 @@
   document.addEventListener("pointerdown", (event) => {
     const menu = document.querySelector(".mobile-nav");
     if (menu && menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) refreshMorningAge();
   });
   window.addEventListener("hashchange", () => {
     if (location.hash === "#desk" && model.view !== "desk") setView("desk");
