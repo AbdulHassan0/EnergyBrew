@@ -1,0 +1,62 @@
+name: EnergyBrew weekly official reference watcher (NOT DAILY NEWS)
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 14:41 UTC; strictly separate from daily newsletter RSS polling.
+    - cron: "41 14 * * 1"
+permissions:
+  contents: write
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate reference-only collector and public metadata policy
+        run: |
+          python -m unittest discover -s tests -p "test_reference_collector.py" -q
+          python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
+      - name: Restore isolated previous reference history
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          if git cat-file -e FETCH_HEAD:state/reference_articles.json 2>/dev/null; then
+            git show FETCH_HEAD:state/reference_articles.json > state/reference_articles.json
+          fi
+      - name: Collect only weekly references and exclude them from daily news
+        run: python reference_collector.py --state state/reference_articles.json --output output/reference
+      - name: Verify reference metadata safe for public state
+        run: python -c "from pathlib import Path; from public_collector_guard import validate_records; validate_records(Path('state/reference_articles.json'),'articles')"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-reference-${{ github.run_id }}
+          path: |
+            output/reference/reference_latest.json
+            output/reference/reference_latest.md
+          if-no-files-found: error
+          retention-days: 14
+      - name: Persist reference state without overwriting daily collection
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-weekly-references"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "weekly-reference-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/state/reference_articles.json" state/reference_articles.json
+          cp "$GITHUB_WORKSPACE/output/reference/reference_latest.json" state/reference_latest.json
+          cp "$GITHUB_WORKSPACE/output/reference/reference_latest.md" state/reference_latest.md
+          git config user.name "EnergyBrew reference collector"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/reference_articles.json state/reference_latest.json state/reference_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update weekly energy source references $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi
