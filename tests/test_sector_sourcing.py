@@ -59,7 +59,9 @@ class SourcingTests(unittest.TestCase):
             self.assertTrue(set(agent["preferred_sources"]) <=
                             set(dict(DAILY_SOURCES)))
             self.assertTrue(agent["source_policy"].startswith("daily_publisher"))
-        self.assertEqual(PROFILES["lng"]["preferred_sources"],["OilPrice.com News"])
+        self.assertIn("OilPrice.com News",PROFILES["lng"]["preferred_sources"])
+        self.assertIn("Offshore Technology",PROFILES["lng"]["preferred_sources"])
+        self.assertIn("Oil & Gas 360",PROFILES["lng"]["preferred_sources"])
         self.assertIn("Renewable Energy World",PROFILES["power"]["preferred_sources"])
 
     def test_eia_notification_is_official_and_iso_ne_is_system_operator(self):

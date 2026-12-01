@@ -175,7 +175,7 @@ class CollectorTests(unittest.TestCase):
                 return (empty,200) if url==SOURCES[0][1] else fixture_fetch(url)
             report=collect(Path(d)/"db.json",Path(d)/"out",now=NOW,fetcher=fake)
             self.assertEqual(report["feeds_connected"],len(SOURCES)-1)
-            self.assertEqual(report["scan_state"],"critical")
+            self.assertEqual(report["scan_state"],"degraded")
             self.assertIn("required channel",report["sources"][0]["error"])
 
     @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
