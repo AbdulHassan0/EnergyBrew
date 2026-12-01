@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 from briefing import load_registry, match_brief
+from market_intelligence import headline_intelligence
 
 CATEGORIES = ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics")
 ORIGINS = ("official_rss", "regulatory_notice", "global_discovery", "company_announcement")
@@ -77,6 +78,7 @@ def export_story(row: object, registry: dict | None = None) -> dict | None:
         "publisher_time_verified": bool(row.get("publisher_time_verified")) if origin == "official_rss" else False,
         "needs_editor_review": [clean_text(x, 80) for x in flags[:6]] if isinstance(flags, list) else [],
         "editorial_status": "research_only_not_approved",
+        "market_intelligence": headline_intelligence(title, category),
     }
     if match := match_brief(story, registry or {}):
         story.update(match)

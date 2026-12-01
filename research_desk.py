@@ -18,6 +18,7 @@ from collector import clean_url
 from editorial import evaluate, non_article_reason
 from event_dedup import attach_related, same_event
 from news_quality import curate_focus
+from market_intelligence import headline_intelligence
 from source_catalog import REFERENCE_SOURCES, PARKED_SOURCES
 
 LIMIT_PER_DOMAIN = 4
@@ -230,6 +231,7 @@ def entry(record, kind, now):
         "coverage_themes": coverage_themes(title, quality["category"]),
         "relevance_score": quality["relevance_score"],
         "relevance_evidence": quality["evidence"],
+        "market_intelligence": headline_intelligence(title, quality["category"]),
         "origin": kind, "time_basis": time_basis,
         "observed_time_utc": stamp.isoformat(),
         "publisher_time_verified": has_publisher_date,
@@ -420,6 +422,19 @@ def assemble(rss, discovered, releases, now=None, max_stories=32, strict_cutoff=
         "selected_category_counts": {name: beats[name] for name in CATEGORY_ORDER},
         "selected_topic_coverage_counts": {name: themes[name] for name in CATEGORY_ORDER},
         "missing_categories": [name for name in CATEGORY_ORDER if not themes[name]],
+        "intelligence_review_queue": [
+            {
+                "title": x["title"], "url": x["url"],
+                "category": x["category"],
+                "source_time_basis": x["time_basis"],
+                "market_intelligence": x["market_intelligence"],
+            }
+            for x in sorted(selected, key=lambda row: (
+                row["market_intelligence"]["editorial_triage"] ==
+                    "priority_source_verification",
+                row["rank"]), reverse=True)[:18]
+            if x["market_intelligence"]["event_stage"] != "not_classified"
+        ],
         "publisher_timestamped_official_24h": queue_count["timestamped_official"],
         "publisher_timestamped_specialist_24h": queue_count["specialist_publisher_24h"],
         "system_operator_primary_24h": queue_count["system_operator_primary_24h"],
@@ -484,6 +499,19 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None, stri
         rows.append("   - Research lead only; original facts and two-sentence summary still require review.")
         if item["headline_needs_condensing"]:
             rows.append("   - Original headline needs concision editing; no rewritten facts invented.")
+    rows.extend(["", "## Market-intelligence screening (headline-only)", "",
+                 "Heuristic labels and literal title figures are NOT verified events, market outcomes or publishable summaries.",
+                 "The research questions identify facts to check in the original source.", ""])
+    for item in result["intelligence_review_queue"][:12]:
+        intel = item["market_intelligence"]
+        title = item["title"].replace("[", "\\[").replace("]", "\\]").replace("|", "/")
+        url = item["url"].replace(")", "%29")
+        quantities = ", ".join(intel["quantities_quoted_from_headline"]) or "none"
+        rows.append(f"- [{title}]({url}) — {intel['event_stage']} | "
+                    f"headline figures: {quantities} | {item['source_time_basis']}")
+        rows.append(f"  - Verify: {intel['research_question']}")
+    if not result["intelligence_review_queue"]:
+        rows.append("No classified leads in the selected research shortlist.")
     rows.extend(["", "## Discovery-only leads requiring verification", ""])
     if not focus["discovery_index_only_review"]:
         rows.append("None qualified in the latest sampled index; not proof that no news occurred.")
