@@ -98,7 +98,7 @@ class DeskTests(unittest.TestCase):
         article=official(url="https://publisher.example.org/future",
                          title="Henry Hub natural gas production falls after outage")
         article["published_utc"]=(NOW+timedelta(minutes=5)).isoformat()
-        self.assertEqual(assemble([article],[],[],now=NOW)["selected_research_links"],0)
+        self.assertEqual(assemble([article],[],[],now=NOW,strict_cutoff=True)["selected_research_links"],0)
 
     def test_url_deduplicated_with_official_priority(self):
         o=official()
