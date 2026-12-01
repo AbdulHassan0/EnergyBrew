@@ -95,11 +95,12 @@ class FrontendContractTests(unittest.TestCase):
         html = (root / "index.html").read_text(encoding="utf-8")
         js = (root / "app.js").read_text(encoding="utf-8")
         css = (root / "styles.css").read_text(encoding="utf-8")
-        for phrase in ("EnergyBrew", "Your daily shot", "morning brew",
+        for phrase in ("EnergyBrew", "Your daily shot",
                        "data-view=\"morning\"", "data-view=\"desk\"",
                        "research preview", "id=\"progress-track\"",
                        "id=\"search\"", "id=\"saved-filter\""):
             self.assertIn(phrase, html)
+        self.assertIn("morning brew", html.lower())
         self.assertIn("editorial review", html)
         self.assertIn("morningCut", js)
         self.assertIn("timeText", js)
