@@ -1,6 +1,13 @@
 name: EnergyBrew weekly official reference watcher (NOT DAILY NEWS)
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "reference_collector.py"
+      - "source_catalog.py"
+      - "tests/test_reference_collector.py"
+      - ".github/workflows/reference-sources.yml"
   schedule:
     # Monday 14:41 UTC; strictly separate from daily newsletter RSS polling.
     - cron: "41 14 * * 1"
