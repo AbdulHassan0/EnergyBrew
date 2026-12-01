@@ -6,6 +6,8 @@ on:
     paths:
       - "frontend/**"
       - "site_builder.py"
+      - "market_intelligence.py"
+      - "tests/test_market_intelligence.py"
       - "briefing.py"
       - "editorial_queue.py"
       - "editorial/briefs.json"
