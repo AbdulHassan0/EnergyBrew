@@ -177,10 +177,14 @@ def entry(record, kind, now):
     if quality["relevance_score"] < 22:
         return None
     flagged = []
-    if (record.get("source_role") == "reference_only_not_daily"
+    if kind != "regulatory_notice" and (
+            record.get("source_role") == "reference_only_not_daily"
             or record.get("source") in dict(REFERENCE_SOURCES)
             or record.get("source") in PARKED_SOURCES):
         flagged.append("reference_source_no_daily_news")
+    # Genuine Federal Register date-only actions can be material, but they
+    # remain clearly DATE-ONLY research and never become timestamped journalism.
+    # Materiality is evaluated by the normal legal/market relevance rules.
     if record.get("source") == "EIA What's New" or record.get("source_role") == "official_data_product_notification":
         # Public EIA statistical-product alerts are useful research inputs,
         # but routine release titles are NOT new market developments.
