@@ -16,8 +16,8 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "ff9d192fa492a8c7ce6549150eb05d78628f4021",
-  "generated_utc": "2026-12-01T04:08:26.819410+00:00",
+  "snapshot_sha": "7b7adafe41736fd675435999167f8d347a90b884",
+  "generated_utc": "2026-12-01T04:14:55.309906+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -27,6 +27,7 @@
       "original_primary_sector": "Geopolitics",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
       "domain": "oilprice.com",
       "observed_time_utc": "2026-11-30T18:00:00+00:00",
@@ -46,6 +47,7 @@
       "original_primary_sector": "Geopolitics",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
       "domain": "oilprice.com",
       "observed_time_utc": "2026-11-30T11:30:00+00:00",
@@ -62,12 +64,59 @@
   "publisher_dated_count": 2,
   "index_only_review": [
     {
+      "title": "Global Natural Gas Prices Rebound Amid Colder Forecasts, Iran War Uncertainty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ09IcEsxbEVBUjhFbVJJNjBuOXBkLV91LVY2aU9MMEhTVHR1YWV1cUFKVjVYNy1MWFhONm5WV245SVNtVHNDT2w5LXZMLWtTX2NhWDRzTEZRYkp1UXVHSUtnVFNmcUhaYnQ2NURwek9jUzJDMTRYa0FxMnB0Y21jbmlWZ1dzWGgxNjhVc0ZUcDk3NXBZTjQ5SU9fSDc3SUxybG03cDBMZjNmaXY0eW5V?oc=5",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Natural Gas Intelligence",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-11-30T17:56:45+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:13:40.379388+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 102,
+      "sector_signals": [
+        "commodity_price",
+        "sector_priority_3"
+      ],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Niger sanctions Chinese oil firms over $5 billion oil export revenue dispute",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGdzRG0ycXhlTWNnTlZqWkNHSHhwOFoyR1Q5bjg5b2NYTy04UzhqV1psNFp2eVVFdFEtWGZSQV80YjdIS0ctQ1RYa0JJNktsNkNSWEJJcDhYYXdsdmREaFFsRXhKdklWRHVXVmVLUlpPNDU4RVNSZ0tBN18?oc=5",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Businessfront",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-11-30T08:42:18+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:13:40.379388+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 98,
+      "sector_signals": [
+        "material_capacity",
+        "sector_priority_2"
+      ],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
       "url": "https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html",
       "category": "Geopolitics",
       "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
       "origin": "global_discovery",
       "domain": "www.clevelandjewishnews.com",
       "observed_time_utc": "2026-11-30T15:31:00+00:00",
@@ -89,6 +138,7 @@
       "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
       "origin": "global_discovery",
       "domain": "www.foxnews.com",
       "observed_time_utc": "2026-11-30T08:46:00+00:00",
@@ -110,6 +160,7 @@
       "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
       "origin": "global_discovery",
       "domain": "baystreet.ca",
       "observed_time_utc": "2026-11-30T12:32:00+00:00",
@@ -120,26 +171,14 @@
       "sector_signals": [],
       "agent": "geopolitics",
       "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms",
-      "url": "https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms",
-      "category": "Geopolitics",
-      "original_primary_sector": "Geopolitics",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "origin": "global_discovery",
-      "domain": "www.winnipegfreepress.com",
-      "observed_time_utc": "2026-11-30T12:32:00+00:00",
-      "first_collector_observed_utc": "2026-11-30T12:45:05.131003+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 84,
-      "sector_signals": [],
-      "agent": "geopolitics",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "Russia's LNG Giant Pivots to Asia Ahead of EU Import Ban",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ2ljLVRDS1ZLWl9BUTZTaDB1QzVpRUtPR3IxbWJnakE3aTR2WVNlMHU1NnNzcWZQekQ3d0pudmdHMUhsWkpBaGROZ2RoTTI3Qm5KcHdVbHZ3RXp0by0wdnNOVDJQZVF3azZ4U0hwdks5MUxibzhfd3hiWjFpU280aVgwRnVWQTVkaVlIRWxiYzY3ejg0emJ2ZkZhN21wNkozSHF2NHBFNFNpa0pDYjdWUnR1eGdmZ9IBtgFBVV95cUxOZ2ljLVRDS1ZLWl9BUTZTaDB1QzVpRUtPR3IxbWJnakE3aTR2WVNlMHU1NnNzcWZQekQ3d0pudmdHMUhsWkpBaGROZ2RoTTI3Qm5KcHdVbHZ3RXp0by0wdnNOVDJQZVF3azZ4U0hwdks5MUxibzhfd3hiWjFpU280aVgwRnVWQTVkaVlIRWxiYzY3ejg0emJ2ZkZhN21wNkozSHF2NHBFNFNpa0pDYjdWUnR1eGdmZw?oc=5",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
     }
   ],
   "issuer_claims_review": [],
@@ -148,41 +187,41 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 3.1,
+      "publication_age_hours": 3.2,
       "last_success_utc": "2026-12-01T04:08:09.889146+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:00+00:00",
-      "publication_age_hours": 15.8,
+      "publication_age_hours": 15.9,
       "last_success_utc": "2026-12-01T04:08:09.889146+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
-      "publication_age_hours": 5.6,
+      "publication_age_hours": 5.7,
       "last_success_utc": "2026-12-01T04:08:09.889146+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:53:56+00:00",
-      "publication_age_hours": 11.2,
+      "publication_age_hours": 11.3,
       "last_success_utc": "2026-12-01T04:08:09.889146+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 9.9,
+      "publication_age_hours": 10.0,
       "last_success_utc": "2026-12-01T04:08:09.889146+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -227,7 +266,7 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 133.6,
+      "hours_since_success": 133.7,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -239,16 +278,17 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 289.5,
+      "hours_since_success": 289.6,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 307,
+  "sector_leads_examined": 318,
   "excluded_reason_counts": {
     "outside_research_window": 275,
-    "editorial_review_required": 25,
-    "insufficient_origin_evidence": 1
+    "editorial_review_required": 27,
+    "insufficient_origin_evidence": 1,
+    "below_materiality_threshold": 1
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],
