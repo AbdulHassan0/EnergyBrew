@@ -3,7 +3,7 @@
   "beat": "LNG",
   "mission": "Global LNG cargoes, export/import capacity, liquefaction FIDs, offtake, commissioning and feedgas.",
   "prompt_path": "agents/lng.md",
-  "prompt_sha256_prefix": "113f594e66214b0d",
+  "prompt_sha256_prefix": "45b9c6f1ede2cf80",
   "preferred_sources": [
     "OilPrice.com News",
     "Offshore Technology",
@@ -17,8 +17,8 @@
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "9dc1dc970c85808d437e62f27d80be426cbca330",
-  "generated_utc": "2026-12-01T04:23:13.813972+00:00",
+  "snapshot_sha": "83a3aa1a213876a03ab53cc036580fe3d82a4577",
+  "generated_utc": "2026-12-01T04:25:22.729211+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -260,7 +260,7 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
       "publication_age_hours": 3.4,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
@@ -268,7 +268,7 @@
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:00+00:00",
       "publication_age_hours": 16.0,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
@@ -276,7 +276,7 @@
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
       "publication_age_hours": 5.9,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
@@ -284,15 +284,15 @@
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 10.1,
+      "publication_age_hours": 10.2,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T21:29:16+00:00",
       "publication_age_hours": 6.9,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
@@ -300,7 +300,7 @@
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T02:16:32+00:00",
       "publication_age_hours": 2.1,
       "last_success_utc": "2026-12-01T04:20:31.776793+00:00",
@@ -389,7 +389,7 @@
     "lng_global": {
       "last_attempt_utc": "2026-11-24T02:56:38.908504+00:00",
       "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
-      "hours_since_success": 169.4,
+      "hours_since_success": 169.5,
       "state": "old_query_success"
     },
     "energy_policy": {
