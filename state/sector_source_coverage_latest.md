@@ -1,17 +1,17 @@
 # EnergyBrew six-field source diversity audit
 
-As of 2026-12-01T04:02:22.221988+00:00 (UTC). Research only; no editorial approval.
+As of 2026-12-01T04:08:09.889146+00:00 (UTC). Research only; no editorial approval.
 **insufficient_for_six_field_daily_brief**
 
 Daily feeds: 12; reference-only: 13; parked rate-limited: 1
 
 | Beat | Qualified 24h links | Original sources | Independent editorial publishers | Gate |
 |---|---:|---:|---:|---|
-| Natural Gas | 1 | 1 | 1 | single_publisher_dependency |
+| Natural Gas | 2 | 1 | 1 | single_publisher_dependency |
 | LNG | 2 | 1 | 1 | single_publisher_dependency |
-| Power & Electricity | 9 | 5 | 5 | publisher_diverse_research_only |
-| Oil & Energy | 9 | 2 | 2 | publisher_diverse_research_only |
-| Infrastructure & Investment | 2 | 2 | 2 | publisher_diverse_research_only |
+| Power & Electricity | 28 | 9 | 8 | publisher_diverse_research_only |
+| Oil & Energy | 22 | 4 | 3 | publisher_diverse_research_only |
+| Infrastructure & Investment | 3 | 3 | 3 | publisher_diverse_research_only |
 | Geopolitics | 2 | 1 | 1 | single_publisher_dependency |
 
 Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.
@@ -23,14 +23,14 @@ A sector with zero qualifying links is an OBSERVED GAP, not proof that no major 
 | Feed | Connected | Eligible entries/48h | Latest publisher item |
 |---|---|---:|---|
 | EIA Today in Energy | True | 0 | 2026-11-30T14:00:00+00:00 |
-| OilPrice.com News | True | 8 | 2026-12-01T01:00:00+00:00 |
+| OilPrice.com News | True | 11 | 2026-12-01T01:00:00+00:00 |
 | Utility Dive News | True | 2 | 2026-11-30T16:37:21+00:00 |
-| Renewable Energy World | True | 0 | 2026-11-30T21:34:35+00:00 |
-| Offshore Technology | True | 0 | 2026-11-30T12:23:00+00:00 |
-| Power Technology | True | 1 | 2026-11-30T12:23:18+00:00 |
-| pv magazine Global | True | 2 | 2026-11-30T17:00:00+00:00 |
+| Renewable Energy World | True | 2 | 2026-11-30T21:34:35+00:00 |
+| Offshore Technology | True | 4 | 2026-11-30T12:23:00+00:00 |
+| Power Technology | True | 5 | 2026-11-30T12:23:18+00:00 |
+| pv magazine Global | True | 8 | 2026-11-30T17:00:00+00:00 |
 | Carbon Brief | True | 0 | 2026-11-30T16:53:56+00:00 |
-| CleanTechnica | True | 1 | 2026-12-01T03:40:55+00:00 |
-| Oil & Gas 360 | True | 1 | 2026-11-30T22:30:07+00:00 |
-| World Nuclear News | True | 0 | 2026-11-30T16:27:06+00:00 |
-| Energy Connects | True | 1 | 2026-11-30T18:16:01+00:00 |
+| CleanTechnica | True | 2 | 2026-12-01T03:40:55+00:00 |
+| Oil & Gas 360 | True | 6 | 2026-11-30T22:30:07+00:00 |
+| World Nuclear News | True | 5 | 2026-11-30T16:27:06+00:00 |
+| Energy Connects | True | 4 | 2026-11-30T18:16:01+00:00 |
