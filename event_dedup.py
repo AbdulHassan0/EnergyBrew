@@ -99,7 +99,8 @@ def _same_argentina_lng_fid_research_event(title_a,title_b):
         return False
     years_a=set(re.findall(r"\b20\d{2}\b",title_a))
     years_b=set(re.findall(r"\b20\d{2}\b",title_b))
-    if years_a and years_b and years_a!=years_b:
+    # Unmatched explicitly dated phases cannot be assumed to be the same FID.
+    if years_a != years_b:
         return False
     amount_a=_rounded_billion_amount(title_a)
     amount_b=_rounded_billion_amount(title_b)
