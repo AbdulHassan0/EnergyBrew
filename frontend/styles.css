@@ -450,12 +450,16 @@ html { scroll-padding-top: 106px; }
 .refresh-status:empty{display:none}
 .jump-count{min-width:32px;font-variant-numeric:tabular-nums}
 @media(max-width:600px){
+ .hero-layout{min-height:0}
  .hero-text{padding:14px 0 12px}
  .hero h1{font-size:clamp(32px,8.6vw,40px);margin-bottom:8px}
  .hero-description{font-size:12px;line-height:1.44;margin-bottom:0}
  .hero-actions{display:none}
  .edition-deck{display:none}
- .list-meta{padding:8px 0}
+ .mode-caption{display:none}
+ .list-meta{position:absolute;width:1px;height:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%);padding:0;border:0}
+ .refresh-feed{min-width:44px;justify-content:center}
+ .refresh-feed span{display:none}
  .edition-byline{align-items:center;gap:4px 8px}
  .edition-byline .edition-date{font-size:10px;letter-spacing:0}
  .refresh-feed{min-height:40px;padding:4px 4px;font-size:10px}
@@ -464,4 +468,7 @@ html { scroll-padding-top: 106px; }
  .edition-deck{font-size:12px;line-height:1.5}
  .research-notice p{line-height:1.48;font-size:11px}
  .story-controls a,.story-controls button{min-height:44px}
+}
+@media(max-width:380px){
+ .edition-head h2{font-size:31px;letter-spacing:-.025em}
 }
