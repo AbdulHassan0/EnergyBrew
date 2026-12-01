@@ -72,7 +72,7 @@
     a.href = safeURL(story.url) || "#";
     a.target = "_blank";
     a.rel = "noopener noreferrer";
-    a.setAttribute("aria-label", label + " — opens original source in a new tab");
+    a.setAttribute("aria-label", (klass === "source-link" ? "Original reporting for " + story.title : label) + " — opens in a new tab");
     return a;
   }
   function button(story, action) {
