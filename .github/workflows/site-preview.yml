@@ -6,6 +6,9 @@ on:
     paths:
       - "frontend/**"
       - "site_builder.py"
+      - "morning_review.py"
+      - "reviewer.py"
+      - "tests/test_morning_review.py"
       - "market_intelligence.py"
       - "tests/test_market_intelligence.py"
       - "briefing.py"
@@ -104,6 +107,10 @@ jobs:
           stories=payload["stories"]
           assert payload["status"]=="research_only_not_approved"
           assert payload.get("briefing_status")=="source_read_drafts_not_approved"
+          morning=payload["morning_review"]
+          assert len(morning["coverage"])==6
+          assert morning["publication_approved"] is False
+          assert set(morning["selected_urls"]) <= {s["url"] for s in stories if s.get("brief_status")=="source_reviewed_draft_not_approved"}
           briefing=[s for s in stories if s.get("brief_status")=="source_reviewed_draft_not_approved"]
           assert payload.get("source_grounded_brief_count")==len(briefing)
           for s in briefing:

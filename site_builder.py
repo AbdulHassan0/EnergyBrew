@@ -102,7 +102,10 @@ def build_data(desk: dict, metrics: dict | None = None, health: dict | None = No
     counts = desk.get("selected_topic_coverage_counts") or {}
     if not isinstance(counts, dict):
         counts = {}
+    from morning_review import build_morning
+    morning = build_morning(stories, desk.get("generated_utc"))
     return {
+        "morning_review": morning,
         "status": "research_only_not_approved",
         "briefing_status": "source_read_drafts_not_approved",
         "source_grounded_brief_count": sum(s.get("brief_status") == "source_reviewed_draft_not_approved" for s in stories),

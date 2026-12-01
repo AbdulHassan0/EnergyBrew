@@ -16,7 +16,7 @@
     global_discovery: { name: "Global discovery lead", date: "First indexed" },
     company_announcement: { name: "Company announcement", date: "Release feed date" }
   };
-  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false, snapshot_utc: null };
+  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false, snapshot_utc: null, reviewedMorning: null };
   // Only briefs emitted by the versioned static build may appear. The live
   // collector-state URL is metadata-only and must not become a second author.
   const sourceReadBriefs = new Map();
@@ -245,13 +245,14 @@
     const asOf = Math.max(Date.now(), Number.isFinite(scanTime) ? scanTime : 0);
     const selected = [];
     const usedEvents = new Set();
+    const allowed = new Set(model.reviewedMorning || []);
     // Reserve a geopolitical angle before commodity categories consume shared events.
     const selectionOrder = ["Geopolitics", ...CATEGORIES.filter(c => c !== "Geopolitics")];
     for (const category of selectionOrder) {
       let count = 0;
       for (const s of stories) {
         if (count >= 3) break;
-        if (s.category !== category || s.brief_status !== BRIEF_STATUS ||
+        if (!allowed.has(s.url) || s.category !== category || s.brief_status !== BRIEF_STATUS ||
             s.evidence_url !== s.url) continue;
         const observed = Date.parse(s.observed_time_utc || "");
         const ageHours = (asOf - observed) / 3600000;
@@ -530,7 +531,10 @@
     if (!data || !Array.isArray(data.stories) || !data.stories.length)
       throw new Error("No research leads in source");
     // A first-party static build is the sole trusted source of brief drafts.
-    if (isPackaged) storeBuiltBriefs(data);
+    if (isPackaged) {
+      storeBuiltBriefs(data);
+      model.reviewedMorning = Array.isArray(data.morning_review?.selected_urls) ? data.morning_review.selected_urls : [];
+    }
     model.stories = data.stories.filter((s) => s && typeof s.title === "string" &&
       CATEGORIES.includes(s.category) && safeURL(s.url)).map((s) => ({
         ...applyBuiltBrief(s), id: safeURL(s.url)
