@@ -15,7 +15,7 @@ from source_catalog import DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES
 from research_desk import HELD_FROM_MAIN_STORYLIST
 
 CHICAGO = ZoneInfo("America/Chicago")
-MIN_FEEDS = 12
+MIN_CONNECTED_SHARE = 0.80
 MAX_HANDOFF_LAG = timedelta(minutes=25)
 
 
@@ -50,7 +50,8 @@ def validate_scan(state, scan, *, now=None):
         raise ValueError("Missing/duplicate/unknown daily publisher in scan evidence")
     connected = sum(row.get("connected") is True for row in sources)
     if (scan.get("feeds_checked") != len(expected) or
-            scan.get("feeds_connected") != connected or connected < MIN_FEEDS or
+            scan.get("feeds_connected") != connected or
+            connected < (len(expected) * MIN_CONNECTED_SHARE) or
             scan.get("scan_state") not in ("healthy", "degraded")):
         raise ValueError("Real publisher quorum or collector status was not established")
     runs = state.get("runs")
@@ -83,7 +84,7 @@ def validate_research(state, scan, desk, coverage, *, now=None):
             raise ValueError("Held source leaked into main research shortlist")
         if row.get("origin") == "official_rss" and row.get("source") in refs:
             raise ValueError("Weekly or parked reference feed promoted to daily story")
-        if row.get("url") in urls or not isinstance(row.get("url"), str) or not row["url"].startswith(("https://", "http://")):
+        if not isinstance(row.get("url"), str) or not row["url"].startswith(("https://", "http://")) or row["url"] in urls:
             raise ValueError("Duplicate or unsafe research URL")
         urls.add(row["url"])
         for date_field in ("observed_time_utc", "first_collector_observed_utc"):
@@ -91,7 +92,7 @@ def validate_research(state, scan, desk, coverage, *, now=None):
             if value is not None and (instant(value) is None or instant(value) > completed):
                 raise ValueError("A future-observed/published lead appeared before editorial cutoff")
     return {"scan_completed_utc": completed.isoformat(), "selected_leads": len(stories),
-            "independent_publishers_connected": scan["feeds_connected"],
+            "publisher_feeds_connected": scan["feeds_connected"],
             "publication_approved": False, "newsletter_sent": False}
 
 
