@@ -27,7 +27,8 @@ PROFILE_DATA = [
       "OilPrice.com News",
       "EIA Today in Energy",
       "Offshore Technology",
-      "Oil & Gas 360"
+      "Oil & Gas 360",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "us_natural_gas",
@@ -51,7 +52,8 @@ PROFILE_DATA = [
     "preferred_sources": [
       "OilPrice.com News",
       "Offshore Technology",
-      "Oil & Gas 360"
+      "Oil & Gas 360",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "lng_exports",
@@ -80,7 +82,8 @@ PROFILE_DATA = [
       "World Nuclear News",
       "CleanTechnica",
       "Carbon Brief",
-      "OilPrice.com News"
+      "OilPrice.com News",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "power_markets",
@@ -105,7 +108,8 @@ PROFILE_DATA = [
       "OilPrice.com News",
       "EIA Today in Energy",
       "Offshore Technology",
-      "Oil & Gas 360"
+      "Oil & Gas 360",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "oil_prices_supply",
@@ -133,7 +137,8 @@ PROFILE_DATA = [
       "Power Technology",
       "pv magazine Global",
       "World Nuclear News",
-      "Oil & Gas 360"
+      "Oil & Gas 360",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "gas_pipelines",
@@ -158,7 +163,8 @@ PROFILE_DATA = [
       "OilPrice.com News",
       "Offshore Technology",
       "Oil & Gas 360",
-      "Carbon Brief"
+      "Carbon Brief",
+      "Energy Connects"
     ],
     "discovery_topics": [
       "geo_energy_shipping",

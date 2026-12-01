@@ -21,6 +21,7 @@ DAILY_SOURCES = (
     ("CleanTechnica", "https://cleantechnica.com/feed/"),
     ("Oil & Gas 360", "https://www.oilandgas360.com/feed/"),
     ("World Nuclear News", "https://world-nuclear-news.org/rss"),
+    ("Energy Connects", "https://www.energyconnects.com/feed/"),
 )
 
 # Poll only weekly in an isolated regulatory/reference state file. No article
@@ -123,16 +124,18 @@ SOURCE_CANDIDATES = {
 }
 
 SECTOR_SOURCE_PLAN = {
-    "Natural Gas": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360"),
-    "LNG": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360"),
-    "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "Power Technology", "pv magazine Global", "World Nuclear News", "CleanTechnica", "Carbon Brief", "OilPrice.com News"),
-    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360"),
-    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "Offshore Technology", "Power Technology", "pv magazine Global", "World Nuclear News", "Oil & Gas 360"),
-    "Geopolitics": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Carbon Brief"),
+    "Natural Gas": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
+    "LNG": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
+    "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "Power Technology", "pv magazine Global", "World Nuclear News", "CleanTechnica", "Carbon Brief", "OilPrice.com News", "Energy Connects"),
+    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
+    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "Offshore Technology", "Power Technology", "pv magazine Global", "World Nuclear News", "Oil & Gas 360", "Energy Connects"),
+    "Geopolitics": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Carbon Brief", "Energy Connects"),
 }
 # Original editorial reporting != a government statistical/agency publication.
 # EIA Today in Energy remains useful, but cannot satisfy a second independent
-# newsroom requirement alongside OilPrice.com.
+# newsroom requirement alongside OilPrice.com. Energy Connects also links to
+# syndicated reporting from other newsrooms, so it is NOT a separate verified
+# editorial publisher until source-by-source rights/provenance is reviewed.
 INDEPENDENT_EDITORIAL_PUBLISHERS = frozenset({
     "OilPrice.com News", "Utility Dive News", "Renewable Energy World",
     "Offshore Technology", "Power Technology", "pv magazine Global",

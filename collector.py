@@ -44,7 +44,7 @@ DATA_PRODUCT_SOURCES = {"EIA What's New"}
 SPECIALIST_NEWS_SOURCES = {"Offshore Energy News", "OilPrice.com News", "Utility Dive News", "Renewable Energy World",
                            "Offshore Technology", "Power Technology", "pv magazine Global",
                            "Carbon Brief", "CleanTechnica", "Oil & Gas 360",
-                           "World Nuclear News"}
+                           "World Nuclear News", "Energy Connects"}
 SYSTEM_OPERATOR_SOURCES = {"PJM Inside Lines", "ISO New England Newswire"}
 FORMER_FEDERAL_REGISTER_LABELS = {"Federal Register FERC notices", "Federal Register DOE notices"}
 

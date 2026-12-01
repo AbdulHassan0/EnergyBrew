@@ -32,6 +32,7 @@ PUBLIC_FEED_HOSTS = frozenset({
     "www.renewableenergyworld.com", "www.offshore-technology.com",
     "www.power-technology.com", "www.pv-magazine.com", "www.carbonbrief.org",
     "cleantechnica.com", "www.oilandgas360.com", "world-nuclear-news.org",
+    "www.energyconnects.com",
 })
 RESERVED_KEYS = frozenset({
     "summary_excerpt", "article_body", "full_text", "content", "description",

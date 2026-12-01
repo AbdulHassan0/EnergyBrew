@@ -79,7 +79,7 @@ PROBE_RIGHTS_STATUS = {
     "Pipeline Journal": "metadata_probe_only_no_reuse_clearance",
     "Hellenic Shipping LNG": "metadata_probe_only_no_reuse_clearance",
     "LNG Global": "metadata_probe_only_no_reuse_clearance",
-    "Energy Connects": "metadata_probe_only_no_reuse_clearance",
+    "Energy Connects": "now_active_daily_do_not_reprobe",
     "Energy Voice": "metadata_probe_only_no_reuse_clearance",
     "Offshore Technology": "now_active_daily_do_not_reprobe",
     "Power Technology": "now_active_daily_do_not_reprobe",
