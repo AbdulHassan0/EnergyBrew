@@ -168,7 +168,11 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn(".story-item.is-morning { display: block; }", css)
         self.assertIn('if (!morning) article.append(make("span", "story-index"', js)
         self.assertIn('make("h3", "morning-sector-title", category)', js)
-        self.assertIn('source-linked headlines · six sectors', js)
+        self.assertIn('source-read market briefings · six sectors', js)
+        self.assertIn('s.brief_status === BRIEF_STATUS', js)
+        self.assertIn('s.evidence_url === s.url', js)
+        self.assertIn('No source-read market briefing yet', js)
+        self.assertIn('Unreviewed research remains searchable in the full desk', js)
         self.assertIn('Open any headline to read the source', html)
         self.assertIn("font-optical-sizing: auto", css)
 
