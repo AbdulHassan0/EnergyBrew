@@ -6,15 +6,17 @@
   "prompt_sha256_prefix": "69f359b9fddeee94",
   "preferred_sources": [
     "OilPrice.com News",
-    "EIA Today in Energy"
+    "EIA Today in Energy",
+    "Offshore Technology",
+    "Oil & Gas 360"
   ],
   "discovery_topic_research_plan": [
     "us_natural_gas",
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "9ea0f72305bbcbaab7339cd7d897d56108ded334",
-  "generated_utc": "2026-12-01T03:44:01.742408+00:00",
+  "snapshot_sha": "7b37e124a9200d55473a2aff763ecbdeb6f018a5",
+  "generated_utc": "2026-12-01T03:59:01.671932+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -103,18 +105,34 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.6,
+      "last_success_age_hours": 0.8,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.7,
+      "publication_age_hours": 3.0,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.6,
+      "last_success_age_hours": 0.8,
       "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
-      "publication_age_hours": 13.7,
+      "publication_age_hours": 14.0,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Offshore Technology": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Oil & Gas 360": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -172,13 +190,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2026-11-26T13:59:56.790321+00:00",
       "last_success_utc": "2026-11-21T12:47:08.184284+00:00",
-      "hours_since_success": 230.9,
+      "hours_since_success": 231.2,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 12.0,
+      "hours_since_success": 12.3,
       "state": "recent_query_success"
     },
     "energy_policy": {

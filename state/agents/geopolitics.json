@@ -5,15 +5,18 @@
   "prompt_path": "agents/geopolitics.md",
   "prompt_sha256_prefix": "47043f3a5633f2c5",
   "preferred_sources": [
-    "OilPrice.com News"
+    "OilPrice.com News",
+    "Offshore Technology",
+    "Oil & Gas 360",
+    "Carbon Brief"
   ],
   "discovery_topic_research_plan": [
     "geo_energy_shipping",
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "9ea0f72305bbcbaab7339cd7d897d56108ded334",
-  "generated_utc": "2026-12-01T03:44:01.742408+00:00",
+  "snapshot_sha": "7b37e124a9200d55473a2aff763ecbdeb6f018a5",
+  "generated_utc": "2026-12-01T03:59:01.671932+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -144,10 +147,34 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.6,
+      "last_success_age_hours": 0.8,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.7,
+      "publication_age_hours": 3.0,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Offshore Technology": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Oil & Gas 360": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Carbon Brief": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -174,7 +201,7 @@
         "Oil & Energy",
         "Geopolitics"
       ],
-      "status": "Frequent maritime/shipping news but energy-only signal and commercial reuse rights not cleared"
+      "status": "Hosted RSS probe parsed 68 feed items, but zero links dated within last 24h on Dec 1, 2026. No demonstrated current daily suitability; energy-only relevance and rights also unresolved."
     },
     "Energy Intelligence": {
       "beats": [
@@ -191,7 +218,7 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 133.2,
+      "hours_since_success": 133.4,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -203,7 +230,7 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 289.1,
+      "hours_since_success": 289.3,
       "state": "old_query_success"
     }
   },
