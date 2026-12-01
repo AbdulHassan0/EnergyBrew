@@ -167,9 +167,52 @@ jobs:
           dom=unescape(Path('/tmp/energybrew-rendered.html').read_text(encoding='utf-8'))
           expected=json.loads(Path('dist/data/feed.json').read_text(encoding='utf-8'))
           assert dom.count('class="morning-sector"') == 6, "Browser did not render six morning categories"
+          assert dom.count("data-jump-category=") == 6, "Sector quick navigation missing after browser render"
+          assert 'id="sort-order"' in dom, "Research desk sort control missing"
+          assert 'id="clear-filters"' in dom, "Research filter reset missing"
+          assert 'class="mobile-nav"' in dom, "Mobile navigation missing"
           stories=expected['stories']
           assert sum(s['title'] in dom for s in stories) >= 1, "Browser did not render any collected research headline"
           assert 'RESEARCH' in dom and 'LNG' in dom and 'GEOPOLITICS' in dom
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
           fi
+
+      - name: Capture actual desktop and mobile EnergyBrew rendering
+        shell: bash
+        run: |
+          set -euo pipefail
+          chrome="$(command -v google-chrome || command -v chromium || true)"
+          if test -z "$chrome"; then
+            echo "::warning::Browser unavailable: cannot create design QA screenshots"
+            exit 0
+          fi
+          mkdir -p output/ui-screenshots
+          base="https://abdulhassan0.github.io/EnergyBrew"
+          "$chrome" --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars \
+            --window-size=1440,960 --force-device-scale-factor=1 --virtual-time-budget=14000 \
+            --screenshot=output/ui-screenshots/desktop.png \
+            "$base/?design=${GITHUB_SHA}" >/dev/null 2>/tmp/energybrew-desktop-chrome.log
+          "$chrome" --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars \
+            --window-size=390,844 --force-device-scale-factor=1 --virtual-time-budget=14000 \
+            --screenshot=output/ui-screenshots/mobile.png \
+            "$base/?design=${GITHUB_SHA}" >/dev/null 2>/tmp/energybrew-mobile-chrome.log
+          python - <<'PY'
+          from pathlib import Path
+          import struct
+          for name in ("desktop","mobile"):
+              path=Path("output/ui-screenshots")/(name+".png")
+              data=path.read_bytes()
+              assert data[:8]==b'\x89PNG\r\n\x1a\n', "Invalid browser screenshot for "+name
+              w,h=struct.unpack(">II",data[16:24])
+              assert w>=380 and h>=700, f"Screenshot too small: {name} {w}x{h}"
+              assert len(data)>20000, f"Screenshot is likely blank: {name}"
+              print(f"Captured real {name} page: {w}x{h}, {len(data)} bytes")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: energybrew-reader-ui-desktop-mobile
+          path: output/ui-screenshots/
+          retention-days: 14
+          if-no-files-found: warn
