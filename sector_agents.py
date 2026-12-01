@@ -201,6 +201,18 @@ MAX_PER_DOMAIN = 2
 MAX_EDITION = 18
 MAX_EDITION_PER_BEAT = 4
 MAX_EDITION_PER_DOMAIN = 5  # Do not turn source scarcity into a one-story field cap
+# Hints from a search aggregator are unverified editorial leads, NOT an
+# attestation of the named publisher's independent reporting or reuse rights.
+ORIGINAL_REPORTING_RESEARCH_HINTS = frozenset({
+    "natural gas intelligence", "hart energy", "rbn energy",
+    "gcaptain", "baird maritime", "reuters", "associated press", "ap news",
+    "financial times", "bloomberg", "energy intelligence",
+})
+SECONDARY_MARKET_COMMENTARY_HINTS = frozenset({
+    "tradingview", "tradingnews", "fxempire", "robinhood",
+    "investing.com", "marketwatch", "marketscreener", "seeking alpha",
+})
+
 
 
 def utc(value):
@@ -261,7 +273,7 @@ def compact(row, score, signals, slug):
     }
 
 
-def choose(rows, limit, slug):
+def choose(rows, limit, slug, *, index_research=False):
     chosen, domains, counted, duplicates = [], Counter(), set(), 0
     for score, row, signals in sorted(rows, key=lambda x: (-x[0], x[1]["url"])):
         if row["url"] in counted:
@@ -274,11 +286,23 @@ def choose(rows, limit, slug):
             counted.add(row["url"])
             duplicates += 1
             continue
-        if len(chosen) >= limit or domains[row["domain"]] >= MAX_PER_DOMAIN:
+        # Google wraps *all* sources in news.google.com links. A domain cap of
+        # two would suppress diverse real source leads in our research queue.
+        # The publisher label is useful ONLY for allocating review slots; it
+        # is not evidence that Google indexed the canonical publisher article.
+        is_google_index = (
+            index_research and row.get("origin")=="global_discovery"
+            and row.get("source")=="Google News RSS Search")
+        label=str(row.get("aggregator_publisher_hint_unverified") or "").casefold().strip()
+        group=("google_index_hint:"+label if is_google_index and label
+               else "google_index_unknown:"+row["url"] if is_google_index
+               else row["domain"])
+        cap=1 if is_google_index and label else MAX_PER_DOMAIN
+        if len(chosen) >= limit or domains[group] >= cap:
             continue
         chosen.append(compact(row, score, signals, slug))
         counted.add(row["url"])
-        domains[row["domain"]] += 1
+        domains[group] += 1
     return chosen, duplicates
 
 
@@ -350,6 +374,16 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         if row.get("source") in profile["preferred_sources"]:
             bonus += 8
         score = base_score + bonus
+        if row.get("origin")=="global_discovery" and row.get("source")=="Google News RSS Search":
+            label=str(row.get("aggregator_publisher_hint_unverified") or "").casefold().strip()
+            if label in SECONDARY_MARKET_COMMENTARY_HINTS:
+                # This is a daily energy-news briefing, not a collection of
+                # futures trading forecasts and brokerage recommendations.
+                score-=32
+            elif label in ORIGINAL_REPORTING_RESEARCH_HINTS:
+                # A sector-specialist *hint* helps discover original reports;
+                # it does NOT grant publication or verification privileges.
+                score+=14
         if score < 45:
             excluded["below_materiality_threshold"] += 1
             continue
@@ -364,7 +398,7 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         buckets[bucket].append((score, row, signals +
                                  ["sector_priority_"+i for i in matched_signals]))
     primary, duplicates = choose(buckets["publisher"], MAX_PRIMARY, slug)
-    index, _ = choose(buckets["index"], MAX_REVIEW, slug)
+    index, _ = choose(buckets["index"], MAX_REVIEW, slug, index_research=True)
     issuer, _ = choose(buckets["issuer"], 2, slug)
     regulatory, _ = choose(buckets["regulatory"], 3, slug)
     data_updates, _ = choose(buckets["data_product"], 4, slug)

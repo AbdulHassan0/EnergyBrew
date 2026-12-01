@@ -54,6 +54,31 @@ class GoogleSectorResearchIntegrationTests(unittest.TestCase):
         self.assertEqual(candidate["aggregator_publisher_hint_unverified"],"Reuters")
         self.assertEqual(candidate["editorial_status"],"unapproved_research_lead")
 
+    def test_google_index_different_publisher_hints_do_not_share_single_domain_cap(self):
+        titles=[
+            "Cheniere LNG export terminal advances new US cargo capacity",
+            "Qatar LNG fleet expands with additional LNG tanker orders",
+            "Golden Pass LNG completes construction of export train 2",
+            "Pakistan secures LNG import cargo agreement with traders",
+            "Argentina LNG export project reaches new investment milestone",
+            "Venture Global LNG terminal approves expansion investment",
+        ]
+        hints=["Natural Gas Intelligence","Hart Energy","gCaptain",
+               "Baird Maritime","RBN Energy","Reuters"]
+        records=[]
+        for i,(title,publisher) in enumerate(zip(titles,hints)):
+            item=lead(title)
+            item["url"]="https://news.google.com/rss/articles/CBMiDifferent"+str(i)
+            item["publisher_hint"]=publisher
+            records.append(item)
+        found=run_agent("lng",[],records,[],now=NOW,snapshot_sha=SHA)
+        self.assertEqual(found["publisher_dated_count"],0)
+        self.assertGreaterEqual(len(found["index_only_review"]),4,found["index_only_review"])
+        self.assertTrue(all(x["source"]==PROVIDER for x in found["index_only_review"]))
+        self.assertTrue(all(not x["publisher_time_verified"] for x in found["index_only_review"]))
+        self.assertGreaterEqual(len(set(x["aggregator_publisher_hint_unverified"]
+                                     for x in found["index_only_review"])),4)
+
     def test_late_google_index_results_cannot_backfill_morning_cutoff(self):
         item=lead()
         item["first_collector_observed_utc"]=(NOW+timedelta(minutes=1)).isoformat()
