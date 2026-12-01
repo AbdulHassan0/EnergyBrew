@@ -136,6 +136,19 @@ class CurationTests(unittest.TestCase):
         self.assertEqual(r["status"], "mechanically_valid_still_requires_fact_review", r)
         self.assertFalse(r["factual_accuracy_verified"])
 
+
+    def test_initials_in_abbreviations_do_not_inflate_sentence_count(self):
+        s = (
+            "The U.S. natural gas market saw a 3% change in storage injections "
+            "after the latest weekly government report. The U.K. response "
+            "could affect cargo flows later this winter, although no new "
+            "shipment contracts have been confirmed by either side."
+        )
+        evidence = ["U.S. storage injections changed by 3%; U.K. response pending."]
+        result = review_short_summary(s, evidence)
+        self.assertEqual(result["sentence_count"], 2)
+        self.assertEqual(result["status"], "mechanically_valid_still_requires_fact_review")
+
     def test_no_evidence_cannot_pass_even_if_style_is_good(self):
         s = (
             "A U.S. energy operator announced additional gas pipeline capacity in "

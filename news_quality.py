@@ -265,7 +265,15 @@ def review_short_summary(summary, source_evidence, *, mode="main"):
     low, high = (30, 65) if mode == "main" else (8, 30)
     if not low <= len(tokens) <= high:
         errors.append("summary_word_count_out_of_range")
-    sentences = [s for s in re.split(r"(?<=[.!?])\s+", summary) if s]
+    # U.S., U.K., E.U. etc. are abbreviations, not sentence endings.
+    # Mask only initial-based abbreviations while counting sentences;
+    # the saved original summary remains untouched.
+    segmentation_copy = re.sub(
+        r"\b(?:[A-Za-z]\.){2,}",
+        lambda m: m.group().replace(".", "\u2027"),
+        summary,
+    )
+    sentences = [s for s in re.split(r"(?<=[.!?])\s+", segmentation_copy) if s]
     if len(sentences) != (2 if mode == "main" else 1) or not summary.endswith((".", "!", "?")):
         errors.append("summary_sentence_count_or_punctuation")
     if not evidence:
