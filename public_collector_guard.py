@@ -10,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 from collector import SOURCES, SOURCE_FALLBACKS, clean_url
+from source_catalog import REFERENCE_SOURCES
 from discovery import API as GDELT_DOC_URL
 from gal import FEED_URL as GDELT_GAL_URL
 from press_releases import URL as PRESS_FEED_URL
@@ -27,6 +28,7 @@ PUBLIC_FEED_HOSTS = frozenset({
     "www.federalregister.gov",
     "www.offshore-energy.biz", "oilprice.com", "www.utilitydive.com",
     "insidelines.pjm.com", "isonewswire.com",
+    "www.renewableenergyworld.com",
 })
 RESERVED_KEYS = frozenset({
     "summary_excerpt", "article_body", "full_text", "content", "description",
@@ -43,6 +45,8 @@ class SafetyError(ValueError):
 
 def ensure_sources_public() -> None:
     source_urls = [url for _, url in SOURCES]
+    # Weekly references are also reviewed by the same HTTPS / rights gate.
+    source_urls.extend(url for _, url in REFERENCE_SOURCES)
     source_urls.extend(SOURCE_FALLBACKS.values())
     source_urls.extend([GDELT_DOC_URL, GDELT_GAL_URL, PRESS_FEED_URL])
     for uri in source_urls:

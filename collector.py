@@ -19,31 +19,11 @@ from collections import Counter
 from editorial import evaluate, normalized_event_title, non_article_reason
 from rss_cooldown import cooldown_until, backoff_seconds, skipped_feed_urls
 
-SOURCES = [
-    ("EIA Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),
-    # Publisher-advertised EIA product notifications: 5 fresh links / 24h
-    # on an actual hosted probe, 2026-12-01. Verify market relevance per item.
-    ("EIA What's New", "https://www.eia.gov/about/new/WNtest3.php"),
-    ("EIA Press Releases", "https://www.eia.gov/rss/press_rss.xml"),
-    ("EIA Congressional Testimony", "https://www.eia.gov/rss/testimony.xml"),
-    ("EIA Presentations", "https://www.eia.gov/rss/presentations.xml"),
-    ("DOE Energy News", "https://www.energy.gov/rss/energygov/2193718"),
-    ("DOE Grid Deployment", "https://www.energy.gov/rss/oe/4819948"),
-    ("US NRC Nuclear News", "https://www.nrc.gov/public-involve/rss?feed=news"),
-    ("DOE Hydrocarbons Releases", "https://www.energy.gov/rss/hgeo/2282977"),
-    ("DOE Hydrocarbons Blog", "https://www.energy.gov/rss/hgeo/2283029"),
-    ("European Commission DG Energy", "https://energy.ec.europa.eu/node/2/rss_en"),
-    ("Federal Register notices", "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission"),
-    # Validated on an internet-connected GitHub Actions runner 2026-11-18.
-    # Independent publisher RSS metadata only; no article bodies or reprint permission.
-    ("Offshore Energy News", "https://www.offshore-energy.biz/feed"),
-    ("OilPrice.com News", "https://oilprice.com/rss.xml"),
-    ("Utility Dive News", "https://www.utilitydive.com/feeds/news/"),
-    ("PJM Inside Lines", "https://insidelines.pjm.com/feed/"),
-    # Original independent system operator. RSS explicitly advertised at
-    # iso-ne.com; hosted probe parsed 10 items on 2026-12-01.
-    ("ISO New England Newswire", "https://isonewswire.com/feed/"),
-]
+from source_catalog import DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES, SECTOR_SOURCE_PLAN
+
+# Daily edition news ingestion. Reference-only / 429 sources are intentionally
+# NOT polled by this loop; their historical metadata stays in prior state.
+SOURCES = list(DAILY_SOURCES)
 USER_AGENT = "EnergyBrewResearchCollector/1.0 (+https://github.com/AbdulHassan0/EnergyBrew)"
 DROP_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "gclid", "access_token", "apikey", "api_key", "auth", "sessionid", "password", "token"}
 MAX_BYTES = 2_000_000
@@ -61,7 +41,7 @@ SOURCE_FALLBACKS = {
 # but its feed clock is NOT evidence of an intraday publication timestamp.
 DAY_PRECISION_SOURCES = {"Federal Register notices"}
 DATA_PRODUCT_SOURCES = {"EIA What's New"}
-SPECIALIST_NEWS_SOURCES = {"Offshore Energy News", "OilPrice.com News", "Utility Dive News"}
+SPECIALIST_NEWS_SOURCES = {"Offshore Energy News", "OilPrice.com News", "Utility Dive News", "Renewable Energy World"}
 SYSTEM_OPERATOR_SOURCES = {"PJM Inside Lines", "ISO New England Newswire"}
 FORMER_FEDERAL_REGISTER_LABELS = {"Federal Register FERC notices", "Federal Register DOE notices"}
 

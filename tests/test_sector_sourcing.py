@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 
 from collector import SOURCES, SYSTEM_OPERATOR_SOURCES, parse_feed
+from source_catalog import REFERENCE_SOURCES, PARKED_SOURCES, DAILY_SOURCES
 from discovery import TOPICS, TOPIC_BEATS, BEAT_PRIORITY, run_discovery
 from source_probe import CANDIDATES
 from sector_agents import PROFILES, run_agent, combine_agents
@@ -39,12 +40,15 @@ class SourcingTests(unittest.TestCase):
     def test_hosted_probe_winners_are_configured_and_niche_source_still_staged(self):
         names=dict(SOURCES)
         staged=dict(CANDIDATES)
-        self.assertEqual(names["EIA What's New"],
+        slow=dict(REFERENCE_SOURCES)
+        self.assertEqual(slow["EIA What's New"],
                          "https://www.eia.gov/about/new/WNtest3.php")
-        self.assertEqual(names["ISO New England Newswire"],
+        self.assertEqual(slow["ISO New England Newswire"],
                          "https://isonewswire.com/feed/")
+        self.assertEqual(names["Renewable Energy World"],
+                         "https://www.renewableenergyworld.com/feed/")
         self.assertEqual(staged["ISO New England Newswire"],
-                         names["ISO New England Newswire"])
+                         slow["ISO New England Newswire"])
         # USGS published an RSS endpoint but no last-24h story; do not
         # inflate publisher counts by pretending it is an active news source.
         self.assertIn("USGS National News Releases",staged)

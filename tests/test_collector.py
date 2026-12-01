@@ -23,6 +23,7 @@ def fixture_fetch(url):
     return sample(url=f"https://example.gov/unique-story/{unique}"), 200
 
 class CollectorTests(unittest.TestCase):
+    @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
     def test_pjm_last_resort_atom_fallback_after_three_malformed_primary_responses(self):
         with tempfile.TemporaryDirectory() as tmp:
             primary="https://insidelines.pjm.com/feed/"
@@ -36,7 +37,7 @@ class CollectorTests(unittest.TestCase):
             report=collect(Path(tmp)/"state.json",Path(tmp)/"out",
                            now=NOW,fetcher=fake)
             pjm=next(x for x in report["sources"] if x["source"]=="PJM Inside Lines")
-            self.assertEqual(report["feeds_connected"],len(SOURCES))
+            self.assertEqual(report["feeds_connected"],len(SOURCES)+1)
             self.assertEqual(requested.count(primary),3)
             self.assertEqual(requested.count(atom),1)
             self.assertTrue(pjm["fallback_used"])
@@ -45,6 +46,7 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(pjm["request_attempts"],4)
             self.assertTrue(report["source_health"]["PJM Inside Lines"]["last_fallback_used"])
 
+    @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
     def test_pjm_429_does_not_probe_alternate_to_avoid_rate_limit(self):
         with tempfile.TemporaryDirectory() as tmp:
             primary="https://insidelines.pjm.com/feed/"
@@ -176,6 +178,7 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(report["scan_state"],"degraded")
             self.assertIn("required channel",report["sources"][0]["error"])
 
+    @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
     def test_transient_malformed_pjm_retries_and_recovers_without_fake_success(self):
         with tempfile.TemporaryDirectory() as d:
             counts = {}
@@ -197,6 +200,7 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(source["total_recoveries"],1)
             self.assertEqual(source["consecutive_failures"],0)
 
+    @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
     def test_always_malformed_pjm_stays_failed_after_bounded_attempts(self):
         with tempfile.TemporaryDirectory() as d:
             counts={}
@@ -211,7 +215,7 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(pjm["request_attempts"],4)
             self.assertEqual(counts["https://insidelines.pjm.com/feed/"],3)
             self.assertEqual(counts["https://insidelines.pjm.com/feed/atom/"],1)
-            self.assertEqual(report["feeds_connected"],len(SOURCES)-1)
+            self.assertEqual(report["feeds_connected"],len(SOURCES)+1-1)
             self.assertEqual(report["scan_state"],"degraded")
             self.assertIn("ParseError",pjm["error"])
 
@@ -320,11 +324,11 @@ class CollectorTests(unittest.TestCase):
             report = collect(state, out, now=NOW, fetcher=fixture_fetch)
             volumes = json.loads((out/"volume_7d.json").read_text())
             self.assertEqual(report["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
-            self.assertEqual(report["date_only_entries"], 1)
+            self.assertEqual(report["date_only_entries"], 0)
             self.assertEqual(report["editorial_candidates_24h"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
             self.assertEqual(len(json.loads((out/"editorial_candidates_24h.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
             self.assertEqual(volumes["days"][0]["editorial_candidates"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
-            self.assertEqual(volumes["days"][0]["regulatory_date_only_leads"], 1)
+            self.assertEqual(volumes["days"][0]["regulatory_date_only_leads"], 0)
             self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
 
     def test_old_federal_register_duplication_is_folded_by_url(self):

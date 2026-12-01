@@ -1,0 +1,100 @@
+"""Explicit EnergyBrew source cadence and licensing registry.
+
+Only DAILY_SOURCES go through the morning publisher RSS collector. Slow official
+releases are useful primary-source CONTEXT, never counted as daily journalism.
+A source's RSS accessibility does NOT give EnergyBrew syndication rights.
+All outputs store only original article title, publisher, timestamp and URL.
+"""
+from __future__ import annotations
+
+DAILY_SOURCES = (
+    ("EIA Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),
+    ("OilPrice.com News", "https://oilprice.com/rss.xml"),
+    ("Utility Dive News", "https://www.utilitydive.com/feeds/news/"),
+    # Hosted probe 2026-12-01: 2 fresh independent URLs over last 24h.
+    # This is metadata/link research ONLY, not permission to republish articles.
+    ("Renewable Energy World", "https://www.renewableenergyworld.com/feed/"),
+)
+
+# Poll only weekly in an isolated regulatory/reference state file. No article
+# is promoted to an edition by simply existing in REFERENCE_SOURCES.
+REFERENCE_SOURCES = (
+    ("EIA What's New", "https://www.eia.gov/about/new/WNtest3.php"),
+    ("EIA Press Releases", "https://www.eia.gov/rss/press_rss.xml"),
+    ("EIA Congressional Testimony", "https://www.eia.gov/rss/testimony.xml"),
+    ("EIA Presentations", "https://www.eia.gov/rss/presentations.xml"),
+    ("DOE Energy News", "https://www.energy.gov/rss/energygov/2193718"),
+    ("DOE Grid Deployment", "https://www.energy.gov/rss/oe/4819948"),
+    ("US NRC Nuclear News", "https://www.nrc.gov/public-involve/rss?feed=news"),
+    ("DOE Hydrocarbons Releases", "https://www.energy.gov/rss/hgeo/2282977"),
+    ("DOE Hydrocarbons Blog", "https://www.energy.gov/rss/hgeo/2283029"),
+    ("European Commission DG Energy", "https://energy.ec.europa.eu/node/2/rss_en"),
+    ("Federal Register notices", "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission"),
+    ("PJM Inside Lines", "https://insidelines.pjm.com/feed/"),
+    ("ISO New England Newswire", "https://isonewswire.com/feed/"),
+)
+
+PARKED_SOURCES = {
+    "Offshore Energy News": {
+        "url": "https://www.offshore-energy.biz/feed",
+        "reason": "Repeated upstream HTTP 429; 12 consecutive failures. No automated retry or alternate-host bypass.",
+        "resumption": "Review written provider permission / observed expiration before restoring direct polling",
+    },
+}
+
+# Discovery only; none is on an automatic collection schedule.
+SOURCE_CANDIDATES = {
+    "World Oil Latest News": {
+        "url": "https://www.worldoil.com/rss?feed=news",
+        "beats": ["Natural Gas", "LNG", "Oil & Energy", "Geopolitics"],
+        "reason": "Hosted probe parsed RSS but observed zero fresh links; publisher rights review pending",
+    },
+    "World Oil Haynesville": {
+        "url": "https://www.worldoil.com/rss?feed=topic:haynesville",
+        "beats": ["Natural Gas"],
+        "reason": "Zero fresh links at hosted probe; metadata syndication clearance not established",
+    },
+    "World Oil LNG": {
+        "url": "https://www.worldoil.com/rss?feed=topic:lng",
+        "beats": ["LNG"],
+        "reason": "Zero fresh links at hosted probe; rights review pending",
+    },
+    "Canary Media": {
+        "url": "https://www.canarymedia.com/rss.rss",
+        "beats": ["Power & Electricity", "Infrastructure & Investment", "LNG"],
+        "reason": "Two fresh links on probe; automated syndication of Canary stories is restricted. Do not auto-publish.",
+    },
+    "BSEE Offshore News": {
+        "url": "https://bsee_prod.opengov.ibmcloud.com/feed/news-items/rss.xml",
+        "beats": ["Oil & Energy", "Infrastructure & Investment"],
+        "reason": "Original government URL unreachable on hosted probe",
+    },
+    "LNG Prime": {
+        "url": "https://lngprime.com/feed/",
+        "beats": ["LNG"],
+        "reason": "Blocked for direct automated collection pending permission",
+    },
+    "Natural Gas Intelligence": {
+        "url": "https://www.naturalgasintel.com/",
+        "beats": ["Natural Gas", "LNG"],
+        "reason": "Specialist news; access/licensing must be negotiated",
+    },
+}
+
+SECTOR_SOURCE_PLAN = {
+    "Natural Gas": ("OilPrice.com News", "EIA Today in Energy"),
+    "LNG": ("OilPrice.com News",),
+    "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "OilPrice.com News"),
+    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy"),
+    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "OilPrice.com News"),
+    "Geopolitics": ("OilPrice.com News",),
+}
+SECTOR_MIN_INDEPENDENT_PUBLISHERS = 2
+
+assert set(name for name, _ in DAILY_SOURCES).isdisjoint(
+    name for name, _ in REFERENCE_SOURCES)
+assert set(name for name, _ in DAILY_SOURCES).isdisjoint(PARKED_SOURCES)
+assert set(name for name, _ in DAILY_SOURCES).isdisjoint(SOURCE_CANDIDATES)
+assert len(SECTOR_SOURCE_PLAN) == 6
+assert all(set(beat_sources) <= set(dict(DAILY_SOURCES))
+           for beat_sources in SECTOR_SOURCE_PLAN.values())
