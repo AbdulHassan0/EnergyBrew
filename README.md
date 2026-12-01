@@ -1,6 +1,6 @@
 # EnergyBrew — Five-minute morning energy newsletter (research preview)
 
-**News-collection status (November 18, 2026): LIVE, WITH GAPS.** Public-source metadata collection has resumed. The last verified hosted run connected 15 of 15 RSS feeds, including Offshore Energy, OilPrice.com, Utility Dive and PJM Inside Lines. GDELT DOC can throttle; earlier GAL sampling gaps remain; the seven-day pilot is incomplete. A public-state safety gate rejects copyrighted text and sensitive fields.
+**News-collection status (December 1, 2026): DAILY SOURCES LIVE, SIX-FIELD COVERAGE INCOMPLETE.** Four deliberately selected daily RSS sources passed a hosted 4/4 connectivity smoke, returning eight title-filtered fresh research leads at that snapshot. These are not fact-checked stories. Five of six fields still lacked two independent direct-source publishers; Power & Electricity passed the publisher-diversity signal only. Thirteen low-frequency official feeds now live in a separate weekly reference lane; the repeatedly throttled Offshore Energy feed is parked. GDELT remains rate-limited and its index-first-seen data is NOT a publisher date. A public-state gate protects copyrighted content and sensitive data.
 
 This repository contains both **energy news collection infrastructure** and the [EnergyBrew website preview](https://abdulhassan0.github.io/EnergyBrew/). The web experience is built around **five minutes of energy news with your morning coffee**. It does not yet send subscriber emails or publish independently fact-checked, editorially approved summaries.
 
@@ -14,6 +14,35 @@ This repository contains both **energy news collection infrastructure** and the 
 - [Government pipeline and regulatory watchlist](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/regulatory_watch.json)
 - [Global news discovery (publisher dates unverified)](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/research_leads_24h.json)
 - [Company/newswire release leads (not independently verified)](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/releases_leads_24h.json)
+
+## Publisher source tiers (December 1, 2026)
+
+A feed returning HTTP 200 is not necessarily suitable for a five-minute
+**daily** morning energy briefing. The exact source registry and six-beat
+mapping live in [source_catalog.py](source_catalog.py).
+
+| Lane | Count | What it does |
+|---|---:|---|
+| **Daily active publisher RSS** | **4** | EIA Today in Energy; OilPrice.com News; Utility Dive; **Renewable Energy World** (2 fresh URLs in hosted probe) |
+| **Official/reference context** | **13** | EIA, DOE, NRC, EU Energy, FERC Federal Register, PJM and ISO New England; low-volume or date-only; reviewed in an isolated **weekly** pipeline, not treated as daily journalism |
+| **Parked after upstream rate limiting** | **1** | Offshore Energy News (repeated 429). Do not change hosts or bypass publisher limits |
+| **Staged specialist candidates** | **7+** | LNG, gas, power, shipping, infrastructure sources pending activity and rights review; no automatic publishing |
+
+**[Daily six-category source diversity gate](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml)**
+executes a real read-only hosted feed test on relevant code changes. The
+[latest report after the next regular full scan](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/sector_source_coverage_latest.md)
+measures *actual publisher-dated, locally observed* leads per category;
+it cannot count stale references or unverified GDELT discovery as daily news.
+The [weekly official-context workflow](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml)
+writes separate `state/reference_articles.json` and `reference_latest.md`;
+its first hosted scheduled run is still to be verified.
+
+**Observed live source quality:** Four RSS feeds connected, but five
+categories lacked publisher diversity. Power & Electricity showed the
+strongest improvement. Natural Gas, LNG, Infrastructure, Oil and Geopolitics
+still need authorized, regularly active independent sources. An additional
+provider must pass connectivity **and** relevant daily volume checks before
+it can improve this assessment.
 
 ## Six independent sector research agents
 
@@ -54,8 +83,10 @@ approved or sent, and GitHub cron remains best-effort.
 
 | Workflow | Function | Scheduled frequency |
 |---|---|---|
-| [Main official RSS + research pipeline](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml) | EIA/DOE/NRC/EU/Federal Register feeds; GDELT DOC queries; GAL sample; press releases; merged research desk; newsroom health and volume reports | Four times daily |
-| [Frequent global discovery](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml) | GDELT rolling Global Article List; preserve discoveries; refresh ranked research desk and reliability scorecard | Every 15 minutes, subject to GitHub delays |
+| [Daily publisher RSS + research pipeline](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml) | Four current publisher RSS feeds; GDELT DOC/GAL, issuer leads; merged research desk and six-category source gaps; does **not** poll the 13 weekly references | Four times daily |
+| [Frequent global discovery](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml) | GDELT rolling Global Article List; preserve discoveries; refresh ranked research desk and reliability scorecard | Best-effort periodic, subject to GitHub delays |
+| [Weekly slow-source reference watcher](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml) | Non-daily regulatory, agency, statistical, operator feed updates; separate state and no editorial promotion | Weekly |
+| [Read-only daily-feed smoke](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml) | Test real feed connectivity and six-category publisher diversity without changing production state | On source-code updates / manual |
 
 Collector jobs share one GitHub Actions state-writer concurrency group. Writes require a successful metadata safety gate. Staggered schedules help avoid collisions but cannot guarantee complete GDELT rolling-sample coverage.
 
@@ -74,6 +105,8 @@ The **seven-day operational pilot is incomplete**. GitHub Actions schedules may 
 ```bash
 python -m unittest discover -s tests -v
 python collector.py --state state/articles.json --output output/collector --hours 48
+python reference_collector.py --state state/reference_articles.json --output output/reference
+python sector_source_coverage.py --rss state/articles.json --scan output/collector/latest.json --output output/sector_coverage
 python discovery.py --state state/discovery.json --output output/discovery --max-queries 4
 python gal.py --state state/discovery.json --output output/gal
 python press_releases.py --state state/press_releases.json --output output/releases
@@ -88,7 +121,7 @@ See [OPERATIONS.md](OPERATIONS.md) for incident response, sampling-gap diagnosti
 ## Still to ship
 
 - Complete an uninterrupted seven-day internet-connected measurement pilot.
-- Obtain authorized specialist energy-news feeds/APIs to improve LNG, oil and power coverage.
+- Obtain authorized, active specialist news feeds/APIs for Natural Gas, LNG, Infrastructure and Geopolitics as well as broader Oil/Power publisher diversity.
 - Validate original publisher dates for discovery leads and preserve editorial sign-off.
 - Move high-volume state from Git commits to a durable database before scale.
 - Build editorially verified five-minute summaries, approved newsletter editions, archives, subscriber signup and email delivery. The website *preview* has already been deployed.

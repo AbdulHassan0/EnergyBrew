@@ -4,7 +4,9 @@ This is an operating pilot for public-source news metadata collection, **not** a
 
 ## Current hosted workflow
 
-- **Primary source-aware RSS collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml), scheduled at 04:17 / 10:17 / 16:17 / 22:17 UTC. Includes EIA, DOE, NRC, European Commission, Federal Register, Offshore Energy, OilPrice.com, Utility Dive, and PJM Inside Lines sources. Connected sources include government agencies, specialist publishers, and an independent grid-operator's primary feed; classes are never conflated.
+- **Daily publisher RSS collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml), scheduled at 04:17 / 10:17 / 16:17 / 22:17 UTC. Daily pool is now exactly EIA Today in Energy, OilPrice, Utility Dive and Renewable Energy World (four; latest read-only hosted probe 4/4 connected). Historical reference feeds are retained for provenance but excluded from editorial daily stories. **The four connected sources do not imply all six energy beats are covered.**
+- **Weekly official reference collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml) polls 13 low-frequency agency, FERC, EU, PJM and ISO-NE RSS endpoints once weekly into isolated `state/reference_articles.json` with all editorial flags disabled. First live scheduled run and state persistence have not yet been validated; passing offline tests prove only code logic.
+- **Parked feed:** Offshore Energy RSS returned repeated HTTP 429; removed from recurring publisher requests and routine probes. No bypass or alternate-host polling.
 - **Primary rolling GDELT sampler:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml), scheduled at minute 6, 16, 26, 36, 46 and 56 (UTC) every hour.
 - **Staggered backup sampler:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/hourly-discovery.yml), scheduled at minute 1, 11, 21, 31, 41 and 51 (UTC). Both use the same state-write lock. The nominal five-minute combined sampling cadence is **not guaranteed**: GitHub Actions cron may delay or skip runs. No historical articles are inferred from missed snapshots.
 - **Fast-sampler architecture (November 20 update):** Both rolling GAL workflows use an independent `sample` job to perform the network request and store an immutable GitHub Actions artifact (source headlines, links, provider index metadata and actual completion time). The separate `persist` job alone holds the shared `energybrew-live-collector` writer lock. It fetches the **latest** `collector-state`, merges independently captured samples by URL and recorded run time, retains the earliest known local first-observation timestamp, runs the public-metadata guard, and commits without clobbering newly written RSS or DOC state. A delayed earlier sample cannot overwrite `gal_latest` with older evidence; repeated snapshots do not inflate sampled-window continuity. Fast jobs do **not** rebuild the research desk, reliability scorecard or source-gap analysis; the full collector continues to own those reports. Read metrics' own timestamps before interpreting recent changes.
@@ -16,6 +18,33 @@ This is an operating pilot for public-source news metadata collection, **not** a
 - **Queue telemetry:** The daily `scheduler-audit.yml` report now includes cancelled runs, queued/in-progress runs, elapsed time between GitHub workflow creation and runner start, and oldest pending age when observable. It measures dispatch-to-start waiting, not original scheduled-cron lateness. The audit uses workflow *creation* (with updated-time fallback) to avoid resetting the 24-hour baseline after normal code edits. A cron-expression change can still make historic nominal slot estimates inaccurate. If the queue approaches 100, reduce job duration/overlapping schedules or move reliable sampling to an appropriate always-on runtime rather than claiming the queue repaired lost news.
 - All writes use the PUBLIC collector-state branch and pass the strict `public_collector_guard.py` metadata-only gate (including a legacy snippet migration). This is **pilot-scale state storage**, not a private or licensed feed warehouse.
 - The full publishing website, automated email sender, and subscriber analytics are **not** deployed with these workflows. Nothing is auto-approved or emailed.
+
+## Source suitability decision and rights boundaries (December 1, 2026)
+
+The six-sector machine-readable source registry lives in
+[source_catalog.py](source_catalog.py). Its daily versus weekly tiers
+are not interchangeable. The read-only
+[daily-source-smoke.yml](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml)
+is source evidence, **not a production scan**. Hosted validation
+run 46569042183 measured 4/4 RSS connections and eight headline
+metadata candidates. Only Power & Electricity had more than one
+independent relevant publisher. The remaining five beats were reported
+as gaps. The next scheduled production full RSS collection will
+publish `state/sector_source_coverage_latest.json` and `.md`.
+
+Rejected/deferred specialist candidates (not silently polled):
+- World Oil's main/Haynesville/LNG RSS: parsable but zero fresh URLs
+  in the hosted 24-hour source probe.
+- Canary Media: two fresh RSS URLs but publisher automated syndication
+  conditions require rights review before a commercial newsletter.
+- BSEE legacy offshore feed: failed DNS resolution on hosted probe.
+- LNG Prime, NGI, Rigzone, OGJ and other specialist reporting: must
+  establish permission and useful daily volume before recurring collection.
+- Offshore Energy: 429; do not repeatedly probe, work around controls,
+  or count its older cached links as current.
+
+Do not conflate a directly linked third-party story with an independent
+fact check or grant of commercial reuse rights.
 
 ## Live reports
 

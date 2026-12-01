@@ -69,6 +69,27 @@ SOURCE_CANDIDATES = {
         "beats": ["Oil & Energy", "Infrastructure & Investment"],
         "reason": "Original government URL unreachable on hosted probe",
     },
+
+    "Data Center Dynamics": {
+        "url": "https://www.datacenterdynamics.com/rss/",
+        "beats": ["Power & Electricity", "Infrastructure & Investment"],
+        "reason": "Frequent data-center headlines; rights and sponsored-content exclusions need source-specific review",
+    },
+    "The Maritime Executive": {
+        "url": "https://www.maritime-executive.com/articles.rss",
+        "beats": ["LNG", "Oil & Energy", "Geopolitics"],
+        "reason": "Frequent maritime/shipping news but energy-only signal and commercial reuse rights not cleared",
+    },
+    "Energy Intelligence": {
+        "url": "https://www.energyintel.com/rss-feed",
+        "beats": ["Natural Gas", "LNG", "Oil & Energy", "Power & Electricity", "Geopolitics"],
+        "reason": "Dedicated energy publisher; subscriptions and permitted reuse require review, not automatic publishing",
+    },
+    "Oil & Gas IQ": {
+        "url": "https://www.oilandgasiq.com/rss-feeds",
+        "beats": ["Natural Gas", "LNG", "Infrastructure & Investment", "Oil & Energy"],
+        "reason": "Publisher explicitly limits RSS to non-commercial use; license required for commercial newsletter",
+    },
     "LNG Prime": {
         "url": "https://lngprime.com/feed/",
         "beats": ["LNG"],
