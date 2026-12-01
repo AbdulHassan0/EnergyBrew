@@ -7,6 +7,9 @@ on:
       - "source_catalog.py"
       - "collector.py"
       - "sector_source_coverage.py"
+      - "news_engine_readiness.py"
+      - "tests/test_sector_source_coverage.py"
+      - "tests/test_news_engine_readiness.py"
       - ".github/workflows/daily-source-smoke.yml"
 permissions:
   contents: read
@@ -22,6 +25,7 @@ jobs:
       - name: Validate daily feed allowlist and category source diversity logic
         run: |
           python -m unittest discover -s tests -p "test_sector_source_coverage.py" -q
+          python -m unittest discover -s tests -p "test_news_engine_readiness.py" -q
           python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
       - name: Collect ONLY live daily publisher feeds from this host (no persistent state)
         id: live
