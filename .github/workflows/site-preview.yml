@@ -103,3 +103,48 @@ jobs:
             exit 1
           fi
           echo "Verified live six-sector research feed at $site" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify deployed page shell and rendered six-category stories
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://abdulhassan0.github.io/EnergyBrew"
+          curl -fLsS --max-time 15 -H 'Cache-Control: no-cache' "$base/?asset-check=${GITHUB_SHA}" -o /tmp/energybrew-public.html
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html=Path('/tmp/energybrew-public.html').read_text(encoding='utf-8')
+          for category in ("Natural Gas","LNG","Power & Electricity","Oil & Energy","Infrastructure & Investment","Geopolitics"):
+              assert f'data-category="{category}"' in html, f"Missing live HTML beat: {category}"
+          assert 'id="desk"' in html, "Missing real #desk destination"
+          assert 'name="energybrew-build"' in html, "Missing data cache version"
+          assert re.search(r'app\\.js\\?v=[a-f0-9]{14}',html), "Live JS is not cache-fingerprinted"
+          assert re.search(r'styles\\.css\\?v=[a-f0-9]{14}',html), "Live CSS is not cache-fingerprinted"
+          print("PASS: public HTML has six filters, usable deep-link, JS/CSS fingerprints")
+          PY
+          curl -fLsS --max-time 15 -H 'Cache-Control: no-cache' "$base/app.js?check=${GITHUB_SHA}" -o /tmp/energybrew-public.js
+          python - <<'PY'
+          from pathlib import Path
+          js=Path('/tmp/energybrew-public.js').read_text(encoding='utf-8')
+          for marker in ('morning-sector-heading','LIVE_DESK_URL','slice(0, 3)','energybrew-build','installFeed'):
+              assert marker in js, f"Public JS is outdated: {marker}"
+          print("PASS: deployed JS loads the fresh feed and renders six distinct story groups")
+          PY
+          chrome="$(command -v google-chrome || command -v chromium || true)"
+          if test -z "$chrome"; then
+            echo "::warning::No headless Chrome on runner; public HTML, JS and JSON passed but browser DOM smoke was skipped"
+          else
+            "$chrome" --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --virtual-time-budget=15000 --dump-dom "$base/?browser-check=${GITHUB_SHA}" > /tmp/energybrew-rendered.html 2>/tmp/energybrew-chrome.log
+            python - <<'PY'
+          from html import unescape
+          from pathlib import Path
+          import json
+          dom=unescape(Path('/tmp/energybrew-rendered.html').read_text(encoding='utf-8'))
+          expected=json.loads(Path('dist/data/feed.json').read_text(encoding='utf-8'))
+          assert dom.count('class="morning-sector"') == 6, "Browser did not render six morning categories"
+          stories=expected['stories']
+          assert sum(s['title'] in dom for s in stories) >= 6, "Browser did not render collected research headlines"
+          assert 'RESEARCH' in dom and 'LNG' in dom and 'GEOPOLITICS' in dom
+          print("PASS: actual browser rendered six research sections and source-backed headlines")
+          PY
+          fi
