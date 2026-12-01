@@ -142,6 +142,7 @@ class PrecutoffIntegrityTests(unittest.TestCase):
         for required in ("precutoff_integrity.py", "research_desk.py",
                          "--as-of-utc", "sector_source_coverage.py",
                          "state/desk_latest.json", "state/sector_source_coverage_latest.json",
+                         "ops_metrics.py", "state/metrics_latest.json",
                          "steps.ontime.outcome == 'success'",
                          "steps.research.outcome == 'success'"):
             self.assertIn(required, workflow)
