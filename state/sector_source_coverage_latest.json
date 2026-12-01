@@ -1,0 +1,646 @@
+{
+  "generated_utc": "2026-12-01T04:02:22.221988+00:00",
+  "status": "insufficient_for_six_field_daily_brief",
+  "feed_connection_successes": 12,
+  "daily_feeds_configured": 12,
+  "weekly_reference_feeds": 13,
+  "parked_rate_limited_feeds": [
+    "Offshore Energy News"
+  ],
+  "staged_source_candidates": [
+    "World Oil Latest News",
+    "World Oil Haynesville",
+    "World Oil LNG",
+    "Canary Media",
+    "BSEE Offshore News",
+    "Data Center Dynamics",
+    "The Maritime Executive",
+    "Energy Intelligence",
+    "Oil & Gas IQ",
+    "LNG Prime",
+    "Natural Gas Intelligence"
+  ],
+  "source_health": {
+    "EIA Today in Energy": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T14:00:00+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 1,
+      "eligible_editorial_feed_entries_48h": 0,
+      "error": null
+    },
+    "OilPrice.com News": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-12-01T01:00:00+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 15,
+      "eligible_editorial_feed_entries_48h": 8,
+      "error": null
+    },
+    "Utility Dive News": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T16:37:21+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 2,
+      "error": null
+    },
+    "Renewable Energy World": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T21:34:35+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 0,
+      "error": null
+    },
+    "Offshore Technology": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T12:23:00+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 0,
+      "error": null
+    },
+    "Power Technology": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T12:23:18+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 5,
+      "eligible_editorial_feed_entries_48h": 1,
+      "error": null
+    },
+    "pv magazine Global": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T17:00:00+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 10,
+      "eligible_editorial_feed_entries_48h": 2,
+      "error": null
+    },
+    "Carbon Brief": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T16:53:56+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 1,
+      "eligible_editorial_feed_entries_48h": 0,
+      "error": null
+    },
+    "CleanTechnica": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-12-01T03:40:55+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 17,
+      "eligible_editorial_feed_entries_48h": 1,
+      "error": null
+    },
+    "Oil & Gas 360": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T22:30:07+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 1,
+      "error": null
+    },
+    "World Nuclear News": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T16:27:06+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 5,
+      "eligible_editorial_feed_entries_48h": 0,
+      "error": null
+    },
+    "Energy Connects": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T18:16:01+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 1,
+      "error": null
+    }
+  },
+  "beat_health": {
+    "Natural Gas": {
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
+      "configured_daily_source_targets": [
+        "OilPrice.com News",
+        "EIA Today in Energy",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "EIA Today in Energy",
+        "Energy Connects",
+        "Offshore Technology",
+        "Oil & Gas 360"
+      ],
+      "candidate_links": [
+        {
+          "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+          "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-01T00:00:00+00:00",
+          "category": "Natural Gas",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "LNG": {
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
+      "configured_daily_source_targets": [
+        "OilPrice.com News",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "Energy Connects",
+        "Offshore Technology",
+        "Oil & Gas 360"
+      ],
+      "candidate_links": [
+        {
+          "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T11:30:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T09:45:00+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "Power & Electricity": {
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 9,
+      "observed_source_count": 5,
+      "observed_sources": [
+        "CleanTechnica",
+        "OilPrice.com News",
+        "Power Technology",
+        "Utility Dive News",
+        "pv magazine Global"
+      ],
+      "independent_editorial_publisher_count": 5,
+      "independent_editorial_publishers": [
+        "CleanTechnica",
+        "OilPrice.com News",
+        "Power Technology",
+        "Utility Dive News",
+        "pv magazine Global"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "cleantechnica.com",
+        "oilprice.com",
+        "www.power-technology.com",
+        "www.pv-magazine.com",
+        "www.utilitydive.com"
+      ],
+      "configured_daily_source_targets": [
+        "Utility Dive News",
+        "Renewable Energy World",
+        "Power Technology",
+        "pv magazine Global",
+        "World Nuclear News",
+        "CleanTechnica",
+        "Carbon Brief",
+        "OilPrice.com News",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "Carbon Brief",
+        "Energy Connects",
+        "Renewable Energy World",
+        "World Nuclear News"
+      ],
+      "candidate_links": [
+        {
+          "title": "Big Oil Turns Electricity Supplier to Big Tech",
+          "url": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T23:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T18:30:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
+          "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T17:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+          "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885",
+          "source": "Utility Dive News",
+          "domain": "www.utilitydive.com",
+          "published_utc": "2026-11-30T16:37:21+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+          "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+          "source": "Utility Dive News",
+          "domain": "www.utilitydive.com",
+          "published_utc": "2026-11-30T13:38:18+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Trump Will Lose Offshore Wind War, One Subsea Cable At A Time",
+          "url": "https://cleantechnica.com/2026/11/30/new-life-offshore-wind-us-subsea-cable-vessel-kalypso",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-11-30T13:12:10+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+          "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-11-30T13:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+          "url": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-11-30T10:15:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "HSBC AM unveils Vantura Energy renewables platform in Australia",
+          "url": "https://www.power-technology.com/news/hsbc-am-unveils-vantura-energy",
+          "source": "Power Technology",
+          "domain": "www.power-technology.com",
+          "published_utc": "2026-11-30T09:17:08+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "Oil & Energy": {
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 9,
+      "observed_source_count": 2,
+      "observed_sources": [
+        "Oil & Gas 360",
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publishers": [
+        "Oil & Gas 360",
+        "OilPrice.com News"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "oilprice.com",
+        "www.oilandgas360.com"
+      ],
+      "configured_daily_source_targets": [
+        "OilPrice.com News",
+        "EIA Today in Energy",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "EIA Today in Energy",
+        "Energy Connects",
+        "Offshore Technology"
+      ],
+      "candidate_links": [
+        {
+          "title": "OPEC+ divisions expose uncertainty over future oil supply",
+          "url": "https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-11-30T18:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T18:00:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T17:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+          "url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T16:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T15:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T14:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T12:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+          "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T06:35:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T06:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "Infrastructure & Investment": {
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 2,
+      "observed_sources": [
+        "OilPrice.com News",
+        "Utility Dive News"
+      ],
+      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publishers": [
+        "OilPrice.com News",
+        "Utility Dive News"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "oilprice.com",
+        "www.utilitydive.com"
+      ],
+      "configured_daily_source_targets": [
+        "Utility Dive News",
+        "Renewable Energy World",
+        "Offshore Technology",
+        "Power Technology",
+        "pv magazine Global",
+        "World Nuclear News",
+        "Oil & Gas 360",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "Energy Connects",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Power Technology",
+        "Renewable Energy World",
+        "World Nuclear News",
+        "pv magazine Global"
+      ],
+      "candidate_links": [
+        {
+          "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T18:30:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+          "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+          "source": "Utility Dive News",
+          "domain": "www.utilitydive.com",
+          "published_utc": "2026-11-30T13:38:18+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "Geopolitics": {
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
+      "configured_daily_source_targets": [
+        "OilPrice.com News",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Carbon Brief",
+        "Energy Connects"
+      ],
+      "missing_target_sources": [
+        "Carbon Brief",
+        "Energy Connects",
+        "Offshore Technology",
+        "Oil & Gas 360"
+      ],
+      "candidate_links": [
+        {
+          "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T18:00:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-11-30T11:30:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-11-30T15:42:38.891676+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    }
+  },
+  "beat_gaps": {
+    "Natural Gas": "single_publisher_dependency",
+    "LNG": "single_publisher_dependency",
+    "Geopolitics": "single_publisher_dependency"
+  },
+  "excluded_reason_counts": {
+    "not_eligible_timestamped_editorial": 120,
+    "not_daily_source": 47,
+    "outside_pubdate_window": 51
+  },
+  "independently_verified_source_facts": 0,
+  "newsletter_sent": false,
+  "note": "Daily publisher-date leads are research only. Official context, notices, index-only links and parked feeds do NOT count as independent daily journalism."
+}
