@@ -16,7 +16,7 @@
     global_discovery: { name: "Global discovery lead", date: "First indexed" },
     company_announcement: { name: "Company announcement", date: "Release feed date" }
   };
-  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", savedOnly: false, shown: 9, saved: new Set(), read: new Set() };
+  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set() };
   const $ = (id) => document.getElementById(id);
   const make = (tag, klass, text) => {
     const n = document.createElement(tag);
@@ -48,6 +48,25 @@
       (definition ? definition.date : "Source timestamp");
     return label + " · " + timeText(story.observed_time_utc, false);
   }
+  function icon(name) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("fill", "none");
+    svg.setAttribute("stroke", "currentColor");
+    svg.setAttribute("stroke-width", "1.7");
+    svg.setAttribute("stroke-linecap", "round");
+    svg.setAttribute("stroke-linejoin", "round");
+    svg.setAttribute("aria-hidden", "true");
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    const paths = {
+      arrow: "M7 17 17 7M8 7h9v9",
+      bookmark: "M6 4h12v16l-6-4-6 4V4Z",
+      check: "m5 12 4 4L19 6"
+    };
+    path.setAttribute("d", paths[name] || paths.arrow);
+    svg.append(path);
+    return svg;
+  }
   function link(story, label, klass) {
     const a = make("a", klass || "article-link", label);
     a.href = safeURL(story.url) || "#";
@@ -60,17 +79,22 @@
     const isRead = model.read.has(story.id);
     const isSaved = model.saved.has(story.id);
     const isActive = action === "read" ? isRead : isSaved;
-    const label = action === "read" ? (isRead ? "✓ Read" : "Mark read") : (isSaved ? "★ Saved" : "☆ Save");
-    const b = make("button", action === "read" ? "read-btn" : "save-btn", label);
+    const label = action === "read" ? (isRead ? "Read" : "Mark read") : (isSaved ? "Saved" : "Save");
+    const b = make("button", action === "read" ? "read-btn" : "save-btn");
+    b.append(icon(action === "read" ? "check" : "bookmark"), make("span", "", label));
     b.type = "button";
     b.setAttribute("aria-pressed", String(isActive));
-    b.setAttribute("aria-label", action === "read" ? (isRead ? "Mark story unread" : "Mark story read") : (isSaved ? "Remove saved story" : "Save story"));
+    const actionLabel = action === "read"
+      ? (isRead ? "Mark unread: " : "Mark read: ") : (isSaved ? "Remove saved: " : "Save: ");
+    b.setAttribute("aria-label", actionLabel + story.title);
     b.dataset[action] = story.id;
     return b;
   }
   function storyActions(story) {
     const controls = make("div", "story-controls");
-    controls.append(link(story, "Read original ↗", "source-link"), button(story, "read"), button(story, "save"));
+    const source = link(story, "Original source", "source-link");
+    source.append(icon("arrow"));
+    controls.append(source, button(story, "read"), button(story, "save"));
     if (Array.isArray(story.needs_editor_review) && story.needs_editor_review.length) {
       controls.append(make("span", "story-flag", "Review needed"));
     }
@@ -78,7 +102,7 @@
   }
   function meta(story) {
     const n = make("div", "article-meta");
-    n.append(make("span", "", story.source || story.domain || "Original source"));
+    n.append(make("span", "publisher-name", story.source || story.domain || "Original source"));
     n.append(make("span", "", originDate(story)));
     return n;
   }
@@ -90,11 +114,11 @@
     article.append(h, meta(story), storyActions(story));
     return article;
   }
-  function storyArticle(story, index) {
+  function storyArticle(story, index, morning = false) {
     const article = make("article", "story-item" + (model.read.has(story.id) ? " is-read" : ""));
     article.append(make("span", "story-index", String(index).padStart(2, "0")));
     const body = make("div", "story-body");
-    body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
+    if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
     body.append(h, meta(story), storyActions(story));
@@ -110,13 +134,40 @@
   }
   function filtered() {
     const q = model.search.trim().toLowerCase();
-    return model.stories.filter((s) => {
+    const stories = model.stories.filter((s) => {
       const tags = Array.isArray(s.coverage_themes) ? s.coverage_themes : [s.category];
       if (model.category !== "All" && !tags.includes(model.category)) return false;
       if (model.savedOnly && !model.saved.has(s.id)) return false;
       if (q && ![s.title, s.source, s.domain, s.category].join(" ").toLowerCase().includes(q)) return false;
       return true;
     });
+    if (model.sort === "recent") {
+      stories.sort((a, b) => (Date.parse(b.observed_time_utc) || 0) -
+        (Date.parse(a.observed_time_utc) || 0));
+    } else if (model.sort === "source") {
+      stories.sort((a, b) => (a.source || "").localeCompare(b.source || "") ||
+        a.title.localeCompare(b.title));
+    }
+    return stories;
+  }
+  function sectorId(category) {
+    return "sector-" + category.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/-$/g, "");
+  }
+  function renderSectorJumps() {
+    const nav = $("sector-jumps");
+    nav.replaceChildren();
+    for (const category of CATEGORIES) {
+      const count = model.stories.filter((story) => story.category === category).length;
+      const jump = make("button", "sector-jump");
+      jump.type = "button";
+      jump.dataset.jumpCategory = category;
+      jump.append(make("span", "", category === "Power & Electricity" ? "Power" :
+        category === "Infrastructure & Investment" ? "Infrastructure" : category));
+      jump.append(make("span", "jump-count", String(count)));
+      jump.setAttribute("aria-label", "Jump to " + category + ", " + count +
+        (count === 1 ? " research lead" : " research leads"));
+      nav.append(jump);
+    }
   }
   function updateProgress() {
     const total = model.morning.length;
@@ -141,17 +192,26 @@
     $("desk-tools").hidden = morning;
     $("reading-progress").hidden = !morning;
     $("open-all-stories").hidden = !morning;
+    $("sector-jumps").hidden = !morning;
+    $("clear-filters").hidden = model.category === "All" && !model.savedOnly && !model.search.trim() && model.sort === "rank";
+    if (morning) renderSectorJumps();
     $("mode-caption").textContent = morning ? "Up to three source-linked leads per sector; gaps are not padded" : "Dig deeper into the collector's research links";
-    $("saved-filter").textContent = (model.savedOnly ? "★ " : "☆ ") + "Saved (" + model.saved.size + ")";
+    $("saved-filter").textContent = "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
-    $("results-label").textContent = morning ? "SIX-SECTOR MORNING RESEARCH · " + stories.length + " LEADS" : stories.length + " RESEARCH " + (stories.length === 1 ? "LEAD" : "LEADS");
+    $("results-label").textContent = morning ? stories.length + " SOURCE-LINKED HEADLINES · SIX SECTORS" : "SHOWING " + stories.length + " OF " + model.stories.length + " RESEARCH LEADS";
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
     if (!stories.length) {
-      const empty = make("div", "feed-state");
-      empty.append(make("h3", "", model.stories.length ? "Nothing in this view yet." : "No research leads available."));
-      empty.append(make("p", "", model.stories.length ? "Clear the search or try another sector or saved filter." : "Check the next hosted collector scan."));
+      const empty = make("div", "feed-state empty-state");
+      empty.append(make("h3", "", model.stories.length ? "No matches in this view." : "No research leads available."));
+      empty.append(make("p", "", model.stories.length ? "Try another sector or clear your search and saved filters." : "Check the next hosted collector scan."));
+      if (model.stories.length) {
+        const reset = make("button", "btn btn-outline", "Clear all filters");
+        reset.type = "button";
+        reset.dataset.resetFilters = "true";
+        empty.append(reset);
+      }
       $("stories-list").append(empty);
     } else if (morning) {
       // The preview is visibly organized into the six research beats.
@@ -162,17 +222,20 @@
         const totalInDesk = model.stories.filter((s) => s.category === category).length;
         const section = make("section", "morning-sector");
         section.dataset.sector = category;
+        section.id = sectorId(category);
         const heading = make("div", "morning-sector-heading");
-        heading.append(make("h3", "morning-sector-title", LABELS[category]));
+        const headingText = make("h3", "morning-sector-title", LABELS[category]);
+        headingText.tabIndex = -1;
+        heading.append(headingText);
         heading.append(make("span", "morning-sector-count",
-          sectorStories.length + " SELECTED · " + totalInDesk + " IN RESEARCH"));
+          sectorStories.length + " IN THE BREW · " + totalInDesk + " TOTAL"));
         section.append(heading);
         if (!sectorStories.length) {
           section.append(make("p", "sector-gap", "No suitable research headline in the current shortlist. We won't fill this section with unrelated stories."));
         } else {
           for (const story of sectorStories) {
             index++;
-            section.append(storyArticle(story, index));
+            section.append(storyArticle(story, index, true));
           }
         }
         if (totalInDesk > sectorStories.length) {
@@ -187,11 +250,29 @@
       stories.slice(0, model.shown).forEach((story, i) => $("stories-list").append(storyArticle(story, i + 1)));
     }
     $("more").hidden = morning || stories.length <= model.shown;
+    $("sort-order").value = model.sort;
     updateProgress();
   }
   function setView(next) {
     model.view = next === "desk" ? "desk" : "morning";
     model.shown = 9;
+    if (history.replaceState) history.replaceState(null, "", model.view === "desk" ? "#desk" : "#edition");
+    render();
+  }
+  function restoreFocusAfterAction(element, action, id) {
+    render();
+    const candidate = Array.from(document.querySelectorAll("[data-" + action + "]"))
+      .find((node) => node.dataset[action] === id);
+    if (candidate) candidate.focus({ preventScroll: true });
+    else $("saved-filter").focus({ preventScroll: true });
+  }
+  function resetFilters() {
+    model.category = "All";
+    model.search = "";
+    model.savedOnly = false;
+    model.sort = "rank";
+    model.shown = 9;
+    $("search").value = "";
     render();
   }
   function showToast(text) {
@@ -227,13 +308,9 @@
     $("scan-status").textContent = Number.isFinite(hoursOld) && hoursOld >= 0 && hoursOld < 12
       ? "Research updated within 12h" : "Research snapshot needs refresh";
     const age = Date.now() - Date.parse(stamp || "");
-    if (Number.isFinite(age) && age > 24 * 3600000) {
-      const notice = $("research-notice").querySelector("p");
-      if (notice && !notice.dataset.ageWarning) {
-        notice.append(document.createTextNode(" This snapshot is over 24 hours old; verify dates at the original sources."));
-        notice.dataset.ageWarning = "true";
-      }
-    }
+    $("snapshot-warning").hidden = !(Number.isFinite(age) && age > 24 * 3600000);
+    $("snapshot-warning").textContent = "Research snapshot is over 24 hours old (" +
+      timeText(stamp, true) + "). Verify timestamps at the original sources.";
   }
   // Live metadata is public research state, not an editorially approved edition.
   // Always attempt the collector-state snapshot so the app does not depend on a
@@ -335,13 +412,15 @@
     });
   }
   document.addEventListener("click", (event) => {
+    const mobileLink = event.target.closest(".mobile-menu a");
+    if (mobileLink) document.querySelector(".mobile-nav").open = false;
     const save = event.target.closest("[data-save]");
     if (save) {
       const id = save.dataset.save;
       if (model.saved.has(id)) { model.saved.delete(id); showToast("Removed from saved stories"); }
       else { model.saved.add(id); showToast("Saved for later"); }
       storeSet(savedKey, model.saved);
-      render();
+      restoreFocusAfterAction(save, "save", id);
       return;
     }
     const read = event.target.closest("[data-read]");
@@ -350,7 +429,18 @@
       if (model.read.has(id)) { model.read.delete(id); showToast("Marked unread"); }
       else { model.read.add(id); showToast("Marked read"); }
       storeSet(readKey, model.read);
-      render();
+      restoreFocusAfterAction(read, "read", id);
+      return;
+    }
+    const reset = event.target.closest("[data-reset-filters]");
+    if (reset) { resetFilters(); $("search").focus({ preventScroll: true }); return; }
+    const jump = event.target.closest("[data-jump-category]");
+    if (jump) {
+      const target = $(sectorId(jump.dataset.jumpCategory));
+      if (!target) return;
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      const heading = target.querySelector("h3");
+      if (heading) heading.focus({ preventScroll: true });
       return;
     }
     const beatLink = event.target.closest("[data-open-beat]");
@@ -373,15 +463,21 @@
     if (full) {
       event.preventDefault();
       setView("desk");
-      $("edition").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      $("desk").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   });
   $("open-all-stories").addEventListener("click", () => {
     setView("desk");
-    $("edition").scrollIntoView({ behavior: "smooth" });
+    $("desk").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   });
   $("saved-filter").addEventListener("click", () => { model.savedOnly = !model.savedOnly; model.shown = 9; render(); });
   $("search").addEventListener("input", (event) => { model.search = event.target.value || ""; model.shown = 9; render(); });
+  $("sort-order").addEventListener("change", (event) => {
+    model.sort = ["rank", "recent", "source"].includes(event.target.value) ? event.target.value : "rank";
+    model.shown = 9;
+    render();
+  });
+  $("clear-filters").addEventListener("click", resetFilters);
   $("more").addEventListener("click", () => { model.shown += 9; render(); });
   $("retry").addEventListener("click", fetchFeed);
   model.saved = loadSet(savedKey);
