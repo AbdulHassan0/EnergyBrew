@@ -25,6 +25,8 @@ jobs:
         run: |
           python -m unittest discover -s tests -p "test_collector.py" -q
           python -m unittest discover -s tests -p "test_sector_source_coverage.py" -q
+          python -m unittest discover -s tests -p "test_real_rss_corpus.py" -q
+          # Regression-checked source-aware reclassification of saved RSS history.
           python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
       - name: Restore original live source state and last collector history
         run: |
