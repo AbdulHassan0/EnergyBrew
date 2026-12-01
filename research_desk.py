@@ -170,7 +170,13 @@ def entry(record, kind, now):
                       else "discovery_index_first_seen_only")
         date_verification = "not_verified"
         has_publisher_date = False
-    if stamp is None or stamp > now + timedelta(hours=1) or stamp < now - timedelta(days=7):
+    # A retrospective or morning-cutoff rebuild cannot include a source
+    # link first discovered after that cutoff, nor a future-dated publisher
+    # item. The article's RSS date alone does not prove we knew it then.
+    first_seen = as_time(record.get("first_collector_observed_utc")
+                         or record.get("first_collected_utc"))
+    if (stamp is None or stamp > now or stamp < now - timedelta(days=7)
+            or (first_seen is not None and first_seen > now)):
         return None
     quality = evaluate(title, record.get("summary_excerpt", "") if kind == "official_rss" else "",
                        source=record.get("source","") if kind == "official_rss" else "")
@@ -206,8 +212,7 @@ def entry(record, kind, now):
               else record.get("provider") or record.get("discovery_provider") or "Research provider")
     from urllib.parse import urlsplit
     domain = urlsplit(url).hostname or ""
-    local_first_observed=as_time(record.get("first_collector_observed_utc")
-                                 or record.get("first_collected_utc"))
+    local_first_observed=first_seen
     return {
         "title": title, "url": url, "domain": domain.lower(),
         "first_collector_observed_utc": (
