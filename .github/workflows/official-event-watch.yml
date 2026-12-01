@@ -1,0 +1,90 @@
+name: EnergyBrew critical original-authority event watch (NO EMAIL)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "official_event_watch.py"
+      - "source_catalog.py"
+      - "tests/test_official_event_watch.py"
+      - ".github/workflows/official-event-watch.yml"
+  schedule:
+    # 05:23 / 06:23 Chicago opportunities in either DST or standard time.
+    # Local-time gate below rejects the extra cron slots.
+    - cron: "23 10,11,12 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  events:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gate to early Chicago news preparation window (allow manual and push validations)
+        id: gate
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime,time
+          from zoneinfo import ZoneInfo
+          now=datetime.now(ZoneInfo("America/Chicago"))
+          allowed=(time(5,5)<=now.time().replace(tzinfo=None)<time(6,26))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as fp:
+              fp.write("active="+("true" if allowed else "false")+"\n")
+          print("Central local news window:",now.isoformat(),allowed)
+          PY
+      - name: Validate critical-official-event watch safety
+        if: github.event_name != 'schedule' || steps.gate.outputs.active == 'true'
+        run: |
+          python -m unittest discover -s tests -p "test_official_event_watch.py" -q
+          python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
+      - name: Restore isolated official-event history
+        if: github.event_name != 'schedule' || steps.gate.outputs.active == 'true'
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          if git cat-file -e FETCH_HEAD:state/official_event_articles.json 2>/dev/null; then
+            git show FETCH_HEAD:state/official_event_articles.json > state/official_event_articles.json
+          fi
+      - name: Poll critical original-authority sources without subscriber delivery
+        id: poll
+        if: github.event_name != 'schedule' || steps.gate.outputs.active == 'true'
+        run: python official_event_watch.py --state state/official_event_articles.json --output output/official_events
+      - name: Verify public metadata only
+        if: steps.poll.outcome == 'success'
+        run: python -c "from pathlib import Path; from public_collector_guard import validate_records; validate_records(Path('state/official_event_articles.json'),'articles')"
+      - uses: actions/upload-artifact@v4
+        if: steps.poll.outcome == 'success'
+        with:
+          name: energybrew-official-event-watch-${{ github.run_id }}
+          path: |
+            output/official_events/official_events_latest.json
+            output/official_events/official_events_latest.md
+          if-no-files-found: error
+          retention-days: 14
+      - name: Save separate authority-watch history without modifying publisher article state
+        if: steps.poll.outcome == 'success'
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-official-events"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "official-events-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/state/official_event_articles.json" state/official_event_articles.json
+          cp "$GITHUB_WORKSPACE/output/official_events/official_events_latest.json" state/official_events_latest.json
+          cp "$GITHUB_WORKSPACE/output/official_events/official_events_latest.md" state/official_events_latest.md
+          git config user.name "EnergyBrew primary-source watch"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/official_event_articles.json state/official_events_latest.json state/official_events_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Record critical original-source events $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi

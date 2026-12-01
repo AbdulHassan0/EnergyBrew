@@ -34,6 +34,19 @@ REFERENCE_SOURCES = (
     ("ISO New England Newswire", "https://isonewswire.com/feed/"),
 )
 
+# Critical original-authority decisions can be infrequent yet market-moving.
+# These are NOT independent journalism and NEVER satisfy publisher diversity.
+# This fast watch keeps six high-impact original sources visible between
+# weekly historical/reference scans without treating every RSS item as news.
+CRITICAL_OFFICIAL_EVENT_SOURCES = (
+    ("US NRC Nuclear News", "https://www.nrc.gov/public-involve/rss?feed=news"),
+    ("DOE Energy News", "https://www.energy.gov/rss/energygov/2193718"),
+    ("European Commission DG Energy", "https://energy.ec.europa.eu/node/2/rss_en"),
+    ("Federal Register notices", "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission"),
+    ("PJM Inside Lines", "https://insidelines.pjm.com/feed/"),
+    ("ISO New England Newswire", "https://isonewswire.com/feed/"),
+)
+
 PARKED_SOURCES = {
     "Offshore Energy News": {
         "url": "https://www.offshore-energy.biz/feed",
@@ -118,6 +131,9 @@ INDEPENDENT_EDITORIAL_PUBLISHERS = frozenset({
 })
 SECTOR_MIN_INDEPENDENT_PUBLISHERS = 2
 
+assert set(CRITICAL_OFFICIAL_EVENT_SOURCES).issubset(set(REFERENCE_SOURCES))
+assert set(name for name, _ in CRITICAL_OFFICIAL_EVENT_SOURCES).isdisjoint(
+    name for name, _ in DAILY_SOURCES)
 assert set(name for name, _ in DAILY_SOURCES).isdisjoint(
     name for name, _ in REFERENCE_SOURCES)
 assert set(name for name, _ in DAILY_SOURCES).isdisjoint(PARKED_SOURCES)
