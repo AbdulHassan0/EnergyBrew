@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "research_desk.py"
+      - "sector_source_coverage.py"
       - "news_quality.py"
       - "editorial.py"
       - "event_dedup.py"
@@ -70,9 +71,10 @@ jobs:
               f.write("SOURCE_SCAN_CUTOFF="+stamp.isoformat()+"\n")
           print("Rebuild as-of REAL source scan:",stamp.isoformat())
           PY
-      - name: Recompute research desk from stored URLs only
+      - name: Recompute research desk AND independent publisher coverage at the original scan cutoff
         run: |
           python research_desk.py --rss-state state/articles.json --discovery-state state/discovery.json --releases-state state/press_releases.json --output output/desk --as-of-utc "$SOURCE_SCAN_CUTOFF"
+          python sector_source_coverage.py --rss state/articles.json --scan state/latest.json --output output/sector_coverage
       - name: Validate held sources and cutoff in the resulting snapshot
         run: |
           python - <<'PY'
@@ -91,7 +93,12 @@ jobs:
               if first:
                   assert datetime.fromisoformat(first)<=datetime.fromisoformat(report["generated_utc"])
           assert "held_research_review_links" in report
-          print("PASS: real cutoff, segregated review holds,",len(report["stories"]),"research leads")
+          coverage=json.loads(Path("output/sector_coverage/sector_source_coverage.json").read_text(encoding="utf-8"))
+          assert coverage["generated_utc"]==os.environ["SOURCE_SCAN_CUTOFF"]
+          assert len(coverage["beat_health"])==6
+          assert all(isinstance(v.get("distinct_editorial_events_24h"),int)
+                     for v in coverage["beat_health"].values())
+          print("PASS: matching six-sector coverage event counts and actual publisher scan timestamp,",len(report["stories"]),"research leads")
           PY
       - name: Publish research refresh on collector-state branch ONLY
         run: |
@@ -104,9 +111,11 @@ jobs:
           mkdir -p state
           cp "$GITHUB_WORKSPACE/output/desk/desk.json" state/desk_latest.json
           cp "$GITHUB_WORKSPACE/output/desk/desk.md" state/desk_latest.md
+          cp "$GITHUB_WORKSPACE/output/sector_coverage/sector_source_coverage.json" state/sector_source_coverage_latest.json
+          cp "$GITHUB_WORKSPACE/output/sector_coverage/sector_source_coverage.md" state/sector_source_coverage_latest.md
           git config user.name "EnergyBrew desk refresh"
           git config user.email "energybrew-bot@users.noreply.github.com"
-          git add -f state/desk_latest.json state/desk_latest.md
+          git add -f state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md
           if ! git diff --cached --quiet; then
             git commit -m "Reprocess saved energy research at existing source cutoff $SOURCE_SCAN_CUTOFF"
             git push origin HEAD:collector-state
@@ -140,5 +149,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: energybrew-saved-research-refresh
-          path: output/desk/
+          path: |
+            output/desk/
+            output/sector_coverage/
           retention-days: 7
