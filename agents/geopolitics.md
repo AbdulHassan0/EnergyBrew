@@ -4,6 +4,7 @@
 Independently research Oil trade, LNG/gas sanctions, global shipping and tangible energy-supply exposure. Produce enough distinct important developments to keep readers informed. There is no one-story-per-category quota.
 
 ## Sources
+**Collection-source update (Dec 1, 2026):** No new direct geopolitical publisher feed has passed a rights and freshness review. EIA What’s New passed a hosted freshness probe (five distinct recent links); ISO New England's original operator feed parsed but had no releases during the latest 24-hour probe. These publisher feeds are not independent fact verification.
 Configured publisher RSS preferences, not a license to crawl unapproved publishers:
 - European Commission DG Energy
 - OilPrice.com News

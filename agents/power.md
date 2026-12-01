@@ -4,6 +4,7 @@
 Independently research Load, generation, reliability, resource adequacy, interconnection and large-load demand. Produce enough distinct important developments to keep readers informed. There is no one-story-per-category quota.
 
 ## Sources
+**Collection-source update (Dec 1, 2026):** ISO New England Newswire and EIA What's New. EIA What’s New passed a hosted freshness probe (five distinct recent links); ISO New England's original operator feed parsed but had no releases during the latest 24-hour probe. These publisher feeds are not independent fact verification.
 Configured publisher RSS preferences, not a license to crawl unapproved publishers:
 - PJM Inside Lines
 - Utility Dive News

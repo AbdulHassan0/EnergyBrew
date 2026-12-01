@@ -46,6 +46,59 @@ TOPICS = (
     ("geo_energy_conflict", '("Ukraine refinery strikes" OR "oil infrastructure attack" OR "gas pipeline sabotage" OR "energy trade tariffs")'),
 )
 
+# One budget shared by six sector specialists; no increase to GDELT DOC calls.
+# Every configured DOC topic has a unique responsible research field.
+TOPIC_BEATS = {
+    "us_natural_gas": "Natural Gas",
+    "lng_exports": "LNG", "lng_global": "LNG",
+    "power_markets": "Power & Electricity", "data_centers": "Power & Electricity",
+    "renewables_nuclear": "Power & Electricity",
+    "oil_prices_supply": "Oil & Energy", "us_upstream": "Oil & Energy",
+    "oil_refining": "Oil & Energy",
+    "gas_pipelines": "Infrastructure & Investment",
+    "energy_investment": "Infrastructure & Investment",
+    "energy_policy": "Infrastructure & Investment",
+    "geo_energy_shipping": "Geopolitics",
+    "geo_energy_sanctions": "Geopolitics", "geo_energy_conflict": "Geopolitics",
+}
+BEAT_PRIORITY = ("Natural Gas", "LNG", "Power & Electricity",
+                 "Oil & Energy", "Infrastructure & Investment", "Geopolitics")
+assert {topic for topic, _ in TOPICS} == set(TOPIC_BEATS)
+
+
+def choose_sector_topics(topic_state, max_queries):
+    """Budgeted fair scheduler: pick least-recently-attempted sector first.
+
+    The older global oldest-topic sorter could select four nearly identical
+    infrastructure/energy queries while other fields never got a turn.
+    This picks one overdue query per sector, then rotates again. Existing
+    per-topic attempt timestamps persist across GitHub Actions restarts.
+    No extra provider requests or bypass of a 429 cooldown.
+    """
+    missing = datetime.min.replace(tzinfo=timezone.utc)
+    assigned = {beat: [] for beat in BEAT_PRIORITY}
+    for topic, query in TOPICS:
+        assigned[TOPIC_BEATS[topic]].append((topic, query))
+    beat_last = {}
+    for beat, tasks in assigned.items():
+        attempts = [_datetime(topic_state.get(topic, {}).get("last_attempt_utc"))
+                    for topic, _ in tasks]
+        beat_last[beat] = max((x for x in attempts if x is not None), default=missing)
+    beats = sorted(BEAT_PRIORITY, key=lambda b:(beat_last[b], BEAT_PRIORITY.index(b)))
+    ordered = []
+    for beat in beats:
+        assigned[beat].sort(key=lambda t:(
+            _datetime(topic_state.get(t[0], {}).get("last_attempt_utc")) or missing, t[0]))
+    while len(ordered) < min(max_queries, len(TOPICS)):
+        progress = False
+        for beat in beats:
+            if assigned[beat] and len(ordered) < max_queries:
+                ordered.append(assigned[beat].pop(0))
+                progress = True
+        if not progress:
+            break
+    return ordered
+
 
 def utc_stamp(dt):
     return dt.astimezone(timezone.utc).isoformat()
@@ -171,6 +224,7 @@ def normalize_results(payload, topic, now):
             "published_time_verified": False,
             "discovery_provider": "GDELT DOC 2.0",
             "discovery_topic": topic,
+            "discovery_sector": TOPIC_BEATS.get(topic),
             "topics": [topic],
             "relevance_score": q["relevance_score"],
             "category": q["category"],
@@ -225,18 +279,16 @@ def run_discovery(state_path, output_dir, *, now=None, fetcher=None, max_queries
         state_label = "provider_cooldown"
     else:
         state_label = "attempted"
-        ranked = sorted(TOPICS, key=lambda x: (
-            _datetime(topic_state.get(x[0], {}).get("last_attempt_utc")) or datetime.min.replace(tzinfo=timezone.utc),
-            x[0],
-        ))
-        chosen = ranked[:max_queries]
+        chosen = choose_sector_topics(topic_state, max_queries)
         for index_number, (topic, query) in enumerate(chosen):
             # DOC 2.0 asks clients not to exceed one request every five seconds.
             # Do not delay fixture-based offline tests.
             if live_network and index_number:
                 time.sleep(5.5)
             record = topic_state.setdefault(topic, {})
-            row = {"topic": topic, "attempted_utc": utc_stamp(now), "status": "pending", "raw_results": 0, "new_urls": 0}
+            row = {"topic": topic, "sector": TOPIC_BEATS[topic],
+                   "attempted_utc": utc_stamp(now), "status": "pending",
+                   "raw_results": 0, "new_urls": 0}
             record["last_attempt_utc"] = utc_stamp(now)
             try:
                 body, http_status = fetcher(api_url(query))
@@ -301,6 +353,19 @@ def run_discovery(state_path, output_dir, *, now=None, fetcher=None, max_queries
             "ok" if history and all(x["status"] == "success" for x in history)
             else "degraded"),
         "topics_configured": len(TOPICS),
+        "topics_by_sector": {
+            beat: sum(TOPIC_BEATS[t] == beat for t, _ in TOPICS)
+            for beat in BEAT_PRIORITY
+        },
+        "queries_attempted_by_sector": {
+            beat: sum(x["sector"] == beat for x in history)
+            for beat in BEAT_PRIORITY
+        },
+        "queries_succeeded_by_sector": {
+            beat: sum(x["sector"] == beat and x["status"] == "success"
+                      for x in history)
+            for beat in BEAT_PRIORITY
+        },
         "topics_attempted": len(history),
         "topics_succeeded": sum(x["status"]=="success" for x in history),
         "topics_pending_or_unsearched": len(TOPICS)-len(history),
@@ -337,10 +402,10 @@ def run_discovery(state_path, output_dir, *, now=None, fetcher=None, max_queries
         f"New URL leads: **{result['new_discovered_urls']}**",
         f"Links first seen by GDELT in past 24h: **{result['leads_in_last_24h_first_seen']}**",
         "", "These are NOT publisher-verified publication dates or approved newsletter stories.",
-        "", "| Topic | Result | Raw | New | Error |", "|---|---|---:|---:|---|",
+        "", "| Sector | Topic | Result | Raw | New | Error |", "|---|---|---|---:|---:|---|",
     ]
     for item in history:
-        lines.append(f"| {item['topic']} | {item['status']} | {item['raw_results']} | {item['new_urls']} | {item.get('error','')} |")
+        lines.append(f"| {item['sector']} | {item['topic']} | {item['status']} | {item['raw_results']} | {item['new_urls']} | {item.get('error','')} |")
     (output_dir/"latest.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
     return result
 

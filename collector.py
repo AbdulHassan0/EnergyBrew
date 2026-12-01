@@ -21,6 +21,9 @@ from rss_cooldown import cooldown_until, backoff_seconds, skipped_feed_urls
 
 SOURCES = [
     ("EIA Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),
+    # Publisher-advertised EIA product notifications: 5 fresh links / 24h
+    # on an actual hosted probe, 2026-12-01. Verify market relevance per item.
+    ("EIA What's New", "https://www.eia.gov/about/new/WNtest3.php"),
     ("EIA Press Releases", "https://www.eia.gov/rss/press_rss.xml"),
     ("EIA Congressional Testimony", "https://www.eia.gov/rss/testimony.xml"),
     ("EIA Presentations", "https://www.eia.gov/rss/presentations.xml"),
@@ -37,6 +40,9 @@ SOURCES = [
     ("OilPrice.com News", "https://oilprice.com/rss.xml"),
     ("Utility Dive News", "https://www.utilitydive.com/feeds/news/"),
     ("PJM Inside Lines", "https://insidelines.pjm.com/feed/"),
+    # Original independent system operator. RSS explicitly advertised at
+    # iso-ne.com; hosted probe parsed 10 items on 2026-12-01.
+    ("ISO New England Newswire", "https://isonewswire.com/feed/"),
 ]
 USER_AGENT = "EnergyBrewResearchCollector/1.0 (+https://github.com/AbdulHassan0/EnergyBrew)"
 DROP_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "gclid", "access_token", "apikey", "api_key", "auth", "sessionid", "password", "token"}
@@ -55,7 +61,7 @@ SOURCE_FALLBACKS = {
 # but its feed clock is NOT evidence of an intraday publication timestamp.
 DAY_PRECISION_SOURCES = {"Federal Register notices"}
 SPECIALIST_NEWS_SOURCES = {"Offshore Energy News", "OilPrice.com News", "Utility Dive News"}
-SYSTEM_OPERATOR_SOURCES = {"PJM Inside Lines"}
+SYSTEM_OPERATOR_SOURCES = {"PJM Inside Lines", "ISO New England Newswire"}
 FORMER_FEDERAL_REGISTER_LABELS = {"Federal Register FERC notices", "Federal Register DOE notices"}
 
 def local(tag: str) -> str:

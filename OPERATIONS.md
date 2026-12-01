@@ -145,3 +145,36 @@ configuration, and persistent hosting is not deployed. GitHub schedules
 remain best effort. This workflow change cannot stop notification emails
 for *historically* failed runs or control the GitHub notification preference
 on the user's account.
+
+
+### Source expansion verified on hosted probe — December 1, 2026
+
+The internet-connected [RSS source-probe workflow](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/source-probe.yml)
+verified **EIA What's New** (five distinct links dated within 24 hours)
+and a parsable **ISO New England Newswire** RSS (ten entries, zero from
+the last 24 hours). Both publishers advertise these feed endpoints.
+These two feeds are now included in the news collection configuration;
+ISO New England is attributed to its **grid operator**, not to an
+independent journalist or government agency. USGS National News Releases
+also parsed, but had no fresh links and remains a research-only candidate.
+
+"Connected" and "publisher posted a recent article" are different metrics.
+The six specialist agent outputs expose both last HTTP connection and
+last publication time. This prevents a stale government feed's 200 OK
+from masquerading as evidence of daily story coverage.
+
+GDELT DOC queries now rotate **fairly between Natural Gas, LNG, Power,
+Oil, Infrastructure and Geopolitics** under the existing query budget and
+429 cooldown. The engine records attempts and successes per sector.
+Specialists retain distinct preferred source lists and an independent
+source/topic coverage status. The Infrastructure agent reviews real
+pipeline, transmission and terminal-project developments even when
+the general classifier chose LNG, Natural Gas or Power as the primary
+sector; the editor deduplicates shared URLs before display.
+
+**Still unresolved:** Offshore Energy News upstream HTTP 429,
+intermittent PJM malformed XML, frequent inactivity of several
+government sources, delayed GitHub Actions GAL sampling and lack of
+authorized high-volume independent sector reporting. The changes
+improve input diversity and observability; they do not establish
+full 24-hour or production-level source coverage.

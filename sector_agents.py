@@ -10,7 +10,7 @@ import hashlib
 import json
 import re
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from event_dedup import same_event
@@ -23,6 +23,7 @@ PROFILE_DATA = [
     "slug": "natural_gas",
     "beat": "Natural Gas",
     "preferred_sources": [
+      "EIA What's New",
       "EIA Today in Energy",
       "EIA Press Releases",
       "DOE Hydrocarbons Releases",
@@ -48,6 +49,7 @@ PROFILE_DATA = [
     "slug": "lng",
     "beat": "LNG",
     "preferred_sources": [
+      "EIA What's New",
       "Offshore Energy News",
       "OilPrice.com News",
       "DOE Hydrocarbons Releases",
@@ -73,6 +75,8 @@ PROFILE_DATA = [
     "slug": "power",
     "beat": "Power & Electricity",
     "preferred_sources": [
+      "EIA What's New",
+      "ISO New England Newswire",
       "PJM Inside Lines",
       "Utility Dive News",
       "EIA Today in Energy",
@@ -98,6 +102,7 @@ PROFILE_DATA = [
     "slug": "oil",
     "beat": "Oil & Energy",
     "preferred_sources": [
+      "EIA What's New",
       "OilPrice.com News",
       "EIA Today in Energy",
       "EIA Press Releases",
@@ -123,6 +128,8 @@ PROFILE_DATA = [
     "slug": "infrastructure",
     "beat": "Infrastructure & Investment",
     "preferred_sources": [
+      "EIA What's New",
+      "ISO New England Newswire",
       "Federal Register notices",
       "DOE Grid Deployment",
       "Offshore Energy News",
@@ -225,6 +232,7 @@ def input_rows(rss, discovery, releases, now):
 def compact(row, score, signals, slug):
     return {
         "title": row["title"], "url": row["url"], "category": row["category"],
+        "original_primary_sector": row.get("original_primary_sector", row["category"]),
         "source": row["source"], "source_class": row.get("source_class"),
         "origin": row["origin"], "domain": row["domain"],
         "observed_time_utc": row["observed_time_utc"],
@@ -259,6 +267,7 @@ def choose(rows, limit, slug):
 
 
 def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
+              discovery_topic_health=None, discovery_provider_cooldown=None,
               snapshot_sha=None, prompt_root=None):
     if slug not in PROFILES:
         raise ValueError("Unknown sector research agent: " + str(slug))
@@ -273,7 +282,21 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
     negative = [re.compile(p, re.I) for p in profile["exclude"]]
     for row in input_rows(rss or [], discovery or [], releases or [], now):
         if row["category"] != profile["beat"]:
-            continue
+            # Infrastructure projects legitimately span gas, LNG and power.
+            # The generic classifier picks one primary field; this specialist
+            # should still independently inspect real physical project news.
+            # Keep original classification visible and let the final editor
+            # deduplicate the same URL across sectors.
+            if (slug != "infrastructure" or
+                "Infrastructure & Investment" not in row.get("coverage_themes", []) or
+                not re.search(
+                    r"\b(?:pipeline|construction|terminal expansion|transmission|"
+                    r"substation|interconnection|final investment decision|"
+                    r"permit|capacity expansion|project financing|acquisition)\b",
+                    row["title"], re.I)):
+                continue
+            row = dict(row, original_primary_sector=row["category"],
+                       category="Infrastructure & Investment")
         matched += 1
         first = utc(row.get("first_collector_observed_utc"))
         if first is not None and first > now:
@@ -324,17 +347,48 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         info = health.get(source) or {}
         until = utc(info.get("rate_limit_cooldown_until_utc"))
         last_success = utc(info.get("last_success_utc"))
+        newest = utc(info.get("newest_feed_published_utc"))
         age_hours = ((now-last_success).total_seconds()/3600
                      if last_success and last_success <= now else None)
+        publication_age_hours = ((now-newest).total_seconds()/3600
+                                 if newest and newest <= now else None)
         sources[source] = {
             "state": ("not_observed" if not info else
                       "rate_limited" if until and until > now else
                       "last_scan_failed" if info.get("consecutive_failures",0)>0 else
                       "stale_poll_history" if age_hours is None or age_hours > 8 else
-                      "previously_connected"),
+                      "connected_but_no_recent_publications" if (
+                          publication_age_hours is None or publication_age_hours > 48
+                      ) else "recent_publisher_activity"),
             "last_success_age_hours": round(age_hours,1) if age_hours is not None else None,
+            "newest_feed_published_utc": info.get("newest_feed_published_utc"),
+            "publication_age_hours": (
+                round(publication_age_hours,1) if publication_age_hours is not None
+                else None
+            ),
             "last_success_utc": info.get("last_success_utc"),
             "rate_limit_cooldown_until_utc": info.get("rate_limit_cooldown_until_utc"),
+        }
+    topic_health = discovery_topic_health if isinstance(
+        discovery_topic_health, dict) else {}
+    topic_sources = {}
+    for topic in profile["discovery_topics"]:
+        state = topic_health.get(topic) or {}
+        success = utc(state.get("last_success_utc"))
+        last_attempt = utc(state.get("last_attempt_utc"))
+        topic_sources[topic] = {
+            "last_attempt_utc": state.get("last_attempt_utc"),
+            "last_success_utc": state.get("last_success_utc"),
+            "hours_since_success": (
+                round((now-success).total_seconds()/3600,1)
+                if success and success <= now else None
+            ),
+            "state": (
+                "not_attempted" if not last_attempt else
+                "recent_query_success" if success and success <= now and
+                    (now-success) <= timedelta(hours=24) else
+                "old_query_success" if success else "attempted_no_success"
+            ),
         }
     return {
         "agent": slug, "beat": profile["beat"], "mission": profile["mission"],
@@ -346,7 +400,10 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         "publisher_dated_candidates": primary, "publisher_dated_count": len(primary),
         "index_only_review": index, "issuer_claims_review": issuer,
         "regulatory_date_only_review": regulatory,
-        "source_health": sources, "sector_leads_examined": matched,
+        "source_health": sources,
+        "discovery_topic_health": topic_sources,
+        "global_discovery_cooldown_until_utc": discovery_provider_cooldown,
+        "sector_leads_examined": matched,
         "excluded_reason_counts": dict(excluded),
         "potential_same_event_duplicates": duplicates,
         "gaps": (["no_qualifying_publisher_dated_story"] if not primary else []) +
@@ -476,10 +533,15 @@ def main(argv=None):
         if not isinstance(sha,str) or not re.fullmatch(r"[a-f0-9]{40}",sha):
             raise ValueError("Missing immutable snapshot commit identifier")
         source=json.loads(args.rss.read_text(encoding="utf-8"))
+        discovered_state=json.loads(args.discovery.read_text(encoding="utf-8")) if args.discovery.exists() else {}
         output=run_agent(args.beat,load(args.rss,"articles"),
                          load(args.discovery,"leads"),load(args.releases,"leads"),
                          now=utc(metadata.get("snapshot_as_of_utc")) or datetime.now(timezone.utc),
-                         source_health=source.get("source_health"),snapshot_sha=sha)
+                         source_health=source.get("source_health"),
+                         discovery_topic_health=discovered_state.get("topics"),
+                         discovery_provider_cooldown=discovered_state.get(
+                             "provider_cooldown_until_utc"),
+                         snapshot_sha=sha)
         write_json(args.output / (args.beat+".json"),output)
         print(json.dumps({"agent":args.beat,"primary":output["publisher_dated_count"],
                           "review_index":len(output["index_only_review"])}))
