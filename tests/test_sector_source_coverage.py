@@ -40,13 +40,24 @@ class DailySourceCoverageTests(unittest.TestCase):
 
     def test_two_independent_publishers_only_qualify_their_beat(self):
         a=story()
-        b=story("EIA Today in Energy",i=2)
+        b=story("Utility Dive News",i=2)
         x=audit({"articles":[a,b]},{"completed_utc":NOW.isoformat()})
         self.assertEqual(x["beat_health"]["Natural Gas"]["observed_source_count"],2)
         self.assertEqual(x["beat_health"]["Natural Gas"]["status"],
                          "publisher_diverse_research_only")
         self.assertNotIn("Natural Gas",x["beat_gaps"])
         self.assertIn("Power & Electricity",x["beat_gaps"])
+        self.assertEqual(x["beat_health"]["Natural Gas"]["independent_editorial_publisher_count"],2)
+
+    def test_eia_agency_is_not_counted_as_independent_journalism(self):
+        a=story()
+        b=story("EIA Today in Energy",i=2)
+        result=audit({"articles":[a,b]},{"completed_utc":NOW.isoformat()})
+        beat=result["beat_health"]["Natural Gas"]
+        self.assertEqual(beat["observed_source_count"],2)
+        self.assertEqual(beat["official_primary_source_count"],1)
+        self.assertEqual(beat["independent_editorial_publisher_count"],1)
+        self.assertEqual(beat["status"],"single_publisher_dependency")
 
     def test_retired_publisher_or_unverified_clock_not_fake_news(self):
         old=story("EIA Press Releases")

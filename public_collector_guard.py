@@ -20,7 +20,8 @@ from press_releases import URL as PRESS_FEED_URL
 # This guards direct automated publisher feed onboarding, not public links found by GDELT.
 RIGHTS_BLOCKED_DIRECT_FEED_HOSTS = frozenset({
     "lngprime.com", "energy-storage.news", "rigzone.com", "ogj.com",
-    "spglobal.com", "interfaxenergy.com",
+    "spglobal.com", "interfaxenergy.com", "datacenterdynamics.com",
+    "canarymedia.com",
 })
 
 PUBLIC_FEED_HOSTS = frozenset({

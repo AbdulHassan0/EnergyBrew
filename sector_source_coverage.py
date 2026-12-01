@@ -14,7 +14,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from source_catalog import (DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES,
                             SOURCE_CANDIDATES, SECTOR_SOURCE_PLAN,
-                            SECTOR_MIN_INDEPENDENT_PUBLISHERS)
+                            SECTOR_MIN_INDEPENDENT_PUBLISHERS,
+                            INDEPENDENT_EDITORIAL_PUBLISHERS)
 
 from sector_taxonomy import secondary_themes
 
@@ -102,15 +103,22 @@ def audit(state, scan, *, now=None):
     for beat in SECTOR_SOURCE_PLAN:
         rows=per_beat[beat]
         pub=sorted({r["source"] for r in rows})
+        editorial=sorted(set(pub) & INDEPENDENT_EDITORIAL_PUBLISHERS)
+        primary_agency=sorted(set(pub)-INDEPENDENT_EDITORIAL_PUBLISHERS)
         domain=sorted({r["domain"] for r in rows})
         state_code=("no_recent_qualified_direct_story" if not rows else
-                    "single_publisher_dependency" if len(pub)<SECTOR_MIN_INDEPENDENT_PUBLISHERS
+                    "agency_only_no_independent_journalism" if not editorial else
+                    "single_publisher_dependency" if len(editorial)<SECTOR_MIN_INDEPENDENT_PUBLISHERS
                     else "publisher_diverse_research_only")
         beats[beat]={
             "status":state_code,
             "publisher_dated_leads_24h":len(rows),
             "observed_source_count":len(pub),
             "observed_sources":pub,
+            "independent_editorial_publisher_count":len(editorial),
+            "independent_editorial_publishers":editorial,
+            "official_primary_source_count":len(primary_agency),
+            "official_primary_sources":primary_agency,
             "distinct_domains":domain,
             "configured_daily_source_targets":list(SECTOR_SOURCE_PLAN[beat]),
             "missing_target_sources":sorted(set(SECTOR_SOURCE_PLAN[beat])-set(pub)),
@@ -149,11 +157,11 @@ def report(result, output):
            "Daily feeds: "+str(result["daily_feeds_configured"]) +
            "; reference-only: "+str(result["weekly_reference_feeds"]) +
            "; parked rate-limited: "+str(len(result["parked_rate_limited_feeds"])),"",
-           "| Beat | Qualified 24h links | Independent feeds | Gate |",
-           "|---|---:|---:|---|"]
+           "| Beat | Qualified 24h links | Original sources | Independent editorial publishers | Gate |",
+           "|---|---:|---:|---:|---|"]
     for beat,v in result["beat_health"].items():
-        lines.append(f"| {beat} | {v['publisher_dated_leads_24h']} | {v['observed_source_count']} | {v['status']} |")
-    lines+=["","Qualified feeds are **not proof of complete coverage**. The gate is publisher diversity of observed eligible records, not whether their RSS returned HTTP 200.",
+        lines.append(f"| {beat} | {v['publisher_dated_leads_24h']} | {v['observed_source_count']} | {v['independent_editorial_publisher_count']} | {v['status']} |")
+    lines+=["","Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.",
             "Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.",
             "A sector with zero qualifying links is an OBSERVED GAP, not proof that no major news occurred.",
             "", "## Publisher RSS health", "",

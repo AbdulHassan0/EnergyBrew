@@ -73,12 +73,12 @@ SOURCE_CANDIDATES = {
     "Data Center Dynamics": {
         "url": "https://www.datacenterdynamics.com/rss/",
         "beats": ["Power & Electricity", "Infrastructure & Investment"],
-        "reason": "Frequent data-center headlines; rights and sponsored-content exclusions need source-specific review",
+        "reason": "Hosted RSS probe: 20 recent URLs / 24h (Dec 1, 2026), but DCD website terms forbid commercial copying/distribution and downloaded-material databases without prior written permission. Remains blocked pending permission.",
     },
     "The Maritime Executive": {
         "url": "https://www.maritime-executive.com/articles.rss",
         "beats": ["LNG", "Oil & Energy", "Geopolitics"],
-        "reason": "Frequent maritime/shipping news but energy-only signal and commercial reuse rights not cleared",
+        "reason": "Hosted RSS probe parsed 68 feed items, but zero links dated within last 24h on Dec 1, 2026. No demonstrated current daily suitability; energy-only relevance and rights also unresolved.",
     },
     "Energy Intelligence": {
         "url": "https://www.energyintel.com/rss-feed",
@@ -110,6 +110,12 @@ SECTOR_SOURCE_PLAN = {
     "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "OilPrice.com News"),
     "Geopolitics": ("OilPrice.com News",),
 }
+# Original editorial reporting != a government statistical/agency publication.
+# EIA Today in Energy remains useful, but cannot satisfy a second independent
+# newsroom requirement alongside OilPrice.com.
+INDEPENDENT_EDITORIAL_PUBLISHERS = frozenset({
+    "OilPrice.com News", "Utility Dive News", "Renewable Energy World",
+})
 SECTOR_MIN_INDEPENDENT_PUBLISHERS = 2
 
 assert set(name for name, _ in DAILY_SOURCES).isdisjoint(
