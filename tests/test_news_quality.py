@@ -122,7 +122,9 @@ class CurationTests(unittest.TestCase):
         r = assemble([source], [], [], now=NOW)
         self.assertEqual(r["editorial_focus"]["primary_count"], 0)
         self.assertEqual(r["editorial_focus"]["excluded_reason_counts"].get("editorial_risk_flags"), 1)
-        self.assertIn("low_commercial_impact", r["stories"][0]["needs_editor_review"])
+        self.assertEqual(r["selected_research_links"], 0)
+        self.assertEqual(r["held_from_main_reason_counts"].get("low_commercial_impact"), 1)
+        self.assertIn("low_commercial_impact", r["held_research_review_links"][0]["hold_reasons"])
 
     def test_real_lng_terminal_outage_remains_high_priority(self):
         source = rss(1, "Cameron LNG terminal outage disrupts export feedgas supplies")
