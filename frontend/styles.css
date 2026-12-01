@@ -970,3 +970,14 @@ h1,h2,h3 { font-optical-sizing: auto; }
   .story-context span + span::before { margin-right:.55rem; }
   .story-key-signal { font-size:.875rem; }
 }
+
+.story-context-age {
+  display:inline;
+  color:#6e5040;
+  font-weight:600;
+}
+.story-context-age::before { content:"·"; margin-right:.4rem; color:#9d897b; }
+@media(max-width:600px) {
+  .story-context-age { flex-basis:100%; }
+  .story-context-age::before { content:""; margin-right:0; }
+}

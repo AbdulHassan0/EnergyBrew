@@ -16,7 +16,7 @@
     global_discovery: { name: "Global discovery lead", date: "First indexed" },
     company_announcement: { name: "Company announcement", date: "Release feed date" }
   };
-  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false };
+  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false, snapshot_utc: null };
   // Only briefs emitted by the versioned static build may appear. The live
   // collector-state URL is metadata-only and must not become a second author.
   const sourceReadBriefs = new Map();
@@ -144,6 +144,14 @@
       context.append(make("span", "story-context-kind", story.signal_kind || "Reported"));
       context.append(make("span", "", story.market_lens || ""));
       context.append(make("span", "", story.time_horizon || ""));
+      // The desk snapshot has a real timestamp, but a six-day-old original
+      // article is background, not an overnight market development.
+      const ageHours = (Date.parse(model.snapshot_utc) - Date.parse(story.observed_time_utc)) / 3600000;
+      if (Number.isFinite(ageHours) && ageHours >= 72) {
+        const ageDays = Math.floor(ageHours / 24);
+        context.append(make("span", "story-context-age",
+          "Earlier context · " + ageDays + (ageDays === 1 ? " day" : " days") + " before snapshot"));
+      }
       block.append(context);
       block.append(make("p", "story-summary", story.summary));
       const figure = make("p", "story-key-signal");
@@ -476,6 +484,7 @@
         ...applyBuiltBrief(s), id: safeURL(s.url)
       }));
     if (!model.stories.length) throw new Error("No recognized six-sector leads");
+    model.snapshot_utc = data.generated_utc || null;
     model.morning = morningCut(model.stories);
     updateIssue(data);
     $("loading").hidden = true;

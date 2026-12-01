@@ -107,6 +107,8 @@ class BriefingTests(unittest.TestCase):
         self.assertIn('make("p", "story-key-signal")',js)
         self.assertIn('"Related perspective: "',js)
         self.assertIn('const usedEvents = new Set()',js)
+        self.assertIn('Earlier context · ',js)
+        self.assertIn('Date.parse(model.snapshot_utc)',js)
         self.assertIn('usedEvents.has(eventKey)',js)
         self.assertIn('item.event_group === story.event_group',js)
 

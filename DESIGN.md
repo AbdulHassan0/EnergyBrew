@@ -99,3 +99,5 @@ The introductory hero and research masthead are complementary but not competing:
 - Link related original reports about the same underlying event; do not count one OPEC negotiation twice in the five-minute morning selection. Distinct source links stay available in the Full Research Desk.
 - "Watch" names a measurable milestone, policy decision or observed data release whenever the underlying source supports one.
 - Missing details stay missing. The only route to a published briefing is source review, editorial approval and rights clearance.
+
+- **Source age is not issue freshness.** Every reviewed brief is compared to the actual research snapshot time; a feed item three or more days old receives an explicit "Earlier context" cue rather than masquerading as current news. Newer research scans do not manufacture fresh publisher dates.

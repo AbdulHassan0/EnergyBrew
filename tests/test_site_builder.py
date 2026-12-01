@@ -172,7 +172,10 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn('s.brief_status === BRIEF_STATUS', js)
         self.assertIn('s.evidence_url === s.url', js)
         self.assertIn('No source-read market briefing yet', js)
-        self.assertIn('Unreviewed research remains searchable in the full desk', js)
+        self.assertIn('const usedEvents = new Set()', js)
+        self.assertIn('stories.filter((s) => s.category === category', js)
+        self.assertIn('Earlier context · ', js)
+        self.assertIn('model.snapshot_utc = data.generated_utc', js)
         self.assertIn('Open any headline to read the source', html)
         self.assertIn("font-optical-sizing: auto", css)
 
