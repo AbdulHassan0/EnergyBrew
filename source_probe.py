@@ -36,6 +36,14 @@ CANDIDATES = (
     ("FERC eForms RSS", "https://ecollection.ferc.gov/api/rssfeed"),
     ("Offshore Energy News", "https://www.offshore-energy.biz/feed"),
     ("OilPrice.com News", "https://oilprice.com/rss.xml"),
+    # Original publisher-advertised RSS endpoints: one-off metadata
+    # reachability + timeliness probes, NOT automatic republication rights.
+    ("World Oil Latest News (candidate)", "https://www.worldoil.com/rss?feed=news"),
+    ("World Oil Haynesville (candidate)", "https://www.worldoil.com/rss?feed=topic:haynesville"),
+    ("World Oil LNG (candidate)", "https://www.worldoil.com/rss?feed=topic:lng"),
+    ("Canary Media Energy (candidate)", "https://www.canarymedia.com/rss.rss"),
+    ("Renewable Energy World (candidate)", "https://www.renewableenergyworld.com/feed/"),
+    ("BSEE Offshore Agency News (candidate)", "https://bsee_prod.opengov.ibmcloud.com/feed/news-items/rss.xml"),
     # Staged feeds: connection/volume probe ONLY, not production-enabled or licensed.
     ("POWER Magazine", "https://www.powermag.com/feed/"),
     ("Power Engineering", "https://www.power-eng.com/feed/"),
@@ -48,6 +56,15 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    # Publisher materials are copyrighted. These entries are for one-off
+    # feed health examination ONLY and cannot be enabled for recurring
+    # commercial publication/syndication without appropriate review.
+    "World Oil Latest News (candidate)": "metadata_probe_only_not_licensed",
+    "World Oil Haynesville (candidate)": "metadata_probe_only_not_licensed",
+    "World Oil LNG (candidate)": "metadata_probe_only_not_licensed",
+    "Canary Media Energy (candidate)": "metadata_probe_only_not_licensed",
+    "Renewable Energy World (candidate)": "metadata_probe_only_not_licensed",
+    "BSEE Offshore Agency News (candidate)": "public_agency_feed_probe_only",
     "LNG Prime": "blocked_direct_feed_pending_permission",
     "Energy Storage News": "blocked_direct_feed_pending_permission",
     "POWER Magazine": "rights_review_pending",
