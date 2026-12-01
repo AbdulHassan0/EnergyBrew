@@ -15,6 +15,31 @@ This repository contains both **energy news collection infrastructure** and the 
 - [Global news discovery (publisher dates unverified)](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/research_leads_24h.json)
 - [Company/newswire release leads (not independently verified)](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/releases_leads_24h.json)
 
+## Six independent sector research agents
+
+The field-specific research engine now uses **six independent GitHub Actions
+jobs**: Natural Gas, LNG, Power & Electricity, Oil & Energy, Infrastructure &
+Investment, and Geopolitics. Each has its own public-sources preference list,
+topic-specific relevance signals, exclusions, and original editorial playbook
+in [agents/](agents/). These processes research source-linked metadata from
+one immutable source snapshot, not each other's results.
+
+**More than one story per category is supported.** A sector agent can retain
+up to seven materially distinct direct publisher-dated leads; a separate
+research editor chooses up to four per field for a concise 18-story maximum
+shortlist and separately reports gaps, index-only discoveries, company claims
+and date-only regulation. These are caps, never quotas or a reason to pad.
+
+- [Independent six-sector GitHub Actions workflow](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/sector-agents.yml)
+- [Latest six-field source-linked research report](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/field_updates_latest.md) (appears only after first successful run)
+- [Six individual sector research output files](https://github.com/AbdulHassan0/EnergyBrew/tree/collector-state/state/agents) (appears after first successful run)
+
+The six jobs execute independently on free GitHub-hosted runners, but are
+**deterministic research workers, not six active AI inference services**.
+Prompts are ready for a future source-authorized LLM review step. No
+article bodies are scraped, no summaries are invented, no newsletter is
+approved or sent, and GitHub cron remains best-effort.
+
 ## Five-minute newsletter workflow (new)
 
 - **[Approved edition archive](https://abdulhassan0.github.io/EnergyBrew/editions/)** — real approved issues only; empty until the first one passes human editorial verification

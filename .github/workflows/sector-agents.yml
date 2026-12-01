@@ -1,6 +1,13 @@
 name: EnergyBrew six independent sector agents (RESEARCH ONLY)
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "sector_agents.py"
+      - "agents/**"
+      - "tests/test_sector_agents.py"
+      - ".github/workflows/sector-agents.yml"
   schedule:
     - cron: "45 4,10,16,22 * * *"
 permissions:
