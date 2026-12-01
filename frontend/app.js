@@ -183,10 +183,13 @@
     return article;
   }
   function morningCut(stories) {
-    // Keep each beat's own stories in its own section. Cross-beat themes
-    // remain available in the full research desk, not duplicate morning slots.
+    // TLDR-style morning read = content first. Do not fill its five-minute
+    // sections with headline-only leads that lack a source-read market brief.
+    // Unreviewed research remains searchable in the full desk.
     return CATEGORIES.flatMap((category) =>
-      stories.filter((s) => s.category === category).slice(0, 3)
+      stories.filter((s) => s.category === category &&
+        s.brief_status === BRIEF_STATUS &&
+        s.evidence_url === s.url).slice(0, 3)
     );
   }
   function filtered() {
@@ -253,11 +256,11 @@
     $("sector-jumps").hidden = !morning;
     $("clear-filters").hidden = model.category === "All" && !model.savedOnly && !model.search.trim() && model.sort === "rank";
     if (morning) renderSectorJumps();
-    $("mode-caption").textContent = morning ? "Up to three source-linked leads per sector; gaps are not padded" : "Dig deeper into the collector's research links";
+    $("mode-caption").textContent = morning ? "Short source-read market briefings; unreviewed leads stay in the research desk" : "All source-linked research, including leads still awaiting a market briefing";
     $("saved-filter").textContent = "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
-    $("results-label").textContent = morning ? stories.length + " source-linked headlines · six sectors" : "Showing " + stories.length + " of " + model.stories.length + " research leads";
+    $("results-label").textContent = morning ? stories.length + " source-read market briefings · six sectors" : "Showing " + stories.length + " of " + model.stories.length + " research leads";
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
     if (!stories.length) {
@@ -290,7 +293,7 @@
           (totalInDesk > sectorStories.length ? " · " + totalInDesk + " in research" : "")));
         section.append(heading);
         if (!sectorStories.length) {
-          section.append(make("p", "sector-gap", "No suitable research headline in the current shortlist. We won't fill this section with unrelated stories."));
+          section.append(make("p", "sector-gap", "No source-read market briefing yet. The source-linked research leads remain available in the full desk."));
         } else {
           for (const story of sectorStories) {
             index++;
