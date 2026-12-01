@@ -115,7 +115,20 @@ jobs:
           git add -f state/articles.json state/latest.json state/latest.md state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md state/metrics_latest.json state/metrics_latest.md state/morning_handoff_history.json
           if ! git diff --cached --quiet; then
             git commit -m "Save verified pre-cutoff RSS and rebuilt six-sector research $GITHUB_RUN_ID"
-            git push origin HEAD:collector-state
+            if ! git push origin HEAD:collector-state; then
+              # Another writer may have committed unrelated readiness reports
+              # between our final fetch and push. Rebase ONCE only if the
+              # original RSS history is unchanged. Never overwrite later
+              # publisher observations or force-push the branch.
+              git fetch --no-tags origin collector-state
+              if ! git show "FETCH_HEAD:state/articles.json" |
+                   cmp -s - "$RUNNER_TEMP/energybrew-publisher-base.json"; then
+                echo "::error::Publisher history changed during optimistic push; refusing to overwrite new observations"
+                exit 1
+              fi
+              git rebase FETCH_HEAD
+              git push origin HEAD:collector-state
+            fi
           fi
       - name: Report actual scan or explicit no-op
         if: always()
