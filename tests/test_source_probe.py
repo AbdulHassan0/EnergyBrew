@@ -38,7 +38,7 @@ class SourceProbeTests(unittest.TestCase):
 
     def test_invalid_pjm_xml_not_connected_or_counted_as_news(self):
         malformed=b"<rss><channel><item><title>bad & token</title></item></channel></rss>"
-        result=measure([("PJM Inside Lines","https://insidelines.pjm.com/feed/")],
+        result=measure([("PJM Feed Parser Test","https://insidelines.pjm.com/feed/")],
                        now=NOW,fetcher=lambda _:(malformed,200))
         source=result["sources"][0]
         self.assertEqual(result["feeds_connected"],0)
@@ -71,7 +71,7 @@ class SourceProbeTests(unittest.TestCase):
              f"<link>https://ferc.gov/</link>"
              f"<pubDate>Wed, 18 Nov 2026 19:00:00 GMT</pubDate></item>").encode()
             for i in range(40)) + b"</channel></rss>"
-        report=measure([("FERC eForms RSS","https://ecollection.ferc.gov/api/rssfeed")],
+        report=measure([("FERC eForms Fixture Test","https://ecollection.ferc.gov/api/rssfeed")],
                        now=NOW, fetcher=lambda _: (feed,200))
         self.assertEqual(report["feeds_connected"],1)
         row=report["sources"][0]
