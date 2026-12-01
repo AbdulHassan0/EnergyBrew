@@ -1,7 +1,8 @@
 # EnergyBrew — targeted missing-source research
 
-2026-12-01T04:28:17.719059+00:00 UTC
+2026-12-01T05:42:09.284000+00:00 UTC
 Names below are **unverified Google publisher hints**, not licensed direct feeds.
+Google headlines already matching original direct RSS events are removed from opportunity counts.
 Nothing here fills a direct publisher coverage gap by itself.
 
 ## Natural Gas
@@ -13,6 +14,7 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Institute for Energy Economics and Financial Analysis (IEEFA) | 3 | not_assessed |
 | Hart Energy | 2 | not_assessed |
 | AOL.com | 1 | not_assessed |
+| Apa.az | 1 | not_assessed |
 | Bigfoot 99 Radio | 1 | not_assessed |
 | Bloomberg.com | 1 | not_assessed |
 | CME Group | 1 | not_assessed |
@@ -22,15 +24,15 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Environmental Defense Fund | 1 | not_assessed |
 | Fortune | 1 | not_assessed |
 | Greenville Business Magazine | 1 | not_assessed |
-| Grist | 1 | not_assessed |
 
 ## LNG
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow.com | 12 | not_assessed |
+| EnergyNow | 13 | not_assessed |
 | IndexBox | 2 | not_assessed |
 | 24NewsHD | 1 | not_assessed |
+| ALCHEMPro | 1 | not_assessed |
 | Briefs Finance | 1 | not_assessed |
 | Business Recorder | 1 | not_assessed |
 | Business Upturn | 1 | not_assessed |
@@ -41,8 +43,7 @@ Nothing here fills a direct publisher coverage gap by itself.
 | finchannel | 1 | not_assessed |
 | Hart Energy | 1 | not_assessed |
 | https://www.engine.online/ | 1 | not_assessed |
-| IndraStra Global | 1 | not_assessed |
-| LNG Industry | 1 | not_assessed |
+| Investify | 1 | not_assessed |
 
 ## Power & Electricity
 
@@ -60,29 +61,29 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Caledonian Record | 1 | not_assessed |
 | CarbonCredits.com | 1 | not_assessed |
 | Concord Monitor | 1 | not_assessed |
-| Dainik Jagran MP CG | 1 | not_assessed |
 | DD News | 1 | not_assessed |
 | Digital Journal | 1 | not_assessed |
+| Energy Bangla | 1 | not_assessed |
 
 ## Oil & Energy
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow | 8 | not_assessed |
-| Reuters | 3 | not_assessed |
+| EnergyNow | 11 | not_assessed |
+| Reuters | 5 | not_assessed |
+| Businessfront | 2 | not_assessed |
+| https://thefact.ng/ | 2 | not_assessed |
 | Al-Monitor | 1 | not_assessed |
-| Business Post Nigeria | 1 | not_assessed |
-| Businessfront | 1 | not_assessed |
+| ANI News | 1 | not_assessed |
 | CEO Magazyn | 1 | not_assessed |
-| Dabafinance | 1 | not_assessed |
+| Channels Television | 1 | not_assessed |
+| CPG Click Oil and Gas | 1 | not_assessed |
+| Demokratis.co.id | 1 | not_assessed |
 | Engineering News | 1 | not_assessed |
 | EnviroNews Nigeria | 1 | not_assessed |
 | FactCrescendo | 1 | not_assessed |
-| Financial Times | 1 | not_assessed |
-| https://thefact.ng/ | 1 | not_assessed |
+| Kalkine India | 1 | not_assessed |
 | KLSE Screener | 1 | not_assessed |
-| Nairametrics | 1 | not_assessed |
-| NTV Kenya | 1 | not_assessed |
 
 ## Infrastructure & Investment
 
@@ -109,7 +110,6 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
 | EnergyNow | 5 | not_assessed |
-| Business Upturn | 1 | not_assessed |
 | Daily Tribune | 1 | not_assessed |
 | Devdiscourse | 1 | not_assessed |
 | kalkine.ca | 1 | not_assessed |

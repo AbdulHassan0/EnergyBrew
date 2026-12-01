@@ -1,21 +1,21 @@
 {
-  "run_utc": "2026-12-01T04:28:08.956585+00:00",
-  "completed_utc": "2026-12-01T04:28:17.637962+00:00",
-  "status": "source_research_only",
-  "feeds_connected": 6,
+  "run_utc": "2026-12-01T05:42:02.546075+00:00",
+  "completed_utc": "2026-12-01T05:42:09.206778+00:00",
+  "status": "degraded_research",
+  "feeds_connected": 4,
   "feeds_configured": 6,
-  "urls_new_to_state": 29,
-  "stored_index_urls": 327,
+  "urls_new_to_state": 28,
+  "stored_index_urls": 355,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
-      "links": 70,
-      "high_signal": 63,
-      "publisher_hints": 45
+      "links": 72,
+      "high_signal": 65,
+      "publisher_hints": 47
     },
     "LNG": {
-      "links": 55,
-      "high_signal": 52,
-      "publisher_hints": 39
+      "links": 57,
+      "high_signal": 53,
+      "publisher_hints": 40
     },
     "Power & Electricity": {
       "links": 55,
@@ -23,19 +23,19 @@
       "publisher_hints": 40
     },
     "Oil & Energy": {
-      "links": 45,
-      "high_signal": 36,
-      "publisher_hints": 34
-    },
-    "Infrastructure & Investment": {
-      "links": 51,
-      "high_signal": 48,
+      "links": 61,
+      "high_signal": 49,
       "publisher_hints": 42
     },
+    "Infrastructure & Investment": {
+      "links": 49,
+      "high_signal": 47,
+      "publisher_hints": 41
+    },
     "Geopolitics": {
-      "links": 53,
-      "high_signal": 15,
-      "publisher_hints": 47
+      "links": 48,
+      "high_signal": 14,
+      "publisher_hints": 43
     }
   },
   "source_checks": [
@@ -52,47 +52,47 @@
     {
       "beat": "LNG",
       "connected": true,
-      "url_count": 50,
-      "high_signal": 47,
+      "url_count": 39,
+      "high_signal": 37,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Power & Electricity",
       "connected": true,
-      "url_count": 32,
-      "high_signal": 27,
+      "url_count": 49,
+      "high_signal": 40,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Oil & Energy",
       "connected": true,
-      "url_count": 44,
-      "high_signal": 36,
+      "url_count": 60,
+      "high_signal": 48,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Infrastructure & Investment",
-      "connected": true,
-      "url_count": 48,
-      "high_signal": 45,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "error": "HTTP 429",
+      "provider_backoff_until_utc": "2026-12-01T13:42:02.546075+00:00",
+      "skipped_remaining_queries": true
     },
     {
       "beat": "Geopolitics",
-      "connected": true,
-      "url_count": 51,
-      "high_signal": 15,
-      "rejected": {
-        "non_article": 1
-      },
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     }
   ],
-  "provider_cooldown_until_utc": null,
+  "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00",
   "publisher_publication_dates_verified": 0,
   "independent_publisher_stories_verified": 0,
   "newsletter_eligible": 0,
