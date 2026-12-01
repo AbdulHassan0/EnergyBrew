@@ -120,6 +120,61 @@ class DeskTests(unittest.TestCase):
         self.assertFalse(marketing_signal(
             "Grid operator approves major $3B transmission investment project"))
 
+    def test_reference_data_products_are_watch_links_not_morning_stories(self):
+        record=official(url="https://www.eia.gov/naturalgas/monthly",
+                        title="Natural Gas Monthly")
+        record["source"]="EIA What's New"
+        record["source_role"]="official_data_product_notification"
+        lead=entry(record,"official_rss",NOW)
+        self.assertIsNotNone(lead)
+        self.assertIn("scheduled_statistical_product_notification_not_news",
+                      lead["needs_editor_review"])
+        self.assertIn("reference_source_no_daily_news",
+                      lead["needs_editor_review"])
+        desk=assemble([record],[],[],now=NOW)
+        self.assertEqual(desk["selected_research_links"],0)
+        self.assertEqual(len(desk["data_product_watch"]),1)
+        self.assertEqual(desk["held_from_main_storylist_count"],1)
+        self.assertEqual(desk["held_from_main_reason_counts"][
+                         "scheduled_statistical_product_notification_not_news"],1)
+
+    def test_reference_source_cannot_sneak_in_without_migrated_role(self):
+        reference=official(url="https://www.eia.gov/about/new/report",
+                           title="Natural Gas Annual")
+        reference["source"]="EIA What's New"
+        # Legacy states may lack the newer source_role field.
+        reference.pop("source_role",None)
+        lead=entry(reference,"official_rss",NOW)
+        self.assertIn("reference_source_no_daily_news",lead["needs_editor_review"])
+        desk=assemble([reference],[],[],now=NOW)
+        self.assertEqual(desk["selected_research_links"],0)
+
+    def test_public_shortlist_blocks_stock_tips_and_commodity_charts(self):
+        low_signal=[
+            global_lead(url="https://site.example.com/market1",
+                        title="Buy BPCL and IOCL shares as crude oil prices fall"),
+            global_lead(url="https://site.example.com/market2",
+                        title="Analisi Tecnica: Brent Crude Oil del 27/11/2026"),
+        ]
+        valid=global_lead(url="https://site.example.com/pipeline",
+                          title="Alberta gas pipeline expansion boosts LNG supply capacity")
+        desk=assemble([],low_signal+[valid],[],now=NOW)
+        urls={row["url"] for row in desk["stories"]}
+        self.assertIn(valid["url"],urls)
+        self.assertNotIn(low_signal[0]["url"],urls)
+        self.assertNotIn(low_signal[1]["url"],urls)
+        self.assertEqual(desk["held_from_main_storylist_count"],2)
+        self.assertEqual(len(desk["held_research_review_links"]),2)
+
+    def test_source_linked_research_still_requires_editorial_review(self):
+        row=official(url="https://power.example.com/report",
+                     title="Power company approves new electricity transmission investment")
+        desk=assemble([row],[],[],now=NOW)
+        self.assertEqual(desk["selected_research_links"],1)
+        self.assertFalse(desk["stories"][0]["independent_corroboration_verified"])
+        self.assertEqual(desk["stories"][0]["editorial_status"],
+                         "research_only_not_approved")
+
     def test_spanish_and_polish_latin_script_headlines_need_translation_review(self):
         from research_desk import likely_non_english_latin_title
         spanish="Revancha en Vaca Muerta: tras tres derrotas seguidas, Techint ganó un contrato clave en Argentina LNG"
