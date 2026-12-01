@@ -1,0 +1,73 @@
+"""Local/private review orchestration. Existing human and SMTP gates remain authoritative."""
+from __future__ import annotations
+import argparse, asyncio, copy, csv, json, os
+from pathlib import Path
+from datetime import datetime, timezone
+from reviewer import BEATS, CRITERIA, digest, review
+from newsletter import render_html, render_text, validate_approved, EditorialError
+
+def save(path,obj):
+    path.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+def decision(report, *, empty, behavior, force=False):
+    if behavior not in ("send_quiet_edition","skip","notify_only"): raise ValueError("Invalid ALL_EMPTY_BEHAVIOR")
+    if any(i.severity=="blocker" for i in report.issues) and not force: return "block"
+    if empty and behavior!="send_quiet_edition": return behavior
+    return "publish"
+
+async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=2,behavior="send_quiet_edition",force=False,revise=None,editor=None,send=None,notify=None):
+    if mode not in ("full","preview","dry-run","from-json"): raise ValueError("Invalid mode")
+    if type(max_rounds) is not int or not 0<=max_rounds<=10: raise ValueError("Invalid revision cap")
+    output=Path(output); output.mkdir(parents=True,exist_ok=False,mode=0o700)
+    draft=copy.deepcopy(edition); frozen=copy.deepcopy(evidence)
+    save(output/"evidence.json",frozen)
+    save(output/"draft_v0.json",draft)
+    for round_no in range(max_rounds+1):
+        report=review(draft,frozen,threshold=threshold)
+        save(output/f"review_v{round_no}.json",report.model_dump())
+        if report.verdict=="approve" or round_no==max_rounds or revise is None: break
+        targets={}
+        for item in report.issues:
+            if item.severity!="minor": targets.setdefault(item.target,[]).append(item.model_dump())
+        if not targets: break
+        async def one(target,issues):
+            prompt=Path(__file__).with_name("agents")/(target+".md")
+            original=prompt.read_text(encoding="utf-8") if prompt.exists() else "Assemble source-reviewed sector drafts without inventing facts."
+            return target,await revise(target,original,copy.deepcopy(draft),issues,copy.deepcopy(frozen))
+        changes=dict(await asyncio.gather(*(one(k,v) for k,v in targets.items())))
+        if editor is None: raise ValueError("Revision requires editor reassembly callback")
+        draft=await editor(copy.deepcopy(draft),changes)
+        save(output/f"draft_v{round_no+1}.json",draft)
+    action=decision(report,empty=not draft["stories"],behavior=behavior,force=force)
+    warnings=[b for b,s in report.category_status.items() if s=="fetch_failure"]
+    save(output/"final.json",draft)
+    save(output/"review.json",report.model_dump())
+    with (output/"scores.csv").open("w",newline="",encoding="utf-8") as f:
+        writer=csv.writer(f); writer.writerow(["edition_date","round","verdict",*CRITERIA,*BEATS])
+        writer.writerow([draft["edition_date"],round_no,report.verdict,*[report.scores[k].score for k in CRITERIA],*[report.category_status[k] for k in BEATS]])
+    result={"decision":action,"mode":mode,"rounds":round_no,"sent":False,"fetch_warnings":warnings,"draft_sha256":digest(draft),"evidence_sha256":digest(frozen),"forced":force}
+    save(output/"decision.json",result)
+    if mode in ("preview","dry-run","from-json"):
+        (output/"preview.html").write_text(render_html(draft,preview=True),encoding="utf-8")
+        (output/"preview.txt").write_text(render_text(draft,preview=True),encoding="utf-8")
+    elif action=="publish" and send is not None:
+        validate_approved(draft)
+        await send(draft)
+        result["sent"]=True
+    if mode=="full" and notify is not None and (warnings or report.issues or action=="notify_only"):
+        await notify(result,report.model_dump())
+    save(output/"decision.json",result)
+    return result
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("mode",choices=("full","preview","dry-run","from-json"))
+    p.add_argument("--input",type=Path,required=True,help="Private JSON with edition and evidence")
+    p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--threshold",type=int,default=int(os.getenv("REVIEW_THRESHOLD","4")))
+    p.add_argument("--max-rounds",type=int,default=int(os.getenv("REVIEW_MAX_ROUNDS","2")))
+    p.add_argument("--all-empty-behavior",default=os.getenv("ALL_EMPTY_BEHAVIOR","send_quiet_edition"))
+    p.add_argument("--force-publish",action="store_true")
+    a=p.parse_args(); packet=json.loads(a.input.read_text(encoding="utf-8"))
+    result=asyncio.run(run(packet["edition"],packet["evidence"],a.out,mode=a.mode,threshold=a.threshold,max_rounds=a.max_rounds,behavior=a.all_empty_behavior,force=a.force_publish))
+    print(json.dumps(result)); return int(result["decision"]=="block")
+if __name__=="__main__": raise SystemExit(main())
