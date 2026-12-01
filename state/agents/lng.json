@@ -7,15 +7,16 @@
   "preferred_sources": [
     "OilPrice.com News",
     "Offshore Technology",
-    "Oil & Gas 360"
+    "Oil & Gas 360",
+    "Energy Connects"
   ],
   "discovery_topic_research_plan": [
     "lng_exports",
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "7b37e124a9200d55473a2aff763ecbdeb6f018a5",
-  "generated_utc": "2026-12-01T03:59:01.671932+00:00",
+  "snapshot_sha": "053e31bc408cbc6d1df19e19a0bf4f418beb1acc",
+  "generated_utc": "2026-12-01T04:01:36.010717+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -199,7 +200,7 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.8,
+      "last_success_age_hours": 0.9,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
       "publication_age_hours": 3.0,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -214,6 +215,14 @@
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Energy Connects": {
       "state": "not_observed",
       "last_success_age_hours": null,
       "newest_feed_published_utc": null,
@@ -304,7 +313,7 @@
     "lng_global": {
       "last_attempt_utc": "2026-11-24T02:56:38.908504+00:00",
       "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
-      "hours_since_success": 169.0,
+      "hours_since_success": 169.1,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -317,7 +326,7 @@
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
   "sector_leads_examined": 51,
   "excluded_reason_counts": {
-    "outside_research_window": 31,
+    "outside_research_window": 32,
     "editorial_review_required": 9
   },
   "potential_same_event_duplicates": 0,

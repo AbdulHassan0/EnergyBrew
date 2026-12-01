@@ -8,15 +8,16 @@
     "OilPrice.com News",
     "Offshore Technology",
     "Oil & Gas 360",
-    "Carbon Brief"
+    "Carbon Brief",
+    "Energy Connects"
   ],
   "discovery_topic_research_plan": [
     "geo_energy_shipping",
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "7b37e124a9200d55473a2aff763ecbdeb6f018a5",
-  "generated_utc": "2026-12-01T03:59:01.671932+00:00",
+  "snapshot_sha": "053e31bc408cbc6d1df19e19a0bf4f418beb1acc",
+  "generated_utc": "2026-12-01T04:01:36.010717+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -147,7 +148,7 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.8,
+      "last_success_age_hours": 0.9,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
       "publication_age_hours": 3.0,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -170,6 +171,14 @@
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Energy Connects": {
       "state": "not_observed",
       "last_success_age_hours": null,
       "newest_feed_published_utc": null,
@@ -218,7 +227,7 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 133.4,
+      "hours_since_success": 133.5,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -230,7 +239,7 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 289.3,
+      "hours_since_success": 289.4,
       "state": "old_query_success"
     }
   },
