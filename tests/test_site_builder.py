@@ -58,13 +58,22 @@ class SiteBuilderTests(unittest.TestCase):
             folder = Path(root)
             assets = folder/"assets"
             assets.mkdir()
-            for name in ("index.html","styles.css","app.js"):
-                (assets/name).write_text("test",encoding="utf-8")
+            (assets/"index.html").write_text(
+                '<html><head><link rel="stylesheet" href="./styles.css">'
+                '<script src="./app.js" defer></script></head><body>research</body></html>',
+                encoding="utf-8")
+            (assets/"styles.css").write_text("body{}", encoding="utf-8")
+            (assets/"app.js").write_text("console.log('test')", encoding="utf-8")
             data=create_site(SAMPLE,{}, {},assets,folder/"dist")
             self.assertEqual(len(data["stories"]),1)
             output=json.loads((folder/"dist/data/feed.json").read_text(encoding="utf-8"))
             self.assertEqual(output["stories"][0]["title"],"Test gas headline")
             self.assertTrue((folder/"dist/index.html").exists())
+            site_html=(folder/"dist/index.html").read_text(encoding="utf-8")
+            import re
+            self.assertRegex(site_html, r'app\\.js\\?v=[0-9a-f]{14}')
+            self.assertRegex(site_html, r'styles\\.css\\?v=[0-9a-f]{14}')
+            self.assertIn('name="energybrew-build"',site_html)
             self.assertIn("Disallow: /",(folder/"dist/robots.txt").read_text())
 
 class FrontendContractTests(unittest.TestCase):
@@ -88,7 +97,9 @@ class FrontendContractTests(unittest.TestCase):
             self.assertIn('data-category="' + beat + '"', html)
         self.assertIn("LIVE_DESK_URL", js)
         self.assertIn("Promise.allSettled", js)
-        self.assertIn("count >= 3", js)
+        self.assertIn("slice(0, 3)", js)
+        self.assertIn("morning-sector-heading", js)
+        self.assertIn('id="desk"', html)
         self.assertIn("@media(max-width:600px)", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
 
