@@ -35,7 +35,7 @@ measures *actual publisher-dated, locally observed* leads per category;
 it cannot count stale references or unverified GDELT discovery as daily news.
 The [weekly official-context workflow](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml)
 writes separate `state/reference_articles.json` and `reference_latest.md`;
-its first hosted scheduled run is still to be verified.
+its **first hosted run passed** ([live reference workflow run](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46569476130)): 13/13 feeds connected and 26 archived reference URLs stored, all ineligible for daily newsletter news. GitHub cron is still best-effort; one working run does not prove future schedule reliability.
 
 **Observed live source quality:** Four RSS feeds connected, but five
 categories lacked publisher diversity. Power & Electricity showed the
