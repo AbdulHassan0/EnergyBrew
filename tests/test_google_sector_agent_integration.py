@@ -1,0 +1,76 @@
+"""Google RSS is a useful extra sector research lane, NEVER direct publisher reporting."""
+import unittest
+from datetime import datetime,timedelta,timezone
+from pathlib import Path
+
+from google_news_discovery import PROVIDER
+from research_desk import entry
+from sector_agents import PROFILES, run_agent
+
+NOW=datetime(2026,11,30,18,0,tzinfo=timezone.utc)
+SHA="a"*40
+
+def lead(title="LNG exports disrupted as natural gas pipeline expansion delayed"):
+    return {
+        "url":"https://news.google.com/rss/articles/CBMiGoogleResearchOnly123",
+        "title":title,
+        "domain":"news.google.com",
+        "discovery_provider":PROVIDER,
+        "google_news_feed_utc":(NOW-timedelta(hours=2)).isoformat(),
+        "first_collector_observed_utc":(NOW-timedelta(hours=1)).isoformat(),
+        "publisher_hint":"Reuters",
+        "discovery_sector":"LNG",
+        "published_time_verified":False,
+        "publisher_published_utc":None,
+        "editorial_candidate":False,
+        "source_role":"aggregator_link_review_only",
+        "relevance_score":60,
+    }
+
+
+class GoogleSectorResearchIntegrationTests(unittest.TestCase):
+    def test_google_index_time_is_not_original_publication_time(self):
+        row=entry(lead(),"global_discovery",NOW)
+        self.assertIsNotNone(row)
+        self.assertEqual(row["origin"],"global_discovery")
+        self.assertFalse(row["publisher_time_verified"])
+        self.assertEqual(row["date_confidence"],"not_verified")
+        self.assertEqual(row["time_basis"],
+            "google_news_search_feed_time_not_original_publication")
+        self.assertEqual(row["source"],PROVIDER)
+        self.assertEqual(row["aggregator_publisher_hint_unverified"],"Reuters")
+        self.assertEqual(row["domain"],"news.google.com")
+        self.assertFalse(row["independent_corroboration_verified"])
+
+    def test_aggregator_cannot_fill_direct_publishers_even_if_seems_reliable(self):
+        row=lead()
+        self.assertIn("LNG",PROFILES["lng"]["beat"])
+        research=run_agent("lng",[],[row],[],now=NOW,snapshot_sha=SHA)
+        self.assertEqual(research["publisher_dated_count"],0)
+        self.assertGreaterEqual(len(research["index_only_review"]),1)
+        candidate=research["index_only_review"][0]
+        self.assertFalse(candidate["publisher_time_verified"])
+        self.assertEqual(candidate["source"],PROVIDER)
+        self.assertEqual(candidate["aggregator_publisher_hint_unverified"],"Reuters")
+        self.assertEqual(candidate["editorial_status"],"unapproved_research_lead")
+
+    def test_late_google_index_results_cannot_backfill_morning_cutoff(self):
+        item=lead()
+        item["first_collector_observed_utc"]=(NOW+timedelta(minutes=1)).isoformat()
+        research=run_agent("lng",[],[item],[],now=NOW,snapshot_sha=SHA)
+        self.assertEqual(research["publisher_dated_count"],0)
+        self.assertEqual(research["index_only_review"],[])
+
+    def test_separate_google_and_direct_publisher_state_in_gha(self):
+        root=Path(__file__).resolve().parents[1]/".github"/"workflows"
+        source=(root/"google-news-sector-discovery.yml").read_text()
+        agent=(root/"sector-agents.yml").read_text()
+        self.assertIn("state/google_news.json",source)
+        self.assertIn("state/google_news.json",agent)
+        self.assertIn("EnergyBrew Google News sector discovery",agent)
+        self.assertIn("public_collector_guard",source)
+        self.assertNotIn("newsletter_delivery.py",source)
+        self.assertNotIn("python collector.py --",source)
+
+if __name__=="__main__":
+    unittest.main()

@@ -141,9 +141,15 @@ def entry(record, kind, now):
         date_verification = "feed_only"
         has_publisher_date = False
     else:
-        stamp = as_time(record.get("gdelt_first_seen_utc"))
+        is_google = record.get("discovery_provider") == "Google News RSS Search"
+        stamp = as_time(
+            record.get("google_news_feed_utc") if is_google else
+            record.get("gdelt_first_seen_utc")
+        )
         providers = record.get("discovery_providers") or []
-        time_basis = ("gdelt_gal_rss_provider_time_unverified"
+        time_basis = ("google_news_search_feed_time_not_original_publication"
+                      if is_google else
+                      "gdelt_gal_rss_provider_time_unverified"
                       if record.get("discovery_provider")=="GDELT GAL RSS" or "GDELT GAL RSS" in providers
                       else "discovery_index_first_seen_only")
         date_verification = "not_verified"
@@ -186,6 +192,9 @@ def entry(record, kind, now):
             local_first_observed.isoformat() if local_first_observed else None),
         "local_collection_time_known": local_first_observed is not None,
         "source": str(source), "source_class": record.get("source_class") or "unclassified",
+        "aggregator_publisher_hint_unverified": (
+            record.get("publisher_hint") if record.get("discovery_provider")=="Google News RSS Search"
+            else None),
         "source_role": (
             "official_data_product_notification"
             if "scheduled_statistical_product_notification_not_news" in flagged

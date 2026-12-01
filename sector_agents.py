@@ -241,6 +241,7 @@ def compact(row, score, signals, slug):
         "title": row["title"], "url": row["url"], "category": row["category"],
         "original_primary_sector": row.get("original_primary_sector", row["category"]),
         "source": row["source"], "source_class": row.get("source_class"),
+        "aggregator_publisher_hint_unverified": row.get("aggregator_publisher_hint_unverified"),
         "origin": row["origin"], "domain": row["domain"],
         "observed_time_utc": row["observed_time_utc"],
         "first_collector_observed_utc": row.get("first_collector_observed_utc"),
@@ -550,6 +551,7 @@ def main(argv=None):
     run.add_argument("--beat",choices=list(PROFILES),required=True)
     run.add_argument("--rss",type=Path,default=Path("state/articles.json"))
     run.add_argument("--discovery",type=Path,default=Path("state/discovery.json"))
+    run.add_argument("--google-news",type=Path,default=Path("state/google_news.json"))
     run.add_argument("--releases",type=Path,default=Path("state/press_releases.json"))
     run.add_argument("--snapshot",type=Path,default=Path("state/snapshot_meta.json"))
     run.add_argument("--output",type=Path,default=Path("output/sector_agents"))
@@ -560,7 +562,7 @@ def main(argv=None):
     ensure_sources_public()
     if args.action == "run":
         for path,key in ((args.rss,"articles"),(args.discovery,"leads"),
-                         (args.releases,"leads")):
+                         (args.releases,"leads"),(args.google_news,"leads")):
             validate_records(path,key)
         metadata=json.loads(args.snapshot.read_text(encoding="utf-8"))
         sha=metadata.get("state_sha")
@@ -568,8 +570,12 @@ def main(argv=None):
             raise ValueError("Missing immutable snapshot commit identifier")
         source=json.loads(args.rss.read_text(encoding="utf-8"))
         discovered_state=json.loads(args.discovery.read_text(encoding="utf-8")) if args.discovery.exists() else {}
+        # Google RSS results are research-only search-index links, with an
+        # unverified aggregator feed clock: cannot become publisher candidates.
+        google_research=load(args.google_news,"leads")
         output=run_agent(args.beat,load(args.rss,"articles"),
-                         load(args.discovery,"leads"),load(args.releases,"leads"),
+                         load(args.discovery,"leads")+google_research,
+                         load(args.releases,"leads"),
                          now=utc(metadata.get("snapshot_as_of_utc")) or datetime.now(timezone.utc),
                          source_health=source.get("source_health"),
                          discovery_topic_health=discovered_state.get("topics"),
@@ -578,7 +584,9 @@ def main(argv=None):
                          snapshot_sha=sha)
         write_json(args.output / (args.beat+".json"),output)
         print(json.dumps({"agent":args.beat,"primary":output["publisher_dated_count"],
-                          "review_index":len(output["index_only_review"])}))
+                          "review_index":len(output["index_only_review"]),
+                          "google_index_research_supplied":len(google_research),
+                          "all_google_leads_unverified":True}))
         return 0
     results=[json.loads((args.input/(slug+".json")).read_text(encoding="utf-8"))
              for slug in PROFILES]
