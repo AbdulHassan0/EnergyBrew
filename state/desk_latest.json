@@ -1,62 +1,347 @@
 {
-  "generated_utc": "2026-11-30T15:43:27.621100+00:00",
+  "generated_utc": "2026-12-01T03:09:36.808256+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1070,
+  "unique_relevant_urls_7d": 988,
   "selected_research_links": 32,
-  "unique_domains_in_selection": 27,
+  "unique_domains_in_selection": 25,
   "queue_counts": {
-    "specialist_publisher_24h": 9,
-    "older_official_context": 61,
-    "discovery_unverified": 932,
-    "company_release_unverified": 63,
+    "specialist_publisher_24h": 14,
+    "older_official_context": 53,
+    "timestamped_official": 3,
+    "discovery_unverified": 845,
+    "company_release_unverified": 68,
     "regulatory_date_only": 5
   },
   "selected_category_counts": {
-    "Natural Gas": 3,
-    "LNG": 7,
+    "Natural Gas": 4,
+    "LNG": 5,
     "Power & Electricity": 8,
-    "Oil & Energy": 5,
+    "Oil & Energy": 6,
     "Infrastructure & Investment": 1,
     "Geopolitics": 8
   },
   "selected_topic_coverage_counts": {
-    "Natural Gas": 3,
-    "LNG": 8,
+    "Natural Gas": 4,
+    "LNG": 6,
     "Power & Electricity": 9,
-    "Oil & Energy": 6,
-    "Infrastructure & Investment": 8,
+    "Oil & Energy": 8,
+    "Infrastructure & Investment": 7,
     "Geopolitics": 8
   },
   "missing_categories": [],
-  "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 9,
+  "publisher_timestamped_official_24h": 3,
+  "publisher_timestamped_specialist_24h": 14,
   "system_operator_primary_24h": 0,
-  "likely_same_event_links_suppressed": 20,
+  "likely_same_event_links_suppressed": 18,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
+  "editorial_focus": {
+    "generated_utc": "2026-12-01T03:09:36.808256+00:00",
+    "status": "research_triage_only_not_fact_checked",
+    "focus_window_hours": 30,
+    "max_primary_stories": 18,
+    "primary_publisher_dated": [
+      {
+        "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
+        "domain": "oilprice.com",
+        "category": "LNG",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T09:45:00+00:00",
+        "priority_score": 53,
+        "explicit_market_signals": [
+          "commodity_price"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+        "domain": "oilprice.com",
+        "category": "Natural Gas",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-01T00:00:00+00:00",
+        "priority_score": 45,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      }
+    ],
+    "primary_count": 2,
+    "primary_beats": {
+      "Natural Gas": 1,
+      "LNG": 1,
+      "Power & Electricity": 0,
+      "Oil & Energy": 0,
+      "Infrastructure & Investment": 0,
+      "Geopolitics": 0
+    },
+    "primary_missing_beats": [
+      "Power & Electricity",
+      "Oil & Energy",
+      "Infrastructure & Investment",
+      "Geopolitics"
+    ],
+    "discovery_index_only_review": [
+      {
+        "title": "XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project",
+        "domain": "tradearabia.com",
+        "category": "LNG",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T15:32:00+00:00",
+        "priority_score": 95,
+        "explicit_market_signals": [
+          "investment_decision"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
+        "headline_word_count": 9,
+        "headline_needs_condensing": false,
+        "url": "https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html",
+        "domain": "www.clevelandjewishnews.com",
+        "category": "Geopolitics",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T15:31:00+00:00",
+        "priority_score": 87,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
+        "headline_word_count": 13,
+        "headline_needs_condensing": false,
+        "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
+        "domain": "aa.com.tr",
+        "category": "Power & Electricity",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T15:32:00+00:00",
+        "priority_score": 84,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
+        "domain": "baystreet.ca",
+        "category": "Geopolitics",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T12:32:00+00:00",
+        "priority_score": 84,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
+        "headline_word_count": 17,
+        "headline_needs_condensing": true,
+        "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
+        "domain": "londonlovesbusiness.com",
+        "category": "Power & Electricity",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T15:32:00+00:00",
+        "priority_score": 81,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
+        "headline_word_count": 9,
+        "headline_needs_condensing": false,
+        "url": "https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html",
+        "domain": "www.teleborsa.it",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T08:47:00+00:00",
+        "priority_score": 60,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      }
+    ],
+    "issuer_claims_review": [
+      {
+        "title": "Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=364861",
+        "domain": "www.webwire.com",
+        "category": "LNG",
+        "source": "Press Release Feed",
+        "source_class": "unclassified",
+        "origin": "company_announcement",
+        "timestamp_basis": "third_party_release_feed_date_unverified",
+        "observed_time_utc": "2026-11-30T20:56:51+00:00",
+        "priority_score": 59,
+        "explicit_market_signals": [
+          "investment_decision"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+        "headline_word_count": 23,
+        "headline_needs_condensing": true,
+        "url": "https://finance.yahoo.com/energy/articles/tgi-solar-power-group-announces-211500380.html",
+        "domain": "finance.yahoo.com",
+        "category": "Power & Electricity",
+        "source": "Press Release Feed",
+        "source_class": "unclassified",
+        "origin": "company_announcement",
+        "timestamp_basis": "third_party_release_feed_date_unverified",
+        "observed_time_utc": "2026-11-30T21:15:00+00:00",
+        "priority_score": 54,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      }
+    ],
+    "regulatory_date_only_review": [],
+    "potential_duplicates_collapsed_in_primary": 0,
+    "excluded_reason_counts": {
+      "older_than_focus_window": 784,
+      "below_materiality_threshold": 143,
+      "not_eligible_for_primary_or_review": 1,
+      "editorial_risk_flags": 31
+    },
+    "source_text_available_for_summary": false,
+    "briefs_written": 0,
+    "rule": "No source bodies stored. Two-sentence summaries require separately checked source evidence and editorial review; index dates and claims never confer publication approval."
+  },
   "stories": [
     {
-      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
       "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
       "local_collection_time_known": true,
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics",
-        "LNG"
+        "Oil & Energy"
       ],
       "relevance_score": 90,
       "relevance_evidence": [
-        "energy_market_hook:lng",
-        "geopolitical_event:import ban",
-        "world_context:russia"
+        "energy_market_hook:oil",
+        "geopolitical_event:threatens",
+        "world_context:iraq"
       ],
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-30T11:30:00+00:00",
+      "observed_time_utc": "2026-11-30T18:00:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -65,16 +350,7 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
-      "rank": 145,
-      "related_reports": [
-        {
-          "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-          "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        }
-      ]
+      "rank": 145
     },
     {
       "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
@@ -106,6 +382,64 @@
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
       "rank": 142
+    },
+    {
+      "title": "Natural Gas Monthly",
+      "url": "http://www.eia.gov/naturalgas/monthly",
+      "domain": "www.eia.gov",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "local_collection_time_known": true,
+      "source": "EIA What's New",
+      "source_class": "official_agency",
+      "category": "Natural Gas",
+      "coverage_themes": [
+        "Natural Gas"
+      ],
+      "relevance_score": 39,
+      "relevance_evidence": [
+        "natural gas"
+      ],
+      "origin": "official_rss",
+      "time_basis": "publisher_feed_publication_time",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "timestamped_official",
+      "rank": 114
+    },
+    {
+      "title": "Natural Gas Annual",
+      "url": "http://www.eia.gov/naturalgas/annual",
+      "domain": "www.eia.gov",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "local_collection_time_known": true,
+      "source": "EIA What's New",
+      "source_class": "official_agency",
+      "category": "Natural Gas",
+      "coverage_themes": [
+        "Natural Gas"
+      ],
+      "relevance_score": 39,
+      "relevance_evidence": [
+        "natural gas"
+      ],
+      "origin": "official_rss",
+      "time_basis": "publisher_feed_publication_time",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "timestamped_official",
+      "rank": 114
     },
     {
       "title": "Global LNG Supply Crunch Set to Spill Into 2027",
@@ -167,6 +501,37 @@
       "independent_corroboration_verified": false,
       "queue": "discovery_unverified",
       "rank": 111
+    },
+    {
+      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "local_collection_time_known": true,
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity",
+        "Infrastructure & Investment"
+      ],
+      "relevance_score": 51,
+      "relevance_evidence": [
+        "grid",
+        "national grid"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 106
     },
     {
       "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
@@ -231,6 +596,38 @@
       "rank": 102
     },
     {
+      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+      "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
+      "domain": "baystreet.ca",
+      "first_collector_observed_utc": "2026-11-30T12:45:05.131003+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics",
+        "LNG"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:lng",
+        "geopolitical_event:import ban",
+        "world_context:russia"
+      ],
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-11-30T12:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 102
+    },
+    {
       "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
       "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
       "domain": "www.foxnews.com",
@@ -262,6 +659,35 @@
       "rank": 102
     },
     {
+      "title": "Petroleum Supply Monthly",
+      "url": "http://www.eia.gov/petroleum/supply/monthly",
+      "domain": "www.eia.gov",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "local_collection_time_known": true,
+      "source": "EIA What's New",
+      "source_class": "official_agency",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 27,
+      "relevance_evidence": [
+        "petroleum"
+      ],
+      "origin": "official_rss",
+      "time_basis": "publisher_feed_publication_time",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "timestamped_official",
+      "rank": 102
+    },
+    {
       "title": "US military fires at a ship that violated blockade of Iranian ports | Hellenic Shipping News Worldwide",
       "url": "https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
       "domain": "www.hellenicshippingnews.com",
@@ -284,7 +710,7 @@
       "observed_time_utc": "2026-11-30T00:16:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -354,76 +780,6 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "discovery_unverified",
-      "rank": 102
-    },
-    {
-      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen's Ras Isa Port",
-      "url": "http://www.middleeaststar.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
-      "domain": "www.middleeaststar.com",
-      "first_collector_observed_utc": "2026-11-29T13:54:36.967202+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:red sea",
-        "geopolitical_event:attacked",
-        "world_context:yemen"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-29T13:46:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 102,
-      "related_reports": [
-        {
-          "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen's Ras Isa Port",
-          "url": "http://www.iranherald.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        }
-      ]
-    },
-    {
-      "title": "Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-11-25T14:34:16.503193+00:00",
-      "local_collection_time_known": true,
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
-      "category": "Natural Gas",
-      "coverage_themes": [
-        "Natural Gas"
-      ],
-      "relevance_score": 72,
-      "relevance_evidence": [
-        "gas demand",
-        "natural gas"
-      ],
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-25T06:45:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
       "rank": 102
     },
     {
@@ -742,36 +1098,6 @@
       "rank": 93
     },
     {
-      "title": "Person hit by vehicle while unloading trailer in front of Cameron LNG, police say",
-      "url": "https://www.kplctv.com/2026/11/25/person-hit-by-vehicle-while-unloading-trailer-front-cameron-lng-police-say",
-      "domain": "www.kplctv.com",
-      "first_collector_observed_utc": "2026-11-25T20:08:55.678619+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "cameron lng",
-        "lng"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-25T20:02:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 93
-    },
-    {
       "title": "Trungnam to supply gas turbine for Ca Na LNG project",
       "url": "https://www.lngindustry.com/liquid-natural-gas/25112026/trungnam-to-supply-gas-turbine-for-ca-na-lng-project",
       "domain": "www.lngindustry.com",
@@ -792,37 +1118,6 @@
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "observed_time_utc": "2026-11-25T14:31:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 93
-    },
-    {
-      "title": "Vitol to Start Construction on $2.3b South African LNG Project in 2028",
-      "url": "https://www.marinelink.com/news/vitol-start-construction-b-south-african-544540",
-      "domain": "www.marinelink.com",
-      "first_collector_observed_utc": "2026-11-23T20:20:11.358933+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG",
-        "Infrastructure & Investment"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "lng",
-        "lng project"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-23T20:17:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": false,
@@ -862,36 +1157,6 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 90
-    },
-    {
-      "title": "From pipeline to power: What will determine which data center projects get built?",
-      "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432",
-      "domain": "www.utilitydive.com",
-      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
-      "local_collection_time_known": true,
-      "source": "Utility Dive News",
-      "source_class": "specialist_publisher",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity",
-        "Infrastructure & Investment"
-      ],
-      "relevance_score": 30,
-      "relevance_evidence": [
-        "data center"
-      ],
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-30T10:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 85
     },
     {
       "title": "Russia, Türkiye extend natural gas supply deal for another three years | News.az",
@@ -1013,33 +1278,33 @@
       "rank": 83
     },
     {
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-11-24T14:58:13.354800+00:00",
+      "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+      "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885",
+      "domain": "www.utilitydive.com",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
       "local_collection_time_known": true,
-      "source": "EIA Today in Energy",
-      "source_class": "official_agency",
+      "source": "Utility Dive News",
+      "source_class": "specialist_publisher",
       "category": "Power & Electricity",
       "coverage_themes": [
         "Power & Electricity"
       ],
-      "relevance_score": 33,
+      "relevance_score": 27,
       "relevance_evidence": [
-        "electricity"
+        "nextera"
       ],
       "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-11-25T14:00:00+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T16:37:21+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 83
+      "queue": "specialist_publisher_24h",
+      "rank": 82
     },
     {
       "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
