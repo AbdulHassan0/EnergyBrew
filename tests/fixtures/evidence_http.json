@@ -1,0 +1,83 @@
+{
+  "description": "Synthetic recorded-response fixtures; no external network or copied publisher article bodies.",
+  "robots": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain"
+    },
+    "body": "User-agent: *\nDisallow: /private/\nCrawl-delay: 2\n"
+  },
+  "blocked_robots": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/plain"
+    },
+    "body": "User-agent: *\nDisallow: /article\n"
+  },
+  "article": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><head><meta property=\"article:published_time\" content=\"2026-11-30T09:00:00-06:00\"></head><body><main><p>Gas production reached 12.5 Bcf/d during the reporting period.</p><p>Pipeline deliveries averaged 950 MMcf/d for the region.</p><p>This synthetic fixture includes unrelated explanatory background that is deliberately excluded from the evidence records. The methodology and chart notes are not evidence spans for this test.</p></main></body></html>"
+  },
+  "undated": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><main><p>Gas production reached 12.5 Bcf/d during the reporting period.</p><p>This synthetic background is deliberately long enough to avoid retaining all of the original material as evidence.</p></main></html>"
+  },
+  "paywall": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><main><p>Subscribe to continue reading this article.</p><p>Gas output reached 12 Bcf/d in the sample period.</p></main></html>"
+  },
+  "structured_paywall": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><script type=\"application/ld+json\">{\"isAccessibleForFree\":false}</script><p>Gas output reached 12 Bcf/d in the sample period.</p></html>"
+  },
+  "unauthorized": {
+    "status": 401,
+    "headers": {},
+    "body": ""
+  },
+  "forbidden": {
+    "status": 403,
+    "headers": {},
+    "body": ""
+  },
+  "throttled": {
+    "status": 429,
+    "headers": {
+      "Retry-After": "120"
+    },
+    "body": ""
+  },
+  "redirect": {
+    "status": 302,
+    "headers": {
+      "Location": "https://www.energy.gov/article"
+    },
+    "body": ""
+  },
+  "no_facts": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><main><p>The agency issued a statement without quantitative details.</p></main></html>"
+  },
+  "sensitive": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "text/html"
+    },
+    "body": "<html><main><p>Gas output reached 12 Bcf/d; email example@example.org for details.</p><p>Gas deliveries reached 20 Bcf/d; password: example-secret.</p><p>Unrelated background about the methodology is omitted from all private evidence. This longer sentence does not provide a numerical result.</p></main></html>"
+  }
+}
