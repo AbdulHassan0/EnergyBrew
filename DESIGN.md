@@ -101,3 +101,6 @@ The introductory hero and research masthead are complementary but not competing:
 - Missing details stay missing. The only route to a published briefing is source review, editorial approval and rights clearance.
 
 - **Source age is not issue freshness.** Every reviewed brief is compared to the actual research snapshot time; a feed item three or more days old receives an explicit "Earlier context" cue rather than masquerading as current news. Newer research scans do not manufacture fresh publisher dates.
+
+- Show **measured content coverage, not fictional completeness**: the morning bar counts unique source-reviewed events, the number of sectors containing an actual briefing, and an approximate reading time calculated from those visible words at 200 wpm.
+- If a sourced article disappears from the latest research shortlist, its editorial overlay remains in the registry but does not appear as fresh reporting in the reader. Other sources remain separate in the full research desk.

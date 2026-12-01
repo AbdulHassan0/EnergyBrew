@@ -245,6 +245,16 @@
         }).slice(0, 3)
     );
   }
+  function estimatedReadMinutes(stories) {
+    // Estimate only from displayed source-read content; not a measured reader
+    // speed or a guarantee of five minutes. A 200 wpm baseline is explanatory.
+    const words = stories.reduce((count, story) => {
+      const text = [story.title, story.summary, story.market_takeaway, story.watch,
+        story.key_signal].filter((x) => typeof x === "string").join(" ").trim();
+      return count + (text ? text.split(/\s+/).length : 0);
+    }, 0);
+    return Math.max(1, Math.ceil(words / 200));
+  }
   function filtered() {
     const q = model.search.trim().toLowerCase();
     const stories = model.stories.filter((s) => {
@@ -314,7 +324,11 @@
     $("saved-filter").textContent = "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
-    $("results-label").textContent = morning ? stories.length + " source-read market briefings · six sectors" : "Showing " + stories.length + " of " + model.stories.length + " research leads";
+    const covered = new Set(stories.map((s) => s.category)).size;
+    $("results-label").textContent = morning
+      ? stories.length + " market briefings · " + covered + "/" + CATEGORIES.length +
+        " sectors covered · about " + estimatedReadMinutes(stories) + " min"
+      : "Showing " + stories.length + " of " + model.stories.length + " research leads";
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
     if (!stories.length) {
