@@ -171,6 +171,26 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn('Open any headline to read the source', html)
         self.assertIn("font-optical-sizing: auto", css)
 
+
+    def test_compact_morning_intro_has_no_oversized_duplicate_artwork(self):
+        root = Path(__file__).resolve().parent.parent / "frontend"
+        html = (root / "index.html").read_text(encoding="utf-8")
+        css = (root / "styles.css").read_text(encoding="utf-8")
+        js = (root / "app.js").read_text(encoding="utf-8")
+        self.assertIn('class="hero-ritual-mark"', html)
+        self.assertIn('class="hero-ritual-number"', html)
+        self.assertIn('class="edition-intro"', html)
+        self.assertIn('class="edition-tools"', html)
+        self.assertNotIn('class="hero-visual"', html)
+        self.assertNotIn('class="edition-stamp"', html)
+        self.assertNotIn('Your daily shot<br>', html)
+        self.assertIn('class="refresh-status"', html)
+        self.assertIn('"Snapshot · " + timeText(stamp, true)', js)
+        self.assertIn('.hero .hero-layout {', css)
+        self.assertIn('min-height: 0;', css)
+        self.assertIn('.edition-tools .refresh-status:empty { display: none; }', css)
+        self.assertIn('.hero-ritual-mark { display: none; }', css)
+
     def test_morning_pages_build_does_not_demand_artificial_six_beat_filler(self):
         workflow = (Path(__file__).resolve().parent.parent /
                     ".github/workflows/site-preview.yml").read_text(encoding="utf-8")

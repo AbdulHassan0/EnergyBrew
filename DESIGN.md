@@ -71,3 +71,13 @@ Read-mode typography uses two families, not a rotating set of decorative fonts.
 - Metadata and action text must not return to 10–11px for ordinary reading; never sacrifice mobile readability to keep all actions on one row.
 - Support 200% browser zoom, text spacing overrides and keyboard focus. No publisher timestamp is represented as independently fact-checked.
 - Reference research: USWDS Typography (comfortable 16px body; reading measure), WCAG 2.2 (contrast, resizing and spacing), and Nielsen Norman Group on legibility and comprehension.
+
+## Compact top-of-page hierarchy — December 2026
+The introductory hero and research masthead are complementary but not competing:
+- Hero: one concise editorial brand promise, one supporting sentence, and a small 05-minute coffee mark; **no** full-height graphic panel, giant cup illustration or duplicate five-minute stamp.
+- Briefing intro: "The morning brew." heading and optional one-line description on the left; exact UTC snapshot and a functioning refresh control grouped on the right.
+- The manual refresh state appears in the control group, not as a floating paragraph above the headline. Empty state takes no vertical space.
+- Heading scale desktop: brand statement approximately 38–51px, briefing approximately 35–43px. No forced title line breaks. Mobile automatically wraps and hides the decorative minute mark.
+- Use a narrow 1px dividing rule and the paper/cream shift for section boundaries; no busy card, second badge or ornamental concentric circles.
+- Keep the unapproved research disclaimer visible as a simple bordered text row; preserve verification claims and original-source links.
+- Spacing: vertical blocks follow an ~8px rhythm; top sections should not reserve heights larger than their content. Actual news should remain close to the top of the viewport.

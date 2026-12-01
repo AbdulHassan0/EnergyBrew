@@ -303,7 +303,7 @@
   }
   function updateIssue(data) {
     const stamp = data.generated_utc || data.build_utc;
-    $("edition-date").textContent = "RESEARCH SNAPSHOT · " + timeText(stamp, true);
+    $("edition-date").textContent = "Snapshot · " + timeText(stamp, true);
     $("stat-selected").textContent = String(model.stories.length);
     $("stat-domains").textContent = String(Number(data.unique_domains_in_selection) || new Set(model.stories.map((s) => s.domain)).size);
     const hoursOld = (Date.now() - Date.parse(stamp || "")) / 3600000;
@@ -429,7 +429,7 @@
     if (manual) {
       const changed = storyFingerprint({ stories: model.stories }) !== before;
       $("refresh-status").textContent = changed ? "Updated research loaded." :
-        fresh ? "Checked. No newer research selection." :
+        fresh ? "No changes to research headlines." :
         "Live source unavailable; showing the saved snapshot.";
     }
   }
