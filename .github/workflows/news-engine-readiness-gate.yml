@@ -8,7 +8,10 @@ on:
       - "tests/test_news_engine_readiness.py"
       - ".github/workflows/news-engine-readiness-gate.yml"
   workflow_run:
-    workflows: ["EnergyBrew six independent sector agents (RESEARCH ONLY)"]
+    workflows:
+      - "EnergyBrew six independent sector agents (RESEARCH ONLY)"
+      - "EnergyBrew saved-state research desk refresh (NO COLLECTION OR EMAIL)"
+      - "EnergyBrew free pre-cutoff publisher scan (NO EMAIL)"
     types: [completed]
 permissions:
   contents: write
