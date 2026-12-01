@@ -177,7 +177,7 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
         if non_article_reason(title, link):
             rejected["non_article"] += 1
             continue
-        quality = evaluate(title)  # stable title-only scoring: no transient excerpt dependence
+        quality = evaluate(title, source=source_name)  # source-aware title-only scoring; no publisher excerpts
         is_precise = date_precision == "timestamp"
         data_product = source_name in DATA_PRODUCT_SOURCES
         category, score = quality["category"], quality["relevance_score"]
@@ -271,7 +271,7 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     # Re-evaluate all research records: an upgraded sector model can recover
     # previously missed pipeline notices without altering publication approval.
     for existing in articles.values():
-        quality = evaluate(existing.get("title",""))  # never persist publisher excerpts
+        quality = evaluate(existing.get("title",""), source=existing.get("source",""))  # no publisher excerpts
         if existing.get("source") in DATA_PRODUCT_SOURCES:
             # Preserve official data products as a distinct non-news watch.
             existing["source_role"] = "official_data_product_notification"

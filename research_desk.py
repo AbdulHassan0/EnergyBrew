@@ -150,7 +150,8 @@ def entry(record, kind, now):
         has_publisher_date = False
     if stamp is None or stamp > now + timedelta(hours=1) or stamp < now - timedelta(days=7):
         return None
-    quality = evaluate(title, record.get("summary_excerpt", "") if kind == "official_rss" else "")
+    quality = evaluate(title, record.get("summary_excerpt", "") if kind == "official_rss" else "",
+                       source=record.get("source","") if kind == "official_rss" else "")
     if quality["relevance_score"] < 22:
         return None
     flagged = []

@@ -22,6 +22,8 @@ BEATS = {
         "gas basis": 12, "gas deal": 10, "gas deals": 10,
         "gas pacts": 10, "gas project": 9, "gas fields": 9,
         "gas field": 9, "shale gas": 10,
+        "gas sector": 10, "gas output": 10, "gas reserves": 10,
+        "gas contracts": 10,
     },
     "LNG": {
         "lng": 15, "liquefied natural gas": 17, "liquefied": 11,
@@ -56,6 +58,12 @@ BEATS = {
         "transmission investment": 12,
         "uranium enrichment": 12, "nuclear fuel": 11,
         "solar power": 9, "wind power": 9,
+        "solar": 9, "battery": 9, "bess": 10,
+        "nuclear energy": 11, "nuclear": 9, "smr": 10,
+        "renewable energy": 10, "wind energy": 9,
+        "smart meter": 9, "power cuts": 10, "blackout": 10,
+        "wave power": 10, "tidal energy": 10,
+        "coal": 9, "renewable diesel": 9,
     },
     "Oil & Energy": {
         "crude oil": 12, "brent": 11, "wti": 11, "oil prices": 11,
@@ -71,6 +79,10 @@ BEATS = {
         "supertanker": 9, "supertankers": 9, "bpd": 9,
         "petrobras": 9, "refining": 8,
         "oil fields": 10, "oil field": 10, "kurdistan oil": 11,
+        "oil": 9, "crude": 9, "midstream": 10,
+        "permian": 10, "oil project": 10, "oil reserves": 10,
+        "petronas": 10, "canadian natural": 10,
+        "ethanol": 9, "refiners": 9,
     },
     "Infrastructure & Investment": {
         "pipeline project": 10, "pipeline expansion": 12,
@@ -83,6 +95,9 @@ BEATS = {
         "transmission plan": 12, "transmission investment": 12,
         "grid investment": 10, "power distribution": 9,
         "data center construction": 10,
+        "midstream": 9, "project financing": 10,
+        "solar project": 10, "oil project": 10,
+        "capacity addition": 10, "energy infrastructure": 10,
         "kinder morgan": 10, "energy transfer": 9,
         "williams companies": 9, "pipeline takeaway": 10,
     },
@@ -143,10 +158,13 @@ LOW_VALUE_PATTERNS = (
     r"\b(?:students?|schoolchildren)\b.{0,60}\b(?:conserve|saving|awareness)\b.{0,40}\b(?:electricity|energy)\b",
     r"\b(?:schools?|students?)\b.{0,60}\benergy awareness\b",
     r"\b(?:cooking|recipes?|cleaning)\b.{0,50}\b(?:natural gas|gas stove|gas burner)\b",
+    r"\b(?:oil|energy) stocks? (?:to buy|to watch|picks?)\b",
+    r"\b(?:penny|dividend) stocks?\b.{0,40}\b(?:oil|energy)\b",
+    r"\b(?:nuclear weapons?|nuclear submarines?|solar eclipses?)\b",
 )
 
 
-def evaluate(title, excerpt=""):
+def evaluate(title, excerpt="", source=""):
     title = (title or "").lower()
     excerpt = (excerpt or "").lower()[:900]
     contributions = defaultdict(int)
@@ -155,6 +173,22 @@ def evaluate(title, excerpt=""):
         for phrase, weight in terms.items():
             title_hit = occurrences(title, phrase)
             excerpt_hit = occurrences(excerpt, phrase)
+            if phrase == "oil":
+                # Oil market headlines often say only 'oil'. Match the word,
+                # never unrelated motor oil, cooking, cosmetics or stock tips.
+                if re.search(r"\b(?:cooking|olive|fish|essential|motor|vegetable|hair|skin|paint|coconut|canola) oil\b|\boil (?:painting|change)\b",title):
+                    continue
+            if phrase == "solar":
+                if re.search(r"\bsolar (?:system|eclipse|flare|storm)\b",title) and not re.search(
+                        r"\b(?:electricity|power|grid|energy|photovoltaic|solar farm)\b",title):
+                    continue
+            if phrase == "nuclear":
+                if re.search(r"\bnuclear (?:weapons?|bombs?|warheads?|submarines?|war|strikes?)\b",title) and not re.search(
+                        r"\b(?:energy|plant|power|electricity|reactor|grid)\b",title):
+                    continue
+            if phrase == "battery":
+                if not re.search(r"\b(?:storage|gwh|mwh|megawatts?|gigawatts?|grid|solar|electricity|energy|fleet|renewables?)\b",title):
+                    continue
             if phrase == "grid":
                 # "grid" by itself could be a spreadsheet or puzzle. Require
                 # an explicit electricity/energy-system clue in title or feed context.
@@ -191,6 +225,22 @@ def evaluate(title, excerpt=""):
             if title_hit or excerpt_hit:
                 contributions[category] += weight * (3 if title_hit else 1)
                 evidence[category].append(phrase)
+    # Specialized publisher titles use trusted *feed topic context*, not
+    # assumed article content. 'Palisades cold shutdown' is nuclear power news
+    # on World Nuclear News, but not necessarily on an unrelated general site.
+    if source == "World Nuclear News" and re.search(
+        r"\b(?:reactors?|plants?|smrs?|nuclear|uranium|fuel|palisades|temel[ií]n|bruce c|"
+        r"restart|shutdown|power|westinghouse|construction|milestones?)\b",title):
+        if contributions["Power & Electricity"] < 30:
+            contributions["Power & Electricity"] = 30
+            evidence["Power & Electricity"].append("specialist_nuclear_publisher_and_title")
+    if source == "Renewable Energy World" and re.search(
+        r"\b(?:wave energy|wave power|tidal|hydro|geothermal)\b",title) and re.search(
+        r"\b(?:projects?|expands?|expansion|deployment|deploy|generation|"
+        r"plants?|sites?|capacity|electricity|power)\b",title):
+        if contributions["Power & Electricity"] < 27:
+            contributions["Power & Electricity"] = 27
+            evidence["Power & Electricity"].append("specialist_renewable_publisher_and_title")
     geopolitics = geopolitical_evidence(title)
     if geopolitics:
         # A declared oil/gas/power hook is higher confidence than an inferred
