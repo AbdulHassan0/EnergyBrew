@@ -20,6 +20,7 @@ from event_dedup import same_event
 
 MIN_STABLE_DAYS = 5
 MIN_STABLE_RUNS = 10
+MIN_MATCHED_HANDOFF_DAYS = 5
 MIN_PUBLISHERS_PER_BEAT = 2
 MIN_HEADLINES_PER_BEAT = 2
 MAX_AGE_HOURS = 12
@@ -44,7 +45,7 @@ def check(checks,code,passed,observed,required,reason):
     })
 
 
-def evaluate(rss_state,latest_scan,coverage,agents,google,*,now=None,
+def evaluate(rss_state,latest_scan,coverage,agents,google,handoffs=None,*,now=None,
              quality_tests_passed=False):
     now=now or datetime.now(timezone.utc)
     if now.tzinfo is None or now.utcoffset() is None:
@@ -89,6 +90,58 @@ def evaluate(rss_state,latest_scan,coverage,agents,google,*,now=None,
            "before_0630_CT_days":len(morning_days)},
           f"{MIN_STABLE_RUNS} successful scans across {MIN_STABLE_DAYS} days, including {MIN_STABLE_DAYS} distinct pre-06:30 Central scan days",
           "New live source configuration has not passed a multi-day before-office-hours reliability pilot.")
+
+    # Source connectivity alone is not end-to-end reliability. Credit only
+    # original-metadata research handoffs that were FINISHED by 06:50 Chicago
+    # on five distinct dates; never count backfilled synthetic/source-only runs.
+    receipts=(handoffs or {}).get("receipts",[]) if isinstance(handoffs,dict) else []
+    valid_handoffs=[]
+    invalid_handoffs=0
+    if not isinstance(receipts,list) or (handoffs and handoffs.get("schema_version") != 1):
+        receipts=[]
+        invalid_handoffs=1
+    seen_scans=set()
+    for receipt in receipts:
+        if not isinstance(receipt,dict):
+            invalid_handoffs+=1
+            continue
+        start=stamp(receipt.get("scan_completed_utc"))
+        end=stamp(receipt.get("handoff_completed_utc"))
+        if not start or not end or not now-timedelta(days=7)<=start<=end<=now:
+            invalid_handoffs+=1
+            continue
+        start_local=start.astimezone(ZONE)
+        end_local=end.astimezone(ZONE)
+        if not (receipt.get("status")=="valid_scan_and_research_handoff"
+                and tod(5,5)<=start_local.time().replace(tzinfo=None)<tod(6,30)
+                and tod(5,5)<=end_local.time().replace(tzinfo=None)<tod(6,50)
+                and start_local.date()==end_local.date()
+                and receipt.get("chicago_local_date")==start_local.date().isoformat()
+                and (end-start)<=timedelta(minutes=25)
+                and receipt.get("source_publisher_feeds_checked")==n
+                and receipt.get("source_publisher_feeds_connected",0)>=int(n*.8+.999)
+                and receipt.get("selected_research_leads",0)>0
+                and receipt.get("publication_approved") is False
+                and receipt.get("newsletter_sent") is False
+                and receipt.get("website_deployment_verified") is False
+                and all(isinstance(receipt.get(k),str) and len(receipt[k])==64
+                        for k in ("articles_snapshot_sha256","desk_snapshot_sha256",
+                                  "coverage_snapshot_sha256"))
+                and receipt["scan_completed_utc"] not in seen_scans):
+            invalid_handoffs+=1
+            continue
+        seen_scans.add(receipt["scan_completed_utc"])
+        valid_handoffs.append(receipt)
+    distinct_handoff_days={r["chicago_local_date"] for r in valid_handoffs}
+    handoff_proven=(len(distinct_handoff_days)>=MIN_MATCHED_HANDOFF_DAYS
+                    and len(valid_handoffs)>=MIN_MATCHED_HANDOFF_DAYS
+                    and invalid_handoffs==0)
+    check(checks,"five_day_source_to_research_handoff",handoff_proven,
+          {"validated_handoffs":len(valid_handoffs),
+           "distinct_chicago_mornings":len(distinct_handoff_days),
+           "invalid_or_conflicting_receipts":invalid_handoffs},
+          f">= {MIN_MATCHED_HANDOFF_DAYS} distinct Chicago mornings with original RSS, source diversity and research handoff before 06:50, supported by 3 source-derived snapshot hashes",
+          "Actual matched publisher-to-research morning handoffs are not yet proven across five distinct days. A collector HTTP success alone does not count.")
 
     cov_time=stamp(coverage.get("generated_utc"))
     fresh_cov=bool(scan_time and cov_time and
@@ -229,6 +282,7 @@ def main(argv=None):
     p.add_argument("--coverage",type=Path,required=True)
     p.add_argument("--agents",type=Path,required=True)
     p.add_argument("--google",type=Path,required=True)
+    p.add_argument("--handoffs",type=Path)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--quality-tests-passed",action="store_true")
     args=p.parse_args(argv)
@@ -241,6 +295,7 @@ def main(argv=None):
         return obj
     result=evaluate(load(args.rss),load(args.scan),load(args.coverage),
                     load(args.agents),load(args.google),
+                    load(args.handoffs) if args.handoffs else {},
                     quality_tests_passed=args.quality_tests_passed)
     render(result,args.output)
     print(json.dumps({"status":result["status"],
