@@ -851,3 +851,81 @@ h1,h2,h3 { font-optical-sizing: auto; }
   .hero h1 { font-size: 2rem; }
   .edition-head h2 { font-size: 2.05rem; }
 }
+
+/* TLDR-style energy-market reading surface (source-grounded drafts only).
+   Compact headlines create room for the information readers came for. */
+:root { --type-headline: 1.3125rem; --measure-story: 58ch; }
+.story-item h3, .morning-sector .story-item h3, .featured-article h3 {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.31;
+  font-weight: 500;
+  letter-spacing: -.012em;
+  max-width: 64ch;
+  margin: 0 0 .45rem;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.story-brief {
+  font-family: var(--font-ui);
+  max-width: 72ch;
+  margin: .25rem 0 .8rem;
+}
+.story-brief p {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+.story-summary {
+  color: #332c25;
+  font-size: .9875rem;
+  line-height: 1.56;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.story-market-take {
+  margin-top: .65rem !important;
+  color: #4e4135;
+  font-size: .925rem;
+  line-height: 1.55;
+}
+.story-market-take strong, .story-watch strong {
+  font-weight: 700;
+  color: #33251e;
+}
+.story-watch {
+  margin-top: .35rem !important;
+  color: #5c5045;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+.story-brief-status {
+  display: block;
+  margin-top: .5rem;
+  color: #716257;
+  font: 500 .75rem/1.5 var(--font-ui);
+}
+.story-brief.is-pending { margin: .15rem 0 .7rem; }
+.story-brief-pending {
+  color: #6e5d50;
+  font: 400 .8125rem/1.55 var(--font-ui);
+}
+.story-item .article-meta, .featured-article .article-meta {
+  margin-top: .5rem;
+  padding-top: .2rem;
+}
+.story-item .story-controls, .featured-article .story-controls { margin-top: .5rem; }
+.story-item.is-morning { padding-block: 1.08rem 1.2rem; }
+.story-item:not(.is-morning) { padding-block: 1.15rem 1.3rem; }
+@media (max-width: 600px) {
+  .story-item h3, .morning-sector .story-item h3, .featured-article h3 {
+    font-size: 1.1875rem;
+    line-height: 1.36;
+    margin-bottom: .4rem;
+    max-width: 100%;
+  }
+  .story-summary { font-size: .9375rem; line-height: 1.52; }
+  .story-market-take { font-size: .875rem; line-height: 1.5; }
+  .story-watch { font-size: .8125rem; }
+  .story-brief-status { font-size: .75rem; }
+  .story-item.is-morning { padding-block: 1rem 1.15rem; }
+}
