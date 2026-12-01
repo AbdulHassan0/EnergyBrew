@@ -17,7 +17,8 @@ class PublicGuardTests(unittest.TestCase):
         for host in ("lngprime.com", "energy-storage.news", "rigzone.com", "ogj.com",
                      "datacenterdynamics.com", "canarymedia.com", "naturalgasintel.com",
                      "oilandgasiq.com", "spglobal.com", "interfaxenergy.com",
-                     "naturalgasworld.com", "pgjonline.com", "gasprocessingnews.com"):
+                     "naturalgasworld.com", "pgjonline.com", "gasprocessingnews.com",
+                     "energynow.com", "hartenergy.com"):
             with self.subTest(host=host):
                 uri=f"https://www.{host}/feed/"
                 with patch.object(guard,"SOURCES",[("Unlicensed direct source",uri)]), \
