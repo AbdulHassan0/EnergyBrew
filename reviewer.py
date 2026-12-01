@@ -57,6 +57,10 @@ def review(edition, evidence, *, threshold=4):
         raise ValueError("Malformed evidence records")
     index={r["url"]:r for r in records if isinstance(r,dict) and isinstance(r.get("url"),str)}
     health=evidence.get("fetch_status",{})
+    if not isinstance(health,dict): health={}
+    malformed=any(not isinstance(r,dict) or not isinstance(r.get("url"),str) or r.get("category") not in BEATS for r in records)
+    if malformed: health={}
+    if len(index)!=len(records): health={}
     issues=[]; categories={}; affected={k:[] for k in CRITERIA}
     def issue(criterion,severity,target,loc,problem,proof,fix):
         key=digest([criterion,target,loc,problem])[:16]
@@ -103,6 +107,8 @@ def review(edition, evidence, *, threshold=4):
             if not cutoff or ts.utcoffset() is None or not timedelta(0)<=cutoff-ts<=timedelta(hours=48): raise ValueError()
         except (TypeError,ValueError,AttributeError):
             block(loc,"Stale or unknown source time",f"records[{url}].observed_time_utc={stamp!r}; as_of={asof!r}","Exclude stale or unproven data.",target)
+        if s.get("publisher")!=r.get("publisher"):
+            block(loc,"Publisher mismatch",f"records[{url}].publisher={r.get('publisher')!r}","Restore source attribution.",target)
         text=" ".join(str(s.get(k,"")) for k in ("title","summary","why_it_matters"))
         facts=r.get("facts","")
         supported=str(r.get("title",""))+" "+str(facts)+" "+str(original or "")
@@ -134,6 +140,7 @@ def review(edition, evidence, *, threshold=4):
     for k in CRITERIA:
         failures=affected[k]
         score=1 if "blocker" in failures else 3 if "major" in failures else 5
-        scores[k]={"score":score,"justification":f"{len(failures)} criterion issues; checked against supplied run evidence only." if stories or failures else "No applicable content; not penalized."}
+        related=[x["problem"] for x in issues if x["severity"] in failures]
+        scores[k]={"score":score,"justification":("; ".join(dict.fromkeys(related))[:700] if failures else "No issue detected by available evidence checks; quiet categories excluded.")}
     verdict="revise" if any(x["severity"]!="minor" for x in issues) or any(v["score"]<threshold for v in scores.values()) else "approve"
     return validate_report(dict(verdict=verdict,scores=scores,category_status=categories,issues=issues))

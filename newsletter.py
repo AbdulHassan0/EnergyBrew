@@ -348,6 +348,8 @@ def render_text(edition: dict, *, preview: bool = False, pilot: bool = False) ->
     elif preview:
         lines += ["DRAFT / UNVERIFIED / NOT APPROVED FOR DISTRIBUTION", ""]
     lines += [edition.get("intro") or "The energy headlines worth knowing.", ""]
+    for beat,note in edition.get("category_notes", {}).items():
+        if beat in TOPICS: lines += [beat + ": " + str(note), ""]
     for item in edition.get("stories", []):
         lines += [item.get("section", ""), item.get("title", ""),
                   item.get("summary") or "[Summary pending fact-check]",
@@ -368,6 +370,13 @@ def archive(edition_dir: Path, output_dir: Path, email_out: Path) -> int:
         if data.get("status") == "pilot":
             raise EditorialError("Pilot editions may only be previewed, never published by archive")
         validate_approved(data)
+        from reviewer import review
+        evidence_path=edition_dir.parent / "review_evidence" / path.name
+        if not evidence_path.is_file():
+            raise EditorialError("Reviewer evidence required before archive publication")
+        report=review(data,json.loads(evidence_path.read_text(encoding="utf-8")))
+        if any(i.severity=="blocker" for i in report.issues):
+            raise EditorialError("Reviewer blocks archive publication")
         if path.stem != data["edition_date"]:
             raise EditorialError(f"{path}: filename must match edition_date")
         editions.append(data)

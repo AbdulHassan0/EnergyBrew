@@ -37,11 +37,17 @@ def prepare_message(edition: dict, sender: str, recipient: str) -> EmailMessage:
     return msg
 
 
-def deliver_test(edition: dict, *, env: dict[str, str] | None = None) -> str:
+def deliver_test(edition: dict, *, env: dict[str, str] | None = None, evidence=None, force=False) -> str:
     env = os.environ if env is None else env
     # An explicit second approval is needed to send anything outside the repo.
     if env.get("NEWSLETTER_ALLOW_TEST_SEND") != "YES":
         raise EditorialError("NEWSLETTER_ALLOW_TEST_SEND=YES required for test delivery")
+    from reviewer import review
+    if evidence is None:
+        raise EditorialError("Reviewer run evidence required before delivery")
+    report=review(edition,evidence)
+    if any(i.severity=="blocker" for i in report.issues) and not force:
+        raise EditorialError("Reviewer blocks delivery: unresolved factual issue")
     required = ("NEWSLETTER_TEST_TO", "NEWSLETTER_FROM", "SMTP_HOST", "SMTP_USERNAME", "SMTP_PASSWORD")
     absent = [name for name in required if not env.get(name)]
     if absent:
@@ -70,11 +76,14 @@ def main() -> int:
     parser.add_argument("--edition", type=Path, required=True)
     parser.add_argument("--send-test", action="store_true",
                         help="Requires encrypted SMTP secrets and explicit NEWSLETTER_ALLOW_TEST_SEND=YES")
+    parser.add_argument("--evidence", type=Path)
+    parser.add_argument("--force-publish",action="store_true")
     args = parser.parse_args()
     edition = json.loads(args.edition.read_text(encoding="utf-8"))
     validate_approved(edition)
     if args.send_test:
-        print(deliver_test(edition))
+        evidence=json.loads(args.evidence.read_text()) if args.evidence else None
+        print(deliver_test(edition,evidence=evidence,force=args.force_publish))
     else:
         print("Approval metadata valid. Dry run only: NO EMAIL SENT.")
     return 0

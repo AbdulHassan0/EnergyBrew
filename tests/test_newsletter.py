@@ -230,10 +230,9 @@ class NewsletterTests(unittest.TestCase):
             self.assertIn("No approved issues yet", (root / "site/index.html").read_text())
             approved = example_approved()
             (editions / "2026-11-17.json").write_text(json.dumps(approved))
-            result = archive(editions, root / "site", root / "email")
-            self.assertEqual(result, 1)
-            self.assertTrue((root / "site/2026-11-17.html").exists())
-            self.assertTrue((root / "email/newsletter_email.html").exists())
+            with self.assertRaisesRegex(EditorialError,"Reviewer evidence"):
+                archive(editions, root / "site", root / "email")
+
 
     def test_invalid_approved_file_blocks_archive(self):
         with tempfile.TemporaryDirectory() as folder:
