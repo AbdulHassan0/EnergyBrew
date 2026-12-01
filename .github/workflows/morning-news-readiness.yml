@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p state
           git fetch --no-tags origin collector-state
-          for name in articles.json discovery.json press_releases.json; do
+          for name in articles.json discovery.json press_releases.json official_events_latest.json; do
             if git cat-file -e "FETCH_HEAD:state/$name" 2>/dev/null; then
               git show "FETCH_HEAD:state/$name" > "state/$name"
             fi
@@ -57,6 +57,16 @@ jobs:
         run: |
           python morning_evidence.py --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json --output output/morning/morning_evidence.json --zone America/Chicago
           sed -n '1,28p' output/morning/morning_evidence.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Attach pre-cutoff original-authority action review as a separate lane
+        id: official_events
+        if: (steps.gate.outputs.active == 'true' || steps.gate.outputs.preflight == 'true') && steps.guard.outcome == 'success'
+        continue-on-error: true
+        run: |
+          if test "${{ steps.gate.outputs.active }}" = "true"; then
+            python official_event_handoff.py --events state/official_events_latest.json --output output/morning/OFFICIAL_AUTHORITY_REVIEW.json --zone America/Chicago
+          else
+            python official_event_handoff.py --events state/official_events_latest.json --output output/morning/OFFICIAL_AUTHORITY_REVIEW.json --zone America/Chicago --preflight
+          fi
       - name: Prepare early news research preview (never final)
         id: preview
         if: steps.gate.outputs.preflight == 'true' && steps.guard.outcome == 'success'
