@@ -1,0 +1,35 @@
+# EnergyBrew editorial operating guide
+
+The RSS/collector engine identifies energy news URLs and records timestamps. It does NOT retrieve or license publisher article bodies, write factual market analysis, or approve publication.
+
+## Source review workflow
+
+1. Open GitHub Actions > **EnergyBrew frontend preview** > most recent successful run.
+2. Read the source-review priorities in the run Summary, or download the **energybrew-editorial-review-queue** artifact (queue.md and queue.json).
+3. Start with sectors that have zero fresh source-read briefings. Prioritize real publisher RSS dates ahead of discovery/index-only timestamps.
+4. Read the original publisher URL. Confirm the reporter/publisher, the underlying event, and exactly what each number measures. When claims are disputed or market-moving, check independent primary sources.
+5. Separate forecast, proposal, request, financing, final investment decision, regulatory approval, construction, operation, physical flow, or actual demand.
+6. Write an original two-to-three-sentence event summary plus a **conditional market takeaway** and one observable **watch item**. State whether an implication is confirmed, a scenario, or uncertain.
+7. Add the draft to editorial/briefs.json with exact original URL, headline, publisher/source timestamp, market exposure, time horizon and a shared event group for overlapping reports.
+8. Run the offline tests. The next website build will attach ONLY exact-matching source-reviewed drafts.
+
+## Freshness and honesty
+
+- The **morning edition** uses source-reviewed briefings up to 48 hours old, checked against both the source snapshot and the reader's current time. There are up to three distinct market events per sector.
+- The **full research desk** retains other source links, including older or unreviewed leads.
+- A provider-indexing time is not a verified publisher publication time.
+- A missing sector is a real coverage gap. Never fill it with unrelated, old, or synthetic news.
+- The queue reports source candidates and which markets lack recent finished analysis; it generates NO article summaries or source requests.
+- Editorial source review is NOT independent fact-checking, rights clearance, permission to email, or newsletter approval.
+
+## Editorial checklist
+
+- [ ] Original publisher identified and full story read with appropriate access/rights
+- [ ] Event date, announced quantity and status checked, with correct units
+- [ ] Actual flows/consumption distinguished from future proposed capacity
+- [ ] Relevant supply, demand, basis, power or freight transmission channel explicit
+- [ ] Quantities and price conclusions supported; speculative impacts conditional
+- [ ] Conflicting evidence and key uncertainty considered
+- [ ] Independent coverage not confused with syndication of one report
+- [ ] A measurable date/milestone tells the reader what to monitor
+- [ ] Original source link correct, draft review date correct, no publishing approval assumed
