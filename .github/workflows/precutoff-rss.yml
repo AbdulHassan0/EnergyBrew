@@ -45,7 +45,7 @@ jobs:
         run: |
           mkdir -p state
           git fetch --no-tags origin collector-state
-          for name in articles.json discovery.json press_releases.json; do
+          for name in articles.json discovery.json press_releases.json morning_handoff_history.json; do
             if git cat-file -e "FETCH_HEAD:state/$name" 2>/dev/null; then
               git show "FETCH_HEAD:state/$name" > "state/$name"
             fi
@@ -74,7 +74,8 @@ jobs:
           python research_desk.py --rss-state state/articles.json --discovery-state state/discovery.json --releases-state state/press_releases.json --output output/precutoff-desk --as-of-utc "$scan_time"
           python sector_source_coverage.py --rss state/articles.json --scan output/precutoff-rss/latest.json --output output/precutoff-coverage
           python ops_metrics.py --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json --output output/precutoff-operations
-          python precutoff_integrity.py --state state/articles.json --scan output/precutoff-rss/latest.json --desk output/precutoff-desk/desk.json --coverage output/precutoff-coverage/sector_source_coverage.json
+          python precutoff_integrity.py --state state/articles.json --scan output/precutoff-rss/latest.json --desk output/precutoff-desk/desk.json --coverage output/precutoff-coverage/sector_source_coverage.json --discovery-state state/discovery.json --releases-state state/press_releases.json
+          python morning_handoff_history.py --state state/articles.json --scan output/precutoff-rss/latest.json --desk output/precutoff-desk/desk.json --coverage output/precutoff-coverage/sector_source_coverage.json --discovery-state state/discovery.json --releases-state state/press_releases.json --prior-history state/morning_handoff_history.json --output output/precutoff-handoff/morning_handoff_history.json
       - name: Commit publisher RSS AND its matched research desk atomically
         if: ${{ steps.gate.outputs.active == 'true' && steps.rss.outcome == 'success' && steps.guard.outcome == 'success' && steps.ontime.outcome == 'success' && steps.research.outcome == 'success' }}
         run: |
@@ -93,9 +94,10 @@ jobs:
           cp "$GITHUB_WORKSPACE/output/precutoff-coverage/sector_source_coverage.md" state/sector_source_coverage_latest.md
           cp "$GITHUB_WORKSPACE/output/precutoff-operations/metrics.json" state/metrics_latest.json
           cp "$GITHUB_WORKSPACE/output/precutoff-operations/metrics.md" state/metrics_latest.md
+          cp "$GITHUB_WORKSPACE/output/precutoff-handoff/morning_handoff_history.json" state/morning_handoff_history.json
           git config user.name "EnergyBrew publisher collector"
           git config user.email "energybrew-bot@users.noreply.github.com"
-          git add -f state/articles.json state/latest.json state/latest.md state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md state/metrics_latest.json state/metrics_latest.md
+          git add -f state/articles.json state/latest.json state/latest.md state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md state/metrics_latest.json state/metrics_latest.md state/morning_handoff_history.json
           if ! git diff --cached --quiet; then
             git commit -m "Save verified pre-cutoff RSS and rebuilt six-sector research $GITHUB_RUN_ID"
             git push origin HEAD:collector-state
@@ -125,6 +127,7 @@ jobs:
             output/precutoff-desk/
             output/precutoff-coverage/
             output/precutoff-operations/
+            output/precutoff-handoff/
           retention-days: 7
           if-no-files-found: warn
       - name: Signal missed cutoff or unsafe morning research refresh
