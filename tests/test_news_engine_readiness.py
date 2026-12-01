@@ -110,7 +110,7 @@ class NewsEngineReadinessTests(unittest.TestCase):
         check=next(c for c in got["technical_checks"]
                    if c["id"]=="seven_day_operating_pilot")
         self.assertEqual(check["observed"]["before_0630_CT_days"],5)
-        self.assertTrue(check["pass"])
+        self.assertTrue(check["pass"],check["observed"])
 
     def test_google_index_can_have_million_links_but_not_fill_lng_independent_reporters(self):
         args=list(everything_ok())
