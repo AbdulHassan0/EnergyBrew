@@ -5,7 +5,7 @@ on:
   # all six independent sector workers on that updated, immutable snapshot.
   # No additional publisher/API calls are made by these jobs.
   workflow_run:
-    workflows: ["EnergyBrew live RSS collection"]
+    workflows: ["EnergyBrew live RSS collection", "EnergyBrew publisher expansion bootstrap"]
     types: [completed]
   push:
     branches: [main]
