@@ -24,7 +24,7 @@ CASES = [
     ("US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA","Power & Electricity","pv magazine Global"),
     ("EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt","Power & Electricity","pv magazine Global"),
     ("Australia launches 5GW renewable energy tender for NEM regions","Power & Electricity","Power Technology"),
-    ("CIP secures funding for La Alegría Solar project in Mexico","Power & Electricity","Power Technology"),
+    ("CIP secures funding for La Alegría Solar project in Mexico","Infrastructure & Investment","Power Technology"),
     ("StarCharge links 1GW/4GWh BESS in Inner Mongolia to grid","Power & Electricity","Power Technology"),
     ("EIB, UniCredit agree to mobilise $1.75bn for European wind energy","Power & Electricity","Power Technology"),
     ("Petronas broadens Vietnam upstream position with three PSCs","Oil & Energy","Offshore Technology"),

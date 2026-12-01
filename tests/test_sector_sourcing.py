@@ -150,7 +150,8 @@ class SourcingTests(unittest.TestCase):
     def test_successful_publisher_collection_reruns_sector_research_without_network(self):
         text=(Path(__file__).resolve().parents[1]/".github/workflows/sector-agents.yml").read_text()
         self.assertIn("workflow_run:",text)
-        self.assertIn('workflows: ["EnergyBrew live RSS collection"]',text)
+        self.assertIn('workflows: ["EnergyBrew live RSS collection",',text)
+        self.assertIn('"EnergyBrew publisher expansion bootstrap"]',text)
         self.assertIn("github.event.workflow_run.conclusion == 'success'",text)
         self.assertIn("sector_agents.py run",text)
         self.assertNotIn("python collector.py --",text)

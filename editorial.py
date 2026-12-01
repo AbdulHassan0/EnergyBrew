@@ -173,6 +173,12 @@ def evaluate(title, excerpt="", source=""):
         for phrase, weight in terms.items():
             title_hit = occurrences(title, phrase)
             excerpt_hit = occurrences(excerpt, phrase)
+            if phrase == "permian":
+                if not re.search(
+                    r"\b(?:energy|gas|oil|midstream|upstream|pipeline|"
+                    r"drilling|well|production|shale|refinery|basin|"
+                    r"takeaway|exports?|storage|petroleum|operator)\b",title):
+                    continue
             if phrase == "oil":
                 # Oil market headlines often say only 'oil'. Match the word,
                 # never unrelated motor oil, cooking, cosmetics or stock tips.
