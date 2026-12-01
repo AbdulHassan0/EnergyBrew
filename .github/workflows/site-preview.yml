@@ -118,8 +118,8 @@ jobs:
               assert f'data-category="{category}"' in html, f"Missing live HTML beat: {category}"
           assert 'id="desk"' in html, "Missing real #desk destination"
           assert 'name="energybrew-build"' in html, "Missing data cache version"
-          assert re.search(r'app\\.js\\?v=[a-f0-9]{14}',html), "Live JS is not cache-fingerprinted"
-          assert re.search(r'styles\\.css\\?v=[a-f0-9]{14}',html), "Live CSS is not cache-fingerprinted"
+          assert re.search(r'app\.js\?v=[a-f0-9]{14}',html), "Live JS is not cache-fingerprinted"
+          assert re.search(r'styles\.css\?v=[a-f0-9]{14}',html), "Live CSS is not cache-fingerprinted"
           print("PASS: public HTML has six filters, usable deep-link, JS/CSS fingerprints")
           PY
           curl -fLsS --max-time 15 -H 'Cache-Control: no-cache' "$base/app.js?check=${GITHUB_SHA}" -o /tmp/energybrew-public.js
