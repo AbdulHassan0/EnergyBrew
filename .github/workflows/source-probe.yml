@@ -10,9 +10,6 @@ on:
       - "tests/test_gal_archive_probe.py"
       - "tests/test_source_probe.py"
       - ".github/workflows/source-probe.yml"
-  schedule:
-    # One daily hosted health sample. Sources are staged, NOT production enabled.
-    - cron: "11 13 * * *"
 
 permissions:
   contents: read

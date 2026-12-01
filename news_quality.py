@@ -31,6 +31,7 @@ BLOCKED_EDITORIAL_FLAGS = frozenset({
     "translation_and_source_review", "energy_market_exposure_inferred",
     "speculative_geopolitical_headline",
     "scheduled_statistical_product_notification_not_news",
+    "reference_source_no_daily_news",
 })
 # These patterns identify explicitly stated market-moving actions, not
 # inferred outcomes or a guarantee of market impact.

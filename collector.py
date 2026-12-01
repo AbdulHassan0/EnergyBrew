@@ -270,13 +270,18 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     for existing in articles.values():
         quality = evaluate(existing.get("title",""))  # never persist publisher excerpts
         if existing.get("source") in DATA_PRODUCT_SOURCES:
-            # Clear earlier erroneously promoted recurring EIA data product releases.
+            # Preserve official data products as a distinct non-news watch.
             existing["source_role"] = "official_data_product_notification"
+        elif existing.get("source") in dict(REFERENCE_SOURCES) or existing.get("source") in PARKED_SOURCES:
+            # Retire old seven-day history without erasing its provenance.
+            existing["source_role"] = "reference_only_not_daily"
         existing.update(category=quality["category"], relevance_score=quality["relevance_score"],
             editorial_candidate=bool(quality["editorial_candidate"]
                                      and not non_article_reason(existing.get("title",""), existing.get("url",""))
                                      and existing.get("published_precision","timestamp") == "timestamp"
-                                     and existing.get("source") not in DATA_PRODUCT_SOURCES),
+                                     and existing.get("source") not in DATA_PRODUCT_SOURCES
+                                     and existing.get("source") not in dict(REFERENCE_SOURCES)
+                                     and existing.get("source") not in PARKED_SOURCES),
             relevance_evidence=quality["evidence"],
             published_precision=existing.get("published_precision","timestamp"))
     old_source_health = previous.get("source_health", {})

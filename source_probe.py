@@ -56,6 +56,21 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "World Oil Latest News (candidate)": "rights_review_pending",
+    "World Oil Haynesville (candidate)": "rights_review_pending",
+    "World Oil LNG (candidate)": "rights_review_pending",
+    "Canary Media Energy (candidate)": "rights_review_pending",
+    "Renewable Energy World (candidate)": "now_active_daily_do_not_reprobe",
+    "BSEE Offshore Agency News (candidate)": "unreachable_parked",
+    "Offshore Energy News": "upstream_rate_limited_parked",
+    "PJM Inside Lines": "reference_only_skip_probe",
+    "PJM Inside Lines RSS2 alternate (probe only)": "reference_only_skip_probe",
+    "PJM Inside Lines Atom alternate (probe only)": "reference_only_skip_probe",
+    "ISO New England Newswire": "reference_only_skip_probe",
+    "EIA What's New": "reference_only_skip_probe",
+    "DOE HGEO Press Releases": "unparseable_reference_skip_probe",
+    "DOE Resource Sustainability": "unparseable_reference_skip_probe",
+    "FERC eForms RSS": "reference_only_skip_probe",
     # Publisher materials are copyrighted. These entries are for one-off
     # feed health examination ONLY and cannot be enabled for recurring
     # commercial publication/syndication without appropriate review.
@@ -103,7 +118,12 @@ def measure(candidates=CANDIDATES, *, now=None, fetcher=None) -> dict:
                "rights_status": PROBE_RIGHTS_STATUS.get(name, "not_assessed_by_probe"),
                "fresh_links_24h": 0,
                "fresh_links_48h": 0, "high_signal_48h": 0, "error": None}
-        if row["rights_status"] in ("blocked_direct_feed_pending_permission", "rights_review_pending"):
+        if row["rights_status"] in (
+            "blocked_direct_feed_pending_permission", "rights_review_pending",
+            "now_active_daily_do_not_reprobe", "unreachable_parked",
+            "upstream_rate_limited_parked", "reference_only_skip_probe",
+            "unparseable_reference_skip_probe"
+        ):
             row["status"] = "skipped_rights_review"
             row["error"] = "No automated request made; rights not cleared for recurrent polling"
             row["duration_ms"] = 0
