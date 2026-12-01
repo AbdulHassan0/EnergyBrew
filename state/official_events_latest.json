@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-12-01T03:46:50.031641+00:00",
+  "as_of_utc": "2026-12-01T03:46:50.031641+00:00",
+  "status": "research_only_unapproved",
+  "sources_configured": 6,
+  "sources_connected": 6,
+  "not_independent_journalism": true,
+  "newsletter_eligible": 0,
+  "review_candidates_48h": [
+    {
+      "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+      "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+      "source": "US NRC Nuclear News",
+      "original_primary_sector": "Power & Electricity",
+      "relevant_sectors": [
+        "Power & Electricity"
+      ],
+      "official_publication_date_or_time_utc": "2026-11-30T10:00:00+00:00",
+      "date_precision": "timestamp",
+      "first_collector_observed_utc": "2026-12-01T03:46:50.031641+00:00",
+      "source_role": "primary_agency_or_operator_claim",
+      "publisher_fact_verified": false,
+      "publication_approved": false,
+      "commercial_syndication_granted": false
+    }
+  ],
+  "review_counts_by_sector": {
+    "Natural Gas": 0,
+    "LNG": 0,
+    "Power & Electricity": 1,
+    "Oil & Energy": 0,
+    "Infrastructure & Investment": 0,
+    "Geopolitics": 0
+  },
+  "excluded_reason_counts": {
+    "old_or_future": 0,
+    "not_material_event": 6,
+    "no_original_publication_basis": 0,
+    "other": 0
+  },
+  "source_health": [
+    {
+      "source": "US NRC Nuclear News",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "DOE Energy News",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "European Commission DG Energy",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-29T23:00:00+00:00",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "Federal Register notices",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "PJM Inside Lines",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "ISO New England Newswire",
+      "connected": true,
+      "newest_feed_published_utc": "2026-11-23T15:02:11+00:00",
+      "http_status": 200,
+      "error": null
+    }
+  ],
+  "warning": "Agency RSS timestamps are publisher assertions; Federal Register dates have NO verified intraday time. No issuer/regulator record counts as independent reporting or newsletter approval."
+}
