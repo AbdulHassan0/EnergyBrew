@@ -1,0 +1,89 @@
+name: EnergyBrew Google News sector discovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "google_news_discovery.py"
+      - "tests/test_google_news_discovery.py"
+      - ".github/workflows/google-news-sector-discovery.yml"
+  schedule:
+    # Four daily opportunities; no claim that GitHub cron is punctual.
+    - cron: "8 5,11,17,23 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test provenance, duplication and 429 protections
+        run: python -m unittest discover -s tests -p "test_google_news_discovery.py" -v
+      - name: Restore prior Google research state
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          if git cat-file -e FETCH_HEAD:state/google_news.json 2>/dev/null; then
+            git show FETCH_HEAD:state/google_news.json > state/google_news.json
+          fi
+      - name: Discover additional energy publisher leads in six sector searches
+        id: search
+        continue-on-error: true
+        run: python google_news_discovery.py --state state/google_news.json --output output/google_news
+      - name: Guard public metadata (no publisher article bodies)
+        id: guard
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from public_collector_guard import validate_records
+          validate_records(Path("state/google_news.json"),"leads")
+          print("Only source labels, Google article pointers and index dates retained")
+          PY
+      - name: Report actual source-index coverage and missing beats
+        if: always()
+        run: |
+          if test -s output/google_news/latest.md; then
+            cat output/google_news/latest.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::error::Six-beat discovery report missing" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "Not publisher-dated direct news; no newsletter approval." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: energybrew-google-sector-research-${{ github.run_id }}
+          path: output/google_news/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Persist separate source index, history and provider backoff
+        if: steps.guard.outcome == 'success' && steps.search.outcome != 'skipped'
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-google-research"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "google-index-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/state/google_news.json" state/google_news.json
+          cp "$GITHUB_WORKSPACE/output/google_news/latest.json" state/google_news_latest.json
+          cp "$GITHUB_WORKSPACE/output/google_news/latest.md" state/google_news_latest.md
+          git config user.name "EnergyBrew source discovery"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/google_news.json state/google_news_latest.json state/google_news_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Six-sector source discovery $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi
+      - name: Do not disguise all-provider failures as good coverage
+        if: steps.search.outcome == 'failure'
+        run: |
+          echo "::error::Google sector index is unavailable or under cooldown; source coverage unverified"
+          exit 1
