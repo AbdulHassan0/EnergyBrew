@@ -92,6 +92,31 @@ class CurationTests(unittest.TestCase):
         self.assertIn("Natural Gas", categories)
         self.assertIn("Oil & Energy", categories)
 
+    def test_research_report_prioritizes_short_focus_before_extended_backlog(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from research_desk import generate
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td)
+            (p / "rss.json").write_text(json.dumps({"articles": [
+                rss(1, "PJM electricity power grid capacity outage")
+            ]}), encoding="utf-8")
+            (p / "discovery.json").write_text(json.dumps({"leads": [
+                indexed(2, "Venture Global LNG terminal expansion reaches FID")
+            ]}), encoding="utf-8")
+            r = generate(p / "rss.json", p / "discovery.json",
+                         p / "missing.json", p / "out", now=NOW)
+            report = (p / "out" / "desk.md").read_text(encoding="utf-8")
+            self.assertIn("## Publisher-dated priority leads", report)
+            self.assertIn("## Discovery-only leads requiring verification", report)
+            self.assertIn("## Extended research backlog", report)
+            self.assertLess(report.index("## Publisher-dated priority leads"),
+                            report.index("## Discovery-only leads requiring verification"))
+            self.assertLess(report.index("## Discovery-only leads requiring verification"),
+                            report.index("## Extended research backlog"))
+            self.assertEqual(r["editorial_focus"]["primary_count"], 1)
+
     def test_never_invent_read_time_or_two_sentence_summary(self):
         r = assemble([rss(1, "PJM electricity power grid expansion approved")],
                      [], [], now=NOW)

@@ -366,7 +366,34 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None):
             "Company-claim leads kept separate: **" + str(len(result["editorial_focus"]["issuer_claims_review"])) + "**.",
             "No source text is available here to write evidence-backed summaries; none is auto-generated.",
             "",
-            "## Candidate list", ""]
+            "## Publisher-dated priority leads", ""]
+    focus = result["editorial_focus"]
+    if not focus["primary_publisher_dated"]:
+        rows.append("No primary publisher-dated focus leads qualified; do not fill with stale or unverified headlines.")
+    for i, item in enumerate(focus["primary_publisher_dated"], 1):
+        title = item["title"].replace("[", "\\[").replace("]", "\\]").replace("|", "/")
+        url = item["url"].replace(")", "%29")
+        rows.append(
+            f"{i}. **[{title}]({url})** — {item['category']} | "
+            f"{item['source']} | {item['timestamp_basis']}"
+        )
+        rows.append("   - Research lead only; original facts and two-sentence summary still require review.")
+        if item["headline_needs_condensing"]:
+            rows.append("   - Original headline needs concision editing; no rewritten facts invented.")
+    rows.extend(["", "## Discovery-only leads requiring verification", ""])
+    if not focus["discovery_index_only_review"]:
+        rows.append("None qualified in the latest sampled index; not proof that no news occurred.")
+    for i, item in enumerate(focus["discovery_index_only_review"], 1):
+        title = item["title"].replace("[", "\\[").replace("]", "\\]").replace("|", "/")
+        url = item["url"].replace(")", "%29")
+        rows.append(f"{i}. [{title}]({url}) — {item['category']} | INDEX TIME ONLY")
+    rows.extend([
+        "",
+        f"Issuer announcements held for separate review: **{len(focus['issuer_claims_review'])}**.",
+        f"Date-only regulatory leads held for separate review: **{len(focus['regulatory_date_only_review'])}**.",
+        "",
+        "## Extended research backlog (unapproved)", "",
+    ])
     if not result["stories"]:
         rows += ["No qualifying news leads observed. Check upstream collection reports."]
     for i, x in enumerate(result["stories"], 1):
