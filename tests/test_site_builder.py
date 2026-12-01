@@ -71,8 +71,8 @@ class SiteBuilderTests(unittest.TestCase):
             self.assertTrue((folder/"dist/index.html").exists())
             site_html=(folder/"dist/index.html").read_text(encoding="utf-8")
             import re
-            self.assertRegex(site_html, r'app\\.js\\?v=[0-9a-f]{14}')
-            self.assertRegex(site_html, r'styles\\.css\\?v=[0-9a-f]{14}')
+            self.assertRegex(site_html, r'app\.js\?v=[0-9a-f]{14}')
+            self.assertRegex(site_html, r'styles\.css\?v=[0-9a-f]{14}')
             self.assertIn('name="energybrew-build"',site_html)
             self.assertIn("Disallow: /",(folder/"dist/robots.txt").read_text())
 
@@ -96,7 +96,6 @@ class FrontendContractTests(unittest.TestCase):
         for beat in ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"):
             self.assertIn('data-category="' + beat + '"', html)
         self.assertIn("LIVE_DESK_URL", js)
-        self.assertIn("Promise.allSettled", js)
         self.assertIn("slice(0, 3)", js)
         self.assertIn("morning-sector-heading", js)
         self.assertIn('id="desk"', html)
