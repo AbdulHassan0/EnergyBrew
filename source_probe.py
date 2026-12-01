@@ -12,7 +12,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from collector import MAX_BYTES, USER_AGENT, parse_feed
+from collector import MAX_BYTES, USER_AGENT, parse_feed, feed_newest_published
 
 # Directly advertised publisher endpoints, staged for hosted validation.
 CANDIDATES = (
@@ -24,6 +24,10 @@ CANDIDATES = (
     ("PJM Inside Lines RSS2 alternate (probe only)", "https://insidelines.pjm.com/feed/rss2/"),
     ("PJM Inside Lines Atom alternate (probe only)", "https://insidelines.pjm.com/feed/atom/"),
     ("EIA What's New", "https://www.eia.gov/about/new/WNtest3.php"),
+    # Links explicitly advertised by the originating public agency/operator.
+    # They stay in probe-only mode until real hosted parsing + source policy pass.
+    ("ISO New England Newswire", "https://isonewswire.com/feed/"),
+    ("USGS National News Releases", "https://www.usgs.gov/news/national-news-release/feed"),
     ("EIA Gasoline & Diesel Update", "https://www.eia.gov/petroleum/gasdiesel/includes/gas_diesel_rss.xml"),
     ("EIA Heating Oil & Propane Update", "https://www.eia.gov/petroleum/heatingoilpropane/includes/hopu_rss.xml"),
     # Official US federal agency endpoints: public metadata-only availability probes.
@@ -75,6 +79,10 @@ def measure(candidates=CANDIDATES, *, now=None, fetcher=None) -> dict:
     for name, url in candidates:
         started = time.monotonic()
         row = {"name": name, "url": url, "status": "degraded",
+               "proposed_sector": (
+                   "Power & Electricity" if name == "ISO New England Newswire"
+                   else "Natural Gas / Oil & Energy" if name == "USGS National News Releases"
+                   else "Cross-sector" if name == "EIA What's New" else None),
                "rights_status": PROBE_RIGHTS_STATUS.get(name, "not_assessed_by_probe"),
                "fresh_links_24h": 0,
                "fresh_links_48h": 0, "high_signal_48h": 0, "error": None}
@@ -104,6 +112,7 @@ def measure(candidates=CANDIDATES, *, now=None, fetcher=None) -> dict:
                 status="ok",
                 http_status=status,
                 rss_item_count=count,
+                newest_feed_published_utc=feed_newest_published(payload),
                 raw_window_entries_48h=len(items),
                 fresh_links_48h=len(unique),
                 fresh_links_24h=sum(datetime.fromisoformat(x["published_utc"]) >= now - timedelta(hours=24) for x in unique),
