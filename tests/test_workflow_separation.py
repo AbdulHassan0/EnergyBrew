@@ -34,7 +34,13 @@ class WorkflowSeparationTests(unittest.TestCase):
         for name in writers:
             with self.subTest(name=name):
                 flow=workflow(name)
-                self.assertIn("group: energybrew-live-collector",flow)
+                if name == "precutoff-rss.yml":
+                    self.assertIn("group: energybrew-precutoff-morning",flow)
+                    self.assertIn("energybrew-publisher-base.json",flow)
+                    self.assertIn("git rebase FETCH_HEAD",flow)
+                    self.assertNotIn("git push --force",flow)
+                else:
+                    self.assertIn("group: energybrew-live-collector",flow)
                 if name in ("frequent-gal.yml","hourly-discovery.yml"):
                     self.assertNotIn("\nconcurrency:\n",flow)
                     self.assertIn("    concurrency:\n      group: energybrew-live-collector",flow)
