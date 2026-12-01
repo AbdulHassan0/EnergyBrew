@@ -92,8 +92,8 @@ class EditorialQueueTests(unittest.TestCase):
         self.assertEqual(len(out["by_beat"]),6)
         self.assertIn("Natural Gas",out["review_priority_order"])
         note=markdown_report(out)
-        self.assertIn("No article text fetched",str(out["article_bodies_retrieved"]) if False else
-                      "No source scraping" if "No source scraping" in note else "No article text fetched")
+        self.assertIn("No source scraping",note)
+        self.assertEqual(out["article_bodies_retrieved"],0)
         self.assertIn("Read original",note)
         self.assertIn("not an editorial rating",note)
 
