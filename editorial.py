@@ -176,7 +176,7 @@ def evaluate(title, excerpt="", source=""):
             if phrase == "permian":
                 if not re.search(
                     r"\b(?:energy|gas|oil|midstream|upstream|pipeline|"
-                    r"drilling|well|production|shale|refinery|basin|"
+                    r"drilling|well|production|shale|refinery|"
                     r"takeaway|exports?|storage|petroleum|operator)\b",title):
                     continue
             if phrase == "oil":
