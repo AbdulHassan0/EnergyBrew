@@ -98,7 +98,7 @@ def non_article_reason(title, url=""):
         return "archive_title"
     # Paid/promotional placement must never be mistaken for independent news,
     # even when its headline contains strong LNG, grid or pipeline keywords.
-    if re.match(r"^(?:\\[)?(?:sponsored(?: content)?|partner content|paid content|advertorial)(?:\\])?\\s*[:|\\-]", title):
+    if re.match(r"^\[?(?:sponsored(?: content)?|partner content|paid content|advertorial)\]?\s*[:|-]", title):
         return "sponsored_content_title"
     # Indexing services frequently return live quote dashboards and category
     # headlines alongside actual publisher articles. Neither is a dated story.

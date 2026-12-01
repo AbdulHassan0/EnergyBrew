@@ -30,7 +30,7 @@ class NewsPrecisionGates(unittest.TestCase):
     def test_explicit_natural_gas_benchmarks_remain_visible(self):
         for title in (
             "Henry Hub natural gas prices climb on stronger winter demand",
-            "European gas prices rise as LNG cargo supply tightens",
+            "European gas prices rise as TTF futures tighten",
             "Natural gas storage report sends gas prices higher",
         ):
             with self.subTest(title=title):
