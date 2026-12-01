@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-CATEGORIES = ("Natural Gas & LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment")
+CATEGORIES = ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics")
 ORIGINS = ("official_rss", "regulatory_notice", "global_discovery", "company_announcement")
 ASSETS = ("index.html", "styles.css", "app.js")
 
@@ -53,10 +53,12 @@ def export_story(row: object) -> dict | None:
     if not title or not url or origin not in ORIGINS:
         return None
     category = row.get("category")
+    if category == "Natural Gas & LNG":
+        category = "Natural Gas"
     if category not in CATEGORIES:
-        category = "Oil & Energy"
+        return None
     themes = row.get("coverage_themes")
-    themes = [x for x in themes if x in CATEGORIES] if isinstance(themes, list) else []
+    themes = [("Natural Gas" if x == "Natural Gas & LNG" else x) for x in themes if x in CATEGORIES or x == "Natural Gas & LNG"] if isinstance(themes, list) else []
     if category not in themes:
         themes.insert(0, category)
     flags = row.get("needs_editor_review")
