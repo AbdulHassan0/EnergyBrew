@@ -130,6 +130,15 @@ class SourcingTests(unittest.TestCase):
         self.assertEqual(active["source_health"][source]["state"],
                          "recent_publisher_activity")
 
+    def test_successful_publisher_collection_reruns_sector_research_without_network(self):
+        text=(Path(__file__).resolve().parents[1]/".github/workflows/sector-agents.yml").read_text()
+        self.assertIn("workflow_run:",text)
+        self.assertIn('workflows: ["EnergyBrew live RSS collection"]',text)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'",text)
+        self.assertIn("sector_agents.py run",text)
+        self.assertNotIn("python collector.py --",text)
+        self.assertNotIn("python discovery.py --",text)
+
     def test_each_agent_gets_its_own_sector_query_health_from_shared_budget(self):
         topic="us_natural_gas"
         r=run_agent("natural_gas",[],[],[],now=NOW,snapshot_sha=SHA,

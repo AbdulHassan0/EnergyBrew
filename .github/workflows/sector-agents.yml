@@ -1,6 +1,12 @@
 name: EnergyBrew six independent sector agents (RESEARCH ONLY)
 on:
   workflow_dispatch:
+  # When the full collector successfully commits fresh public metadata, rerun
+  # all six independent sector workers on that updated, immutable snapshot.
+  # No additional publisher/API calls are made by these jobs.
+  workflow_run:
+    workflows: ["EnergyBrew live RSS collection"]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -14,6 +20,7 @@ permissions:
   contents: write
 jobs:
   snapshot:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
