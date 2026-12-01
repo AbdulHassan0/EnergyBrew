@@ -63,6 +63,17 @@ CANDIDATES = (
     ("Hellenic Shipping LNG", "https://www.hellenicshippingnews.com/category/lng/feed/"),
     ("LNG Global", "https://lngglobal.com/lng-news/feed/"),
     ("Energy Connects", "https://www.energyconnects.com/feed/"),
+    # Google indexed these original publisher names in material gas/LNG
+    # stories. Direct RSS exists only if the hosted probe proves it.
+    ("Natural Gas Intelligence", "https://www.naturalgasintel.com/feed/"),
+    ("RBN Energy", "https://rbnenergy.com/feed/"),
+    ("Hart Energy", "https://www.hartenergy.com/feed"),
+    ("gCaptain", "https://gcaptain.com/feed/"),
+    ("Baird Maritime", "https://www.bairdmaritime.com/feed/"),
+    ("EnergyNow", "https://energynow.com/feed/"),
+    ("EnergyNow Canada", "https://energynow.ca/feed/"),
+    ("World Energy News", "https://www.worldenergynews.com/rss"),
+    ("LNG Industry RSS alternate", "https://www.lngindustry.com/rss/"),
     # Staged feeds: connection/volume probe ONLY, not production-enabled or licensed.
     ("POWER Magazine", "https://www.powermag.com/feed/"),
     ("Power Engineering", "https://www.power-eng.com/feed/"),
@@ -75,6 +86,15 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "Natural Gas Intelligence": "metadata_probe_only_no_reuse_clearance",
+    "RBN Energy": "metadata_probe_only_no_reuse_clearance",
+    "Hart Energy": "metadata_probe_only_no_reuse_clearance",
+    "gCaptain": "metadata_probe_only_no_reuse_clearance",
+    "Baird Maritime": "metadata_probe_only_no_reuse_clearance",
+    "EnergyNow": "metadata_probe_only_no_reuse_clearance",
+    "EnergyNow Canada": "metadata_probe_only_no_reuse_clearance",
+    "World Energy News": "metadata_probe_only_no_reuse_clearance",
+    "LNG Industry RSS alternate": "metadata_probe_only_no_reuse_clearance",
     "Gas Processing & LNG": "metadata_probe_only_no_reuse_clearance",
     "Pipeline Journal": "metadata_probe_only_no_reuse_clearance",
     "Hellenic Shipping LNG": "metadata_probe_only_no_reuse_clearance",
