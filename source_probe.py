@@ -47,6 +47,17 @@ CANDIDATES = (
     ("Canary Media Energy (candidate)", "https://www.canarymedia.com/rss.rss"),
     ("Renewable Energy World (candidate)", "https://www.renewableenergyworld.com/feed/"),
     ("BSEE Offshore Agency News (candidate)", "https://bsee_prod.opengov.ibmcloud.com/feed/news-items/rss.xml"),
+    # Cross-sector specialist feeds discovered from public energy trade
+    # publisher inventories. Metadata-only source probe, no article bodies.
+    ("Energy Voice", "https://www.energyvoice.com/feed/"),
+    ("Offshore Technology", "https://www.offshore-technology.com/feed/"),
+    ("Power Technology", "https://www.power-technology.com/feed/"),
+    ("pv magazine Global", "https://www.pv-magazine.com/feed/"),
+    ("Carbon Brief", "https://www.carbonbrief.org/feed/"),
+    ("CleanTechnica", "https://cleantechnica.com/feed/"),
+    ("Oil & Gas 360", "https://www.oilandgas360.com/feed/"),
+    ("Energy Capital & Power", "https://energycapitalpower.com/feed/"),
+    ("World Nuclear News", "https://world-nuclear-news.org/rss"),
     # Staged feeds: connection/volume probe ONLY, not production-enabled or licensed.
     ("POWER Magazine", "https://www.powermag.com/feed/"),
     ("Power Engineering", "https://www.power-eng.com/feed/"),
@@ -59,6 +70,15 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "Energy Voice": "metadata_probe_only_no_reuse_clearance",
+    "Offshore Technology": "metadata_probe_only_no_reuse_clearance",
+    "Power Technology": "metadata_probe_only_no_reuse_clearance",
+    "pv magazine Global": "metadata_probe_only_no_reuse_clearance",
+    "Carbon Brief": "metadata_probe_only_no_reuse_clearance",
+    "CleanTechnica": "metadata_probe_only_no_reuse_clearance",
+    "Oil & Gas 360": "metadata_probe_only_no_reuse_clearance",
+    "Energy Capital & Power": "metadata_probe_only_no_reuse_clearance",
+    "World Nuclear News": "metadata_probe_only_no_reuse_clearance",
     "Data Center Dynamics (candidate)": "metadata_probe_only_not_licensed",
     "Maritime Executive (candidate)": "metadata_probe_only_not_licensed",
     "World Oil Latest News (candidate)": "rights_review_pending",
