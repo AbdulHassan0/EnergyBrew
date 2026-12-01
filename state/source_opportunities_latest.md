@@ -1,6 +1,6 @@
 # EnergyBrew — targeted missing-source research
 
-2026-12-01T05:43:37.364419+00:00 UTC
+2026-12-01T05:43:51.541119+00:00 UTC
 Names below are **unverified Google publisher hints**, not licensed direct feeds.
 Google headlines already matching original direct RSS events are removed from opportunity counts.
 Nothing here fills a direct publisher coverage gap by itself.
