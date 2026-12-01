@@ -31,7 +31,8 @@ def issue_receipt(history, state, scan, desk, coverage, *, discovery=None, relea
     if now.utcoffset() is None:
         raise ValueError("Receipt clock must be timezone-aware")
     now = now.astimezone(timezone.utc)
-    result = validate_research(state, scan, desk, coverage,\n                               discovery=discovery, releases=releases, now=now)
+    result = validate_research(state, scan, desk, coverage,
+                               discovery=discovery, releases=releases, now=now)
     cutoff = instant(result["scan_completed_utc"])
     local_finish = now.astimezone(ZONE)
     # After 06:50 there is insufficient time for a meaningful pre-07 editorial
