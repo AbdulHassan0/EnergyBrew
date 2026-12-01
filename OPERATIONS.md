@@ -4,7 +4,7 @@ This is an operating pilot for public-source news metadata collection, **not** a
 
 ## Current hosted workflow
 
-- **Daily publisher RSS collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml), scheduled at 04:17 / 10:17 / 16:17 / 22:17 UTC. Daily pool is now exactly EIA Today in Energy, OilPrice, Utility Dive and Renewable Energy World (four; latest read-only hosted probe 4/4 connected). Historical reference feeds are retained for provenance but excluded from editorial daily stories. **The four connected sources do not imply all six energy beats are covered.**
+- **Daily publisher RSS collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml), scheduled at 04:17 / 10:17 / 16:17 / 22:17 UTC. Active daily pool expanded from **4 to 12 RSS feeds** after hosted tests of Offshore Technology, Power Technology, pv magazine, Carbon Brief, CleanTechnica, Oil & Gas 360, World Nuclear News, and Energy Connects. Full one-time production bootstrap [46572820186](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46572820186) succeeded: 12/12 connections, 75 fresh entries in 48h, 57 newly stored links. Research metadata only, no publisher-body reproduction or commercial licensing implied.
 - **Weekly official reference collector:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml) polls 13 low-frequency agency, FERC, EU, PJM and ISO-NE RSS endpoints once weekly into isolated `state/reference_articles.json` with all editorial flags disabled. **First hosted validation completed successfully** in [run 46569476130](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46569476130): 13/13 connected, 26 historical reference URLs retained, zero newsletter-eligible references, isolated `collector-state/state/reference_articles.json` persistence confirmed. This proves one successful hosted run, not ongoing schedule guarantees.
 - **Parked feed:** Offshore Energy RSS returned repeated HTTP 429; removed from recurring publisher requests and routine probes. No bypass or alternate-host polling.
 - **Primary rolling GDELT sampler:** [Actions](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml), scheduled at minute 6, 16, 26, 36, 46 and 56 (UTC) every hour.
@@ -285,3 +285,26 @@ a sent newsletter. CI and one post-cutoff editorial research build passed.
 **Still open:** Add more rights-cleared, genuinely high-volume independent
 natural gas, LNG, infrastructure and international energy publishers.
 The source gaps remain even with independent authority surveillance.
+
+## December 1 — real headlines and 12-source collection expansion
+
+The original four daily feeds proved too narrow. Nine potential trade feeds were
+tested on a hosted runner: **seven** had current, parsable RSS (Offshore Technology,
+Power Technology, pv magazine, CleanTechnica, Carbon Brief, Oil & Gas 360,
+World Nuclear News); Energy Voice returned 403 and Energy Capital & Power did not
+have recent links. Another five gas/LNG/pipeline endpoints were tested: only
+Energy Connects had current usable daily RSS; Gas Processing & LNG and LNG Global
+were malformed, Pipeline Journal was stale and Hellenic Shipping LNG returned
+zero items.
+
+After the expanded source pool went live, the first 12-feed hosted collection
+found **75 fresh entries within 48h** and 57 newly stored links. The first
+classification audit still missed material stories in existing RSS titles,
+including Permian midstream M&A, international oil investment, solar generation,
+nuclear-fuel updates and renewable investment. `tests/test_real_rss_corpus.py`
+now guards recovered source-aware cases and negatives against false positives.
+
+All direct publisher RSS inputs are research metadata; their inclusion is not
+commercial syndication approval. Energy Connects syndicated links are not
+counted as separate original editorial publishers without verification.
+Official government/reference lanes remain isolated from newsroom diversity.

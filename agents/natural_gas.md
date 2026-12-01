@@ -6,7 +6,10 @@ Independently research Storage, supply, regional market hubs, pipeline constrain
 ## Current daily publisher inputs (source policy)
 - OilPrice.com News
 - EIA Today in Energy
-Only these sources can enter the sector agent's publisher-dated daily shortlist. Slow agency feeds are held in a weekly reference watch. Blocked/restricted publisher feeds stay research candidates, not automated syndicated content.
+- Offshore Technology
+- Oil & Gas 360
+- Energy Connects
+These are direct RSS/link research feeds for this sector, not rights-cleared article content. Official EIA data is an agency report, not independent newsroom reporting; Energy Connects may syndicate other publishers' stories. Keep original source labels and never invent newsroom diversity. Reference and upstream-throttled feeds are outside daily collection.
 
 ## Sources
 The older feed list below is historical/context or staged only, NOT a second list of daily publisher RSS inputs.
