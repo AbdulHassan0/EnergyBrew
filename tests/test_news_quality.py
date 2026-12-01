@@ -100,6 +100,26 @@ class CurationTests(unittest.TestCase):
         self.assertEqual(row["summary_status"], "not_authored_requires_source_evidence")
         self.assertFalse(row["source_facts_verified"])
 
+    def test_postcutoff_observation_cannot_enter_historical_focus(self):
+        item = rss(1, "Woodside LNG terminal expansion reaches final investment decision")
+        item["first_collector_observed_utc"] = (NOW + timedelta(minutes=15)).isoformat()
+        r = assemble([item], [], [], now=NOW)
+        focus = r["editorial_focus"]
+        self.assertEqual(focus["primary_count"], 0)
+        self.assertEqual(focus["excluded_reason_counts"].get(
+            "first_local_observation_after_cutoff"), 1)
+
+    def test_long_headline_flagged_for_editor_without_fabricating_rewrite(self):
+        headline = (
+            "A long headline about Henry Hub natural gas prices and storage capacity "
+            "with several clauses that an editor needs to tighten for fast reading"
+        )
+        r = assemble([rss(1, headline)], [], [], now=NOW)
+        story = r["editorial_focus"]["primary_publisher_dated"][0]
+        self.assertEqual(story["title"], headline)
+        self.assertTrue(story["headline_needs_condensing"])
+        self.assertGreater(story["headline_word_count"], 17)
+
     def test_explicit_future_index_timestamp_cannot_be_fresh(self):
         r = assemble([], [indexed(1, "Venture Global LNG terminal expansion reaches FID", age=-2)],
                      [], now=NOW)

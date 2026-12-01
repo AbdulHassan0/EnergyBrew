@@ -94,6 +94,11 @@ def _compact(row, priority, signals):
     """Only retain public metadata, never publisher bodies or generated facts."""
     return {
         "title": row["title"],
+        "headline_word_count": len(re.findall(r"\b[\w]+(?:[-'][\w]+)*\b", row["title"])),
+        "headline_needs_condensing": (
+            len(row["title"]) > 110 or
+            len(re.findall(r"\b[\w]+(?:[-'][\w]+)*\b", row["title"])) > 17
+        ),
         "url": row["url"],
         "domain": row.get("domain"),
         "category": row["category"],
@@ -183,6 +188,14 @@ def curate_focus(rows, *, now, limit=FOCUS_MAX_STORIES):
         cat, url = row.get("category"), row.get("url")
         if cat not in BEATS or not isinstance(url, str) or not url.startswith(("https://", "http://")):
             rejected["invalid_category_or_url"] += 1
+            continue
+        # The original publisher/index time cannot prove EnergyBrew knew a
+        # lead before the editorial cutoff. Do not leak post-cutoff arrivals
+        # into historical research snapshots when first-local-observation is
+        # available (legacy unknown observations remain explicit unknowns).
+        first_local = _as_utc(row.get("first_collector_observed_utc"))
+        if first_local is not None and first_local > now:
+            rejected["first_local_observation_after_cutoff"] += 1
             continue
         detail = _priority(row, now)
         if detail is None:
