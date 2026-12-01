@@ -58,3 +58,16 @@ Make the preview disclaimer and exact refresh date visible. If feed loading fail
 
 ## Non-goals for this build
 No working email capture without a real backend, no fake article summaries, no made-up editorial narrative, no stock market charts or mock commodity prices.
+
+## Editorial typography — verified design roles, December 2026
+
+Read-mode typography uses two families, not a rotating set of decorative fonts.
+- Fraunces 500: wordmark-display expression, primary story headlines, and major page headings only. Body and navigation never use this face.
+- DM Sans 400–700: article source/date metadata, section titles, buttons, filters, counts, body paragraphs and research notices.
+- Semantic `rem` scale: 12px supporting label; 14px source/date and controls; 16px ordinary reading body; 18px section title; 24–27px article headline; larger display reserved for the hero.
+- Small uppercase labels are not used for article groups or essential reading metadata. Write section names in title case and count labels in plain language.
+- Keep story headlines within roughly 38ch and allow the browser to break long words; use ~1.31 line height for display heads and ~1.55 for body/prose.
+- The morning view omits ornamental item numbers, avoiding a competing typographic column. The full desk may preserve order numbers.
+- Metadata and action text must not return to 10–11px for ordinary reading; never sacrifice mobile readability to keep all actions on one row.
+- Support 200% browser zoom, text spacing overrides and keyboard focus. No publisher timestamp is represented as independently fact-checked.
+- Reference research: USWDS Typography (comfortable 16px body; reading measure), WCAG 2.2 (contrast, resizing and spacing), and Nielsen Norman Group on legibility and comprehension.

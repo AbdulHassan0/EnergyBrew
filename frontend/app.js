@@ -115,8 +115,8 @@
     return article;
   }
   function storyArticle(story, index, morning = false) {
-    const article = make("article", "story-item" + (model.read.has(story.id) ? " is-read" : ""));
-    article.append(make("span", "story-index", String(index).padStart(2, "0")));
+    const article = make("article", "story-item" + (morning ? " is-morning" : "") + (model.read.has(story.id) ? " is-read" : ""));
+    if (!morning) article.append(make("span", "story-index", String(index).padStart(2, "0")));
     const body = make("div", "story-body");
     if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
@@ -200,7 +200,7 @@
     $("saved-filter").textContent = "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
-    $("results-label").textContent = morning ? stories.length + " SOURCE-LINKED HEADLINES · SIX SECTORS" : "SHOWING " + stories.length + " OF " + model.stories.length + " RESEARCH LEADS";
+    $("results-label").textContent = morning ? stories.length + " source-linked headlines · six sectors" : "Showing " + stories.length + " of " + model.stories.length + " research leads";
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
     if (!stories.length) {
@@ -225,11 +225,12 @@
         section.dataset.sector = category;
         section.id = sectorId(category);
         const heading = make("div", "morning-sector-heading");
-        const headingText = make("h3", "morning-sector-title", LABELS[category]);
+        const headingText = make("h3", "morning-sector-title", category);
         headingText.tabIndex = -1;
         heading.append(headingText);
         heading.append(make("span", "morning-sector-count",
-          sectorStories.length + " IN THE BREW · " + totalInDesk + " TOTAL"));
+          sectorStories.length + (sectorStories.length === 1 ? " headline" : " headlines") +
+          (totalInDesk > sectorStories.length ? " · " + totalInDesk + " in research" : "")));
         section.append(heading);
         if (!sectorStories.length) {
           section.append(make("p", "sector-gap", "No suitable research headline in the current shortlist. We won't fill this section with unrelated stories."));

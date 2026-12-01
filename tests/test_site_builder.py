@@ -155,6 +155,22 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn("prefers-reduced-motion: reduce", css)
         self.assertNotIn('type="email"', html)
 
+    def test_editorial_typography_uses_readable_role_tokens(self):
+        root = Path(__file__).resolve().parent.parent / "frontend"
+        css = (root / "styles.css").read_text(encoding="utf-8")
+        js = (root / "app.js").read_text(encoding="utf-8")
+        html = (root / "index.html").read_text(encoding="utf-8")
+        for token in ("--type-body: 1rem", "--type-meta: .875rem",
+                      "--type-control: .875rem", "--type-section: 1.125rem",
+                      "--type-headline:", "--measure-story: 38ch"):
+            self.assertIn(token, css)
+        self.assertIn(".story-item.is-morning { display: block; }", css)
+        self.assertIn('if (!morning) article.append(make("span", "story-index"', js)
+        self.assertIn('make("h3", "morning-sector-title", category)', js)
+        self.assertIn('source-linked headlines · six sectors', js)
+        self.assertIn('Open any headline to read the source', html)
+        self.assertIn("font-optical-sizing: auto", css)
+
     def test_morning_pages_build_does_not_demand_artificial_six_beat_filler(self):
         workflow = (Path(__file__).resolve().parent.parent /
                     ".github/workflows/site-preview.yml").read_text(encoding="utf-8")
