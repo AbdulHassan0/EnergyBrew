@@ -38,6 +38,9 @@ CANDIDATES = (
     ("OilPrice.com News", "https://oilprice.com/rss.xml"),
     # Original publisher-advertised RSS endpoints: one-off metadata
     # reachability + timeliness probes, NOT automatic republication rights.
+    # DCD explicitly advertises this feed; verify actual fresh article volume.
+    ("Data Center Dynamics (candidate)", "https://www.datacenterdynamics.com/rss/"),
+    ("Maritime Executive (candidate)", "https://www.maritime-executive.com/articles.rss"),
     ("World Oil Latest News (candidate)", "https://www.worldoil.com/rss?feed=news"),
     ("World Oil Haynesville (candidate)", "https://www.worldoil.com/rss?feed=topic:haynesville"),
     ("World Oil LNG (candidate)", "https://www.worldoil.com/rss?feed=topic:lng"),
@@ -56,6 +59,8 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "Data Center Dynamics (candidate)": "metadata_probe_only_not_licensed",
+    "Maritime Executive (candidate)": "metadata_probe_only_not_licensed",
     "World Oil Latest News (candidate)": "rights_review_pending",
     "World Oil Haynesville (candidate)": "rights_review_pending",
     "World Oil LNG (candidate)": "rights_review_pending",
