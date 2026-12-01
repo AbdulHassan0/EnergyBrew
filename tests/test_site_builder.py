@@ -46,6 +46,17 @@ class SiteBuilderTests(unittest.TestCase):
             for i, c in enumerate(("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"))
         ]})["stories"]), 6)
 
+    def test_scarce_sector_does_not_get_fabricated_headlines(self):
+        # Pages must stay usable if some beats have no qualifying publisher
+        # report; its six on-page sections can show transparent empty states.
+        one = {"generated_utc": "2026-12-01T12:12:00+00:00",
+               "stories": [SAMPLE["stories"][0]]}
+        result = build_data(one)
+        self.assertEqual(len(result["stories"]), 1)
+        self.assertEqual({x["category"] for x in result["stories"]}, {"Natural Gas"})
+        self.assertEqual(result["selected_topic_coverage_counts"]["LNG"], 0)
+        self.assertEqual(result["selected_topic_coverage_counts"]["Infrastructure & Investment"], 0)
+
     def test_missing_data_fails_closed(self):
         with self.assertRaises(ValueError):
             build_data({})
@@ -96,11 +107,22 @@ class FrontendContractTests(unittest.TestCase):
         for beat in ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"):
             self.assertIn('data-category="' + beat + '"', html)
         self.assertIn("LIVE_DESK_URL", js)
+        self.assertIn("storyFingerprint", js)
+        self.assertIn("revisedSameScan", js)
+        self.assertIn("liveTime === bundleTime", js)
         self.assertIn("slice(0, 3)", js)
         self.assertIn("morning-sector-heading", js)
         self.assertIn('id="desk"', html)
         self.assertIn("@media(max-width:600px)", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
+
+    def test_morning_pages_build_does_not_demand_artificial_six_beat_filler(self):
+        workflow = (Path(__file__).resolve().parent.parent /
+                    ".github/workflows/site-preview.yml").read_text(encoding="utf-8")
+        self.assertIn('cron: "50 11 * * *"', workflow)
+        self.assertIn("assert stories,", workflow)
+        self.assertNotIn("beats.issubset(", workflow)
+        self.assertIn('len(stories)>=1', workflow)
 
     def test_site_never_misrepresents_email_signup(self):
         root = Path(__file__).resolve().parent.parent / "frontend"
