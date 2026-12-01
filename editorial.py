@@ -96,6 +96,10 @@ def non_article_reason(title, url=""):
         return "empty_title"
     if re.match(r"^(?:tag|tags|category|categories|archive|archives|topics?)\s*:", title):
         return "archive_title"
+    # Paid/promotional placement must never be mistaken for independent news,
+    # even when its headline contains strong LNG, grid or pipeline keywords.
+    if re.match(r"^(?:\\[)?(?:sponsored(?: content)?|partner content|paid content|advertorial)(?:\\])?\\s*[:|\\-]", title):
+        return "sponsored_content_title"
     # Indexing services frequently return live quote dashboards and category
     # headlines alongside actual publisher articles. Neither is a dated story.
     if re.search(r"\bnews,?\s+stories\s+and\s+headlines\b", title):
@@ -109,6 +113,10 @@ def non_article_reason(title, url=""):
     if not url:
         return None
     path = urlsplit(url).path.lower()
+    # A publisher-sponsored article is advertising, not independent reporting.
+    # Match deliberate URL path segments, never arbitrary words in story slugs.
+    if re.search(r"/(?:spons|sponsored|sponsored-content|partner-content|paid-content|advertorial)(?:/|$)", path):
+        return "sponsored_content_url"
     # Only reject explicit top-level taxonomy paths. Do not throw away
     # legitimate articles simply because a URL has a category directory.
     if re.fullmatch(r"/(?:tag|tags|category|categories|archive|archives|topic|topics)/[^/]+/?", path):
@@ -148,6 +156,19 @@ def evaluate(title, excerpt=""):
                     "transmission","pjm","ercot","miso","generation","data center",
                     "nuclear","substation","renewable","gas turbine","interconnection"
                 )):
+                    continue
+            if phrase == "gas prices":
+                # Bare "gas prices" in US headlines typically refers to
+                # gasoline at the pump, not natural-gas futures. Require a
+                # natural-gas market anchor before applying that signal.
+                context = title + " " + excerpt
+                gas_market_anchors = (
+                    "natural gas", "henry hub", "ttf", "nbp", "mmbtu",
+                    "gas futures", "gas storage", "gas pipeline",
+                    "gas hub", "wholesale gas", "european gas",
+                    "gas supply", "gas demand", "lng",
+                )
+                if not any(occurrences(context, clue) for clue in gas_market_anchors):
                     continue
             if phrase == "brent":
                 # Brent Cross and other proper names are not crude benchmarks.

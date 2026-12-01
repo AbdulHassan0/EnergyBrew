@@ -19,7 +19,7 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 from collector import clean_url
-from editorial import evaluate
+from editorial import evaluate, non_article_reason
 
 API = "https://api.gdeltproject.org/api/v2/doc/doc"
 USER_AGENT = "EnergyBrewResearchCollector/2.0 (+https://github.com/AbdulHassan0/EnergyBrew)"
@@ -142,7 +142,7 @@ def normalize_results(payload, topic, now):
     if not isinstance(articles, list):
         raise ValueError("GDELT articles is not a list")
     leads = []
-    errors = {"invalid_url": 0, "invalid_first_seen": 0, "outside_window": 0}
+    errors = {"invalid_url": 0, "invalid_first_seen": 0, "outside_window": 0, "non_article": 0}
     for raw in articles[:MAX_RESULTS]:
         if not isinstance(raw, dict):
             continue
@@ -157,6 +157,9 @@ def normalize_results(payload, topic, now):
             continue
         if index_time > now + timedelta(hours=1) or index_time < now - timedelta(hours=48):
             errors["outside_window"] += 1
+            continue
+        if non_article_reason(title, url):
+            errors["non_article"] += 1
             continue
         q = evaluate(title)
         leads.append({

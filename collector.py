@@ -16,7 +16,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from collections import Counter
-from editorial import evaluate, normalized_event_title
+from editorial import evaluate, normalized_event_title, non_article_reason
 
 SOURCES = [
     ("EIA Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),
@@ -157,7 +157,7 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
         raise ValueError("Not a recognizable RSS/Atom feed")
     if local(root.tag) == "rss" and not any(local(ch.tag) == "channel" for ch in root):
         raise ValueError("RSS response missing its required channel element")
-    accepted, rejected = [], {"undated": 0, "old": 0, "future": 0, "invalid_link": 0, "homepage_link": 0}
+    accepted, rejected = [], {"undated": 0, "old": 0, "future": 0, "invalid_link": 0, "homepage_link": 0, "non_article": 0}
     for node in nodes:
         title = child_text(node, ("title",))
         link = clean_url(article_link(node))
@@ -178,6 +178,9 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
             continue
         if dt < now - timedelta(hours=hours):
             rejected["old"] += 1
+            continue
+        if non_article_reason(title, link):
+            rejected["non_article"] += 1
             continue
         quality = evaluate(title)  # stable title-only scoring: no transient excerpt dependence
         is_precise = date_precision == "timestamp"
@@ -271,7 +274,9 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     for existing in articles.values():
         quality = evaluate(existing.get("title",""))  # never persist publisher excerpts
         existing.update(category=quality["category"], relevance_score=quality["relevance_score"],
-            editorial_candidate=bool(quality["editorial_candidate"] and existing.get("published_precision","timestamp") == "timestamp"),
+            editorial_candidate=bool(quality["editorial_candidate"]
+                                     and not non_article_reason(existing.get("title",""), existing.get("url",""))
+                                     and existing.get("published_precision","timestamp") == "timestamp"),
             relevance_evidence=quality["evidence"],
             published_precision=existing.get("published_precision","timestamp"))
     old_source_health = previous.get("source_health", {})
