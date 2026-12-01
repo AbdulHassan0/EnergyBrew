@@ -158,12 +158,12 @@ def validate_research(state, scan, desk, coverage, *, discovery=None, releases=N
         if not isinstance(row.get("url"), str) or not row["url"].startswith(("https://", "http://")) or row["url"] in urls:
             raise ValueError("Duplicate or unsafe research URL")
         urls.add(row["url"])
-        if not _matching_source(row, source_index):
-            raise ValueError("Research story has no matching original source URL, title, origin, timestamp and attribution")
         for date_field in ("observed_time_utc", "first_collector_observed_utc"):
             value = row.get(date_field)
             if value is not None and (instant(value) is None or instant(value) > completed):
                 raise ValueError("A future-observed/published lead appeared before editorial cutoff")
+        if not _matching_source(row, source_index):
+            raise ValueError("Research story has no matching original source URL, title, origin, timestamp and attribution")
     return {"scan_completed_utc": completed.isoformat(), "selected_leads": len(stories),
             "publisher_feeds_connected": scan["feeds_connected"],
             "publication_approved": False, "newsletter_sent": False}
