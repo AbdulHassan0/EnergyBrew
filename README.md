@@ -28,6 +28,27 @@ mapping live in [source_catalog.py](source_catalog.py).
 | **Parked after upstream rate limiting** | **1** | Offshore Energy News (repeated 429). Do not change hosts or bypass publisher limits |
 | **Staged specialist candidates** | **7+** | LNG, gas, power, shipping, infrastructure sources pending activity and rights review; no automatic publishing |
 
+### New original-authority critical-event watch
+
+An agency/grid operator may publish *one major decision* even when its feed is
+too infrequent to support the ordinary daily newsletter. To avoid missing it,
+EnergyBrew runs an **independent 6-source early-morning authority watch** over
+NRC, DOE Energy News, European Commission Energy, Federal Register/FERC notices,
+PJM and ISO New England. It preserves original publication time **or date-only
+precision**, first-local-collection evidence, separate primary-source status,
+and an explicit human-review queue. **No official item counts as a second
+independent journalist or is automatically approved.**
+
+- [First successful internet-connected official-event scan](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46570986864): **6/6** source feeds connected; one material primary-source announcement, an NRC commercial uranium enrichment plant license, retained for Power & Electricity review. One scan does NOT establish schedule reliability.
+- [Live original-authority review](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/official_events_latest.md), separate from weekly references and daily publisher news.
+- [06:30 Central cutoff handoff](official_event_handoff.py) is included as `OFFICIAL_AUTHORITY_REVIEW.json` in both morning research and unapproved editorial artifacts. Unknown, stale and post-cutoff observations are labeled and cannot silently enter that morning's publisher editorial queue.
+
+The [shared multi-beat title taxonomy](sector_taxonomy.py) now recovers
+**SPP transmission investment, NRC uranium enrichment, oil-field decisions,
+LNG/gas pipelines and cross-commodity geopolitical actions** for multiple
+specialist agents. One source URL is still a **single news event**, and final
+research selection deduplicates it.
+
 **[Daily six-category source diversity gate](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml)**
 executes a real read-only hosted feed test on relevant code changes. The
 [latest report after the next regular full scan](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/sector_source_coverage_latest.md)
@@ -85,6 +106,7 @@ approved or sent, and GitHub cron remains best-effort.
 |---|---|---|
 | [Daily publisher RSS + research pipeline](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml) | Four current publisher RSS feeds; GDELT DOC/GAL, issuer leads; merged research desk and six-category source gaps; does **not** poll the 13 weekly references | Four times daily |
 | [Frequent global discovery](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml) | GDELT rolling Global Article List; preserve discoveries; refresh ranked research desk and reliability scorecard | Best-effort periodic, subject to GitHub delays |
+| [Critical 6-source authority event watch](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/official-event-watch.yml) | Pre-7 AM CT original-regulator/grid/agency material decisions; separate source status and 06:30 cutoff review artifact, never auto-approved as journalism | Early morning, best-effort |
 | [Weekly slow-source reference watcher](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml) | Non-daily regulatory, agency, statistical, operator feed updates; separate state and no editorial promotion | Weekly |
 | [Read-only daily-feed smoke](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml) | Test real feed connectivity and six-category publisher diversity without changing production state | On source-code updates / manual |
 
@@ -106,6 +128,8 @@ The **seven-day operational pilot is incomplete**. GitHub Actions schedules may 
 python -m unittest discover -s tests -v
 python collector.py --state state/articles.json --output output/collector --hours 48
 python reference_collector.py --state state/reference_articles.json --output output/reference
+python official_event_watch.py --state state/official_event_articles.json --output output/official_events
+python official_event_handoff.py --events state/official_events_latest.json --output output/morning/OFFICIAL_AUTHORITY_REVIEW.json --zone America/Chicago
 python sector_source_coverage.py --rss state/articles.json --scan output/collector/latest.json --output output/sector_coverage
 python discovery.py --state state/discovery.json --output output/discovery --max-queries 4
 python gal.py --state state/discovery.json --output output/gal

@@ -228,3 +228,60 @@ not proof of three more newsworthy editorial events. Even after adding
 working feed connectivity, OilPrice still dominates independently
 reported qualifying daily headlines. Further authorized specialist
 news sourcing is a critical product requirement.
+
+
+## December 1, 2026 — specialist source + critical-event enhancements
+
+The hosted source-candidate probe independently measured **Data Center Dynamics
+20 fresh RSS URLs in 24h** (strong potential power/data-center feed), but its
+published Terms & Conditions prohibit commercial copying/distribution and
+databases derived from downloaded content without prior written permission.
+It stays **blocked** from commercial recurring collection. Maritime Executive's
+candidate RSS parsed, but had **0 new links within the 24-hour probe window**;
+it also stays research-only pending relevant volume and rights review.
+**Neither publisher was added to the production daily feed pool.**
+
+The six-agent title taxonomy is shared by the source audit and research desk.
+It restores high-confidence second-sector visibility for actual physical
+infrastructure and energy-market events while de-duplicating each URL/event
+in the final editorial shortlist. Tests include the previously missed SPP
+$22.8B transmission-plan headline, the NRC uranium enrichment decision,
+Niger oil fields and UK National Grid investment. One multi-beat story does
+not create two independent sources or two news events.
+
+The daily six-category scorecard now distinguishes **independent editorial
+reporting** (OilPrice, Utility Dive, Renewable Energy World) from original
+**official agency statistics** (EIA) and separately measures journalistic
+publisher diversity. EIA + OilPrice is one editorial publisher, not two.
+
+### Critical original-authority watch
+
+Because a rare NRC/FERC/grid-operator decision can still be material to the
+morning issue, [official-event-watch.yml](.github/workflows/official-event-watch.yml)
+now polls six high-impact original-source RSS feeds during the early Chicago
+precutoff window. It does NOT run the broader weekly archive scan, does NOT
+satisfy the independent newsroom coverage gate, and does NOT send email.
+Its own original-source metadata and report are written to
+\`state/official_event_articles.json\` and
+\`state/official_events_latest.json\` in the public collector-state branch.
+
+**Live validation:** [run 46570986864](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46570986864)
+connected **6/6** original-authority feeds and retained one NRC
+commercial-laser uranium enrichment plant licensing announcement for
+Power & Electricity research, with date precision and agency origin.
+A single successful run does not establish reliable automatic overnight
+coverage.
+
+Both morning research and unapproved editorial workflows now emit
+\`OFFICIAL_AUTHORITY_REVIEW.json\` using
+[official_event_handoff.py](official_event_handoff.py): the 06:30
+America/Chicago cutoff is enforced on original-authority scan time,
+original publication date/time and first local observation time. Records
+first seen after cutoff, unknown-clock records, stale source reports and
+post-cutoff scans never become hidden "on time" evidence. This review
+packet is **not** added to the independent publisher story queue or
+a sent newsletter. CI and one post-cutoff editorial research build passed.
+
+**Still open:** Add more rights-cleared, genuinely high-volume independent
+natural gas, LNG, infrastructure and international energy publishers.
+The source gaps remain even with independent authority surveillance.
