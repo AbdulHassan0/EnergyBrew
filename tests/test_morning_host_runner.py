@@ -223,7 +223,7 @@ class MorningHostTests(unittest.TestCase):
                             fetcher=lambda u:(calls.append(u),200))
             self.assertEqual(calls,[])
 
-    def test_second_run_cannot_rewrite_frozen_daily_candidate_set(self):
+    def test_second_run_ignores_post_cutoff_new_url_and_preserves_frozen_candidate_set(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
             healthy_gal(root)
@@ -232,12 +232,16 @@ class MorningHostTests(unittest.TestCase):
                                fetcher=lambda _:(RSS,200))
             run_morning(root,now=NOW,fetcher=lambda _:(RSS,200))
             before=(root/"morning/research_2026-11-19.json").read_text()
-            with self.assertRaisesRegex(ValueError,"Immutable"):
-                run_morning(root,now=NOW+timedelta(minutes=2),
-                            fetcher=lambda _:(RSS.replace(
-                                b"https://example.com/news/henry-hub",
-                                b"https://example.com/news/new-pipeline-decision"),200))
-            self.assertEqual((root/"morning/research_2026-11-19.json").read_text(),before)
+            # A second network pass observes a brand-new URL AFTER 06:30.
+            # The cutoff gate must exclude it, so the frozen evidence remains
+            # exactly the same; this is not an immutable-write violation.
+            run_morning(root,now=NOW+timedelta(minutes=2),
+                        fetcher=lambda _:(RSS.replace(
+                            b"https://example.com/news/henry-hub",
+                            b"https://example.com/news/new-pipeline-decision"),200))
+            after=(root/"morning/research_2026-11-19.json").read_text()
+            self.assertEqual(after,before)
+            self.assertNotIn("new-pipeline-decision",after)
 
 if __name__=="__main__":
     unittest.main()
