@@ -167,6 +167,19 @@ def audit(rss_state, rss_report, discovery_state=None, discovery_report=None, *,
             f"{gal_coverage['unobserved_minutes_at_least']} minutes unobserved")
     elif gal_report and not gal_coverage:
         warnings.append("Rolling GAL sampling continuity is unmeasured; one recent poll is not 24h coverage")
+    # Compounded loss of both broad discovery lanes plus sparse publisher news
+    # is a critical blind spot, not a minor warning or a quiet industry day.
+    compound_news_discovery_blind_spot = bool(
+        len(candidates) < TARGET_CANDIDATES_24H
+        and discovery_report.get("status") not in ("ok", "attempted")
+        and (gal_coverage_pct is None or gal_coverage_pct < 50.0)
+    )
+    if compound_news_discovery_blind_spot:
+        critical.append(
+            "Critical news coverage blind spot: publisher-timestamped leads below target, "
+            "GDELT DOC discovery degraded, and rolling GAL 24h sampling under 50% "
+            "(or not measurable)"
+        )
     if not research_high:
         warnings.append("No high-signal global research leads first seen within 24h")
     if ferc_report and ferc_report.get("status")!="ok":
@@ -209,6 +222,7 @@ def audit(rss_state, rss_report, discovery_state=None, discovery_report=None, *,
         "rolling_gal_24h_longest_unobserved_minutes":(
             gal_coverage["longest_unobserved_minutes"] if gal_coverage else None),
         "rolling_gal_24h_continuity_adequate":gal_continuity_adequate,
+        "compound_news_discovery_blind_spot":compound_news_discovery_blind_spot,
         "discovery_latest_status":discovery_report.get("status","not_run"),
         "discovery_latest_run_utc":discovery_report.get("run_utc"),
         "critical":critical,

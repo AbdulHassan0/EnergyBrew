@@ -140,6 +140,42 @@ class NewsroomHealthTests(unittest.TestCase):
         self.assertTrue(any("Rolling GDELT GAL sample failed" in w for w in x["warnings"]))
         self.assertTrue(any("missed rolling GAL" in w for w in x["warnings"]))
 
+
+    def test_compound_news_blind_spot_is_critical_not_merely_degraded(self):
+        # Reproduce 9 direct leads, provider-cooldown DOC and <2% GAL coverage.
+        rss = {"articles": [rss_record(i, "Oil & Energy") for i in range(9)]}
+        discovery = {"leads": [discovery_lead(1)], "gal_runs": [
+            {"status": "ok", "run_utc": NOW.isoformat(),
+             "completed_utc": NOW.isoformat(), "feed_payload_sha256": "snapshot-1"}
+        ]}
+        h = audit(rss, rss_report(), discovery,
+                  {"run_utc": NOW.isoformat(), "status": "provider_cooldown"},
+                  gal_report={"status": "ok", "run_utc": NOW.isoformat()}, now=NOW)
+        self.assertEqual(h["status"], "critical")
+        self.assertTrue(h["compound_news_discovery_blind_spot"])
+        self.assertTrue(any("coverage blind spot" in s.lower() for s in h["critical"]))
+
+    def test_healthy_doc_prevents_compound_blind_spot_false_alarm(self):
+        rss = {"articles": [rss_record(i, "Oil & Energy") for i in range(9)]}
+        discovery = {"leads": [discovery_lead(1)], "gal_runs": [
+            {"status": "ok", "run_utc": NOW.isoformat(),
+             "completed_utc": NOW.isoformat(), "feed_payload_sha256": "snapshot-1"}
+        ]}
+        h = audit(rss, rss_report(), discovery, broad_discovery(), now=NOW)
+        self.assertEqual(h["status"], "degraded")
+        self.assertFalse(h["compound_news_discovery_blind_spot"])
+
+    def test_good_direct_headline_volume_prevents_compound_blind_spot(self):
+        rss = {"articles": [rss_record(i, "Oil & Energy") for i in range(12)]}
+        discovery = {"leads": [discovery_lead(1)], "gal_runs": [
+            {"status": "ok", "run_utc": NOW.isoformat(),
+             "completed_utc": NOW.isoformat(), "feed_payload_sha256": "snapshot-1"}
+        ]}
+        h = audit(rss, rss_report(), discovery,
+                  {"run_utc": NOW.isoformat(), "status": "provider_cooldown"}, now=NOW)
+        self.assertNotEqual(h["status"], "critical")
+        self.assertFalse(h["compound_news_discovery_blind_spot"])
+
     def test_old_indexed_lead_not_counted(self):
         h=audit({"articles":[]},rss_report(),
                 {"leads":[discovery_lead(1,date=NOW-timedelta(days=3))]},
