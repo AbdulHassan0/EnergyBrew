@@ -16,7 +16,7 @@
     global_discovery: { name: "Global discovery lead", date: "First indexed" },
     company_announcement: { name: "Company announcement", date: "Release feed date" }
   };
-  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set() };
+  const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false };
   const $ = (id) => document.getElementById(id);
   const make = (tag, klass, text) => {
     const n = document.createElement(tag);
@@ -158,14 +158,15 @@
     nav.replaceChildren();
     for (const category of CATEGORIES) {
       const count = model.stories.filter((story) => story.category === category).length;
+      const selected = model.morning.filter((story) => story.category === category).length;
       const jump = make("button", "sector-jump");
       jump.type = "button";
       jump.dataset.jumpCategory = category;
       jump.append(make("span", "", category === "Power & Electricity" ? "Power" :
         category === "Infrastructure & Investment" ? "Infrastructure" : category));
-      jump.append(make("span", "jump-count", String(count)));
-      jump.setAttribute("aria-label", "Jump to " + category + ", " + count +
-        (count === 1 ? " research lead" : " research leads"));
+      jump.append(make("span", "jump-count", selected + "/" + count));
+      jump.setAttribute("aria-label", "Jump to " + category + ", " + selected +
+        " in the morning brew from " + count + " research leads");
       nav.append(jump);
     }
   }
@@ -371,8 +372,16 @@
     $("error").hidden = true;
     render();
   }
-  async function fetchFeed() {
-    $("loading").hidden = false;
+  async function fetchFeed(manual = false) {
+    if (model.refreshing) return;
+    model.refreshing = true;
+    const before = storyFingerprint({ stories: model.stories });
+    $("refresh-feed").disabled = true;
+    if (manual) {
+      $("refresh-status").textContent = "Checking saved research…";
+    } else {
+      $("loading").hidden = false;
+    }
     $("error").hidden = true;
     const build = document.querySelector('meta[name="energybrew-build"]')?.content || "initial";
     const controller = new AbortController();
@@ -395,12 +404,16 @@
         $("error").hidden = false;
         $("results-label").textContent = "RESEARCH FEED UNAVAILABLE";
       }
+      $("refresh-feed").disabled = false;
+      model.refreshing = false;
+      if (manual) $("refresh-status").textContent = fallback
+        ? "Checked saved research." : "Live source unavailable. Try again.";
       return;
     }
-    // A fresh pre-cutoff scan OR a reprocessed same-timestamp research desk
-    // can replace the bundled Pages feed. Never replace it with older data.
-    live.then((fresh) => {
-      if (!fresh) return;
+    // Keep the bundled preview fast; still wait for the real public collector.
+    // Reprocessed same-timestamp research can replace unchanged Pages data.
+    const fresh = await live;
+    if (fresh) {
       const liveTime = snapshotTime(fresh);
       const bundleTime = snapshotTime(bundled);
       const newer = liveTime > bundleTime;
@@ -409,7 +422,15 @@
       if (newer || revisedSameScan) {
         try { installFeed(fresh); } catch (_) { /* keep last valid snapshot */ }
       }
-    });
+    }
+    $("refresh-feed").disabled = false;
+    model.refreshing = false;
+    if (manual) {
+      const changed = storyFingerprint({ stories: model.stories }) !== before;
+      $("refresh-status").textContent = changed ? "Updated research loaded." :
+        fresh ? "Checked. No newer research selection." :
+        "Live source unavailable; showing the saved snapshot.";
+    }
   }
   document.addEventListener("click", (event) => {
     const mobileLink = event.target.closest(".mobile-menu a");
@@ -491,7 +512,25 @@
     $("search").focus({ preventScroll: true });
   });
   $("more").addEventListener("click", () => { model.shown += 9; render(); });
-  $("retry").addEventListener("click", fetchFeed);
+  $("retry").addEventListener("click", () => fetchFeed());
+  $("refresh-feed").addEventListener("click", () => fetchFeed(true));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      const menu = document.querySelector(".mobile-nav");
+      if (menu && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    }
+  });
+  document.addEventListener("pointerdown", (event) => {
+    const menu = document.querySelector(".mobile-nav");
+    if (menu && menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#desk" && model.view !== "desk") setView("desk");
+    if (location.hash === "#edition" && model.view !== "morning") setView("morning");
+  });
   model.saved = loadSet(savedKey);
   model.read = loadSet(readKey);
   if (window.location.hash === "#desk") model.view = "desk";

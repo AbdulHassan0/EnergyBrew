@@ -42,6 +42,9 @@ Make the preview disclaimer and exact refresh date visible. If feed loading fail
 - Article headlines remain readable without cramped cards.
 - Search/filters, publisher sorting and saved-only view remain in the full desk, while the six visible morning sections have quick-jump controls.
 - Morning / Full Desk links switch the actual reading mode, not only the URL anchor; keyboard focus stays meaningful after saving and marking stories read.
+- The illustrated hero remains a short brand moment on desktop. On narrow screens it yields to the first headlines instead of consuming the entire first viewport.
+- Decorative duplicate sector tickers are removed in favor of actual, counted sector-jump controls (selected / total).
+- A reader-triggered "Check for updates" confirms the current public collector snapshot without implying editorial approval or a fresh publisher scan.
 - Respect reduced motion and never rely on color alone.
 
 ## Reader-first refinement — December 2026
