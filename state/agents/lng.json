@@ -3,22 +3,17 @@
   "beat": "LNG",
   "mission": "Global LNG cargoes, export/import capacity, liquefaction FIDs, offtake, commissioning and feedgas.",
   "prompt_path": "agents/lng.md",
-  "prompt_sha256_prefix": "04499355a1fd3f62",
+  "prompt_sha256_prefix": "b73df700cdef43e9",
   "preferred_sources": [
-    "EIA What's New",
-    "Offshore Energy News",
-    "OilPrice.com News",
-    "DOE Hydrocarbons Releases",
-    "European Commission DG Energy",
-    "EIA Today in Energy"
+    "OilPrice.com News"
   ],
   "discovery_topic_research_plan": [
     "lng_exports",
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "d076b535055eea4ec21fb35ed5b317826ef4f800",
-  "generated_utc": "2026-12-01T03:13:19.472508+00:00",
+  "snapshot_sha": "784fc957bafd02ec96ccdc44ad4f110e5103841e",
+  "generated_utc": "2026-12-01T03:28:55.089897+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -198,53 +193,58 @@
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
-    "EIA What's New": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "publication_age_hours": 22.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "Offshore Energy News": {
-      "state": "rate_limited",
-      "last_success_age_hours": 146.4,
-      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "publication_age_hours": 155.6,
-      "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "rate_limit_cooldown_until_utc": "2026-12-01T09:09:14.835585+00:00"
-    },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.2,
+      "publication_age_hours": 2.5,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
+    }
+  },
+  "reference_context_feeds_not_daily": [
+    "EIA What's New",
+    "European Commission DG Energy",
+    "Federal Register notices",
+    "PJM Inside Lines",
+    "ISO New England Newswire"
+  ],
+  "staged_sources_pending_reliability_or_rights": {
+    "World Oil Latest News": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Oil & Energy",
+        "Geopolitics"
+      ],
+      "status": "Hosted probe parsed RSS but observed zero fresh links; publisher rights review pending"
     },
-    "DOE Hydrocarbons Releases": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
-      "publication_age_hours": 646.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    "World Oil LNG": {
+      "beats": [
+        "LNG"
+      ],
+      "status": "Zero fresh links at hosted probe; rights review pending"
     },
-    "European Commission DG Energy": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-29T23:00:00+00:00",
-      "publication_age_hours": 28.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    "Canary Media": {
+      "beats": [
+        "Power & Electricity",
+        "Infrastructure & Investment",
+        "LNG"
+      ],
+      "status": "Two fresh links on probe; automated syndication of Canary stories is restricted. Do not auto-publish."
     },
-    "EIA Today in Energy": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
-      "publication_age_hours": 13.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    "LNG Prime": {
+      "beats": [
+        "LNG"
+      ],
+      "status": "Blocked for direct automated collection pending permission"
+    },
+    "Natural Gas Intelligence": {
+      "beats": [
+        "Natural Gas",
+        "LNG"
+      ],
+      "status": "Specialist news; access/licensing must be negotiated"
     }
   },
   "discovery_topic_health": {
@@ -257,7 +257,7 @@
     "lng_global": {
       "last_attempt_utc": "2026-11-24T02:56:38.908504+00:00",
       "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
-      "hours_since_success": 168.3,
+      "hours_since_success": 168.5,
       "state": "old_query_success"
     },
     "energy_policy": {

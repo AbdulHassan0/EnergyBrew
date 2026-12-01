@@ -3,21 +3,17 @@
   "beat": "Geopolitics",
   "mission": "Global conflict, sanctions, transport chokepoints and geopolitics with an explicit energy-market impact.",
   "prompt_path": "agents/geopolitics.md",
-  "prompt_sha256_prefix": "8aba3c25c949d769",
+  "prompt_sha256_prefix": "47043f3a5633f2c5",
   "preferred_sources": [
-    "European Commission DG Energy",
-    "OilPrice.com News",
-    "Offshore Energy News",
-    "DOE Energy News",
-    "DOE Hydrocarbons Releases"
+    "OilPrice.com News"
   ],
   "discovery_topic_research_plan": [
     "geo_energy_shipping",
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "d076b535055eea4ec21fb35ed5b317826ef4f800",
-  "generated_utc": "2026-12-01T03:13:19.472508+00:00",
+  "snapshot_sha": "784fc957bafd02ec96ccdc44ad4f110e5103841e",
+  "generated_utc": "2026-12-01T03:28:55.089897+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -146,52 +142,38 @@
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
-    "European Commission DG Energy": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-29T23:00:00+00:00",
-      "publication_age_hours": 28.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.2,
+      "publication_age_hours": 2.5,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
-    },
-    "Offshore Energy News": {
-      "state": "rate_limited",
-      "last_success_age_hours": 146.4,
-      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "publication_age_hours": 155.6,
-      "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "rate_limit_cooldown_until_utc": "2026-12-01T09:09:14.835585+00:00"
-    },
-    "DOE Energy News": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
-      "publication_age_hours": 244.4,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "DOE Hydrocarbons Releases": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
-      "publication_age_hours": 646.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    }
+  },
+  "reference_context_feeds_not_daily": [
+    "EIA What's New",
+    "European Commission DG Energy",
+    "Federal Register notices",
+    "PJM Inside Lines",
+    "ISO New England Newswire"
+  ],
+  "staged_sources_pending_reliability_or_rights": {
+    "World Oil Latest News": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Oil & Energy",
+        "Geopolitics"
+      ],
+      "status": "Hosted probe parsed RSS but observed zero fresh links; publisher rights review pending"
     }
   },
   "discovery_topic_health": {
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 132.7,
+      "hours_since_success": 132.9,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -203,15 +185,15 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 288.6,
+      "hours_since_success": 288.8,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
   "sector_leads_examined": 307,
   "excluded_reason_counts": {
-    "outside_research_window": 272,
-    "editorial_review_required": 28,
+    "outside_research_window": 275,
+    "editorial_review_required": 25,
     "insufficient_origin_evidence": 1
   },
   "potential_same_event_duplicates": 0,

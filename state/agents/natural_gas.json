@@ -3,22 +3,18 @@
   "beat": "Natural Gas",
   "mission": "Natural-gas fundamentals, storage, regional production, basis, pipeline balances and physical supply-demand.",
   "prompt_path": "agents/natural_gas.md",
-  "prompt_sha256_prefix": "838ee61dff8638a1",
+  "prompt_sha256_prefix": "69f359b9fddeee94",
   "preferred_sources": [
-    "EIA What's New",
-    "EIA Today in Energy",
-    "EIA Press Releases",
-    "DOE Hydrocarbons Releases",
     "OilPrice.com News",
-    "Federal Register notices"
+    "EIA Today in Energy"
   ],
   "discovery_topic_research_plan": [
     "us_natural_gas",
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "d076b535055eea4ec21fb35ed5b317826ef4f800",
-  "generated_utc": "2026-12-01T03:13:19.472508+00:00",
+  "snapshot_sha": "784fc957bafd02ec96ccdc44ad4f110e5103841e",
+  "generated_utc": "2026-12-01T03:28:55.089897+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -86,66 +82,65 @@
     }
   ],
   "source_health": {
-    "EIA What's New": {
+    "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "publication_age_hours": 22.2,
+      "last_success_age_hours": 0.3,
+      "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
+      "publication_age_hours": 2.5,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
-      "publication_age_hours": 13.2,
+      "publication_age_hours": 13.5,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
+    }
+  },
+  "reference_context_feeds_not_daily": [
+    "EIA What's New",
+    "European Commission DG Energy",
+    "Federal Register notices",
+    "PJM Inside Lines",
+    "ISO New England Newswire"
+  ],
+  "staged_sources_pending_reliability_or_rights": {
+    "World Oil Latest News": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Oil & Energy",
+        "Geopolitics"
+      ],
+      "status": "Hosted probe parsed RSS but observed zero fresh links; publisher rights review pending"
     },
-    "EIA Press Releases": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-10T17:00:00+00:00",
-      "publication_age_hours": 490.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    "World Oil Haynesville": {
+      "beats": [
+        "Natural Gas"
+      ],
+      "status": "Zero fresh links at hosted probe; metadata syndication clearance not established"
     },
-    "DOE Hydrocarbons Releases": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
-      "publication_age_hours": 646.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "OilPrice.com News": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "Federal Register notices": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "publication_age_hours": 22.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
+    "Natural Gas Intelligence": {
+      "beats": [
+        "Natural Gas",
+        "LNG"
+      ],
+      "status": "Specialist news; access/licensing must be negotiated"
     }
   },
   "discovery_topic_health": {
     "us_natural_gas": {
       "last_attempt_utc": "2026-11-26T13:59:56.790321+00:00",
       "last_success_utc": "2026-11-21T12:47:08.184284+00:00",
-      "hours_since_success": 230.4,
+      "hours_since_success": 230.7,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 11.5,
+      "hours_since_success": 11.8,
       "state": "recent_query_success"
     },
     "energy_policy": {

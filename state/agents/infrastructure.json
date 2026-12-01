@@ -3,23 +3,19 @@
   "beat": "Infrastructure & Investment",
   "mission": "Energy pipelines, grid buildout, permits, investment commitments, capacity and in-service milestones.",
   "prompt_path": "agents/infrastructure.md",
-  "prompt_sha256_prefix": "66d9645b887d0dca",
+  "prompt_sha256_prefix": "e9203278344fd499",
   "preferred_sources": [
-    "EIA What's New",
-    "ISO New England Newswire",
-    "Federal Register notices",
-    "DOE Grid Deployment",
-    "Offshore Energy News",
     "Utility Dive News",
-    "PJM Inside Lines"
+    "Renewable Energy World",
+    "OilPrice.com News"
   ],
   "discovery_topic_research_plan": [
     "gas_pipelines",
     "energy_investment",
     "energy_policy"
   ],
-  "snapshot_sha": "d076b535055eea4ec21fb35ed5b317826ef4f800",
-  "generated_utc": "2026-12-01T03:13:19.472508+00:00",
+  "snapshot_sha": "784fc957bafd02ec96ccdc44ad4f110e5103841e",
+  "generated_utc": "2026-12-01T03:28:55.089897+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -74,74 +70,66 @@
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
-    "EIA What's New": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "publication_age_hours": 22.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "ISO New England Newswire": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-23T15:02:11+00:00",
-      "publication_age_hours": 180.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "Federal Register notices": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "publication_age_hours": 22.2,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "DOE Grid Deployment": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
-      "publication_age_hours": 756.5,
-      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
-      "rate_limit_cooldown_until_utc": null
-    },
-    "Offshore Energy News": {
-      "state": "rate_limited",
-      "last_success_age_hours": 146.4,
-      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "publication_age_hours": 155.6,
-      "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "rate_limit_cooldown_until_utc": "2026-12-01T09:09:14.835585+00:00"
-    },
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.1,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "publication_age_hours": 10.6,
+      "publication_age_hours": 10.9,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
-    "PJM Inside Lines": {
-      "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.1,
-      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
-      "publication_age_hours": 176.7,
+    "Renewable Energy World": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "OilPrice.com News": {
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.3,
+      "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
+      "publication_age_hours": 2.5,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
+    }
+  },
+  "reference_context_feeds_not_daily": [
+    "EIA What's New",
+    "European Commission DG Energy",
+    "Federal Register notices",
+    "PJM Inside Lines",
+    "ISO New England Newswire"
+  ],
+  "staged_sources_pending_reliability_or_rights": {
+    "Canary Media": {
+      "beats": [
+        "Power & Electricity",
+        "Infrastructure & Investment",
+        "LNG"
+      ],
+      "status": "Two fresh links on probe; automated syndication of Canary stories is restricted. Do not auto-publish."
+    },
+    "BSEE Offshore News": {
+      "beats": [
+        "Oil & Energy",
+        "Infrastructure & Investment"
+      ],
+      "status": "Original government URL unreachable on hosted probe"
     }
   },
   "discovery_topic_health": {
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 11.5,
+      "hours_since_success": 11.8,
       "state": "recent_query_success"
     },
     "energy_investment": {
       "last_attempt_utc": "2026-11-28T13:13:23.021637+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 296.9,
+      "hours_since_success": 297.1,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -154,8 +142,8 @@
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
   "sector_leads_examined": 25,
   "excluded_reason_counts": {
-    "outside_research_window": 18,
-    "below_materiality_threshold": 5
+    "outside_research_window": 19,
+    "below_materiality_threshold": 4
   },
   "potential_same_event_duplicates": 0,
   "gaps": [
