@@ -17,6 +17,7 @@ from pathlib import Path
 from collector import clean_url
 from editorial import evaluate, non_article_reason
 from event_dedup import attach_related, same_event
+from news_quality import curate_focus
 
 LIMIT_PER_DOMAIN = 4
 TOP_PER_CATEGORY = 8
@@ -310,6 +311,7 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
                 break
             consider(row)
     selected.sort(key=lambda x: (x["rank"], x["observed_time_utc"]), reverse=True)
+    focus = curate_focus(all_rows, now=now)
     queue_count = Counter(x["queue"] for x in all_rows)
     beats = Counter(x["category"] for x in selected)
     themes = Counter(t for x in selected for t in x["coverage_themes"])
@@ -329,6 +331,7 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
         "likely_same_event_links_suppressed":duplicate_links_suppressed,
         "discovery_publisher_dates_verified": 0,
         "promotional_or_language_review_count": sum(bool(x["needs_editor_review"]) for x in selected),
+        "editorial_focus": focus,
         "stories": selected,
         "definitions": {
             "timestamped_official": "Publisher-supplied publication datetime on original feeds (official agencies and specialist publishers); content not independently fact-checked",
@@ -357,6 +360,12 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None):
             f"Grid-operator original timestamped links within 24h: **{result['system_operator_primary_24h']}**",
             f"Likely duplicate links suppressed in the selection: **{result['likely_same_event_links_suppressed']}**",
             f"Discovery publisher dates verified: **0**", "",
+            "## Compact editorial focus (source triage only)", "",
+            "Publisher-dated priority leads: **" + str(result["editorial_focus"]["primary_count"]) + "** / 12 maximum.",
+            "Discovery-only links needing original publisher checks: **" + str(len(result["editorial_focus"]["discovery_index_only_review"])) + "**.",
+            "Company-claim leads kept separate: **" + str(len(result["editorial_focus"]["issuer_claims_review"])) + "**.",
+            "No source text is available here to write evidence-backed summaries; none is auto-generated.",
+            "",
             "## Candidate list", ""]
     if not result["stories"]:
         rows += ["No qualifying news leads observed. Check upstream collection reports."]
