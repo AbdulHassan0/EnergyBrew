@@ -447,7 +447,9 @@
     if (beatLink) {
       model.category = beatLink.dataset.openBeat;
       setView("desk");
-      $("desk").scrollIntoView({ behavior: "smooth" });
+      $("desk").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      const selected = document.querySelector('[data-view="desk"]');
+      if (selected) selected.focus({ preventScroll: true });
       return;
     }
     const sector = event.target.closest("[data-category]");
@@ -459,6 +461,13 @@
     }
     const tab = event.target.closest("[data-view]");
     if (tab) { setView(tab.dataset.view); return; }
+    const morningLink = event.target.closest("[data-switch-morning]");
+    if (morningLink) {
+      event.preventDefault();
+      setView("morning");
+      $("edition").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      return;
+    }
     const full = event.target.closest("[data-switch-desk]");
     if (full) {
       event.preventDefault();
@@ -477,7 +486,10 @@
     model.shown = 9;
     render();
   });
-  $("clear-filters").addEventListener("click", resetFilters);
+  $("clear-filters").addEventListener("click", () => {
+    resetFilters();
+    $("search").focus({ preventScroll: true });
+  });
   $("more").addEventListener("click", () => { model.shown += 9; render(); });
   $("retry").addEventListener("click", fetchFeed);
   model.saved = loadSet(savedKey);
