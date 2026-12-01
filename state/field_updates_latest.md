@@ -1,13 +1,11 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 6c3bee504c90b922bb88c8c110d1c2ca6b48e557
+News snapshot: d076b535055eea4ec21fb35ed5b317826ef4f800
 
 ## Natural Gas
 
 - [El Niño Is Spoiling the Party for Natural Gas Bulls](https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Natural Gas Annual](http://www.eia.gov/naturalgas/annual) — EIA What's New; publisher_feed_publication_time
-- [Natural Gas Monthly](http://www.eia.gov/naturalgas/monthly) — EIA What's New; publisher_feed_publication_time
 
 ## LNG
 

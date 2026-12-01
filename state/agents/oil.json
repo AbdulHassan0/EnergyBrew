@@ -17,8 +17,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "6c3bee504c90b922bb88c8c110d1c2ca6b48e557",
-  "generated_utc": "2026-12-01T03:11:00.780824+00:00",
+  "snapshot_sha": "d076b535055eea4ec21fb35ed5b317826ef4f800",
+  "generated_utc": "2026-12-01T03:13:19.472508+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -138,10 +138,31 @@
   ],
   "issuer_claims_review": [],
   "regulatory_date_only_review": [],
+  "official_data_product_updates": [
+    {
+      "title": "Petroleum Supply Monthly",
+      "url": "http://www.eia.gov/petroleum/supply/monthly",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Oil & Energy",
+      "source": "EIA What's New",
+      "source_class": "official_agency",
+      "origin": "official_rss",
+      "domain": "www.eia.gov",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "publisher_feed_publication_time",
+      "publisher_time_verified": true,
+      "priority_score": 32,
+      "sector_signals": [],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "official_data_product_notification_not_news"
+    }
+  ],
   "source_health": {
     "EIA What's New": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
       "publication_age_hours": 22.2,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -149,7 +170,7 @@
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
       "publication_age_hours": 2.2,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -157,7 +178,7 @@
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
       "publication_age_hours": 13.2,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -165,7 +186,7 @@
     },
     "EIA Press Releases": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-10T17:00:00+00:00",
       "publication_age_hours": 490.2,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -173,15 +194,15 @@
     },
     "Offshore Energy News": {
       "state": "rate_limited",
-      "last_success_age_hours": 146.3,
+      "last_success_age_hours": 146.4,
       "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "publication_age_hours": 155.5,
+      "publication_age_hours": 155.6,
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
       "rate_limit_cooldown_until_utc": "2026-12-01T09:09:14.835585+00:00"
     },
     "DOE Energy News": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
       "publication_age_hours": 244.4,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
@@ -211,7 +232,7 @@
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
   "sector_leads_examined": 208,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 38,
+    "below_materiality_threshold": 37,
     "outside_research_window": 149,
     "editorial_review_required": 13
   },
