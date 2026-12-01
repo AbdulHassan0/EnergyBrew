@@ -521,8 +521,14 @@ def main(argv=None):
     p.add_argument("--discovery-state", default="state/discovery.json")
     p.add_argument("--releases-state", default="state/press_releases.json")
     p.add_argument("--output", default="output/desk")
+    p.add_argument("--as-of-utc", default=None,
+                   help="Rebuild from a persisted publisher scan cutoff; never pretend a metadata-only refresh collected new articles")
     args=p.parse_args(argv)
-    r=generate(args.rss_state,args.discovery_state,args.releases_state,args.output)
+    as_of = as_time(args.as_of_utc) if args.as_of_utc else None
+    if args.as_of_utc and as_of is None:
+        p.error("--as-of-utc requires an offset-aware ISO 8601 timestamp")
+    r=generate(args.rss_state,args.discovery_state,args.releases_state,
+               args.output,now=as_of)
     print(json.dumps({k:r[k] for k in ("unique_relevant_urls_7d","selected_research_links","queue_counts","missing_categories")},indent=2))
     return 0
 
