@@ -47,7 +47,27 @@ def everything_ok():
             "status":"source_research_only",
             "feeds_connected":6,"newsletter_eligible":0,
             "stored_index_urls":800}
-    return {"runs":runs},scan,coverage,agents,google
+    handoffs=[]
+    for days in range(5):
+        day=NOW.date()-timedelta(days=days)
+        source=datetime.combine(day,datetime.min.time(),timezone.utc).replace(hour=12,minute=10)
+        finished=source+timedelta(minutes=5)
+        handoffs.append({
+            "status":"valid_scan_and_research_handoff",
+            "scan_completed_utc":source.isoformat(),
+            "handoff_completed_utc":finished.isoformat(),
+            "chicago_local_date":day.isoformat(),
+            "source_publisher_feeds_connected":N,
+            "source_publisher_feeds_checked":N,
+            "selected_research_leads":6,
+            "articles_snapshot_sha256":"a"*64,
+            "desk_snapshot_sha256":"b"*64,
+            "coverage_snapshot_sha256":"c"*64,
+            "publication_approved":False,
+            "newsletter_sent":False,
+            "website_deployment_verified":False,
+        })
+    return {"runs":runs},scan,coverage,agents,google,{"schema_version":1,"receipts":handoffs}
 
 
 class NewsEngineReadinessTests(unittest.TestCase):
@@ -67,6 +87,41 @@ class NewsEngineReadinessTests(unittest.TestCase):
         self.assertFalse(got["next_phase_unlocked"])
         self.assertFalse(got["newsletter_launch_ready"])
         self.assertFalse(got["editorial_and_permissions_checks"]["commercial_source_reuse_review_completed"])
+
+    def test_five_day_pilot_requires_actual_matching_research_handoffs(self):
+        args=list(everything_ok())
+        args[5]={"schema_version":1,"receipts":[]}
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        checks={x["id"]:x for x in result["technical_checks"]}
+        self.assertTrue(checks["seven_day_operating_pilot"]["pass"])
+        self.assertFalse(checks["five_day_source_to_research_handoff"]["pass"])
+        self.assertFalse(result["technical_gate_passed"])
+        self.assertEqual(checks["five_day_source_to_research_handoff"]["observed"]["distinct_chicago_mornings"],0)
+
+    def test_fabricated_late_morning_handoff_does_not_count(self):
+        args=list(everything_ok())
+        record=args[5]["receipts"][0]
+        scan=datetime.fromisoformat(record["scan_completed_utc"])
+        record["handoff_completed_utc"]=(scan+timedelta(minutes=45)).isoformat()
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        check=next(c for c in result["technical_checks"]
+                   if c["id"]=="five_day_source_to_research_handoff")
+        self.assertFalse(check["pass"])
+        self.assertEqual(check["observed"]["invalid_or_conflicting_receipts"],1)
+
+    def test_duplicate_or_fake_signed_handoff_proof_does_not_count(self):
+        args=list(everything_ok())
+        args[5]["receipts"].append(dict(args[5]["receipts"][0]))
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        check=next(c for c in result["technical_checks"]
+                   if c["id"]=="five_day_source_to_research_handoff")
+        self.assertFalse(check["pass"])
+        self.assertGreater(check["observed"]["invalid_or_conflicting_receipts"],0)
+        args=list(everything_ok())
+        args[5]["receipts"][0]["desk_snapshot_sha256"]="made-up"
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        self.assertFalse(next(c for c in result["technical_checks"]
+                              if c["id"]=="five_day_source_to_research_handoff")["pass"])
 
     def test_one_day_of_14_perfect_feeds_cannot_claim_bulletproof(self):
         args=list(everything_ok())
