@@ -1,6 +1,6 @@
 # EnergyBrew — targeted missing-source research
 
-2026-12-01T04:27:15.826993+00:00 UTC
+2026-12-01T04:28:17.719059+00:00 UTC
 Names below are **unverified Google publisher hints**, not licensed direct feeds.
 Nothing here fills a direct publisher coverage gap by itself.
 
@@ -17,19 +17,18 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Bloomberg.com | 1 | not_assessed |
 | CME Group | 1 | not_assessed |
 | CNBC | 1 | not_assessed |
-| Crude Oil Prices Today / OilPrice.com | 1 | not_assessed |
 | eKathimerini.com | 1 | not_assessed |
 | Empire Center for Public Policy | 1 | not_assessed |
 | Environmental Defense Fund | 1 | not_assessed |
 | Fortune | 1 | not_assessed |
 | Greenville Business Magazine | 1 | not_assessed |
+| Grist | 1 | not_assessed |
 
 ## LNG
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow.com | 11 | not_assessed |
-| Crude Oil Prices Today / OilPrice.com | 2 | not_assessed |
+| EnergyNow.com | 12 | not_assessed |
 | IndexBox | 2 | not_assessed |
 | 24NewsHD | 1 | not_assessed |
 | Briefs Finance | 1 | not_assessed |
@@ -40,9 +39,10 @@ Nothing here fills a direct publisher coverage gap by itself.
 | EXPRO Consulting | 1 | not_assessed |
 | Fibre2Fashion | 1 | not_assessed |
 | finchannel | 1 | not_assessed |
-| gCaptain | 1 | not_assessed |
 | Hart Energy | 1 | not_assessed |
 | https://www.engine.online/ | 1 | not_assessed |
+| IndraStra Global | 1 | not_assessed |
+| LNG Industry | 1 | not_assessed |
 
 ## Power & Electricity
 
@@ -74,7 +74,6 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Business Post Nigeria | 1 | not_assessed |
 | Businessfront | 1 | not_assessed |
 | CEO Magazyn | 1 | not_assessed |
-| Crude Oil Prices Today / OilPrice.com | 1 | not_assessed |
 | Dabafinance | 1 | not_assessed |
 | Engineering News | 1 | not_assessed |
 | EnviroNews Nigeria | 1 | not_assessed |
@@ -83,6 +82,7 @@ Nothing here fills a direct publisher coverage gap by itself.
 | https://thefact.ng/ | 1 | not_assessed |
 | KLSE Screener | 1 | not_assessed |
 | Nairametrics | 1 | not_assessed |
+| NTV Kenya | 1 | not_assessed |
 
 ## Infrastructure & Investment
 
@@ -110,10 +110,14 @@ Nothing here fills a direct publisher coverage gap by itself.
 |---|---:|---|
 | EnergyNow | 5 | not_assessed |
 | Business Upturn | 1 | not_assessed |
+| Daily Tribune | 1 | not_assessed |
 | Devdiscourse | 1 | not_assessed |
 | kalkine.ca | 1 | not_assessed |
 | NarendraModi.in | 1 | not_assessed |
+| PravdaReport | 1 | not_assessed |
 | Renewable Energy Magazine | 1 | not_assessed |
 | South China Morning Post | 1 | not_assessed |
+| The Economic Times | 1 | not_assessed |
+| The Sun Malaysia | 1 | not_assessed |
 
 Hard rule: source RSS link, original event date and commercial use must be independently validated.

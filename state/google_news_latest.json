@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-01T04:27:07.045818+00:00",
-  "completed_utc": "2026-12-01T04:27:15.747152+00:00",
+  "run_utc": "2026-12-01T04:28:08.956585+00:00",
+  "completed_utc": "2026-12-01T04:28:17.637962+00:00",
   "status": "source_research_only",
   "feeds_connected": 6,
   "feeds_configured": 6,
-  "urls_new_to_state": 21,
-  "stored_index_urls": 298,
+  "urls_new_to_state": 29,
+  "stored_index_urls": 327,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
       "links": 70,
@@ -13,8 +13,8 @@
       "publisher_hints": 45
     },
     "LNG": {
-      "links": 54,
-      "high_signal": 51,
+      "links": 55,
+      "high_signal": 52,
       "publisher_hints": 39
     },
     "Power & Electricity": {
@@ -33,9 +33,9 @@
       "publisher_hints": 42
     },
     "Geopolitics": {
-      "links": 25,
-      "high_signal": 11,
-      "publisher_hints": 21
+      "links": 53,
+      "high_signal": 15,
+      "publisher_hints": 47
     }
   },
   "source_checks": [
@@ -43,7 +43,7 @@
       "beat": "Natural Gas",
       "connected": true,
       "url_count": 60,
-      "high_signal": 54,
+      "high_signal": 55,
       "rejected": {
         "beat_cap": 1
       },
@@ -52,23 +52,23 @@
     {
       "beat": "LNG",
       "connected": true,
-      "url_count": 51,
-      "high_signal": 48,
+      "url_count": 50,
+      "high_signal": 47,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Power & Electricity",
       "connected": true,
-      "url_count": 33,
-      "high_signal": 28,
+      "url_count": 32,
+      "high_signal": 27,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Oil & Energy",
       "connected": true,
-      "url_count": 45,
+      "url_count": 44,
       "high_signal": 36,
       "rejected": {},
       "http_status": 200
@@ -84,9 +84,11 @@
     {
       "beat": "Geopolitics",
       "connected": true,
-      "url_count": 23,
-      "high_signal": 10,
-      "rejected": {},
+      "url_count": 51,
+      "high_signal": 15,
+      "rejected": {
+        "non_article": 1
+      },
       "http_status": 200
     }
   ],
