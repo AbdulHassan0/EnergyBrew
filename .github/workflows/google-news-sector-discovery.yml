@@ -5,8 +5,8 @@ on:
     branches: [main]
     paths:
       - "google_news_discovery.py"
-      - "source_opportunity_desk.py"
-      - "tests/test_source_opportunity_desk.py"
+      # Changes to offline source scoring use the saved-state replay workflow;
+      # do not fire six new Google requests just to test a source ranking tweak.
       - "tests/test_google_news_discovery.py"
       - ".github/workflows/google-news-sector-discovery.yml"
   schedule:
