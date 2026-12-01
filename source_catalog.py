@@ -124,6 +124,21 @@ SOURCE_CANDIDATES = {
         "beats": ["Natural Gas", "LNG"],
         "reason": "Live hosted probe: 10 fresh RSS links/24h. NGI site restricts automated extraction/redistribution of content and has contractual licensing; DO NOT enable recurring commercial use without written permission",
     },
+    "S&P Global Energy Natural Gas": {
+        "url": "https://www.spglobal.com/content/spglobal/energy/us/en/rss/natural-gas.xml",
+        "beats": ["Natural Gas"],
+        "reason": "Official publisher RSS listing exposes a Natural Gas feed, but current hosted publication frequency, commercial retention/reuse permissions and syndicated-article origins are unverified. Candidate only; not an active collector.",
+    },
+    "S&P Global Energy LNG": {
+        "url": "https://www.spglobal.com/content/spglobal/energy/us/en/rss/lng.xml",
+        "beats": ["LNG"],
+        "reason": "Official publisher RSS listing exposes a separate LNG feed; no licensed downstream republication, original-publication clock or fresh-hosted-probe evidence yet. Candidate only.",
+    },
+    "Interfax Energy Gas": {
+        "url": "http://interfaxenergy.com/energy/natural-gas-news-analysis/supply-demand/feed/",
+        "beats": ["Natural Gas", "LNG"],
+        "reason": "Publisher explicitly offers its RSS only for individual non-commercial use. Commercial EnergyBrew collection/redistribution is BLOCKED without prior permission; archived page is not freshness evidence.",
+    },
 }
 
 SECTOR_SOURCE_PLAN = {
