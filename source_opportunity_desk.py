@@ -15,6 +15,7 @@ from pathlib import Path
 
 from editorial import non_article_reason
 from event_dedup import same_event
+from editorial import normalized_event_title
 from google_news_discovery import QUERY_BEATS
 from source_catalog import DAILY_SOURCES, SOURCE_CANDIDATES
 
@@ -38,7 +39,14 @@ def utc(s):
 
 
 def hint_key(s):
-    return " ".join(str(s or "").casefold().replace(".com","").split())
+    raw=" ".join(str(s or "").casefold().replace(".com","").split())
+    # Curated aliases ONLY. Never assume two unrelated branded sites share
+    # ownership or make one publisher count as several newsrooms.
+    alias={"energynow":"energynow.com","energy now":"energynow.com",
+           "energy now us":"energynow.com",
+           "natural gas intelligence":"natural gas intelligence",
+           "naturalgasintel":"natural gas intelligence"}
+    return alias.get(raw,raw)
 
 
 def already_configured_direct_source(publisher_hint):
@@ -72,6 +80,29 @@ def audit(google_state, publisher_state, *, now=None):
         raise ValueError("Broken publisher state, not a legitimate empty scan")
     groups={b:{} for b in BEATS}
     denied=Counter()
+    direct_events=[]
+    configured=set(dict(DAILY_SOURCES))
+    # Do not count a Google reprint of an ALREADY-COLLECTED direct publisher
+    # story as evidence of a new missing newsroom. This is an audit of source
+    # opportunities, not a legal or editorial claim about original authorship.
+    for article in all_direct:
+        if not isinstance(article,dict) or article.get("source") not in configured:
+            continue
+        if (article.get("editorial_candidate") is not True or
+                article.get("published_precision","timestamp")!="timestamp"):
+            continue
+        pub=utc(article.get("published_utc"))
+        first=utc(article.get("first_collector_observed_utc") or
+                  article.get("first_collected_utc"))
+        if not (pub and since-timedelta(hours=24)<=pub<=now and
+                first and first<=now):
+            continue
+        title=str(article.get("title") or "").strip()
+        url=str(article.get("url") or "")
+        if not title or not url:
+            continue
+        direct_events.append({"title":title,"url":url,
+                              "observed_time_utc":pub.isoformat()})
     for raw in google_state.get("leads",[]):
         if not isinstance(raw,dict) or raw.get("discovery_provider")!="Google News RSS Search":
             denied["not_google_index"]+=1
@@ -96,6 +127,15 @@ def audit(google_state, publisher_state, *, now=None):
             continue
         if already_configured_direct_source(publisher):
             denied["known_direct_RSS_source"]+=1
+            continue
+        comparison={"url":link,"title":title,"observed_time_utc":when.isoformat()}
+        if any(
+            (normalized_event_title(title) and
+             normalized_event_title(title)==normalized_event_title(direct["title"]))
+            or same_event(comparison,direct)
+            for direct in direct_events
+        ):
+            denied["already_covered_direct_RSS_event"]+=1
             continue
         topics=raw.get("topics") if isinstance(raw.get("topics"),list) else []
         for beat in set(topics) & set(BEATS):
@@ -150,6 +190,7 @@ def audit(google_state, publisher_state, *, now=None):
         "generated_utc":now.isoformat(),
         "status":"UNVERIFIED_SOURCE_DISCOVERY_NOT_PUBLICATION_EVIDENCE",
         "active_direct_RSS_feeds":len(DAILY_SOURCES),
+        "direct_publisher_events_compared":len(direct_events),
         "sector_top_missing_publishers":output,
         "excluded_reason_counts":dict(denied),
         "discovery_provider":"Google News RSS Search",
@@ -169,6 +210,7 @@ def report(result,output):
     lines=["# EnergyBrew — targeted missing-source research","",
            result["generated_utc"]+" UTC",
            "Names below are **unverified Google publisher hints**, not licensed direct feeds.",
+           "Google headlines already matching original direct RSS events are removed from opportunity counts.",
            "Nothing here fills a direct publisher coverage gap by itself.",""]
     for beat,arr in result["sector_top_missing_publishers"].items():
         lines+=["## "+beat,"",
