@@ -18,10 +18,10 @@ FIELDS = ("summary", "market_takeaway", "watch")
 MAX_CHARS = {"summary": 460, "market_takeaway": 320, "watch": 220}
 SIGNAL_KINDS = frozenset(("Forecast", "Investment decision", "Negotiation",
                          "Reported possibility", "Company plan", "Approved grid plan",
-                         "Preliminary vote"))
+                         "Preliminary vote", "Reported disruption"))
 MARKET_LENSES = frozenset(("US LNG feedgas", "US gas-fired power",
                           "OPEC+ crude supply", "Global LNG flows",
-                          "US power grid", "Asian LNG demand", "Global LNG supply"))
+                          "US power grid", "Asian LNG demand", "Global LNG supply", "European power supply"))
 TIME_HORIZONS = frozenset(("Near term", "2027 transition", "June 2027 decision",
                           "2028+", "Multi-year transition", "Multi-year build",
                           "Through 2035"))

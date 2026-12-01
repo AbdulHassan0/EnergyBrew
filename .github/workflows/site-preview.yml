@@ -236,6 +236,7 @@ jobs:
                   return False
           if any(s.get('summary') and fresh_source(s) for s in stories):
               assert 'Market takeaway' in dom, "Current source-grounded brief was not rendered"
+           assert 'class="story-watch"' not in dom, "Removed Watch section reappeared"
           import re
           article_headers=re.findall(r'<h3\b[^>]*>.*?</h3>',dom,re.S)
           for s in stories:

@@ -80,7 +80,7 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
     as_of = max(now, cutoff)
     by_beat = {}
     chosen_events = set()
-    for beat in CATEGORIES:
+    for beat in ("Geopolitics", *(b for b in CATEGORIES if b != "Geopolitics")):
         stories = [x for x in normalized if x["category"] == beat]
         matched = [x for x in stories if current_brief(x, registry, as_of)]
         brief_selection = []

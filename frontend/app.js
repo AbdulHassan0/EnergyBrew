@@ -160,11 +160,6 @@
       const takeaway = make("p", "story-market-take");
       takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
       block.append(takeaway);
-      if (typeof story.watch === "string" && story.watch.trim()) {
-        const watch = make("p", "story-watch");
-        watch.append(make("strong", "", "Watch"), document.createTextNode(" " + story.watch));
-        block.append(watch);
-      }
       const reviewed = story.source_review_date ? " · Reviewed " + story.source_review_date : "";
       block.append(make("span", "story-brief-status",
         "Source-read draft" + reviewed + " · Editorial review pending"));
@@ -238,7 +233,9 @@
     const asOf = Math.max(Date.now(), Number.isFinite(scanTime) ? scanTime : 0);
     const selected = [];
     const usedEvents = new Set();
-    for (const category of CATEGORIES) {
+    // Reserve a geopolitical angle before commodity categories consume shared events.
+    const selectionOrder = ["Geopolitics", ...CATEGORIES.filter(c => c !== "Geopolitics")];
+    for (const category of selectionOrder) {
       let count = 0;
       for (const s of stories) {
         if (count >= 3) break;
@@ -261,7 +258,7 @@
     // Estimate only from displayed source-read content; not a measured reader
     // speed or a guarantee of five minutes. A 200 wpm baseline is explanatory.
     const words = stories.reduce((count, story) => {
-      const text = [story.title, story.summary, story.market_takeaway, story.watch,
+      const text = [story.title, story.summary, story.market_takeaway,
         story.key_signal].filter((x) => typeof x === "string").join(" ").trim();
       return count + (text ? text.split(/\s+/).length : 0);
     }, 0);
@@ -373,7 +370,23 @@
           (totalInDesk > sectorStories.length ? " · " + totalInDesk + " in research" : "")));
         section.append(heading);
         if (!sectorStories.length) {
-          section.append(make("p", "sector-gap", "No source-read market briefing yet. The source-linked research leads remain available in the full desk."));
+          const recent = model.stories.filter(s => s.category === category &&
+            Number.isFinite(Date.parse(s.observed_time_utc)) &&
+            Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) >= 0 &&
+            Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) <= MORNING_MAX_AGE_HOURS * 3600000);
+          section.append(make("p", "sector-gap", recent.length
+            ? recent.length + " recent source-linked leads await briefing or are covered under another sector."
+            : "No recent eligible source-linked updates in this snapshot."));
+          if (recent.length) {
+            const leads = make("ul", "sector-pending-leads");
+            for (const lead of recent.slice(0, 2)) {
+              const item = make("li");
+              item.append(link(lead, lead.title, "article-link"));
+              item.append(make("span", "story-brief-status", " · Source review pending"));
+              leads.append(item);
+            }
+            section.append(leads);
+          }
         } else {
           for (const story of sectorStories) {
             index++;
