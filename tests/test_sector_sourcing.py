@@ -54,6 +54,14 @@ class SourcingTests(unittest.TestCase):
         self.assertIn("USGS National News Releases",staged)
         self.assertNotIn("USGS National News Releases",names)
 
+    def test_six_agents_only_prefer_daily_source_pool(self):
+        for agent in PROFILES.values():
+            self.assertTrue(set(agent["preferred_sources"]) <=
+                            set(dict(DAILY_SOURCES)))
+            self.assertTrue(agent["source_policy"].startswith("daily_publisher"))
+        self.assertEqual(PROFILES["lng"]["preferred_sources"],["OilPrice.com News"])
+        self.assertIn("Renewable Energy World",PROFILES["power"]["preferred_sources"])
+
     def test_eia_notification_is_official_and_iso_ne_is_system_operator(self):
         eia,_,_=parse_feed(feed("Henry Hub natural gas storage trends"),
                            "EIA What's New",NOW,48)

@@ -26,7 +26,7 @@ class SectorAgentTests(unittest.TestCase):
         self.assertEqual(len({tuple(p["signals"]) for p in PROFILE_DATA}),6)
         for p in PROFILE_DATA:
             self.assertEqual(len(prompt_fingerprint(p)),16)
-            self.assertGreaterEqual(len(p["preferred_sources"]),4)
+            self.assertGreaterEqual(len(p["preferred_sources"]),1)
             self.assertGreaterEqual(len(p["discovery_topics"]),3)
 
     def test_three_natural_gas_stories_not_one_and_no_gasoline(self):
@@ -68,6 +68,13 @@ class SectorAgentTests(unittest.TestCase):
         a=run_agent("natural_gas",[x],[],[],now=NOW,snapshot_sha=SHA)
         self.assertEqual(a["publisher_dated_count"],0)
         self.assertEqual(a["excluded_reason_counts"].get("observed_after_cutoff"),1)
+
+    def test_legacy_reference_publisher_stays_out_of_daily_headline_queue(self):
+        article=publisher(123,"Henry Hub natural gas supply outage",
+                          source="DOE Hydrocarbons Releases")
+        agent=run_agent("natural_gas",[article],[],[],now=NOW,snapshot_sha=SHA)
+        self.assertEqual(agent["publisher_dated_count"],0)
+        self.assertEqual(agent["excluded_reason_counts"].get("non_daily_publisher_source"),1)
 
     def test_no_filler_if_sector_sources_are_empty(self):
         a=[run_agent(slug,[],[],[],now=NOW,snapshot_sha=SHA) for slug in PROFILES]

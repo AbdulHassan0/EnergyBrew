@@ -17,18 +17,15 @@ from event_dedup import same_event
 from news_quality import _priority, BLOCKED_EDITORIAL_FLAGS, BEATS
 from public_collector_guard import ensure_sources_public, validate_records
 from research_desk import entry, load, ORIGIN_PRIORITY
+from source_catalog import DAILY_SOURCES, REFERENCE_SOURCES, SOURCE_CANDIDATES
 
 PROFILE_DATA = [
   {
     "slug": "natural_gas",
     "beat": "Natural Gas",
     "preferred_sources": [
-      "EIA What's New",
-      "EIA Today in Energy",
-      "EIA Press Releases",
-      "DOE Hydrocarbons Releases",
       "OilPrice.com News",
-      "Federal Register notices"
+      "EIA Today in Energy"
     ],
     "discovery_topics": [
       "us_natural_gas",
@@ -43,18 +40,14 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:gasoline|pump prices?|gas station|retail gasoline)\\b"
     ],
-    "mission": "Natural-gas fundamentals, storage, regional production, basis, pipeline balances and physical supply-demand."
+    "mission": "Natural-gas fundamentals, storage, regional production, basis, pipeline balances and physical supply-demand.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   },
   {
     "slug": "lng",
     "beat": "LNG",
     "preferred_sources": [
-      "EIA What's New",
-      "Offshore Energy News",
-      "OilPrice.com News",
-      "DOE Hydrocarbons Releases",
-      "European Commission DG Energy",
-      "EIA Today in Energy"
+      "OilPrice.com News"
     ],
     "discovery_topics": [
       "lng_exports",
@@ -69,19 +62,16 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:lng stock|shares? of lng)\\b"
     ],
-    "mission": "Global LNG cargoes, export/import capacity, liquefaction FIDs, offtake, commissioning and feedgas."
+    "mission": "Global LNG cargoes, export/import capacity, liquefaction FIDs, offtake, commissioning and feedgas.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   },
   {
     "slug": "power",
     "beat": "Power & Electricity",
     "preferred_sources": [
-      "EIA What's New",
-      "ISO New England Newswire",
-      "PJM Inside Lines",
       "Utility Dive News",
-      "EIA Today in Energy",
-      "DOE Grid Deployment",
-      "US NRC Nuclear News"
+      "Renewable Energy World",
+      "OilPrice.com News"
     ],
     "discovery_topics": [
       "power_markets",
@@ -96,18 +86,15 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:personal power|political power|car battery tips)\\b"
     ],
-    "mission": "Electricity markets, grid reliability, generation, transmission, large loads and data-center demand."
+    "mission": "Electricity markets, grid reliability, generation, transmission, large loads and data-center demand.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   },
   {
     "slug": "oil",
     "beat": "Oil & Energy",
     "preferred_sources": [
-      "EIA What's New",
       "OilPrice.com News",
-      "EIA Today in Energy",
-      "EIA Press Releases",
-      "Offshore Energy News",
-      "DOE Energy News"
+      "EIA Today in Energy"
     ],
     "discovery_topics": [
       "oil_prices_supply",
@@ -122,19 +109,16 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:oil painting|cooking oil|motor oil tips|energy stocks? to buy)\\b"
     ],
-    "mission": "Crude fundamentals, WTI/Brent, refinery flows, upstream supply, inventory and OPEC decisions."
+    "mission": "Crude fundamentals, WTI/Brent, refinery flows, upstream supply, inventory and OPEC decisions.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   },
   {
     "slug": "infrastructure",
     "beat": "Infrastructure & Investment",
     "preferred_sources": [
-      "EIA What's New",
-      "ISO New England Newswire",
-      "Federal Register notices",
-      "DOE Grid Deployment",
-      "Offshore Energy News",
       "Utility Dive News",
-      "PJM Inside Lines"
+      "Renewable Energy World",
+      "OilPrice.com News"
     ],
     "discovery_topics": [
       "gas_pipelines",
@@ -149,17 +133,14 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:investment tips|portfolio picks|crypto investment)\\b"
     ],
-    "mission": "Energy pipelines, grid buildout, permits, investment commitments, capacity and in-service milestones."
+    "mission": "Energy pipelines, grid buildout, permits, investment commitments, capacity and in-service milestones.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   },
   {
     "slug": "geopolitics",
     "beat": "Geopolitics",
     "preferred_sources": [
-      "European Commission DG Energy",
-      "OilPrice.com News",
-      "Offshore Energy News",
-      "DOE Energy News",
-      "DOE Hydrocarbons Releases"
+      "OilPrice.com News"
     ],
     "discovery_topics": [
       "geo_energy_shipping",
@@ -174,12 +155,14 @@ PROFILE_DATA = [
     "exclude": [
       "\\b(?:election polls?|political party gossip|campaign speech)\\b"
     ],
-    "mission": "Global conflict, sanctions, transport chokepoints and geopolitics with an explicit energy-market impact."
+    "mission": "Global conflict, sanctions, transport chokepoints and geopolitics with an explicit energy-market impact.",
+    "source_policy": "daily_publisher_metadata_only_reference_feeds_not_promoted"
   }
 ]
 PROFILES = {x["slug"]: x for x in PROFILE_DATA}
 assert len(PROFILES) == len(BEATS) == 6
 assert {x["beat"] for x in PROFILE_DATA} == set(BEATS)
+assert all(set(x["preferred_sources"]) <= set(dict(DAILY_SOURCES)) for x in PROFILE_DATA)
 MAX_PRIMARY = 7
 MAX_REVIEW = 5
 MAX_PER_DOMAIN = 2
@@ -324,6 +307,13 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         if flags & BLOCKED_EDITORIAL_FLAGS:
             excluded["editorial_review_required"] += 1
             continue
+        # Archived reference feeds may remain in publisher state for seven
+        # days, but cannot be promoted to today's daily publisher headlines.
+        # Routine statistical-product alerts are separated earlier above.
+        if (row["origin"] == "official_rss" and
+                row.get("source") not in dict(DAILY_SOURCES)):
+            excluded["non_daily_publisher_source"] += 1
+            continue
         priority = _priority(row, now)
         if priority is None:
             excluded["no_priority_basis"] += 1
@@ -416,6 +406,17 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         "regulatory_date_only_review": regulatory,
         "official_data_product_updates": data_updates,
         "source_health": sources,
+        "reference_context_feeds_not_daily": [
+            name for name,_ in REFERENCE_SOURCES
+            if name in ("EIA What's New","Federal Register notices",
+                        "European Commission DG Energy","PJM Inside Lines",
+                        "ISO New England Newswire")
+        ],
+        "staged_sources_pending_reliability_or_rights": {
+            name: {"beats": meta["beats"], "status":meta["reason"]}
+            for name,meta in SOURCE_CANDIDATES.items()
+            if profile["beat"] in meta["beats"]
+        },
         "discovery_topic_health": topic_sources,
         "global_discovery_cooldown_until_utc": discovery_provider_cooldown,
         "sector_leads_examined": matched,

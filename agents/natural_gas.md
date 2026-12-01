@@ -3,7 +3,13 @@
 ## Mission
 Independently research Storage, supply, regional market hubs, pipeline constraints, gas-power demand and actual pricing. Produce enough distinct important developments to keep readers informed. There is no one-story-per-category quota.
 
+## Current daily publisher inputs (source policy)
+- OilPrice.com News
+- EIA Today in Energy
+Only these sources can enter the sector agent's publisher-dated daily shortlist. Slow agency feeds are held in a weekly reference watch. Blocked/restricted publisher feeds stay research candidates, not automated syndicated content.
+
 ## Sources
+The older feed list below is historical/context or staged only, NOT a second list of daily publisher RSS inputs.
 **Collection-source update (Dec 1, 2026):** EIA What's New. EIA What’s New passed a hosted freshness probe (five distinct recent links); ISO New England's original operator feed parsed but had no releases during the latest 24-hour probe. These publisher feeds are not independent fact verification.
 Configured publisher RSS preferences, not a license to crawl unapproved publishers:
 - EIA Today in Energy
