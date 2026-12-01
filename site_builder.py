@@ -126,6 +126,24 @@ def create_site(desk: dict, metrics: dict, health: dict, assets: Path, destinati
         if not source.is_file():
             raise FileNotFoundError(f"Required frontend asset is missing: {source}")
         shutil.copy2(source, destination / filename)
+
+    # GitHub Pages caches JS/CSS separately from index.html. A query string on
+    # the PAGE URL does not refresh stale ./app.js. Fingerprint the resources in
+    # the generated HTML, and give feed.json a build-specific cache key too.
+    page = destination / "index.html"
+    html = page.read_text(encoding="utf-8")
+    css_ref = './styles.css'
+    js_ref = './app.js'
+    if html.count(css_ref) != 1 or html.count(js_ref) != 1 or "</head>" not in html:
+        raise ValueError("Missing expected frontend asset references; refusing to publish stale assets.")
+    css_hash = hashlib.sha256((destination / "styles.css").read_bytes()).hexdigest()[:14]
+    js_hash = hashlib.sha256((destination / "app.js").read_bytes()).hexdigest()[:14]
+    feed_hash = hashlib.sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()[:14]
+    html = html.replace(css_ref, f"{css_ref}?v={css_hash}")
+    html = html.replace(js_ref, f"{js_ref}?v={js_hash}")
+    html = html.replace("</head>", f'<meta name="energybrew-build" content="{feed_hash}">\\n</head>')
+    page.write_text(html, encoding="utf-8")
+
     data_dir = destination / "data"
     data_dir.mkdir(exist_ok=True)
     (data_dir / "feed.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
