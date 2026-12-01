@@ -95,18 +95,26 @@ def evaluate(rss_state,latest_scan,coverage,agents,google,*,now=None,
     for beat in SECTOR_SOURCE_PLAN:
         info=(coverage.get("beat_health") or {}).get(beat) or {}
         publishers=info.get("independent_editorial_publisher_count",0)
+        independent_domains=info.get("independent_editorial_domain_count",0)
+        distinct_events=info.get("distinct_editorial_events_24h",0)
+        reposts=info.get("likely_republished_editorial_links_24h",0)
         count=info.get("publisher_dated_leads_24h",0)
         statuses[beat]={
             "qualified_links":count,"distinct_editorial_outlets":publishers,
+            "distinct_independent_domains":independent_domains,
+            "distinct_editorial_events":distinct_events,
+            "possible_reposts":reposts,
             "status":info.get("status","missing"),
         }
         check(checks,"sector_"+beat.lower().replace(" ","_").replace("&","and"),
               fresh_cov and publishers>=MIN_PUBLISHERS_PER_BEAT and
+              independent_domains>=MIN_PUBLISHERS_PER_BEAT and
+              distinct_events>=MIN_HEADLINES_PER_BEAT and
               count>=MIN_HEADLINES_PER_BEAT and
               info.get("status")=="publisher_diverse_research_only",
               statuses[beat],
-              f">= {MIN_PUBLISHERS_PER_BEAT} editorial feed outlets and >= {MIN_HEADLINES_PER_BEAT} publisher-dated links within 24h",
-              "Independent direct-source coverage for this sector is unproven; index hints and agency releases do not count.")
+              f">= {MIN_PUBLISHERS_PER_BEAT} independent publisher domains, >= {MIN_HEADLINES_PER_BEAT} distinct publisher-dated editorial events within 24h",
+              "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.")
     check(checks,"coverage_snapshot_matches_scan",fresh_cov,
           {"source_scan_utc":latest_scan.get("completed_utc"),
            "coverage_utc":coverage.get("generated_utc")},
