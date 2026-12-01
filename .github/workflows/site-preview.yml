@@ -183,7 +183,7 @@ jobs:
           assert 'class="mobile-nav"' in dom, "Mobile navigation missing"
           stories=expected['stories']
           assert sum(s['title'] in dom for s in stories) >= 1, "Browser did not render any collected research headline"
-          assert 'RESEARCH' in dom and 'LNG' in dom and 'GEOPOLITICS' in dom
+          assert 'research preview' in dom.lower() and 'LNG' in dom and 'Geopolitics' in dom, "Unapproved research status or sector heading missing"
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
           fi
