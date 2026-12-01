@@ -22,6 +22,9 @@ DAILY_SOURCES = (
     ("Oil & Gas 360", "https://www.oilandgas360.com/feed/"),
     ("World Nuclear News", "https://world-nuclear-news.org/rss"),
     ("Energy Connects", "https://www.energyconnects.com/feed/"),
+    # Research metadata only; no reproduction of publisher article content.
+    ("gCaptain Maritime", "https://gcaptain.com/feed/"),
+    ("Baird Maritime", "https://www.bairdmaritime.com/feed/"),
 )
 
 # Poll only weekly in an isolated regulatory/reference state file. No article
@@ -117,19 +120,19 @@ SOURCE_CANDIDATES = {
         "reason": "Blocked for direct automated collection pending permission",
     },
     "Natural Gas Intelligence": {
-        "url": "https://www.naturalgasintel.com/",
+        "url": "https://www.naturalgasintel.com/feed/",
         "beats": ["Natural Gas", "LNG"],
-        "reason": "Specialist news; access/licensing must be negotiated",
+        "reason": "Live hosted probe: 10 fresh RSS links/24h. NGI site restricts automated extraction/redistribution of content and has contractual licensing; DO NOT enable recurring commercial use without written permission",
     },
 }
 
 SECTOR_SOURCE_PLAN = {
     "Natural Gas": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
-    "LNG": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
+    "LNG": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Energy Connects", "gCaptain Maritime", "Baird Maritime"),
     "Power & Electricity": ("Utility Dive News", "Renewable Energy World", "Power Technology", "pv magazine Global", "World Nuclear News", "CleanTechnica", "Carbon Brief", "OilPrice.com News", "Energy Connects"),
-    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360", "Energy Connects"),
-    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "Offshore Technology", "Power Technology", "pv magazine Global", "World Nuclear News", "Oil & Gas 360", "Energy Connects"),
-    "Geopolitics": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Carbon Brief", "Energy Connects"),
+    "Oil & Energy": ("OilPrice.com News", "EIA Today in Energy", "Offshore Technology", "Oil & Gas 360", "Energy Connects", "gCaptain Maritime", "Baird Maritime"),
+    "Infrastructure & Investment": ("Utility Dive News", "Renewable Energy World", "Offshore Technology", "Power Technology", "pv magazine Global", "World Nuclear News", "Oil & Gas 360", "Energy Connects", "gCaptain Maritime", "Baird Maritime"),
+    "Geopolitics": ("OilPrice.com News", "Offshore Technology", "Oil & Gas 360", "Carbon Brief", "Energy Connects", "gCaptain Maritime", "Baird Maritime"),
 }
 # Original editorial reporting != a government statistical/agency publication.
 # EIA Today in Energy remains useful, but cannot satisfy a second independent
@@ -140,6 +143,7 @@ INDEPENDENT_EDITORIAL_PUBLISHERS = frozenset({
     "OilPrice.com News", "Utility Dive News", "Renewable Energy World",
     "Offshore Technology", "Power Technology", "pv magazine Global",
     "Carbon Brief", "CleanTechnica", "Oil & Gas 360", "World Nuclear News",
+    "gCaptain Maritime", "Baird Maritime",
 })
 SECTOR_MIN_INDEPENDENT_PUBLISHERS = 2
 

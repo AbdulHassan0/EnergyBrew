@@ -86,11 +86,11 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
-    "Natural Gas Intelligence": "metadata_probe_only_no_reuse_clearance",
+    "Natural Gas Intelligence": "rights_review_pending",
     "RBN Energy": "metadata_probe_only_no_reuse_clearance",
     "Hart Energy": "metadata_probe_only_no_reuse_clearance",
-    "gCaptain": "metadata_probe_only_no_reuse_clearance",
-    "Baird Maritime": "metadata_probe_only_no_reuse_clearance",
+    "gCaptain": "now_active_daily_do_not_reprobe",
+    "Baird Maritime": "now_active_daily_do_not_reprobe",
     "EnergyNow": "metadata_probe_only_no_reuse_clearance",
     "EnergyNow Canada": "metadata_probe_only_no_reuse_clearance",
     "World Energy News": "metadata_probe_only_no_reuse_clearance",

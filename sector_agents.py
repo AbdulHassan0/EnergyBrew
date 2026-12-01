@@ -53,7 +53,9 @@ PROFILE_DATA = [
       "OilPrice.com News",
       "Offshore Technology",
       "Oil & Gas 360",
-      "Energy Connects"
+      "Energy Connects",
+      "gCaptain Maritime",
+      "Baird Maritime"
     ],
     "discovery_topics": [
       "lng_exports",
@@ -109,7 +111,9 @@ PROFILE_DATA = [
       "EIA Today in Energy",
       "Offshore Technology",
       "Oil & Gas 360",
-      "Energy Connects"
+      "Energy Connects",
+      "gCaptain Maritime",
+      "Baird Maritime"
     ],
     "discovery_topics": [
       "oil_prices_supply",
@@ -138,7 +142,9 @@ PROFILE_DATA = [
       "pv magazine Global",
       "World Nuclear News",
       "Oil & Gas 360",
-      "Energy Connects"
+      "Energy Connects",
+      "gCaptain Maritime",
+      "Baird Maritime"
     ],
     "discovery_topics": [
       "gas_pipelines",
@@ -164,7 +170,9 @@ PROFILE_DATA = [
       "Offshore Technology",
       "Oil & Gas 360",
       "Carbon Brief",
-      "Energy Connects"
+      "Energy Connects",
+      "gCaptain Maritime",
+      "Baird Maritime"
     ],
     "discovery_topics": [
       "geo_energy_shipping",
