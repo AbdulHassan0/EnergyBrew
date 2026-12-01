@@ -82,6 +82,24 @@ class DeskTests(unittest.TestCase):
         self.assertEqual(by_kind["company_announcement"]["time_basis"],"third_party_release_feed_date_unverified")
         self.assertTrue(all(x["editorial_status"]=="research_only_not_approved" for x in r["stories"]))
 
+    def test_article_first_observed_after_cutoff_is_not_retroactive_news(self):
+        article=official(url="https://publisher.example.org/late-gas",
+                         title="Henry Hub natural gas pipeline supply outage reported")
+        article["first_collector_observed_utc"]=(NOW+timedelta(minutes=2)).isoformat()
+        x=assemble([article],[],[],now=NOW)
+        self.assertEqual(x["selected_research_links"],0)
+        self.assertEqual(x["unique_relevant_urls_7d"],0)
+        discovery=global_lead(url="https://publisher.example.org/late-index",
+                              title="New LNG export terminal approves major expansion")
+        discovery["first_collector_observed_utc"]=(NOW+timedelta(minutes=2)).isoformat()
+        self.assertEqual(assemble([], [discovery], [], now=NOW)["selected_research_links"],0)
+
+    def test_future_publisher_timestamp_cannot_be_displayed_as_current_news(self):
+        article=official(url="https://publisher.example.org/future",
+                         title="Henry Hub natural gas production falls after outage")
+        article["published_utc"]=(NOW+timedelta(minutes=5)).isoformat()
+        self.assertEqual(assemble([article],[],[],now=NOW)["selected_research_links"],0)
+
     def test_url_deduplicated_with_official_priority(self):
         o=official()
         d=global_lead(url=o["url"])
