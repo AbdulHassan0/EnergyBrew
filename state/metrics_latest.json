@@ -1,158 +1,124 @@
 {
-  "generated_utc": "2026-12-01T03:09:38.986730+00:00",
+  "generated_utc": "2026-12-01T07:02:39.860690+00:00",
   "status": "degraded",
   "seven_day_pilot_complete": false,
-  "history_span_days": 7.79,
-  "official_scan_runs": 16,
-  "official_successful_scans": 16,
-  "official_fully_connected_scans": 3,
-  "failing_sources": [
-    {
-      "source": "Offshore Energy News",
-      "consecutive_failures": 12,
-      "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "last_error_type": "HTTPError"
-    }
-  ],
+  "history_span_days": 7.95,
+  "official_scan_runs": 20,
+  "official_successful_scans": 20,
+  "official_fully_connected_scans": 7,
+  "failing_sources": [],
   "rss_transient_retries_8d": 9,
   "rss_recovered_sources_8d": 0,
   "latest_rss_recovered_sources": [],
   "feed_publication_activity": [
     {
-      "source": "EIA Congressional Testimony",
-      "newest_feed_published_utc": "2021-11-16T14:00:00+00:00",
-      "age_hours": 44173.2,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "EIA Presentations",
-      "newest_feed_published_utc": "2026-03-04T14:00:00+00:00",
-      "age_hours": 6517.2,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "DOE Hydrocarbons Blog",
-      "newest_feed_published_utc": "2026-10-29T20:16:57+00:00",
-      "age_hours": 774.9,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "DOE Grid Deployment",
-      "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
-      "age_hours": 756.5,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "DOE Hydrocarbons Releases",
-      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
-      "age_hours": 646.2,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "EIA Press Releases",
-      "newest_feed_published_utc": "2026-11-10T17:00:00+00:00",
-      "age_hours": 490.2,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "DOE Energy News",
-      "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
-      "age_hours": 244.3,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "ISO New England Newswire",
-      "newest_feed_published_utc": "2026-11-23T15:02:11+00:00",
-      "age_hours": 180.1,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "PJM Inside Lines",
-      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
-      "age_hours": 176.6,
-      "activity": "no_publication_in_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "Offshore Energy News",
-      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
-      "age_hours": 155.5,
+      "source": "Power Technology",
+      "newest_feed_published_utc": "2026-11-30T12:23:18+00:00",
+      "age_hours": 18.7,
       "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-11-25T00:52:03.757060+00:00"
-    },
-    {
-      "source": "European Commission DG Energy",
-      "newest_feed_published_utc": "2026-11-29T23:00:00+00:00",
-      "age_hours": 28.2,
-      "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "EIA What's New",
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "age_hours": 22.2,
-      "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "Federal Register notices",
-      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
-      "age_hours": 22.2,
-      "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
-    },
-    {
-      "source": "US NRC Nuclear News",
-      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
-      "age_hours": 17.2,
-      "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
     },
     {
       "source": "EIA Today in Energy",
       "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
-      "age_hours": 13.2,
+      "age_hours": 17.0,
       "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Offshore Technology",
+      "newest_feed_published_utc": "2026-11-30T14:09:40+00:00",
+      "age_hours": 16.9,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "World Nuclear News",
+      "newest_feed_published_utc": "2026-11-30T16:27:06+00:00",
+      "age_hours": 14.6,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
     },
     {
       "source": "Utility Dive News",
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "age_hours": 10.5,
+      "age_hours": 14.4,
       "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Carbon Brief",
+      "newest_feed_published_utc": "2026-11-30T16:53:56+00:00",
+      "age_hours": 14.1,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "gCaptain Maritime",
+      "newest_feed_published_utc": "2026-11-30T21:29:16+00:00",
+      "age_hours": 9.6,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Renewable Energy World",
+      "newest_feed_published_utc": "2026-11-30T21:34:35+00:00",
+      "age_hours": 9.5,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Oil & Gas 360",
+      "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
+      "age_hours": 8.5,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Energy Connects",
+      "newest_feed_published_utc": "2026-12-01T00:00:00+00:00",
+      "age_hours": 7.0,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "CleanTechnica",
+      "newest_feed_published_utc": "2026-12-01T05:10:54+00:00",
+      "age_hours": 1.9,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
     },
     {
       "source": "OilPrice.com News",
-      "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "age_hours": 2.2,
+      "newest_feed_published_utc": "2026-12-01T06:00:00+00:00",
+      "age_hours": 1.0,
       "activity": "publication_within_7d",
-      "last_successful_scan_utc": "2026-12-01T03:09:14.835585+00:00"
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "Baird Maritime",
+      "newest_feed_published_utc": "2026-12-01T06:27:27+00:00",
+      "age_hours": 0.6,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
+    },
+    {
+      "source": "pv magazine Global",
+      "newest_feed_published_utc": "2026-12-01T06:52:57+00:00",
+      "age_hours": 0.2,
+      "activity": "publication_within_7d",
+      "last_successful_scan_utc": "2026-12-01T07:01:44.865295+00:00"
     }
   ],
   "feed_publication_activity_counts": {
-    "no_publication_in_7d": 9,
-    "publication_within_7d": 8
+    "publication_within_7d": 14
   },
   "official_failed_scans": 0,
-  "gal_sample_runs": 60,
-  "gal_successful_samples": 59,
-  "gal_repeated_feed_payloads": 0,
+  "gal_sample_runs": 62,
+  "gal_successful_samples": 61,
+  "gal_repeated_feed_payloads": 1,
   "gal_failed_samples": 1,
   "observed_sampling_gaps": [
-    {
-      "from_utc": "2026-11-27T02:23:23.286539+00:00",
-      "to_utc": "2026-11-27T03:44:10.830110+00:00",
-      "minutes": 80.8
-    },
     {
       "from_utc": "2026-11-27T03:44:10.830110+00:00",
       "to_utc": "2026-11-27T11:07:37.740968+00:00",
@@ -297,19 +263,24 @@
       "from_utc": "2026-11-30T22:24:39.452190+00:00",
       "to_utc": "2026-12-01T03:09:35.441070+00:00",
       "minutes": 284.9
+    },
+    {
+      "from_utc": "2026-12-01T03:15:06.192257+00:00",
+      "to_utc": "2026-12-01T07:02:36.236743+00:00",
+      "minutes": 227.5
     }
   ],
   "gal_sampled_window_24h": {
     "horizon_hours": 24,
     "rolling_window_assumed_minutes": 15,
-    "potentially_sampled_minutes_upper_bound": 75.0,
-    "unobserved_minutes_at_least": 1365.0,
-    "potential_coverage_upper_bound_pct": 5.21,
+    "potentially_sampled_minutes_upper_bound": 90.0,
+    "unobserved_minutes_at_least": 1350.0,
+    "potential_coverage_upper_bound_pct": 6.25,
     "unobserved_time_spans": [
       {
-        "from_utc": "2026-11-30T03:09:38.986730+00:00",
+        "from_utc": "2026-11-30T07:02:39.860690+00:00",
         "to_utc": "2026-11-30T08:42:10.662167+00:00",
-        "minutes": 332.5
+        "minutes": 99.5
       },
       {
         "from_utc": "2026-11-30T08:57:10.662167+00:00",
@@ -333,37 +304,32 @@
       },
       {
         "from_utc": "2026-12-01T03:09:35.441070+00:00",
-        "to_utc": "2026-12-01T03:09:38.986730+00:00",
+        "to_utc": "2026-12-01T06:47:36.236743+00:00",
+        "minutes": 218.0
+      },
+      {
+        "from_utc": "2026-12-01T07:02:36.236743+00:00",
+        "to_utc": "2026-12-01T07:02:39.860690+00:00",
         "minutes": 0.1
       }
     ],
     "longest_unobserved_minutes": 386.2,
-    "successfully_timestamped_run_count": 5,
-    "repeated_identical_payload_samples_not_credited": 0,
+    "successfully_timestamped_run_count": 6,
+    "repeated_identical_payload_samples_not_credited": 1,
     "samples_without_payload_fingerprint": 0,
     "warning": "Conservative upper bound of distinct rolling-feed responses; identical payloads receive no additional window credit. Legacy samples without a hash cannot be checked. This is not verified publisher coverage or recovered news."
   },
   "gal_sampled_window_7d": {
     "horizon_hours": 168,
     "rolling_window_assumed_minutes": 15,
-    "potentially_sampled_minutes_upper_bound": 795.0,
-    "unobserved_minutes_at_least": 9285.0,
-    "potential_coverage_upper_bound_pct": 7.89,
+    "potentially_sampled_minutes_upper_bound": 780.0,
+    "unobserved_minutes_at_least": 9300.0,
+    "potential_coverage_upper_bound_pct": 7.74,
     "unobserved_time_spans": [
       {
-        "from_utc": "2026-11-24T03:09:38.986730+00:00",
-        "to_utc": "2026-11-24T04:36:47.648452+00:00",
-        "minutes": 87.1
-      },
-      {
-        "from_utc": "2026-11-24T04:51:47.648452+00:00",
-        "to_utc": "2026-11-24T05:43:18.328200+00:00",
-        "minutes": 51.5
-      },
-      {
-        "from_utc": "2026-11-24T05:58:18.328200+00:00",
+        "from_utc": "2026-11-24T07:02:39.860690+00:00",
         "to_utc": "2026-11-24T14:43:38.290540+00:00",
-        "minutes": 525.3
+        "minutes": 461.0
       },
       {
         "from_utc": "2026-11-24T14:58:38.290540+00:00",
@@ -617,23 +583,28 @@
       },
       {
         "from_utc": "2026-12-01T03:09:35.441070+00:00",
-        "to_utc": "2026-12-01T03:09:38.986730+00:00",
+        "to_utc": "2026-12-01T06:47:36.236743+00:00",
+        "minutes": 218.0
+      },
+      {
+        "from_utc": "2026-12-01T07:02:36.236743+00:00",
+        "to_utc": "2026-12-01T07:02:39.860690+00:00",
         "minutes": 0.1
       }
     ],
-    "longest_unobserved_minutes": 525.3,
-    "successfully_timestamped_run_count": 53,
-    "repeated_identical_payload_samples_not_credited": 0,
+    "longest_unobserved_minutes": 461.0,
+    "successfully_timestamped_run_count": 52,
+    "repeated_identical_payload_samples_not_credited": 1,
     "samples_without_payload_fingerprint": 0,
     "warning": "Conservative upper bound of distinct rolling-feed responses; identical payloads receive no additional window credit. Legacy samples without a hash cannot be checked. This is not verified publisher coverage or recovered news."
   },
-  "seven_day_start_gap_minutes": 102.1,
+  "seven_day_start_gap_minutes": 476.0,
   "latest_gal_age_minutes": 0.1,
   "expected_gal_interval_minutes": 10,
-  "latest_official_scan_utc": "2026-12-01T03:09:14.835585+00:00",
-  "latest_official_attempt_utc": "2026-12-01T03:09:14.835585+00:00",
-  "latest_gal_attempt_utc": "2026-12-01T03:09:29.191664+00:00",
-  "latest_gal_sample_utc": "2026-12-01T03:09:35.441070+00:00",
+  "latest_official_scan_utc": "2026-12-01T07:01:44.865295+00:00",
+  "latest_official_attempt_utc": "2026-12-01T07:01:44.865295+00:00",
+  "latest_gal_attempt_utc": "2026-12-01T07:02:27.684752+00:00",
+  "latest_gal_sample_utc": "2026-12-01T07:02:36.236743+00:00",
   "daily": [
     {
       "date_utc": "2026-11-25",
@@ -700,10 +671,10 @@
       "official_scans": 2,
       "gal_samples": 8,
       "publisher_timestamped_official_links": 1,
-      "specialist_publisher_timestamped_links": 5,
+      "specialist_publisher_timestamped_links": 11,
       "grid_operator_primary_timestamped_links": 0,
       "high_signal_official_links": 0,
-      "gdelt_index_first_seen_urls": 130,
+      "gdelt_index_first_seen_urls": 144,
       "press_release_feed_date_urls": 1,
       "scanning_observed": true,
       "successful_official_scans": 2,
@@ -715,11 +686,11 @@
       "official_scans": 1,
       "gal_samples": 6,
       "publisher_timestamped_official_links": 7,
-      "specialist_publisher_timestamped_links": 28,
+      "specialist_publisher_timestamped_links": 90,
       "grid_operator_primary_timestamped_links": 0,
-      "high_signal_official_links": 3,
-      "gdelt_index_first_seen_urls": 118,
-      "press_release_feed_date_urls": 19,
+      "high_signal_official_links": 0,
+      "gdelt_index_first_seen_urls": 157,
+      "press_release_feed_date_urls": 28,
       "scanning_observed": true,
       "successful_official_scans": 1,
       "successful_gal_samples": 6,
@@ -727,23 +698,24 @@
     },
     {
       "date_utc": "2026-12-01",
-      "official_scans": 1,
-      "gal_samples": 1,
+      "official_scans": 5,
+      "gal_samples": 3,
       "publisher_timestamped_official_links": 0,
-      "specialist_publisher_timestamped_links": 2,
+      "specialist_publisher_timestamped_links": 26,
       "grid_operator_primary_timestamped_links": 0,
       "high_signal_official_links": 0,
-      "gdelt_index_first_seen_urls": 6,
-      "press_release_feed_date_urls": 0,
+      "gdelt_index_first_seen_urls": 42,
+      "press_release_feed_date_urls": 2,
       "scanning_observed": true,
-      "successful_official_scans": 1,
-      "successful_gal_samples": 1,
+      "successful_official_scans": 5,
+      "successful_gal_samples": 3,
       "successful_scanning_observed": true
     }
   ],
   "warnings": [
-    "53 observed GAL intervals exceeded 15 minutes",
-    "24h GAL sampled-window coverage upper bound is 5.21% (1365.0 min not sampled)",
+    "52 observed GAL intervals exceeded 15 minutes",
+    "1 identical GAL payload re-polls received no additional time-coverage credit",
+    "24h GAL sampled-window coverage upper bound is 6.25% (1350.0 min not sampled)",
     "13 RSS scans had incomplete source connectivity",
     "Seven-day GAL pilot start has an unobserved index window",
     "Seven-day operating pilot is not yet complete"

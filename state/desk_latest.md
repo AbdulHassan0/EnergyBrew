@@ -2,18 +2,18 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-01T04:20:31.776793+00:00
-Distinct relevant URLs in retained data: **1070**
+Generated (UTC): 2026-12-01T07:02:37.489590+00:00
+Distinct relevant URLs in retained data: **1091**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **1**
-Specialist-publisher timestamped links within 24h: **58**
+Specialist-publisher timestamped links within 24h: **60**
 Grid-operator original timestamped links within 24h: **0**
-Likely duplicate links suppressed in the selection: **2**
+Likely duplicate links suppressed in the selection: **0**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **11** / 18 maximum.
+Publisher-dated priority leads: **13** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **2**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
@@ -24,32 +24,36 @@ No source text is available here to write evidence-backed summaries; none is aut
    - Research lead only; original facts and two-sentence summary still require review.
 2. **[Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html)** — Oil & Energy | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-3. **[U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
+3. **[Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-4. **[SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)** — Power & Electricity | Utility Dive News | specialist_publisher_rss_timestamp
+4. **[U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-5. **[EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
+5. **[SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)** — Power & Electricity | Utility Dive News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-6. **[Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production)** — Oil & Energy | Baird Maritime | specialist_publisher_rss_timestamp
+6. **[Japan opens talks with South Korea on LNG carrier construction restart](https://www.bairdmaritime.com/shipping/tankers/gas/japan-lng-carrier-restart-talks)** — LNG | Baird Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-7. **[Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+7. **[The U.S. will break 10% of electricity from solar in the coming months](https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-8. **[U.S. emergency oil reserves fall to a 44-year low](https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+8. **[Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production)** — Oil & Energy | Baird Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-9. **[Taiwan votes in favour of return to nuclear energy](https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy)** — Power & Electricity | World Nuclear News | specialist_publisher_rss_timestamp
+9. **[Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-10. **[Palisades enters cold shutdown on road to restart](https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart)** — Power & Electricity | World Nuclear News | specialist_publisher_rss_timestamp
+10. **[EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-11. **[El Niño Is Spoiling the Party for Natural Gas Bulls](https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html)** — Natural Gas | OilPrice.com News | specialist_publisher_rss_timestamp
+11. **[U.S. emergency oil reserves fall to a 44-year low](https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+   - Research lead only; original facts and two-sentence summary still require review.
+12. **[Taiwan votes in favour of return to nuclear energy](https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy)** — Power & Electricity | World Nuclear News | specialist_publisher_rss_timestamp
+   - Research lead only; original facts and two-sentence summary still require review.
+13. **[The role of AI, natural gas and ESG in the future energy mix](https://www.energyconnects.com/opinion/interviews/2026/november/the-role-of-ai-natural-gas-and-esg-in-the-future-energy-mix)** — Natural Gas | Energy Connects | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Discovery-only leads requiring verification
 
 1. [XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project](https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project) — LNG | INDEX TIME ONLY
-2. [Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd](https://www.trend.az/iran/4252354.html) — Oil & Energy | INDEX TIME ONLY
-3. [Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban) — Geopolitics | INDEX TIME ONLY
-4. [​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears](https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears) — Oil & Energy | INDEX TIME ONLY
-5. [Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms) — Geopolitics | INDEX TIME ONLY
+2. [Mine-Strike Reports Deepen Strait of Hormuz Shipping Fears / EconoTimes](https://econotimes.com/Mine-Strike-Reports-Deepen-Strait-of-Hormuz-Shipping-Fears-1782006) — Geopolitics | INDEX TIME ONLY
+3. [Russia Strikes Ukrainian Rail, Energy and Logistics Targets Overnight](https://sputnikglobe.com/20261201/russia-strikes-ukrainian-rail-energy-and-logistics-targets-overnight-1125167996.html) — Geopolitics | INDEX TIME ONLY
+4. [Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd](https://www.trend.az/iran/4252354.html) — Oil & Energy | INDEX TIME ONLY
+5. [​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears](https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears) — Oil & Energy | INDEX TIME ONLY
 6. [Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848) — Power & Electricity | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **2**.
@@ -63,9 +67,9 @@ Date-only regulatory leads held for separate review: **0**.
 
 ## Held from the main shortlist (review watch only)
 
-**306** source-linked leads withheld from the public research shortlist.
+**304** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=203, low_commercial_impact=16, reference_source_no_daily_news=10, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=3, translation_and_source_review=79
+Hold reasons: energy_market_exposure_inferred=200, low_commercial_impact=16, reference_source_no_daily_news=10, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=3, translation_and_source_review=80
 
 - [NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant](https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf) — Power & Electricity | reference_source_no_daily_news
 - [ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block](https://www.offshore-energy.biz/2026/11/24/exxonmobil-signs-off-on-dollar4-billion-fid-as-new-discovery-signals-more-oil-potential-at-angolan-offshore-block) — Oil & Energy | reference_source_no_daily_news
@@ -76,6 +80,7 @@ Hold reasons: energy_market_exposure_inferred=203, low_commercial_impact=16, ref
 - [$2.3 billion integrated LNG-to-power project on the development agenda in South Africa](https://www.offshore-energy.biz/2026/11/24/dollar23-billion-integrated-lng-to-power-project-on-the-development-agenda-in-south-africa) — LNG | reference_source_no_daily_news
 - [Analisi Tecnica: Brent Crude Oil del 27/11/2026](https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Buy BPCL, IOCL shares as crude oil prices fall, risk reward favourable, says Jefferies - BusinessToday](https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26) — Oil & Energy | low_commercial_impact
+- [Baghaei likens Bessent's Iran financial war pride to Hitler's naval blockade, accuses US of](http://www.britainnews.net/news/279476365/baghaei-likens-bessent-iran-financial-war-pride-to-hitler-naval-blockade-accuses-us-of-economic-terrorism) — Geopolitics | energy_market_exposure_inferred
 - [Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation](https://news3lv.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu) — Geopolitics | energy_market_exposure_inferred
 - [Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation](https://abc6onyourside.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu) — Geopolitics | energy_market_exposure_inferred
 - [Iran warns "any point used to attack will be legitimate targets", calls US naval blockade "act of aggression"](https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852) — Geopolitics | energy_market_exposure_inferred
@@ -90,7 +95,6 @@ Hold reasons: energy_market_exposure_inferred=203, low_commercial_impact=16, ref
 - [Trump's message to Israel: Government first, then a strike on Iran](https://www.israelnationalnews.com/news/437459) — Geopolitics | energy_market_exposure_inferred
 - [Trump says Israel should avoid attacks on Iran until new government is formed, reports Axios](http://www.bignewsnetwork.com/news/279474863/trump-says-israel-should-avoid-attacks-on-iran-until-new-government-is-formed-reports-axios) — Geopolitics | energy_market_exposure_inferred
 - [US military fires on ship violating Iran blockade](https://mobile.naharnet.com/stories/en/324079-us-military-fires-on-ship-violating-iran-blockade) — Geopolitics | energy_market_exposure_inferred
-- [Donald Trump: Israel must wait for stable gov't before launching new strikes on Iran / The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-916589) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -98,68 +102,66 @@ Hold reasons: energy_market_exposure_inferred=203, low_commercial_impact=16, ref
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T19:23:09+00:00). Editorial status: **unapproved**.
 2. **[Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T12:30:00+00:00). Editorial status: **unapproved**.
-3. **[Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html)** — Geopolitics | official_rss | score 90
+3. **[Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html)** — Geopolitics | official_rss | score 90
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T06:00:00+00:00). Editorial status: **unapproved**.
+4. **[Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T18:00:00+00:00). Editorial status: **unapproved**.
-4. **[U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz)** — Geopolitics | official_rss | score 90
+5. **[U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T16:42:32+00:00). Editorial status: **unapproved**.
-5. **[Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html)** — Geopolitics | official_rss | score 90
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T11:30:00+00:00). Editorial status: **unapproved**.
-   - 1 likely same-event publisher links preserved for review (not independent corroboration).
-6. **[Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition)** — Oil & Energy | official_rss | score 60
+6. **[The U.S. will break 10% of electricity from solar in the coming months](https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months)** — Power & Electricity | official_rss | score 60
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T05:59:41+00:00). Editorial status: **unapproved**.
+7. **[Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition)** — Oil & Energy | official_rss | score 60
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T21:30:22+00:00). Editorial status: **unapproved**.
-7. **[Taiwan votes in favour of return to nuclear energy](https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy)** — Power & Electricity | official_rss | score 60
+8. **[Taiwan votes in favour of return to nuclear energy](https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy)** — Power & Electricity | official_rss | score 60
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T16:27:06+00:00). Editorial status: **unapproved**.
-8. **[SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)** — Power & Electricity | official_rss | score 60
+9. **[SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853)** — Power & Electricity | official_rss | score 60
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T13:38:18+00:00). Editorial status: **unapproved**.
-9. **[Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production)** — Oil & Energy | official_rss | score 57
+10. **[Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T01:47:06+00:00). Editorial status: **unapproved**.
-10. **[U.S. emergency oil reserves fall to a 44-year low](https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low)** — Oil & Energy | official_rss | score 57
+11. **[U.S. emergency oil reserves fall to a 44-year low](https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T22:30:07+00:00). Editorial status: **unapproved**.
-11. **[OPEC+ divisions expose uncertainty over future oil supply](https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply)** — Oil & Energy | official_rss | score 57
+12. **[OPEC+ divisions expose uncertainty over future oil supply](https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T18:30:00+00:00). Editorial status: **unapproved**.
-12. **[Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste](https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project)** — Oil & Energy | official_rss | score 57
+13. **[Oil and gas contractors turn to niche growth avenues as their core market shrinks](https://www.offshore-technology.com/analyst-comment/oil-gas-contractors-niche-growth)** — Oil & Energy | official_rss | score 57
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T14:09:40+00:00). Editorial status: **unapproved**.
+14. **[Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste](https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T07:24:22+00:00). Editorial status: **unapproved**.
-13. **[StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia](http://www.philippinetimes.com/news/279467160/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia)** — Power & Electricity | global_discovery | score 100
+15. **[Crude oil price today : Brent futures gain as OPEC+ delays 2027 production decision](https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-as-opec-delays-2027-production-decision/article71759722.ece)** — Oil & Energy | global_discovery | score 100
+   - Timestamp basis: discovery_index_first_seen_only (2026-11-30T05:15:00+00:00). Editorial status: **unapproved**.
+16. **[StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia](http://www.philippinetimes.com/news/279467160/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:47:00+00:00). Editorial status: **unapproved**.
-14. **[Crude oil prices near $97 as West Asia tensions revive supply fears; OPEC+ meeting in focus](https://economictimes.indiatimes.com/markets/commodities/crude-oil-prices-near-97-as-west-asia-tensions-revive-supply-fears-opec-meeting-in-focus/articleshow/136222227.cms)** — Oil & Energy | global_discovery | score 100
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T13:01:00+00:00). Editorial status: **unapproved**.
-15. **[India Power Sector Investment Hits ₹50,241 Crore in Q3 2026 as Solar, Battery Storage and Grid Projects Expand - GreentechLead](https://greentechlead.com/renewable-energy/india-power-sector-investment-hits-%E2%82%B950241-crore-in-q3-2026-as-solar-battery-storage-and-grid-projects-expand-56402)** — Power & Electricity | global_discovery | score 100
+17. **[India Power Sector Investment Hits ₹50,241 Crore in Q3 2026 as Solar, Battery Storage and Grid Projects Expand - GreentechLead](https://greentechlead.com/renewable-energy/india-power-sector-investment-hits-%E2%82%B950241-crore-in-q3-2026-as-solar-battery-storage-and-grid-projects-expand-56402)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T03:32:00+00:00). Editorial status: **unapproved**.
-16. **[U.S. Crude Oil Inventories See Further Upside](https://www.finanzen.ch/nachrichten/rohstoffe/u-s-crude-oil-inventories-see-further-upside-1036800531)** — Oil & Energy | global_discovery | score 100
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-25T18:02:00+00:00). Editorial status: **unapproved**.
-17. **[Mumbai: BMC’s G-South Ward Saves ₹1.10 Lakh As Solar Power Cuts Electricity Bills By 47.73 Per Cent Across 8 Civic Properties](https://www.freepressjournal.in/mumbai/mumbai-bmcs-g-south-ward-saves-110-lakh-as-solar-power-cuts-electricity-bills-by-4773-per-cent-across-8-civic-properties)** — Power & Electricity | global_discovery | score 100
+18. **[Mumbai: BMC’s G-South Ward Saves ₹1.10 Lakh As Solar Power Cuts Electricity Bills By 47.73 Per Cent Across 8 Civic Properties](https://www.freepressjournal.in/mumbai/mumbai-bmcs-g-south-ward-saves-110-lakh-as-solar-power-cuts-electricity-bills-by-4773-per-cent-across-8-civic-properties)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-25T14:32:00+00:00). Editorial status: **unapproved**.
-18. **[EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)** — Power & Electricity | official_rss | score 54
+19. **[EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)** — Power & Electricity | official_rss | score 54
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T12:03:11+00:00). Editorial status: **unapproved**.
-19. **[US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html)** — Geopolitics | global_discovery | score 90
+20. **[Russia Strikes Ukrainian Rail, Energy and Logistics Targets Overnight](https://sputnikglobe.com/20261201/russia-strikes-ukrainian-rail-energy-and-logistics-targets-overnight-1125167996.html)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-01T06:47:00+00:00). Editorial status: **unapproved**.
+21. **[Mine-Strike Reports Deepen Strait of Hormuz Shipping Fears / EconoTimes](https://econotimes.com/Mine-Strike-Reports-Deepen-Strait-of-Hormuz-Shipping-Fears-1782006)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-01T06:46:00+00:00). Editorial status: **unapproved**.
+22. **[US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T15:31:00+00:00). Editorial status: **unapproved**.
-20. **[Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms)** — Geopolitics | global_discovery | score 90
+23. **[Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T12:32:00+00:00). Editorial status: **unapproved**.
-21. **[US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says](https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T08:46:00+00:00). Editorial status: **unapproved**.
-22. **[US military fires at a ship that violated blockade of Iranian ports / Hellenic Shipping News Worldwide](https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T00:16:00+00:00). Editorial status: **unapproved**.
-23. **[Two Oil Tankers Strike Mines in Strait of Hormuz - IRGC](https://sputnikglobe.com/20261129/two-oil-tankers-strike-mines-in-strait-of-hormuz---irgc-1125160077.html)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-29T13:46:00+00:00). Editorial status: **unapproved**.
-24. **[Sahaj Solar Ltd Receives Letter of Award from Central Electricity Board, Mauritius for Hybrid Renewable Energy Projects](https://www.equitybulls.com/news/379775/sahaj-solar-ltd-receives-letter-award-central-electricity)** — Power & Electricity | global_discovery | score 90
+24. **[Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T12:32:00+00:00). Editorial status: **unapproved**.
+25. **[Sahaj Solar Ltd Receives Letter of Award from Central Electricity Board, Mauritius for Hybrid Renewable Energy Projects](https://www.equitybulls.com/news/379775/sahaj-solar-ltd-receives-letter-award-central-electricity)** — Power & Electricity | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:46:00+00:00). Editorial status: **unapproved**.
-25. **[Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom](https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html)** — Natural Gas | official_rss | score 72
+26. **[Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom](https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html)** — Natural Gas | official_rss | score 72
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-25T06:45:00+00:00). Editorial status: **unapproved**.
-26. **[TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing](https://www.newswire.com/news/tgi-solar-power-group-announces-pre-launch-of-tgi-gridnexus-a-two-22911581)** — Power & Electricity | company_announcement | score 100
-   - Timestamp basis: third_party_release_feed_date_unverified (2026-11-30T21:15:00+00:00). Editorial status: **unapproved**.
-   - 1 likely same-event publisher links preserved for review (not independent corroboration).
-27. **[XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project](https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project)** — LNG | global_discovery | score 81
+27. **[Japan opens talks with South Korea on LNG carrier construction restart](https://www.bairdmaritime.com/shipping/tankers/gas/japan-lng-carrier-restart-talks)** — LNG | official_rss | score 45
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T05:51:20+00:00). Editorial status: **unapproved**.
+28. **[The role of AI, natural gas and ESG in the future energy mix](https://www.energyconnects.com/opinion/interviews/2026/november/the-role-of-ai-natural-gas-and-esg-in-the-future-energy-mix)** — Natural Gas | official_rss | score 39
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T00:00:00+00:00). Editorial status: **unapproved**.
+29. **[XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project](https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project)** — LNG | global_discovery | score 81
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T15:32:00+00:00). Editorial status: **unapproved**.
-28. **[Petronas takes FID on latest floating LNG project](https://www.upstreamonline.com/field-development/petronas-takes-fid-on-latest-floating-lng-project/2-1-2080440)** — LNG | global_discovery | score 81
+30. **[Petronas takes FID on latest floating LNG project](https://www.upstreamonline.com/field-development/petronas-takes-fid-on-latest-floating-lng-project/2-1-2080440)** — LNG | global_discovery | score 81
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T03:32:00+00:00). Editorial status: **unapproved**.
-29. **[Trungnam to supply gas turbine for Ca Na LNG project](https://www.lngindustry.com/liquid-natural-gas/25112026/trungnam-to-supply-gas-turbine-for-ca-na-lng-project)** — LNG | global_discovery | score 81
+31. **[Trungnam to supply gas turbine for Ca Na LNG project](https://www.lngindustry.com/liquid-natural-gas/25112026/trungnam-to-supply-gas-turbine-for-ca-na-lng-project)** — LNG | global_discovery | score 81
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-25T14:31:00+00:00). Editorial status: **unapproved**.
-30. **[CIP secures funding for La Alegría Solar project in Mexico](https://www.power-technology.com/news/cip-funding-la-alegria-solar-project-mexico)** — Infrastructure & Investment | official_rss | score 30
+32. **[CIP secures funding for La Alegría Solar project in Mexico](https://www.power-technology.com/news/cip-funding-la-alegria-solar-project-mexico)** — Infrastructure & Investment | official_rss | score 30
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T12:23:18+00:00). Editorial status: **unapproved**.
-31. **[Russia, Türkiye extend natural gas supply deal for another three years / News.az](https://news.az/news/russia-turkiye-extend-natural-gas-supply-deal-for-another-three-years)** — Natural Gas | global_discovery | score 72
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T11:01:00+00:00). Editorial status: **unapproved**.
-32. **[Renewable natural gas production facility planned for Randolph County - Inside INdiana Business](https://www.insideindianabusiness.com/articles/renewable-natural-gas-production-facility-planned-for-randolph-county)** — Natural Gas | global_discovery | score 72
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-24T23:46:00+00:00). Editorial status: **unapproved**.
 
 ## Coverage gaps
 
