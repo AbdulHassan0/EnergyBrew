@@ -141,7 +141,7 @@ def create_site(desk: dict, metrics: dict, health: dict, assets: Path, destinati
     feed_hash = hashlib.sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()[:14]
     html = html.replace(css_ref, f"{css_ref}?v={css_hash}")
     html = html.replace(js_ref, f"{js_ref}?v={js_hash}")
-    html = html.replace("</head>", f'<meta name="energybrew-build" content="{feed_hash}">\\n</head>')
+    html = html.replace("</head>", f'<meta name="energybrew-build" content="{feed_hash}">' + chr(10) + "</head>")
     page.write_text(html, encoding="utf-8")
 
     data_dir = destination / "data"
