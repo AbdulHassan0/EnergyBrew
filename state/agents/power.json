@@ -1,0 +1,172 @@
+{
+  "agent": "power",
+  "beat": "Power & Electricity",
+  "mission": "Electricity markets, grid reliability, generation, transmission, large loads and data-center demand.",
+  "prompt_path": "agents/power.md",
+  "prompt_sha256_prefix": "a2d13ce01dca7822",
+  "preferred_sources": [
+    "PJM Inside Lines",
+    "Utility Dive News",
+    "EIA Today in Energy",
+    "DOE Grid Deployment",
+    "US NRC Nuclear News"
+  ],
+  "discovery_topic_research_plan": [
+    "power_markets",
+    "data_centers",
+    "renewables_nuclear"
+  ],
+  "snapshot_sha": "b13c41744dd158d2cf7778eab5221e84935ff1fe",
+  "generated_utc": "2026-12-01T02:59:31.851239+00:00",
+  "status": "independent_metadata_research_only_unapproved",
+  "publisher_dated_candidates": [],
+  "publisher_dated_count": 0,
+  "index_only_review": [
+    {
+      "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
+      "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
+      "category": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "aa.com.tr",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 91,
+      "sector_signals": [
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
+      "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
+      "category": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "londonlovesbusiness.com",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 81,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "U.S. Army Seeks Power Generation and Data Center Development at Nine Bases",
+      "url": "https://natlawreview.com/article/us-army-seeks-power-generation-and-data-center-development-nine-bases",
+      "category": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "natlawreview.com",
+      "observed_time_utc": "2026-11-30T08:46:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 62,
+      "sector_signals": [
+        "sector_priority_2",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory",
+      "url": "https://tradearabia.com:443/News/490641/Siemens-Energy-signs-$1.5bn-Saudi-grid-deal-expands-Dammam-factory/OGN",
+      "category": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "tradearabia.com",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 48,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory",
+          "url": "https://tradearabia.com:443/News/490641/Siemens-Energy-signs-%241.5bn-Saudi-grid-deal-expands-Dammam-factory",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
+    }
+  ],
+  "issuer_claims_review": [
+    {
+      "title": "Why Australia’s Electricity Grid Is Waiting on Factories, Not Policy",
+      "url": "https://news.marketersmedia.com/why-australias-electricity-grid-is-waiting-on-factories-not-policy/89211163",
+      "category": "Power & Electricity",
+      "source": "Press Release Feed",
+      "source_class": "unclassified",
+      "origin": "company_announcement",
+      "domain": "news.marketersmedia.com",
+      "observed_time_utc": "2026-11-30T10:34:36+00:00",
+      "first_collector_observed_utc": "2026-11-30T15:43:27.520622+00:00",
+      "time_basis": "third_party_release_feed_date_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 51,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    }
+  ],
+  "regulatory_date_only_review": [],
+  "source_health": {
+    "PJM Inside Lines": {
+      "state": "last_scan_failed",
+      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "Utility Dive News": {
+      "state": "previously_connected",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "EIA Today in Energy": {
+      "state": "previously_connected",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "DOE Grid Deployment": {
+      "state": "previously_connected",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "rate_limit_cooldown_until_utc": null
+    },
+    "US NRC Nuclear News": {
+      "state": "previously_connected",
+      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "rate_limit_cooldown_until_utc": null
+    }
+  },
+  "sector_leads_examined": 349,
+  "excluded_reason_counts": {
+    "outside_research_window": 278,
+    "below_materiality_threshold": 65
+  },
+  "potential_same_event_duplicates": 0,
+  "gaps": [
+    "no_qualifying_publisher_dated_story",
+    "direct_source_coverage_incomplete"
+  ],
+  "model_used": false,
+  "summaries_written": 0,
+  "source_text_available": false,
+  "publication_approved": false
+}
