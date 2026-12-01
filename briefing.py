@@ -15,7 +15,8 @@ from urllib.parse import urlsplit
 
 STATUS = "source_reviewed_draft_not_approved"
 FIELDS = ("summary", "market_takeaway", "watch")
-MAX_CHARS = {"summary": 460, "market_takeaway": 320, "watch": 220}
+MAX_CHARS = {"summary": 240, "market_takeaway": 190, "watch": 220}
+MAX_WORDS = {"summary": 40, "market_takeaway": 30, "watch": 40}
 SIGNAL_KINDS = frozenset(("Forecast", "Investment decision", "Negotiation",
                          "Reported possibility", "Company plan", "Approved grid plan",
                          "Preliminary vote", "Reported disruption"))
@@ -36,7 +37,7 @@ def clean_field(value, field):
     if not isinstance(value, str):
         raise ValueError(f"Missing briefing field: {field}")
     cleaned = " ".join(value.strip().split())
-    if (len(cleaned) < 25 or len(cleaned) > MAX_CHARS[field] or
+    if (len(cleaned) < 25 or len(cleaned) > MAX_CHARS[field] or len(cleaned.split()) > MAX_WORDS[field] or
             "<" in cleaned or ">" in cleaned or "\\x00" in cleaned):
         raise ValueError(f"Briefing field does not meet source-draft bounds: {field}")
     return cleaned

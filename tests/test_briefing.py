@@ -10,12 +10,26 @@ ROOT=Path(__file__).resolve().parent.parent
 REGISTRY=json.loads((ROOT/"editorial"/"briefs.json").read_text(encoding="utf-8"))
 
 class BriefingTests(unittest.TestCase):
-    def test_eight_real_source_read_drafts_are_valid_but_not_approved(self):
+    def test_source_read_drafts_are_valid_but_not_approved(self):
         briefs=load_registry(REGISTRY)
-        self.assertEqual(len(briefs),8)
+        self.assertEqual(len(briefs),len(REGISTRY['briefs']))
+        self.assertGreater(len(briefs),0)
         self.assertTrue(all(v["brief_status"]==STATUS for v in briefs.values()))
         self.assertTrue(all(v["evidence_url"]==url for url,v in briefs.items()))
         self.assertNotIn("newsletter_approved",json.dumps(REGISTRY).lower())
+
+    def test_concise_market_copy_bounds(self):
+        for field, limit in (("summary",40),("market_takeaway",30)):
+            raw=copy.deepcopy(REGISTRY)
+            raw["briefs"][0][field]="gas "*(limit+1)
+            with self.assertRaisesRegex(ValueError,"bounds"):
+                load_registry(raw)
+
+    def test_live_metadata_cannot_supply_its_own_brief(self):
+        js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")
+        self.assertIn("delete clean[key]",js)
+        self.assertIn("return clean;",js)
+        self.assertNotIn('make("p", "story-watch")',js)
 
     def test_matching_title_url_and_publisher_time_required(self):
         first=REGISTRY["briefs"][0]

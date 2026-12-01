@@ -49,10 +49,16 @@
     }
   }
   function applyBuiltBrief(story) {
+    // Strip all untrusted editorial fields before applying an exact packaged match.
+    const clean = { ...story };
+    for (const key of ["summary", "market_takeaway", "watch", "key_signal", "signal_kind",
+      "market_lens", "time_horizon", "event_group", "source_review_date", "evidence_url", "brief_status"]) {
+      delete clean[key];
+    }
     const brief = sourceReadBriefs.get(story.url);
     if (!brief || brief.title !== story.title ||
-        brief.observed !== story.observed_time_utc) return story;
-    return { ...story, summary: brief.summary, market_takeaway: brief.market_takeaway,
+        brief.observed !== story.observed_time_utc) return clean;
+    return { ...clean, summary: brief.summary, market_takeaway: brief.market_takeaway,
       watch: brief.watch, key_signal: brief.key_signal, signal_kind: brief.signal_kind,
       market_lens: brief.market_lens, time_horizon: brief.time_horizon,
       event_group: brief.event_group, source_review_date: brief.source_review_date,
