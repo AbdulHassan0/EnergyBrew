@@ -7,14 +7,14 @@ from site_builder import build_data, create_site, export_story, read_json, safe_
 
 SAMPLE = {"generated_utc":"2026-11-18T19:13:00+00:00",
           "unique_relevant_urls_7d":2,
-          "selected_topic_coverage_counts":{"Natural Gas & LNG":1},
+          "selected_topic_coverage_counts":{"Natural Gas":1},
           "stories":[
               {"title":"  Test gas headline  ","url":"https://www.eia.gov/article","source":"EIA",
-               "domain":"eia.gov","category":"Natural Gas & LNG","coverage_themes":["Natural Gas & LNG"],
+               "domain":"eia.gov","category":"Natural Gas","coverage_themes":["Natural Gas"],
                "origin":"official_rss","observed_time_utc":"2026-11-18T14:00:00+00:00",
                "publisher_time_verified":True},
               {"title":"Duplicate story","url":"https://www.eia.gov/article",
-               "category":"Natural Gas & LNG","origin":"official_rss"},
+               "category":"Natural Gas","origin":"official_rss"},
               {"title":"Unsafe","url":"javascript:alert(1)","origin":"global_discovery"}
           ]}
 
@@ -35,6 +35,16 @@ class SiteBuilderTests(unittest.TestCase):
         result = build_data(SAMPLE)
         self.assertEqual(len(result["stories"]),1)
         self.assertEqual(result["stories"][0]["title"],"Test gas headline")
+
+    def test_six_beats_preserve_correct_classification(self):
+        self.assertEqual(export_story(dict(SAMPLE["stories"][0], category="LNG"))["category"], "LNG")
+        self.assertEqual(export_story(dict(SAMPLE["stories"][0], category="Geopolitics"))["category"], "Geopolitics")
+        self.assertEqual(export_story(dict(SAMPLE["stories"][0], category="Natural Gas"))["category"], "Natural Gas")
+        self.assertIsNone(export_story(dict(SAMPLE["stories"][0], category="Unknown")))
+        self.assertEqual(len(build_data({"stories": [
+            dict(SAMPLE["stories"][0], category=c, url="https://example.com/" + str(i))
+            for i, c in enumerate(("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"))
+        ]})["stories"]), 6)
 
     def test_missing_data_fails_closed(self):
         with self.assertRaises(ValueError):
