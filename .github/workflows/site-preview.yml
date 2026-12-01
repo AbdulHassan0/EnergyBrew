@@ -92,7 +92,17 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Allow Pages artifact metadata to become visible
+        run: sleep 10
       - name: Deploy frontend website
+        id: pages_deploy_first
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait and retry a transient GitHub Pages artifact metadata failure
+        if: ${{ steps.pages_deploy_first.outcome == 'failure' }}
+        run: sleep 20
+      - name: Retry frontend website deployment
+        if: ${{ steps.pages_deploy_first.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
       - name: Verify the public website actually serves the deployed six-sector feed
         shell: bash
