@@ -42,7 +42,11 @@
   }
   function originDate(story) {
     const definition = ORIGIN[story.origin];
-    return (definition ? definition.date : "Observed") + " · " + timeText(story.observed_time_utc, false);
+    const basis = story.time_basis || "";
+    const label = basis.includes("unverified") || story.origin === "global_discovery" ? "Index time, not publication date" :
+      story.origin === "company_announcement" ? "Release-feed date, unverified" :
+      (definition ? definition.date : "Source timestamp");
+    return label + " · " + timeText(story.observed_time_utc, false);
   }
   function link(story, label, klass) {
     const a = make("a", klass || "article-link", label);
@@ -98,21 +102,11 @@
     return article;
   }
   function morningCut(stories) {
-    // Up to three ranked, unique source leads per beat. Do not pad thin beats.
-    const selected = [];
-    const seen = new Set();
-    for (const category of CATEGORIES) {
-      let count = 0;
-      for (const story of stories) {
-        if (count >= 3) break;
-        const tags = Array.isArray(story.coverage_themes) ? story.coverage_themes : [story.category];
-        if (!tags.includes(category) || seen.has(story.id)) continue;
-        selected.push(story);
-        seen.add(story.id);
-        count++;
-      }
-    }
-    return selected;
+    // Keep each beat's own stories in its own section. Cross-beat themes
+    // remain available in the full research desk, not duplicate morning slots.
+    return CATEGORIES.flatMap((category) =>
+      stories.filter((s) => s.category === category).slice(0, 3)
+    );
   }
   function filtered() {
     const q = model.search.trim().toLowerCase();
@@ -160,8 +154,35 @@
       empty.append(make("p", "", model.stories.length ? "Clear the search or try another sector or saved filter." : "Check the next hosted collector scan."));
       $("stories-list").append(empty);
     } else if (morning) {
-      $("featured").append(featuredArticle(stories[0]));
-      stories.slice(1).forEach((story, i) => $("stories-list").append(storyArticle(story, i + 2)));
+      // The preview is visibly organized into the six research beats.
+      // Thin sectors are explicitly marked rather than padded with noise.
+      let index = 0;
+      for (const category of CATEGORIES) {
+        const sectorStories = stories.filter((s) => s.category === category);
+        const totalInDesk = model.stories.filter((s) => s.category === category).length;
+        const section = make("section", "morning-sector");
+        section.dataset.sector = category;
+        const heading = make("div", "morning-sector-heading");
+        heading.append(make("h3", "morning-sector-title", LABELS[category]));
+        heading.append(make("span", "morning-sector-count",
+          sectorStories.length + " SELECTED · " + totalInDesk + " IN RESEARCH"));
+        section.append(heading);
+        if (!sectorStories.length) {
+          section.append(make("p", "sector-gap", "No suitable research headline in the current shortlist. We won't fill this section with unrelated stories."));
+        } else {
+          for (const story of sectorStories) {
+            index++;
+            section.append(storyArticle(story, index));
+          }
+        }
+        if (totalInDesk > sectorStories.length) {
+          const explore = make("button", "sector-explore", "Explore all " + totalInDesk + " " + category + " leads →");
+          explore.type = "button";
+          explore.dataset.openBeat = category;
+          section.append(explore);
+        }
+        $("stories-list").append(section);
+      }
     } else {
       stories.slice(0, model.shown).forEach((story, i) => $("stories-list").append(storyArticle(story, i + 1)));
     }
@@ -202,7 +223,9 @@
     $("edition-date").textContent = "RESEARCH SNAPSHOT · " + timeText(stamp, true);
     $("stat-selected").textContent = String(model.stories.length);
     $("stat-domains").textContent = String(Number(data.unique_domains_in_selection) || new Set(model.stories.map((s) => s.domain)).size);
-    $("scan-status").textContent = collectorStatus(data);
+    const hoursOld = (Date.now() - Date.parse(stamp || "")) / 3600000;
+    $("scan-status").textContent = Number.isFinite(hoursOld) && hoursOld >= 0 && hoursOld < 12
+      ? "Research updated within 12h" : "Research snapshot needs refresh";
     const age = Date.now() - Date.parse(stamp || "");
     if (Number.isFinite(age) && age > 24 * 3600000) {
       const notice = $("research-notice").querySelector("p");
@@ -237,43 +260,63 @@
       metrics: {}, health: {}, status: "research_only_not_approved"
     };
   }
-  async function fetchJSON(url) {
-    const response = await fetch(url, { cache: "no-store" });
+  async function fetchJSON(url, options = {}) {
+    const response = await fetch(url, { cache: "no-store", ...options });
     if (!response.ok) throw new Error("Research data HTTP " + response.status);
     return response.json();
   }
   function snapshotTime(data) {
-    const n = Date.parse(data && (data.generated_utc || data.build_utc) || "");
+    const n = Date.parse((data && (data.generated_utc || data.build_utc)) || "");
     return Number.isFinite(n) ? n : 0;
+  }
+  function installFeed(data) {
+    if (!data || !Array.isArray(data.stories) || !data.stories.length)
+      throw new Error("No research leads in source");
+    // URL identity survives switching between the bundled and live snapshots.
+    model.stories = data.stories.filter((s) => s && typeof s.title === "string" &&
+      CATEGORIES.includes(s.category) && safeURL(s.url)).map((s) => ({
+        ...s, id: safeURL(s.url)
+      }));
+    if (!model.stories.length) throw new Error("No recognized six-sector leads");
+    model.morning = morningCut(model.stories);
+    updateIssue(data);
+    $("loading").hidden = true;
+    $("error").hidden = true;
+    render();
   }
   async function fetchFeed() {
     $("loading").hidden = false;
     $("error").hidden = true;
+    const build = document.querySelector('meta[name="energybrew-build"]')?.content || "initial";
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    // Fetch the public research history in parallel but never block the
+    // bundled research preview waiting on cross-origin GitHub access.
+    const live = fetchJSON(LIVE_DESK_URL, { signal: controller.signal })
+      .then(normalizeDesk).catch(() => null).finally(() => clearTimeout(timeout));
+    let bundled = null;
     try {
-      // Compare snapshots, preferring the newest valid research data. A
-      // packaged fallback is permitted but must never masquerade as fresh.
-      const results = await Promise.allSettled([
-        fetchJSON("./data/feed.json"),
-        fetchJSON(LIVE_DESK_URL).then(normalizeDesk)
-      ]);
-      const candidates = results.filter((r) => r.status === "fulfilled")
-        .map((r) => r.value).filter((d) => d && Array.isArray(d.stories));
-      if (!candidates.length) throw new Error("No usable research feed");
-      candidates.sort((a, b) => snapshotTime(b) - snapshotTime(a));
-      const data = candidates[0];
-      model.stories = data.stories.filter((s) => s && typeof s.id === "string" &&
-        typeof s.title === "string" && CATEGORIES.includes(s.category) && safeURL(s.url));
-      model.morning = morningCut(model.stories);
-      updateIssue(data);
-      $("loading").hidden = true;
-      render();
+      bundled = await fetchJSON("./data/feed.json?v=" + encodeURIComponent(build));
+      installFeed(bundled);
     } catch (_) {
-      $("loading").hidden = true;
-      $("error").hidden = false;
-      $("results-label").textContent = "RESEARCH FEED UNAVAILABLE";
-      $("featured").replaceChildren();
-      $("stories-list").replaceChildren();
+      const fallback = await live;
+      if (fallback) {
+        try { installFeed(fallback); } catch (_) { bundled = null; }
+      }
+      if (!$("loading").hidden) {
+        $("loading").hidden = true;
+        $("error").hidden = false;
+        $("results-label").textContent = "RESEARCH FEED UNAVAILABLE";
+      }
+      return;
     }
+    // Background-in-page refresh (not a scheduled task): only a newer
+    // collector snapshot replaces the already displayed packaged snapshot.
+    live.then((fresh) => {
+      if (fresh && snapshotTime(fresh) > snapshotTime(bundled)) {
+        try { installFeed(fresh); } catch (_) { /* keep last valid snapshot */ }
+      }
+    });
   }
   document.addEventListener("click", (event) => {
     const save = event.target.closest("[data-save]");
@@ -292,6 +335,13 @@
       else { model.read.add(id); showToast("Marked read"); }
       storeSet(readKey, model.read);
       render();
+      return;
+    }
+    const beatLink = event.target.closest("[data-open-beat]");
+    if (beatLink) {
+      model.category = beatLink.dataset.openBeat;
+      setView("desk");
+      $("desk").scrollIntoView({ behavior: "smooth" });
       return;
     }
     const sector = event.target.closest("[data-category]");
