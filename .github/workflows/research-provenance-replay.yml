@@ -1,0 +1,89 @@
+name: EnergyBrew saved research provenance replay (READ ONLY)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "precutoff_integrity.py"
+      - "research_desk.py"
+      - "morning_handoff_history.py"
+      - "sector_source_coverage.py"
+      - ".github/workflows/research-provenance-replay.yml"
+permissions:
+  contents: read
+jobs:
+  original-metadata-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch immutable public saved-source metadata for historical replay
+        run: |
+          set -euo pipefail
+          mkdir -p replay
+          git fetch --no-tags origin collector-state
+          for name in articles.json discovery.json press_releases.json latest.json desk_latest.json sector_source_coverage_latest.json; do
+            test "$(git cat-file -t "FETCH_HEAD:state/$name")" = blob
+            git show "FETCH_HEAD:state/$name" > "replay/$name"
+          done
+      - name: Verify every displayed lead can be reconstructed from the original metadata
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime
+          from pathlib import Path
+          from precutoff_integrity import _origin_index, _matching_source, instant
+          from sector_source_coverage import audit
+
+          root=Path("replay")
+          load=lambda name:json.loads((root/name).read_text(encoding="utf-8"))
+          rss=load("articles.json")
+          discovery=load("discovery.json")
+          releases=load("press_releases.json")
+          scan=load("latest.json")
+          desk=load("desk_latest.json")
+          coverage=load("sector_source_coverage_latest.json")
+          cutoff=instant(scan.get("completed_utc"))
+          assert cutoff and instant(desk.get("generated_utc"))==cutoff
+          assert instant(coverage.get("generated_utc"))==cutoff
+          index=_origin_index(rss,discovery,releases)
+          stories=desk.get("stories")
+          assert isinstance(stories,list) and stories, "No saved real research to replay"
+          missing=[]
+          post_cutoff=[]
+          for lead in stories:
+              if not _matching_source(lead,index):
+                  missing.append({"url":lead.get("url"),"source":lead.get("source"),"origin":lead.get("origin")})
+              for field in ("observed_time_utc","first_collector_observed_utc"):
+                  value=lead.get(field)
+                  if value and (instant(value) is None or instant(value)>cutoff):
+                      post_cutoff.append({"url":lead.get("url"),"field":field})
+          recalculated=audit(rss,scan,now=cutoff)
+          mismatched_beats=[]
+          for beat,expected in recalculated["beat_health"].items():
+              actual=coverage.get("beat_health",{}).get(beat,{})
+              for key in ("publisher_dated_leads_24h","independent_editorial_publisher_count",
+                          "distinct_editorial_events_24h","status"):
+                  if actual.get(key)!=expected.get(key):
+                      mismatched_beats.append(beat+":"+key)
+          report={"research_story_count":len(stories),"source_unmatched":missing,
+                  "source_postcutoff":post_cutoff,
+                  "coverage_mismatches":mismatched_beats,
+                  "original_scan_completed_utc":cutoff.isoformat(),
+                  "status":"replay_passed" if not (missing or post_cutoff or mismatched_beats) else "replay_failed",
+                  "live_scan_performed":False,"email_sent":False,
+                  "historical_replay_not_new_morning_evidence":True}
+          Path("replay/provenance_report.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(report,indent=2))
+          assert report["status"]=="replay_passed", "Saved source data does not support the displayed research"
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: energybrew-source-provenance-replay
+          path: replay/provenance_report.json
+          retention-days: 14
+          if-no-files-found: warn
