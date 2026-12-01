@@ -269,6 +269,16 @@
     const n = Date.parse((data && (data.generated_utc || data.build_utc)) || "");
     return Number.isFinite(n) ? n : 0;
   }
+  // Reprocessing one saved publisher scan can change story selection WITHOUT
+  // changing its legitimate collection timestamp. Compare visible metadata,
+  // not only the scan clock, or a cached Pages feed hides improved research.
+  function storyFingerprint(data) {
+    if (!data || !Array.isArray(data.stories)) return "";
+    return JSON.stringify(data.stories.map((s) => [
+      s.url, s.title, s.category, s.source, s.origin, s.time_basis,
+      Array.isArray(s.needs_editor_review) ? s.needs_editor_review : []
+    ]));
+  }
   function installFeed(data) {
     if (!data || !Array.isArray(data.stories) || !data.stories.length)
       throw new Error("No research leads in source");
@@ -310,10 +320,16 @@
       }
       return;
     }
-    // Background-in-page refresh (not a scheduled task): only a newer
-    // collector snapshot replaces the already displayed packaged snapshot.
+    // A fresh pre-cutoff scan OR a reprocessed same-timestamp research desk
+    // can replace the bundled Pages feed. Never replace it with older data.
     live.then((fresh) => {
-      if (fresh && snapshotTime(fresh) > snapshotTime(bundled)) {
+      if (!fresh) return;
+      const liveTime = snapshotTime(fresh);
+      const bundleTime = snapshotTime(bundled);
+      const newer = liveTime > bundleTime;
+      const revisedSameScan = liveTime === bundleTime &&
+        storyFingerprint(fresh) !== storyFingerprint(bundled);
+      if (newer || revisedSameScan) {
         try { installFeed(fresh); } catch (_) { /* keep last valid snapshot */ }
       }
     });
