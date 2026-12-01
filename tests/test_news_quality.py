@@ -117,6 +117,20 @@ class CurationTests(unittest.TestCase):
                             report.index("## Extended research backlog"))
             self.assertEqual(r["editorial_focus"]["primary_count"], 1)
 
+    def test_roadside_incident_near_lng_plant_is_not_primary_market_news(self):
+        source = rss(1, "Person hit by vehicle while unloading trailer in front of Cameron LNG, police say")
+        r = assemble([source], [], [], now=NOW)
+        self.assertEqual(r["editorial_focus"]["primary_count"], 0)
+        self.assertEqual(r["editorial_focus"]["excluded_reason_counts"].get("editorial_risk_flags"), 1)
+        self.assertIn("low_commercial_impact", r["stories"][0]["needs_editor_review"])
+
+    def test_real_lng_terminal_outage_remains_high_priority(self):
+        source = rss(1, "Cameron LNG terminal outage disrupts export feedgas supplies")
+        r = assemble([source], [], [], now=NOW)
+        self.assertEqual(r["editorial_focus"]["primary_count"], 1)
+        self.assertIn("supply_change",
+                      r["editorial_focus"]["primary_publisher_dated"][0]["explicit_market_signals"])
+
     def test_never_invent_read_time_or_two_sentence_summary(self):
         r = assemble([rss(1, "PJM electricity power grid expansion approved")],
                      [], [], now=NOW)

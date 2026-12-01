@@ -96,6 +96,10 @@ def low_market_impact_signal(title):
         r"^(?:rupee|indian rupee|currenc(?:y|ies)).*(?:crude|oil|brent)",
         r"^(?:stocks?|shares?|equities).*(?:rall(?:y|ies)|drop|fall|gain).*(?:crude|oil)",
         r"\bmessage boards?\b",
+        # A routine roadside incident near an LNG facility is not evidence
+        # of a terminal outage, supply disruption, or market-moving safety event.
+        # Do not suppress actual explosions, fires, spills, outages, or shutdowns.
+        r"\b(?:person|pedestrian|driver|motorist)\b.{0,85}\b(?:hit by (?:a )?vehicle|vehicle crash|car accident)\b",
         r"\brare second chance to get in\b",
         r"\b(?:best|top) (?:energy|oil|gas) stocks? to buy\b",
     ))
