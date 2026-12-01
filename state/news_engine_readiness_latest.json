@@ -1,28 +1,28 @@
 {
-  "as_of_utc": "2026-12-01T04:18:47.769249+00:00",
+  "as_of_utc": "2026-12-01T04:21:12.191515+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
-  "remaining_blocker_count": 5,
+  "remaining_blocker_count": 2,
   "technical_checks": [
     {
       "id": "live_ingestion",
-      "pass": false,
+      "pass": true,
       "observed": {
-        "connected": 12,
-        "configured": 12,
+        "connected": 14,
+        "configured": 14,
         "expected": 14,
-        "age_hours": 0.18,
+        "age_hours": 0.01,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
-      "failure_reason": "Source HTTP connectivity, parser success or freshness not proven."
+      "failure_reason": null
     },
     {
       "id": "seven_day_operating_pilot",
       "pass": false,
       "observed": {
-        "good_runs": 0,
-        "distinct_days": 0,
+        "good_runs": 1,
+        "distinct_days": 1,
         "before_0630_CT_days": 0
       },
       "required": "10 successful scans across 5 days, including 5 distinct pre-06:30 Central scan days",
@@ -41,14 +41,14 @@
     },
     {
       "id": "sector_lng",
-      "pass": false,
+      "pass": true,
       "observed": {
-        "qualified_links": 2,
-        "distinct_editorial_outlets": 1,
-        "status": "single_publisher_dependency"
+        "qualified_links": 3,
+        "distinct_editorial_outlets": 2,
+        "status": "publisher_diverse_research_only"
       },
       "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": "Independent direct-source coverage for this sector is unproven; index hints and agency releases do not count."
+      "failure_reason": null
     },
     {
       "id": "sector_power_and_electricity",
@@ -65,8 +65,8 @@
       "id": "sector_oil_and_energy",
       "pass": true,
       "observed": {
-        "qualified_links": 22,
-        "distinct_editorial_outlets": 3,
+        "qualified_links": 23,
+        "distinct_editorial_outlets": 4,
         "status": "publisher_diverse_research_only"
       },
       "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
@@ -85,21 +85,21 @@
     },
     {
       "id": "sector_geopolitics",
-      "pass": false,
+      "pass": true,
       "observed": {
-        "qualified_links": 2,
-        "distinct_editorial_outlets": 1,
-        "status": "single_publisher_dependency"
+        "qualified_links": 3,
+        "distinct_editorial_outlets": 2,
+        "status": "publisher_diverse_research_only"
       },
       "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": "Independent direct-source coverage for this sector is unproven; index hints and agency releases do not count."
+      "failure_reason": null
     },
     {
       "id": "coverage_snapshot_matches_scan",
       "pass": true,
       "observed": {
-        "source_scan_utc": "2026-12-01T04:08:09.889146+00:00",
-        "coverage_utc": "2026-12-01T04:08:09.889146+00:00"
+        "source_scan_utc": "2026-12-01T04:20:31.776793+00:00",
+        "coverage_utc": "2026-12-01T04:20:31.776793+00:00"
       },
       "required": "Coverage report from same validated source scan",
       "failure_reason": null
@@ -109,7 +109,7 @@
       "pass": true,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 0.08,
+        "age_hours": 0.12,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
@@ -144,9 +144,9 @@
       "status": "single_publisher_dependency"
     },
     "LNG": {
-      "qualified_links": 2,
-      "distinct_editorial_outlets": 1,
-      "status": "single_publisher_dependency"
+      "qualified_links": 3,
+      "distinct_editorial_outlets": 2,
+      "status": "publisher_diverse_research_only"
     },
     "Power & Electricity": {
       "qualified_links": 28,
@@ -154,8 +154,8 @@
       "status": "publisher_diverse_research_only"
     },
     "Oil & Energy": {
-      "qualified_links": 22,
-      "distinct_editorial_outlets": 3,
+      "qualified_links": 23,
+      "distinct_editorial_outlets": 4,
       "status": "publisher_diverse_research_only"
     },
     "Infrastructure & Investment": {
@@ -164,9 +164,9 @@
       "status": "publisher_diverse_research_only"
     },
     "Geopolitics": {
-      "qualified_links": 2,
-      "distinct_editorial_outlets": 1,
-      "status": "single_publisher_dependency"
+      "qualified_links": 3,
+      "distinct_editorial_outlets": 2,
+      "status": "publisher_diverse_research_only"
     }
   },
   "editorial_and_permissions_checks": {
