@@ -38,6 +38,8 @@ class PrecutoffIntegrityTests(unittest.TestCase):
         self.assertEqual(validate_scan(state, scan, now=CUT + timedelta(minutes=3)), CUT)
         result = validate_research(state, scan, desk, coverage, now=CUT + timedelta(minutes=3))
         self.assertEqual(result["selected_leads"], 1)
+        self.assertEqual(result["publisher_feeds_connected"], 14)
+        self.assertNotIn("independent_publishers_connected", result)
         self.assertFalse(result["newsletter_sent"])
         self.assertFalse(result["publication_approved"])
 
