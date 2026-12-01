@@ -41,6 +41,7 @@ class DailySourceCoverageTests(unittest.TestCase):
     def test_two_independent_publishers_only_qualify_their_beat(self):
         a=story()
         b=story("Utility Dive News",i=2)
+        b["title"]="Texas natural gas pipeline expansion secures new capacity contracts"
         x=audit({"articles":[a,b]},{"completed_utc":NOW.isoformat()})
         self.assertEqual(x["beat_health"]["Natural Gas"]["observed_source_count"],2)
         self.assertEqual(x["beat_health"]["Natural Gas"]["status"],
@@ -48,6 +49,32 @@ class DailySourceCoverageTests(unittest.TestCase):
         self.assertNotIn("Natural Gas",x["beat_gaps"])
         self.assertIn("Power & Electricity",x["beat_gaps"])
         self.assertEqual(x["beat_health"]["Natural Gas"]["independent_editorial_publisher_count"],2)
+        self.assertEqual(x["beat_health"]["Natural Gas"]["independent_editorial_domain_count"],2)
+        self.assertEqual(x["beat_health"]["Natural Gas"]["distinct_editorial_events_24h"],2)
+
+    def test_republished_same_headline_cannot_fill_distinct_event_quota(self):
+        a=story("OilPrice.com News",i=21)
+        b=story("Utility Dive News",i=22)
+        # Different publishers and URLs, but the same development.
+        x=audit({"articles":[a,b]},{"completed_utc":NOW.isoformat()})
+        gas=x["beat_health"]["Natural Gas"]
+        self.assertEqual(gas["independent_editorial_publisher_count"],2)
+        self.assertEqual(gas["independent_editorial_domain_count"],2)
+        self.assertEqual(gas["distinct_editorial_events_24h"],1)
+        self.assertEqual(gas["likely_republished_editorial_links_24h"],1)
+        self.assertEqual(gas["status"],"insufficient_distinct_editorial_events")
+        self.assertIn("Natural Gas",x["beat_gaps"])
+
+    def test_two_publisher_labels_same_domain_cannot_fill_diversity_gate(self):
+        a=story("OilPrice.com News",i=23)
+        b=story("Utility Dive News",i=24)
+        b["title"]="Texas natural gas processing expansion expected to increase supply"
+        b["url"]="https://story23.example.com/other-news"
+        x=audit({"articles":[a,b]},{"completed_utc":NOW.isoformat()})
+        gas=x["beat_health"]["Natural Gas"]
+        self.assertEqual(gas["distinct_editorial_events_24h"],2)
+        self.assertEqual(gas["independent_editorial_domain_count"],1)
+        self.assertEqual(gas["status"],"single_domain_syndication_dependency")
 
     def test_eia_agency_is_not_counted_as_independent_journalism(self):
         a=story()
