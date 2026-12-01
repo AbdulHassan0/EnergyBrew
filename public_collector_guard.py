@@ -21,7 +21,7 @@ from press_releases import URL as PRESS_FEED_URL
 RIGHTS_BLOCKED_DIRECT_FEED_HOSTS = frozenset({
     "lngprime.com", "energy-storage.news", "rigzone.com", "ogj.com",
     "spglobal.com", "interfaxenergy.com", "datacenterdynamics.com",
-    "canarymedia.com",
+    "canarymedia.com", "naturalgasintel.com", "oilandgasiq.com",
 })
 
 PUBLIC_FEED_HOSTS = frozenset({
