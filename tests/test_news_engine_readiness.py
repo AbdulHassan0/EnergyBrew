@@ -106,7 +106,7 @@ class NewsEngineReadinessTests(unittest.TestCase):
                 args[0]["runs"].append({"completed_utc":instant.isoformat(),
                                          "feeds_checked":N,"feeds_connected":N,
                                          "scan_state":"healthy"})
-        got=evaluate(*args,now=NOW,quality_tests_passed=True)
+        got=evaluate(*args,now=NOW+timedelta(minutes=30),quality_tests_passed=True)
         check=next(c for c in got["technical_checks"]
                    if c["id"]=="seven_day_operating_pilot")
         self.assertEqual(check["observed"]["before_0630_CT_days"],5)
