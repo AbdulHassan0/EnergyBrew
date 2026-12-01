@@ -130,7 +130,7 @@ class SourcingTests(unittest.TestCase):
         self.assertEqual(len(digest["edition_research_candidates"]),1)
 
     def test_feed_health_measures_publication_activity_separately_from_http_connection(self):
-        source="EIA What's New"
+        source="EIA Today in Energy"
         health={source:{
             "last_success_utc":(NOW-timedelta(hours=1)).isoformat(),
             "newest_feed_published_utc":(NOW-timedelta(hours=55)).isoformat(),

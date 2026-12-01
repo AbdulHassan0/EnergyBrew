@@ -41,7 +41,7 @@ class SectorAgentTests(unittest.TestCase):
         self.assertEqual(r["summaries_written"],0)
 
     def test_power_agent_is_independent_of_oil_agent(self):
-        x=publisher(1,"PJM electricity power grid reliability capacity outage",source="PJM Inside Lines")
+        x=publisher(1,"PJM electricity power grid reliability capacity outage",source="Utility Dive News")
         power=run_agent("power",[x],[],[],now=NOW,snapshot_sha=SHA)
         oil=run_agent("oil",[x],[],[],now=NOW,snapshot_sha=SHA)
         self.assertEqual(power["publisher_dated_count"],1)
@@ -87,7 +87,7 @@ class SectorAgentTests(unittest.TestCase):
              publisher(2,"Haynesville natural gas producers resume output after outage"),
              publisher(3,"US natural gas demand forecast rises after cold weather")]
         grid=[publisher(4,"PJM power grid electricity reliability transmission approved",
-                        source="PJM Inside Lines")]
+                        source="Utility Dive News")]
         a=[run_agent(slug,gas+grid,[],[],now=NOW,snapshot_sha=SHA) for slug in PROFILES]
         d=combine_agents(a)
         self.assertGreaterEqual(d["per_category_counts"]["Natural Gas"],2)
