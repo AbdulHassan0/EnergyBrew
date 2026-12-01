@@ -7,15 +7,17 @@ from __future__ import annotations
 import re
 
 STAGES = (
-    ("forecast_or_scenario", r"\b(?:forecasts?|projected|projects?|expects?|expected|predicts?|estimates?|estimated|outlook|scenario|analysts? (?:see|sees|expect|expects))\b"),
+    ("forecast_or_scenario", r"\b(?:forecasts?|forecasted|projected|projection|expects?|expected|predicts?|predicted|estimates?|estimated|outlook|scenario|analysts? (?:project|projects|see|sees|expect|expects))\b|\bsees?\b.{0,55}\b(?:demand|capacity|prices?|growth|output|production)\b"),
     ("risk_or_possibility", r"\b(?:may|might|could|possible|potential|potentially|threatens?|weighs|considering|considers?|at risk|warns? of)\b"),
-    ("proposal_or_intent", r"\b(?:proposes?|proposed|seeks?|plans to|planning to|aims to|wants to|targets?|applies for|files for|requests?|intends to)\b"),
+    ("proposal_or_intent", r"\b(?:proposes?|proposed|seeks?|plans to|planning to|aims to|wants to|targets?|applies for|files for|requests?|intends to|opens? talks|in talks)\b"),
     ("operational_recovery_report", r"\b(?:resumes?|resumed|restarts?|restarted|restores?|restored|reopens?|reopened|back online|returns? to service)\b"),
     ("operational_disruption_report", r"\b(?:shutdown|shuts? down|shut.?in|halts?|halted|suspends?|suspended|curtails?|curtailed|outage|offline|disrupts?|disrupted|cuts? (?:output|production|flows?|supply)|production cuts?|supply cuts?)\b"),
-    ("incident_reported", r"\b(?:attacked?|attacks?|explosion|explodes?|fires?|pipeline leak|spill|strikes? (?:tanker|refinery|terminal))\b"),
-    ("approval_or_investment_decision", r"\b(?:approves?|approved|greenlights?|greenlit|authorizes?|authorized|final investment decision|reaches? fid|takes? fid|permit granted|certificate issued|sanctions? (?:a )?project)\b"),
-    ("commercial_agreement", r"\b(?:signs?|signed|secures?|secured|awards?|awarded|agrees? to|agreement reached|contract signed|offtake agreement|supply agreement)\b"),
     ("market_price_claim", r"\b(?:prices?|futures?|benchmark)\b.{0,45}\b(?:rises?|falls?|drops?|surges?|plunges?|gains?|climbs?)\b|\b(?:rises?|falls?|drops?|surges?|plunges?)\b.{0,45}\b(?:prices?|futures?|benchmark)\b"),
+    ("incident_reported", r"\b(?:attacked?|attacks?|explosion|explodes?|fires?|pipeline leak|spill|strikes? (?:tanker|refinery|terminal))\b"),
+    ("approval_or_investment_decision", r"\b(?:approves?|approved|greenlights?|greenlit|authorizes?|authorized|final investment decision|fid|reach(?:es|ed)? fid|take(?:s|n)? fid|permit granted|certificate issued|sanctions? (?:a )?project)\b"),
+    ("financing_or_funding", r"\b(?:secures?|secured|obtains?|obtained|raises?|raised|closes?)\b.{0,35}\b(?:funding|financing|capital|loan|debt)\b|\b(?:funding|financing) (?:secured|approved|closed)\b"),
+    ("policy_vote_reported", r"\b(?:votes? (?:to|for|in favour of)|preliminary vote|parliament passes)\b"),
+    ("commercial_agreement", r"\b(?:signs?|signed|secures?|secured|awards?|awarded|agrees? to|agreement reached|contract signed|offtake agreement|supply agreement)\b"),
     ("reported_data_change", r"\b(?:inventor(?:y|ies)|storage|production|demand|exports?|imports?)\b.{0,45}\b(?:rises?|falls?|increases?|declines?|drops?|grows?|builds?|draws?)\b"),
 )
 CHANNELS = (
@@ -53,6 +55,8 @@ QUESTIONS = {
     "incident_reported": "Verify the incident and whether operations or energy flows were actually affected.",
     "approval_or_investment_decision": "What was approved, what approvals remain, and when could capacity enter service?",
     "commercial_agreement": "Are volumes, counterparties, start dates and binding contract terms confirmed?",
+    "financing_or_funding": "Is financing committed or conditional, and when can funded construction begin?",
+    "policy_vote_reported": "Is this a binding law, a preliminary vote, or an advisory decision?",
     "market_price_claim": "Which benchmark, delivery period and independently sourced price observations apply?",
     "reported_data_change": "What data release, period, baseline, units and revisions support the change?",
     "not_classified": "Read the original source before choosing an event, market variable or implication.",

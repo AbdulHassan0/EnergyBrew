@@ -69,6 +69,33 @@ class MarketIntelligenceTests(unittest.TestCase):
         self.assertEqual(x["impact_direction"], "not_assessed")
         self.assertEqual(headline_intelligence(None)["event_stage"], "not_classified")
 
+    def test_project_noun_is_not_a_forecast(self):
+        x = headline_intelligence("XRG YPF Eni take FID on $51bn Argentina LNG project")
+        self.assertEqual(x["event_stage"], "approval_or_investment_decision")
+        self.assertNotEqual(x["event_stage"], "forecast_or_scenario")
+
+    def test_funding_is_not_a_contract_or_forecast(self):
+        x = headline_intelligence("CIP secures funding for La Alegria Solar project in Mexico")
+        self.assertEqual(x["event_stage"], "financing_or_funding")
+        self.assertIn("conditional", x["research_question"])
+
+    def test_restarting_construction_talks_not_actual_operational_recovery(self):
+        x = headline_intelligence("Japan opens talks on LNG carrier construction restart")
+        self.assertEqual(x["event_stage"], "proposal_or_intent")
+
+    def test_price_move_not_swallowed_by_incident_reference(self):
+        x = headline_intelligence("Oil Prices Climb as Iran Intensifies Attacks on Tankers")
+        self.assertEqual(x["event_stage"], "market_price_claim")
+        self.assertEqual(x["impact_direction"], "not_assessed")
+
+    def test_bank_demand_outlook_is_recognized(self):
+        x = headline_intelligence("Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom")
+        self.assertEqual(x["event_stage"], "forecast_or_scenario")
+
+    def test_policy_vote_distinct_from_operational_decision(self):
+        x = headline_intelligence("Taiwan votes in favour of return to nuclear energy")
+        self.assertEqual(x["event_stage"], "policy_vote_reported")
+
     def test_desk_export_pipeline_keeps_no_automatic_summary(self):
         now = datetime(2026, 12, 1, 12, tzinfo=timezone.utc)
         item = {"url": "https://example.org/ferc-gas",
