@@ -126,7 +126,7 @@ class FrontendContractTests(unittest.TestCase):
                        'id="snapshot-warning"', 'id="progress-track"',
                        'role="status"', 'aria-live="polite"'):
             self.assertIn(marker, html)
-        for marker in ("renderSectorJumps", "data.jumpCategory", "sectorId(category)",
+        for marker in ("renderSectorJumps", "dataset.jumpCategory", "sectorId(category)",
                        "source-link", "restoreFocusAfterAction", "resetFilters",
                        'model.sort === "recent"', 'model.sort === "source"',
                        'model.search.trim()', "snapshot-warning", "revisedSameScan"):
