@@ -365,7 +365,7 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None):
             f"Likely duplicate links suppressed in the selection: **{result['likely_same_event_links_suppressed']}**",
             f"Discovery publisher dates verified: **0**", "",
             "## Compact editorial focus (source triage only)", "",
-            "Publisher-dated priority leads: **" + str(result["editorial_focus"]["primary_count"]) + "** / 12 maximum.",
+            "Publisher-dated priority leads: **" + str(result["editorial_focus"]["primary_count"]) + "** / " + str(result["editorial_focus"]["max_primary_stories"]) + " maximum.",
             "Discovery-only links needing original publisher checks: **" + str(len(result["editorial_focus"]["discovery_index_only_review"])) + "**.",
             "Company-claim leads kept separate: **" + str(len(result["editorial_focus"]["issuer_claims_review"])) + "**.",
             "No source text is available here to write evidence-backed summaries; none is auto-generated.",

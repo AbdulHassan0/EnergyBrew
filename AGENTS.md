@@ -26,3 +26,20 @@ Permitted work: public-source discovery, feed/API vetting, live collection, resi
 5. Keep user-visible reports honest about source limitations, date basis and rights.
 
 This file guides future engineering and is not a promise of unrequested background work. Only the user's express approval can lift the news-only scope.
+
+## Six independent sector research agents
+
+EnergyBrew never limits an energy field to one news item. The six categories
+Natural Gas, LNG, Power & Electricity, Oil & Energy, Infrastructure & Investment,
+and Geopolitics each have a unique mandate, topic priorities, source preferences
+and exclusions in agents/*.md. The independent sector_agents.py workers analyze
+an identical immutable source snapshot, each producing a distinct output with
+multiple materially different candidates plus a separate provenance-aware
+review queue. The editor combines up to 18 qualifying research candidates
+with up to four per sector, without forcing filler or fabricated coverage.
+
+Six GitHub Actions matrix jobs are independent processes, but are NOT
+six continuously running LLM agents. Current execution is deterministic,
+metadata-only. Playbooks are ready for future model-assisted, authorized source
+review and summary drafting; no model calls, article-body fetches, fact-check
+claims, publishing or subscriber emails happen in these jobs.

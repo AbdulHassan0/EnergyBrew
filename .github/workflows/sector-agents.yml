@@ -1,0 +1,124 @@
+name: EnergyBrew six independent sector agents (RESEARCH ONLY)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 4,10,16,22 * * *"
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Snapshot committed source metadata once for every agent
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          SHA="$(git rev-parse FETCH_HEAD)"
+          for file in articles.json discovery.json press_releases.json; do
+            if ! git cat-file -e "FETCH_HEAD:state/$file" 2>/dev/null; then
+              echo "::error::Missing source state/$file"
+              exit 1
+            fi
+            git show "FETCH_HEAD:state/$file" > "state/$file"
+          done
+          export SHA
+          python - <<'PY'
+          import os,json
+          from datetime import datetime,timezone
+          from pathlib import Path
+          Path("state/snapshot_meta.json").write_text(json.dumps({
+              "state_sha":os.environ["SHA"],
+              "snapshot_as_of_utc":datetime.now(timezone.utc).isoformat(),
+              "source":"immutable_collector_state_not_live_source_fetch",
+          },indent=2)+"\n")
+          PY
+          python public_collector_guard.py --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-agent-input-snapshot
+          path: state/
+          if-no-files-found: error
+          retention-days: 1
+
+  agent:
+    needs: snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        beat: [natural_gas, lng, power, oil, infrastructure, geopolitics]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: energybrew-agent-input-snapshot
+          path: state
+      - name: Run sector-specific news research independently
+        env:
+          ENERGY_BEAT: ${{ matrix.beat }}
+        run: python sector_agents.py run --beat "$ENERGY_BEAT" --output output/sector_agents
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-sector-${{ matrix.beat }}
+          path: output/sector_agents/
+          if-no-files-found: error
+          retention-days: 7
+
+  editor:
+    needs: [snapshot, agent]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    concurrency:
+      group: energybrew-live-collector
+      cancel-in-progress: false
+      queue: max
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: energybrew-sector-*
+          path: output/sector_agents
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: energybrew-agent-input-snapshot
+          path: state
+      - name: Merge six independent results and validate public metadata
+        run: |
+          python public_collector_guard.py --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json
+          python sector_agents.py combine --input output/sector_agents --output output/sector_digest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-six-field-research-${{ github.run_id }}
+          path: |
+            output/sector_agents/
+            output/sector_digest/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Store review-only research without overwriting source history
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-sector-results"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "sector-research-$GITHUB_RUN_ID"
+          mkdir -p state/agents
+          cp "$GITHUB_WORKSPACE/output/sector_agents/"*.json state/agents/
+          cp "$GITHUB_WORKSPACE/output/sector_digest/field_updates.json" state/field_updates_latest.json
+          cp "$GITHUB_WORKSPACE/output/sector_digest/field_updates.md" state/field_updates_latest.md
+          git config user.name "EnergyBrew sector researcher"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/agents/ state/field_updates_latest.json state/field_updates_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Sector research update $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi

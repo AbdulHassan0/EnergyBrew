@@ -20,9 +20,9 @@ BEATS = (
     "Natural Gas", "LNG", "Power & Electricity", "Oil & Energy",
     "Infrastructure & Investment", "Geopolitics",
 )
-FOCUS_MAX_STORIES = 12
+FOCUS_MAX_STORIES = 18
 FOCUS_MAX_PER_DOMAIN = 2
-FOCUS_MAX_PER_BEAT = 3
+FOCUS_MAX_PER_BEAT = 4
 FOCUS_WINDOW_HOURS = 30
 REVIEW_WINDOW_HOURS = 24
 
