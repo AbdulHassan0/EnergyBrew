@@ -2,7 +2,7 @@
 
 Research only. Official decisions do not substitute for independent reporting.
 
-Sources connected: **5/6**
+Sources connected: **6/6**
 Material official action leads (unverified): **1**
 
 ## Sector research overlap
