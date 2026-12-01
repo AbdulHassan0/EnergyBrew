@@ -44,6 +44,7 @@
         event_group: story.event_group,
         source_review_date: story.source_review_date,
         evidence_url: story.evidence_url,
+        reviewed_source_url: safeURL(story.reviewed_source_url) || story.url,
         brief_status: BRIEF_STATUS
       });
     }
@@ -52,7 +53,7 @@
     // Strip all untrusted editorial fields before applying an exact packaged match.
     const clean = { ...story };
     for (const key of ["summary", "market_takeaway", "watch", "key_signal", "signal_kind",
-      "market_lens", "time_horizon", "event_group", "source_review_date", "evidence_url", "brief_status"]) {
+      "market_lens", "time_horizon", "event_group", "source_review_date", "evidence_url", "reviewed_source_url", "brief_status"]) {
       delete clean[key];
     }
     const brief = sourceReadBriefs.get(story.url);
@@ -62,7 +63,7 @@
       watch: brief.watch, key_signal: brief.key_signal, signal_kind: brief.signal_kind,
       market_lens: brief.market_lens, time_horizon: brief.time_horizon,
       event_group: brief.event_group, source_review_date: brief.source_review_date,
-      evidence_url: brief.evidence_url, brief_status: brief.brief_status };
+      evidence_url: brief.evidence_url, reviewed_source_url: brief.reviewed_source_url, brief_status: brief.brief_status };
   }
 
   const $ = (id) => document.getElementById(id);
@@ -191,7 +192,8 @@
   }
   function storyActions(story) {
     const controls = make("div", "story-controls");
-    const source = link(story, "Original source", "source-link");
+    const alternate = story.reviewed_source_url && story.reviewed_source_url !== story.url;
+    const source = link(alternate ? {...story, url:story.reviewed_source_url} : story, alternate ? "Reviewed source" : "Original source", "source-link");
     source.append(icon("arrow"));
     controls.append(source, button(story, "read"), button(story, "save"));
     if (Array.isArray(story.needs_editor_review) && story.needs_editor_review.length) {

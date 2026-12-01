@@ -19,10 +19,10 @@ MAX_CHARS = {"summary": 240, "market_takeaway": 190, "watch": 220}
 MAX_WORDS = {"summary": 40, "market_takeaway": 30, "watch": 40}
 SIGNAL_KINDS = frozenset(("Forecast", "Investment decision", "Negotiation",
                          "Reported possibility", "Company plan", "Approved grid plan",
-                         "Preliminary vote", "Reported disruption"))
+                         "Preliminary vote", "Reported disruption", "Acquisition agreement", "Financing close"))
 MARKET_LENSES = frozenset(("US LNG feedgas", "US gas-fired power",
                           "OPEC+ crude supply", "Global LNG flows",
-                          "US power grid", "Asian LNG demand", "Global LNG supply", "European power supply"))
+                          "US power grid", "Asian LNG demand", "Global LNG supply", "European power supply", "Permian processing", "Mexico power investment"))
 TIME_HORIZONS = frozenset(("Near term", "2027 transition", "June 2027 decision",
                           "2028+", "Multi-year transition", "Multi-year build",
                           "Through 2035"))
@@ -58,6 +58,9 @@ def load_registry(source):
         basis = row.get("source_observed_time_utc")
         evidence = row.get("evidence_url")
         reviewed = row.get("source_review_date")
+        corroboration = row.get("reviewed_source_url", url)
+        if not valid_url(corroboration):
+            raise ValueError("Invalid reviewed source URL")
         if not valid_url(url) or url != evidence or url in entries:
             raise ValueError("Briefing requires one unique original source URL as evidence")
         if not isinstance(title, str) or not 18 <= len(title) <= 300 or title != title.strip():
@@ -88,6 +91,7 @@ def load_registry(source):
             "title": title,
             "source_observed_time_utc": timestamp.isoformat(),
             "evidence_url": evidence,
+            "reviewed_source_url": corroboration,
             "source_review_date": str(reviewed),
             "brief_status": STATUS,
             "key_signal":key_signal,
