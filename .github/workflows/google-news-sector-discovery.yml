@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "google_news_discovery.py"
+      - "source_opportunity_desk.py"
+      - "tests/test_source_opportunity_desk.py"
       - "tests/test_google_news_discovery.py"
       - ".github/workflows/google-news-sector-discovery.yml"
   schedule:
@@ -26,7 +28,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Test provenance, duplication and 429 protections
-        run: python -m unittest discover -s tests -p "test_google_news_discovery.py" -v
+        run: |
+          python -m unittest discover -s tests -p "test_google_news_discovery.py" -v
+          python -m unittest discover -s tests -p "test_source_opportunity_desk.py" -v
       - name: Restore prior Google research state
         run: |
           mkdir -p state
@@ -34,10 +38,21 @@ jobs:
           if git cat-file -e FETCH_HEAD:state/google_news.json 2>/dev/null; then
             git show FETCH_HEAD:state/google_news.json > state/google_news.json
           fi
+          if git cat-file -e FETCH_HEAD:state/articles.json 2>/dev/null; then
+            git show FETCH_HEAD:state/articles.json > state/articles.json
+          else
+            echo "::error::Cannot rank source opportunities without saved RSS provenance"
+            exit 1
+          fi
       - name: Discover additional energy publisher leads in six sector searches
         id: search
         continue-on-error: true
         run: python google_news_discovery.py --state state/google_news.json --output output/google_news
+      - name: Rank source opportunities by missing sector, never as licensed direct news
+        if: steps.search.outcome != 'skipped'
+        run: |
+          python source_opportunity_desk.py --google state/google_news.json --rss state/articles.json --output output/source_opportunities
+          cat output/source_opportunities/source_opportunities.md >> "$GITHUB_STEP_SUMMARY"
       - name: Guard public metadata (no publisher article bodies)
         id: guard
         run: |
@@ -60,7 +75,9 @@ jobs:
         if: always()
         with:
           name: energybrew-google-sector-research-${{ github.run_id }}
-          path: output/google_news/
+          path: |
+            output/google_news/
+            output/source_opportunities/
           if-no-files-found: warn
           retention-days: 14
       - name: Persist separate source index, history and provider backoff
@@ -75,9 +92,11 @@ jobs:
           cp "$GITHUB_WORKSPACE/state/google_news.json" state/google_news.json
           cp "$GITHUB_WORKSPACE/output/google_news/latest.json" state/google_news_latest.json
           cp "$GITHUB_WORKSPACE/output/google_news/latest.md" state/google_news_latest.md
+          cp "$GITHUB_WORKSPACE/output/source_opportunities/source_opportunities.json" state/source_opportunities_latest.json
+          cp "$GITHUB_WORKSPACE/output/source_opportunities/source_opportunities.md" state/source_opportunities_latest.md
           git config user.name "EnergyBrew source discovery"
           git config user.email "energybrew-bot@users.noreply.github.com"
-          git add -f state/google_news.json state/google_news_latest.json state/google_news_latest.md
+          git add -f state/google_news.json state/google_news_latest.json state/google_news_latest.md state/source_opportunities_latest.json state/source_opportunities_latest.md
           if ! git diff --cached --quiet; then
             git commit -m "Six-sector source discovery $GITHUB_RUN_ID"
             git push origin HEAD:collector-state
