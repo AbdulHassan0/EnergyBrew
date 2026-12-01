@@ -60,6 +60,58 @@ class OpportunityDeskTests(unittest.TestCase):
         n=got["sector_top_missing_publishers"]["Natural Gas"][0]
         self.assertEqual(n["distinct_indexed_headline_candidates_24h"],1)
 
+    def test_syndicated_google_story_already_in_direct_rss_is_not_new_source(self):
+        title="Cheniere approves major Sabine Pass LNG export expansion phase"
+        indexed=g(1,source="Hart Energy",beat="LNG",title=title)
+        direct={"title":title,"url":"https://oilprice.com/news/cheniere-lng-expansion",
+                "source":"OilPrice.com News","editorial_candidate":True,
+                "published_precision":"timestamp",
+                "published_utc":(NOW-timedelta(hours=3)).isoformat(),
+                "first_collector_observed_utc":(NOW-timedelta(hours=2)).isoformat()}
+        result=audit({"leads":[indexed]},{"articles":[direct]},now=NOW)
+        self.assertEqual(result["sector_top_missing_publishers"]["LNG"],[])
+        self.assertEqual(result["excluded_reason_counts"]["already_covered_direct_RSS_event"],1)
+        self.assertEqual(result["direct_publisher_events_compared"],1)
+
+    def test_unverified_direct_rss_or_future_observation_cannot_suppress_gap(self):
+        indexed=g(1,source="Hart Energy")
+        direct={"title":indexed["title"],"url":"https://oilprice.com/news/same",
+                "source":"OilPrice.com News","editorial_candidate":False,
+                "published_precision":"timestamp",
+                "published_utc":(NOW-timedelta(hours=3)).isoformat(),
+                "first_collector_observed_utc":(NOW-timedelta(hours=2)).isoformat()}
+        result=audit({"leads":[indexed]},{"articles":[direct]},now=NOW)
+        self.assertEqual(len(result["sector_top_missing_publishers"]["Natural Gas"]),1)
+        direct["editorial_candidate"]=True
+        direct["first_collector_observed_utc"]=(NOW+timedelta(minutes=1)).isoformat()
+        result=audit({"leads":[indexed]},{"articles":[direct]},now=NOW)
+        self.assertEqual(len(result["sector_top_missing_publishers"]["Natural Gas"]),1)
+        self.assertEqual(result["direct_publisher_events_compared"],0)
+
+    def test_energynow_index_aliases_share_one_review_record_not_two_publishers(self):
+        leads=[g(1,source="EnergyNow.com",beat="LNG",
+                 title="New LNG export terminal secures long term supply deal"),
+               g(2,source="EnergyNow",beat="LNG",
+                 title="Argentina LNG project starts first phase of investment")]
+        result=audit({"leads":leads},{"articles":[]},now=NOW)
+        matches=result["sector_top_missing_publishers"]["LNG"]
+        self.assertEqual(len(matches),1)
+        self.assertEqual(matches[0]["distinct_indexed_headline_candidates_24h"],2)
+        self.assertEqual(result["independent_newsroom_count_added"],0)
+
+    def test_different_named_project_development_is_not_suppressed(self):
+        direct={"title":"Cheniere approves LNG expansion project phase",
+                "url":"https://oilprice.com/story/one",
+                "source":"OilPrice.com News","editorial_candidate":True,
+                "published_precision":"timestamp",
+                "published_utc":(NOW-timedelta(hours=2)).isoformat(),
+                "first_collector_observed_utc":(NOW-timedelta(hours=1)).isoformat()}
+        indexed=g(4,source="Hart Energy",beat="LNG",
+                  title="Venture Global signs separate LNG supply contract for 2030")
+        result=audit({"leads":[indexed]},{"articles":[direct]},now=NOW)
+        self.assertEqual(len(result["sector_top_missing_publishers"]["LNG"]),1)
+        self.assertNotIn("already_covered_direct_RSS_event",result["excluded_reason_counts"])
+
     def test_no_page_body_or_publishing_path_written(self):
         got=audit({"leads":[g(1)]},{"articles":[]},now=NOW)
         with tempfile.TemporaryDirectory() as td:
