@@ -147,6 +147,8 @@ class PrecutoffIntegrityTests(unittest.TestCase):
             self.assertIn(required, workflow)
         self.assertIn("Commit publisher RSS AND its matched research desk atomically",
                       workflow)
+        self.assertIn('cron: "12,42 10,11,12 * * *"', workflow)
+        self.assertNotIn('cron: "12,42 10,11,12 * * 1-5"', workflow)
 
     def test_held_and_duplicate_articles_never_published(self):
         state, scan, desk, coverage = evidence()
