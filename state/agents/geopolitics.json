@@ -3,7 +3,7 @@
   "beat": "Geopolitics",
   "mission": "Global conflict, sanctions, transport chokepoints and geopolitics with an explicit energy-market impact.",
   "prompt_path": "agents/geopolitics.md",
-  "prompt_sha256_prefix": "24fedcac74581006",
+  "prompt_sha256_prefix": "8aba3c25c949d769",
   "preferred_sources": [
     "European Commission DG Energy",
     "OilPrice.com News",
@@ -16,14 +16,15 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "b781f10ca5514173c0c125142642dc4b7d52d407",
-  "generated_utc": "2026-12-01T03:01:44.751102+00:00",
+  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
+  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
       "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
       "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "origin": "official_rss",
@@ -45,6 +46,7 @@
       "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
       "url": "https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html",
       "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -65,6 +67,7 @@
       "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
       "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
       "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -85,6 +88,7 @@
       "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
       "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
       "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -103,6 +107,7 @@
       "title": "Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms",
       "url": "https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms",
       "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -123,35 +128,66 @@
   "source_health": {
     "European Commission DG Energy": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-25T23:00:00+00:00",
+      "publication_age_hours": 124.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-30T15:30:00+00:00",
+      "publication_age_hours": 11.7,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Energy News": {
       "state": "last_scan_failed",
-      "last_success_age_hours": 146.2,
+      "last_success_age_hours": 146.3,
+      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
+      "publication_age_hours": 155.5,
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Energy News": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
+      "publication_age_hours": 244.3,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Hydrocarbons Releases": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
+      "publication_age_hours": 646.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
+  "discovery_topic_health": {
+    "geo_energy_shipping": {
+      "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
+      "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
+      "hours_since_success": 132.6,
+      "state": "old_query_success"
+    },
+    "geo_energy_sanctions": {
+      "last_attempt_utc": "2026-11-25T00:52:09.457955+00:00",
+      "last_success_utc": null,
+      "hours_since_success": null,
+      "state": "attempted_no_success"
+    },
+    "geo_energy_conflict": {
+      "last_attempt_utc": "2026-11-24T14:58:13.452794+00:00",
+      "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
+      "hours_since_success": 288.5,
+      "state": "old_query_success"
+    }
+  },
+  "global_discovery_cooldown_until_utc": "2026-11-30T17:12:38.985293+00:00",
   "sector_leads_examined": 303,
   "excluded_reason_counts": {
     "outside_research_window": 272,

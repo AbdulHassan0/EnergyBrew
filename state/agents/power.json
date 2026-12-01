@@ -3,8 +3,10 @@
   "beat": "Power & Electricity",
   "mission": "Electricity markets, grid reliability, generation, transmission, large loads and data-center demand.",
   "prompt_path": "agents/power.md",
-  "prompt_sha256_prefix": "a2d13ce01dca7822",
+  "prompt_sha256_prefix": "518a6f6a72246c91",
   "preferred_sources": [
+    "EIA What's New",
+    "ISO New England Newswire",
     "PJM Inside Lines",
     "Utility Dive News",
     "EIA Today in Energy",
@@ -16,8 +18,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "b781f10ca5514173c0c125142642dc4b7d52d407",
-  "generated_utc": "2026-12-01T03:01:44.751102+00:00",
+  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
+  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -26,6 +28,7 @@
       "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
       "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
       "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -46,6 +49,7 @@
       "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
       "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
       "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -64,6 +68,7 @@
       "title": "U.S. Army Seeks Power Generation and Data Center Development at Nine Bases",
       "url": "https://natlawreview.com/article/us-army-seeks-power-generation-and-data-center-development-nine-bases",
       "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -85,6 +90,7 @@
       "title": "Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory",
       "url": "https://tradearabia.com:443/News/490641/Siemens-Energy-signs-$1.5bn-Saudi-grid-deal-expands-Dammam-factory/OGN",
       "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -112,6 +118,7 @@
       "title": "Why Australia’s Electricity Grid Is Waiting on Factories, Not Policy",
       "url": "https://news.marketersmedia.com/why-australias-electricity-grid-is-waiting-on-factories-not-policy/89211163",
       "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
       "source": "Press Release Feed",
       "source_class": "unclassified",
       "origin": "company_announcement",
@@ -129,37 +136,84 @@
   ],
   "regulatory_date_only_review": [],
   "source_health": {
+    "EIA What's New": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
+    "ISO New England Newswire": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
     "PJM Inside Lines": {
       "state": "last_scan_failed",
-      "last_success_age_hours": 28.3,
+      "last_success_age_hours": 28.4,
+      "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
+      "publication_age_hours": 176.6,
       "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Utility Dive News": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
+      "publication_age_hours": 17.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-27T14:00:00+00:00",
+      "publication_age_hours": 85.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Grid Deployment": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
+      "publication_age_hours": 756.4,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "US NRC Nuclear News": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-25T10:00:00+00:00",
+      "publication_age_hours": 137.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
+  "discovery_topic_health": {
+    "power_markets": {
+      "last_attempt_utc": "2026-11-26T00:31:04.688088+00:00",
+      "last_success_utc": null,
+      "hours_since_success": null,
+      "state": "attempted_no_success"
+    },
+    "data_centers": {
+      "last_attempt_utc": "2026-11-27T13:59:06.073605+00:00",
+      "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
+      "hours_since_success": 296.8,
+      "state": "old_query_success"
+    },
+    "renewables_nuclear": {
+      "last_attempt_utc": "2026-11-26T00:31:04.688088+00:00",
+      "last_success_utc": null,
+      "hours_since_success": null,
+      "state": "attempted_no_success"
+    }
+  },
+  "global_discovery_cooldown_until_utc": "2026-11-30T17:12:38.985293+00:00",
   "sector_leads_examined": 349,
   "excluded_reason_counts": {
     "outside_research_window": 278,

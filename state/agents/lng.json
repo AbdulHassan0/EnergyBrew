@@ -3,8 +3,9 @@
   "beat": "LNG",
   "mission": "Global LNG cargoes, export/import capacity, liquefaction FIDs, offtake, commissioning and feedgas.",
   "prompt_path": "agents/lng.md",
-  "prompt_sha256_prefix": "fcf881570e4f5fdf",
+  "prompt_sha256_prefix": "04499355a1fd3f62",
   "preferred_sources": [
+    "EIA What's New",
     "Offshore Energy News",
     "OilPrice.com News",
     "DOE Hydrocarbons Releases",
@@ -16,14 +17,15 @@
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "b781f10ca5514173c0c125142642dc4b7d52d407",
-  "generated_utc": "2026-12-01T03:01:44.751102+00:00",
+  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
+  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
       "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "origin": "official_rss",
@@ -44,6 +46,7 @@
       "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
       "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "origin": "official_rss",
@@ -65,6 +68,7 @@
       "title": "XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project",
       "url": "https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -86,6 +90,7 @@
       "title": "LNG buildout could mean $19B annual boost to Canada's GDP, report says | CBC News",
       "url": "https://www.cbc.ca/news/canada/calgary/lng-exports-bc-alberta-9.7442119",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -106,6 +111,7 @@
       "title": "Baker Hughes wins liquefaction compression order for LNG Canada Phase 2",
       "url": "https://www.worldoil.com/news/2026/11/30/baker-hughes-wins-liquefaction-compression-order-for-lng-canada-phase-2",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -126,6 +132,7 @@
       "title": "Expanding West Coast LNG Capacity Could Add $19 Billion Annually to Canada's Real GDP",
       "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/expanding-west-coast-lng-capacity-could-add-19-billion-annually-to-canadas-real-gdp",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -146,6 +153,7 @@
       "title": "Shell to sell North West Shelf LNG stake to ADNOC’s XRG for $1.45 billion",
       "url": "https://www.worldoil.com/news/2026/11/3/shell-to-sell-north-west-shelf-lng-stake-to-adnoc-s-xrg-for-1-45-billion",
       "category": "LNG",
+      "original_primary_sector": "LNG",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
@@ -166,37 +174,76 @@
   "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "source_health": {
+    "EIA What's New": {
+      "state": "not_observed",
+      "last_success_age_hours": null,
+      "newest_feed_published_utc": null,
+      "publication_age_hours": null,
+      "last_success_utc": null,
+      "rate_limit_cooldown_until_utc": null
+    },
     "Offshore Energy News": {
       "state": "last_scan_failed",
-      "last_success_age_hours": 146.2,
+      "last_success_age_hours": 146.3,
+      "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
+      "publication_age_hours": 155.5,
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-30T15:30:00+00:00",
+      "publication_age_hours": 11.7,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Hydrocarbons Releases": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
+      "publication_age_hours": 646.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "European Commission DG Energy": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-25T23:00:00+00:00",
+      "publication_age_hours": 124.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "stale_poll_history",
-      "last_success_age_hours": 11.3,
+      "last_success_age_hours": 11.4,
+      "newest_feed_published_utc": "2026-11-27T14:00:00+00:00",
+      "publication_age_hours": 85.2,
       "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
+  "discovery_topic_health": {
+    "lng_exports": {
+      "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
+      "last_success_utc": null,
+      "hours_since_success": null,
+      "state": "attempted_no_success"
+    },
+    "lng_global": {
+      "last_attempt_utc": "2026-11-24T02:56:38.908504+00:00",
+      "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
+      "hours_since_success": 168.2,
+      "state": "old_query_success"
+    },
+    "energy_policy": {
+      "last_attempt_utc": "2026-11-29T13:32:05.620611+00:00",
+      "last_success_utc": null,
+      "hours_since_success": null,
+      "state": "attempted_no_success"
+    }
+  },
+  "global_discovery_cooldown_until_utc": "2026-11-30T17:12:38.985293+00:00",
   "sector_leads_examined": 47,
   "excluded_reason_counts": {
     "outside_research_window": 30,
