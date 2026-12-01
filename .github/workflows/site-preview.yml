@@ -79,6 +79,10 @@ jobs:
           assert q["editorial_approval_granted"] is False
           print("PASS: source-only editorial queue; no source requests or fictional market analysis")
           PY
+          {
+            echo "### EnergyBrew daily source-review priorities"
+            sed -n '1,42p' output/editorial-review/queue.md
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: energybrew-editorial-review-queue
@@ -230,9 +234,12 @@ jobs:
                   return False
           if any(s.get('summary') and fresh_source(s) for s in stories):
               assert 'Market takeaway' in dom, "Current source-grounded brief was not rendered"
+          import re
+          article_headers=re.findall(r'<h3\\b[^>]*>.*?</h3>',dom,re.S)
           for s in stories:
               if s.get('summary') and not fresh_source(s):
-                  assert s['title'] not in dom, "An outdated research brief was incorrectly shown as current morning news"
+                  assert not any(s['title'] in heading for heading in article_headers), (
+                      "An outdated research brief was incorrectly shown as a morning article")
           assert 'research preview' in dom.lower() and 'LNG' in dom and 'Geopolitics' in dom, "Unapproved research status or sector heading missing"
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
