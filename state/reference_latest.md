@@ -1,7 +1,7 @@
 # Weekly official energy reference monitor
 
 Research only; no reference item enters the daily publisher news pool.
-As of 2026-12-01T03:47:01.094548+00:00
+As of 2026-12-01T03:59:02.935960+00:00
 Connected: 13/13
 
 | Source | Connected | Latest publication | Error |
