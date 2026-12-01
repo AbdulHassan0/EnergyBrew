@@ -18,10 +18,22 @@ from collector import clean_url
 from editorial import evaluate, non_article_reason
 from event_dedup import attach_related, same_event
 from news_quality import curate_focus
+from source_catalog import REFERENCE_SOURCES, PARKED_SOURCES
 
 LIMIT_PER_DOMAIN = 4
 TOP_PER_CATEGORY = 8
 MAX_COMPANY_RELEASES = 2
+# Not newsletter leads, even in a research preview. Keep metadata in a
+# separate explicitly labeled review/watch lane instead of padding the feed.
+HELD_FROM_MAIN_STORYLIST = frozenset({
+    "reference_source_no_daily_news",
+    "scheduled_statistical_product_notification_not_news",
+    "promotional_or_generic_marketing",
+    "low_commercial_impact",
+    "translation_and_source_review",
+    "speculative_geopolitical_headline",
+    "energy_market_exposure_inferred",
+})
 ORIGIN_RANK_BOOST = {"official_rss": 75, "regulatory_notice": 40,
                      "global_discovery": 12, "company_announcement": 0}
 CATEGORY_ORDER = ("Natural Gas", "LNG", "Power & Electricity",
@@ -161,7 +173,9 @@ def entry(record, kind, now):
     if quality["relevance_score"] < 22:
         return None
     flagged = []
-    if record.get("source_role") == "reference_only_not_daily":
+    if (record.get("source_role") == "reference_only_not_daily"
+            or record.get("source") in dict(REFERENCE_SOURCES)
+            or record.get("source") in PARKED_SOURCES):
         flagged.append("reference_source_no_daily_news")
     if record.get("source") == "EIA What's New" or record.get("source_role") == "official_data_product_notification":
         # Public EIA statistical-product alerts are useful research inputs,
@@ -286,10 +300,16 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
     processed_urls = set()
     release_selected = 0
     duplicate_links_suppressed = 0
+    held_from_main = Counter()
 
     def consider(x):
         nonlocal release_selected, duplicate_links_suppressed
         if x["url"] in processed_urls:
+            return False
+        # This is intentionally before any selection or domain cap. A
+        # reference/data-product notification does not become a news article
+        # just because it ranks highly or a sector has thin coverage.
+        if set(x.get("needs_editor_review") or ()) & HELD_FROM_MAIN_STORYLIST:
             return False
         existing = next((story for story in selected if same_event(story, x)), None)
         if existing is not None:
@@ -325,6 +345,23 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
                 break
             consider(row)
     selected.sort(key=lambda x: (x["rank"], x["observed_time_utc"]), reverse=True)
+    # Audit all hidden research metadata, not repeated selection attempts.
+    held_rows = [x for x in all_rows if set(x.get("needs_editor_review") or ())
+                 & HELD_FROM_MAIN_STORYLIST]
+    for row in held_rows:
+        held_from_main.update(set(row.get("needs_editor_review") or ())
+                              & HELD_FROM_MAIN_STORYLIST)
+    held_review_links = [
+        {
+            "title": row["title"], "url": row["url"],
+            "source": row["source"], "category": row["category"],
+            "origin": row["origin"], "observed_time_utc": row["observed_time_utc"],
+            "hold_reasons": sorted(set(row.get("needs_editor_review") or ())
+                                   & HELD_FROM_MAIN_STORYLIST),
+            "editorial_status": "held_out_of_main_research_shortlist",
+        }
+        for row in held_rows[:24]
+    ]
     focus = curate_focus(all_rows, now=now)
     statistical_notifications = [
         x for x in all_rows
@@ -350,6 +387,9 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
         "likely_same_event_links_suppressed":duplicate_links_suppressed,
         "discovery_publisher_dates_verified": 0,
         "promotional_or_language_review_count": sum(bool(x["needs_editor_review"]) for x in selected),
+        "held_from_main_storylist_count": len(held_rows),
+        "held_from_main_reason_counts": dict(held_from_main),
+        "held_research_review_links": held_review_links,
         "editorial_focus": focus,
         "data_product_watch": [
             {"title": x["title"], "url": x["url"],
