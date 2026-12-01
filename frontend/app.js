@@ -212,15 +212,57 @@
       }
     }
   }
+  // Live metadata is public research state, not an editorially approved edition.
+  // Always attempt the collector-state snapshot so the app does not depend on a
+  // periodic Pages rebuild to display additional six-sector research headlines.
+  const LIVE_DESK_URL = "https://raw.githubusercontent.com/AbdulHassan0/EnergyBrew/collector-state/state/desk_latest.json";
+  function normalizeDesk(desk) {
+    if (!desk || !Array.isArray(desk.stories)) throw new Error("Invalid collector research desk");
+    const mapped = desk.stories.filter((s) => s && typeof s.title === "string" &&
+      CATEGORIES.includes(s.category) && safeURL(s.url)).map((s) => ({
+        id: safeURL(s.url), title: s.title, url: safeURL(s.url),
+        source: s.source || s.domain || "Original source",
+        domain: s.domain || "", category: s.category,
+        coverage_themes: Array.isArray(s.coverage_themes)
+          ? s.coverage_themes.filter((x) => CATEGORIES.includes(x)) : [s.category],
+        origin: s.origin, observed_time_utc: s.observed_time_utc,
+        time_basis: s.time_basis, publisher_time_verified: s.publisher_time_verified === true,
+        needs_editor_review: Array.isArray(s.needs_editor_review) ? s.needs_editor_review : [],
+        editorial_status: "research_only_not_approved"
+      }));
+    return {
+      generated_utc: desk.generated_utc,
+      stories: mapped,
+      unique_domains_in_selection: new Set(mapped.map((s) => s.domain).filter(Boolean)).size,
+      metrics: {}, health: {}, status: "research_only_not_approved"
+    };
+  }
+  async function fetchJSON(url) {
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) throw new Error("Research data HTTP " + response.status);
+    return response.json();
+  }
+  function snapshotTime(data) {
+    const n = Date.parse(data && (data.generated_utc || data.build_utc) || "");
+    return Number.isFinite(n) ? n : 0;
+  }
   async function fetchFeed() {
     $("loading").hidden = false;
     $("error").hidden = true;
     try {
-      const response = await fetch("./data/feed.json", { cache: "no-store" });
-      if (!response.ok) throw new Error("Feed HTTP " + response.status);
-      const data = await response.json();
-      if (!data || !Array.isArray(data.stories)) throw new Error("No usable research feed");
-      model.stories = data.stories.filter((s) => s && typeof s.id === "string" && typeof s.title === "string" && safeURL(s.url));
+      // Compare snapshots, preferring the newest valid research data. A
+      // packaged fallback is permitted but must never masquerade as fresh.
+      const results = await Promise.allSettled([
+        fetchJSON("./data/feed.json"),
+        fetchJSON(LIVE_DESK_URL).then(normalizeDesk)
+      ]);
+      const candidates = results.filter((r) => r.status === "fulfilled")
+        .map((r) => r.value).filter((d) => d && Array.isArray(d.stories));
+      if (!candidates.length) throw new Error("No usable research feed");
+      candidates.sort((a, b) => snapshotTime(b) - snapshotTime(a));
+      const data = candidates[0];
+      model.stories = data.stories.filter((s) => s && typeof s.id === "string" &&
+        typeof s.title === "string" && CATEGORIES.includes(s.category) && safeURL(s.url));
       model.morning = morningCut(model.stories);
       updateIssue(data);
       $("loading").hidden = true;
