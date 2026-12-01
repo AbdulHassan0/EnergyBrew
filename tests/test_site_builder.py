@@ -84,6 +84,11 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn("morningCut", js)
         self.assertIn("timeText", js)
         self.assertIn("readKey", js)
+        for beat in ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"):
+            self.assertIn('data-category="' + beat + '"', html)
+        self.assertIn("LIVE_DESK_URL", js)
+        self.assertIn("Promise.allSettled", js)
+        self.assertIn("count >= 3", js)
         self.assertIn("@media(max-width:600px)", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
 
