@@ -1,0 +1,123 @@
+name: EnergyBrew saved-state research desk refresh (NO COLLECTION OR EMAIL)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "research_desk.py"
+      - "news_quality.py"
+      - "editorial.py"
+      - "event_dedup.py"
+      - "sector_taxonomy.py"
+      - ".github/workflows/rebuild-research-desk.yml"
+
+permissions:
+  contents: write
+
+# Share the collector-state writer lock with every other ingestion/persistence
+# workflow; never race original publisher timestamps or append fake RSS runs.
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify research cutoff, risk holds and editorial segregation
+        run: |
+          python -m unittest discover -s tests -p "test_research_desk.py" -q
+          python -m unittest discover -s tests -p "test_news_quality.py" -q
+          python -m unittest discover -s tests -p "test_morning_readiness.py" -q
+      - name: Restore saved metadata and the last real publisher scan
+        run: |
+          set -euo pipefail
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          for name in articles.json discovery.json press_releases.json latest.json; do
+            if ! git cat-file -e "FETCH_HEAD:state/$name" 2>/dev/null; then
+              echo "::error::Missing persisted collector input state/$name"
+              exit 1
+            fi
+            git show "FETCH_HEAD:state/$name" > "state/$name"
+          done
+      - name: Refuse to pretend a metadata rebuild collected fresh stories
+        run: |
+          python - <<'PY'
+          import json,os
+          from datetime import datetime,timezone,timedelta
+          from pathlib import Path
+          root=Path("state")
+          info=json.loads((root/"latest.json").read_text(encoding="utf-8"))
+          stamp=datetime.fromisoformat(str(info.get("completed_utc","")).replace("Z","+00:00"))
+          now=datetime.now(timezone.utc)
+          if stamp.tzinfo is None or not timedelta(0)<=now-stamp<=timedelta(hours=24):
+              raise ValueError("Last source scan missing, future-dated or older than 24h; do not fake freshness")
+          if info.get("scan_state") not in ("healthy","degraded") or int(info.get("feeds_connected",0))<12:
+              raise ValueError("Last independent publisher scan has insufficient connected sources")
+          for file,field in (("articles.json","articles"),("discovery.json","leads"),
+                             ("press_releases.json","leads")):
+              data=json.loads((root/file).read_text(encoding="utf-8"))
+              if not isinstance(data,dict) or not isinstance(data.get(field),list):
+                  raise ValueError("Invalid saved research metadata: "+file)
+          with open(os.environ["GITHUB_ENV"],"a",encoding="utf-8") as f:
+              f.write("SOURCE_SCAN_CUTOFF="+stamp.isoformat()+"\n")
+          print("Rebuild as-of REAL source scan:",stamp.isoformat())
+          PY
+      - name: Recompute research desk from stored URLs only
+        run: |
+          python research_desk.py --rss-state state/articles.json --discovery-state state/discovery.json --releases-state state/press_releases.json --output output/desk --as-of-utc "$SOURCE_SCAN_CUTOFF"
+      - name: Validate held sources and cutoff in the resulting snapshot
+        run: |
+          python - <<'PY'
+          import json,os
+          from datetime import datetime
+          from pathlib import Path
+          report=json.loads(Path("output/desk/desk.json").read_text(encoding="utf-8"))
+          assert report["generated_utc"]==os.environ["SOURCE_SCAN_CUTOFF"]
+          assert report["status"]=="research_only_not_approved"
+          assert report["stories"], "Saved research has no usable links; fail closed"
+          blocked={"EIA What's New","DOE Hydrocarbons Releases","Offshore Energy News"}
+          for lead in report["stories"]:
+              assert lead["source"] not in blocked, "Legacy weekly/stopped source surfaced in news"
+              assert lead["editorial_status"]=="research_only_not_approved"
+              first=lead.get("first_collector_observed_utc")
+              if first:
+                  assert datetime.fromisoformat(first)<=datetime.fromisoformat(report["generated_utc"])
+          assert "held_research_review_links" in report
+          print("PASS: real cutoff, segregated review holds,",len(report["stories"]),"research leads")
+          PY
+      - name: Publish research refresh on collector-state branch ONLY
+        run: |
+          set -euo pipefail
+          folder="$RUNNER_TEMP/energybrew-desk-only"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$folder" FETCH_HEAD
+          cd "$folder"
+          git switch -c "desk-only-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/output/desk/desk.json" state/desk_latest.json
+          cp "$GITHUB_WORKSPACE/output/desk/desk.md" state/desk_latest.md
+          git config user.name "EnergyBrew desk refresh"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/desk_latest.json state/desk_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Reprocess saved energy research at existing source cutoff $SOURCE_SCAN_CUTOFF"
+            git push origin HEAD:collector-state
+          fi
+      - name: Record non-publishing evidence
+        run: |
+          echo "No RSS sources polled, no newsletters sent, no editorial approval inferred." >> "$GITHUB_STEP_SUMMARY"
+          echo "Source scan cutoff: $SOURCE_SCAN_CUTOFF" >> "$GITHUB_STEP_SUMMARY"
+          sed -n '1,20p' output/desk/desk.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-saved-research-refresh
+          path: output/desk/
+          retention-days: 7
