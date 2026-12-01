@@ -9,7 +9,7 @@ Independently research Storage, supply, regional market hubs, pipeline constrain
 - Offshore Technology
 - Oil & Gas 360
 - Energy Connects
-These are direct RSS/link research feeds for this sector, not rights-cleared article content. Official EIA data is an agency report, not independent newsroom reporting; Energy Connects may syndicate other publishers' stories. Keep original source labels and never invent newsroom diversity. Reference and upstream-throttled feeds are outside daily collection.
+These are link/date/title research inputs, not approval to reproduce articles. Agency data and third-party syndicated headlines never establish independent editorial corroboration. Google News RSS is a separate *unverified* discovery queue; publisher hints and index dates are not publication evidence. Reference and rate-limited feeds remain outside daily publisher RSS.
 
 ## Sources
 The older feed list below is historical/context or staged only, NOT a second list of daily publisher RSS inputs.

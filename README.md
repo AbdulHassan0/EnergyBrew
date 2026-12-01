@@ -1,6 +1,6 @@
 # EnergyBrew — Five-minute morning energy newsletter (research preview)
 
-**News-collection status (December 1, 2026): 12 LIVE DAILY RSS FEEDS, SECTOR COVERAGE STILL UNEVEN.** Hosted production bootstrap run [46572820186](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46572820186) connected **12/12** active daily feeds, recovered **75 publisher-dated RSS links within 48 hours** and **57 URLs new to stored research history**, before the expanded relevance-scoring revision. Six independent sector agents consume source-linked metadata. Seven additional energy trade publishers and Energy Connects have been added to the original four RSS feeds. This is a research/metadata pilot, NOT proof of commercial redistribution rights or editorial fact-checking. Low-frequency agency reference and primary-authority watches remain separate; GDELT index dates are not publisher dates.
+**News-collection status (December 1, 2026): 14 DAILY RSS SOURCES LIVE; NEWS ENGINE STILL BLOCKED ON QUALITY EVIDENCE.** The hosted 14-publisher production refresh [46575013102](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46575013102) connected **14/14** direct publisher RSS feeds, parsed **93 fresh entries** and identified **52 relevant headline research leads** within its collection window. The sixth field Geopolitics and LNG now have separate direct journalism source links from gCaptain, while Natural Gas still has only OilPrice.com in its qualified 24-hour newsroom count. Six-sector Google News RSS research also connected 6/6 topics and indexed 277 additional potential leads, explicitly unverified. A strict [technical readiness gate](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/news_engine_readiness_latest.md) holds the project at **BLOCKED** until multi-day morning reliability and Natural Gas publisher diversity are demonstrated. No newsletter sent, fact-checking certified, source content licensed, or phase progression authorized.
 
 This repository contains both **energy news collection infrastructure** and the [EnergyBrew website preview](https://abdulhassan0.github.io/EnergyBrew/). The web experience is built around **five minutes of energy news with your morning coffee**. It does not yet send subscriber emails or publish independently fact-checked, editorially approved summaries.
 
@@ -23,7 +23,7 @@ mapping live in [source_catalog.py](source_catalog.py).
 
 | Lane | Count | What it does |
 |---|---:|---|
-| **Daily active publisher RSS** | **12** | EIA Today in Energy; OilPrice; Utility Dive; Renewable Energy World; **Offshore Technology, Power Technology, pv magazine, Carbon Brief, CleanTechnica, Oil & Gas 360, World Nuclear News, Energy Connects** |
+| **Daily active publisher RSS** | **14** | EIA Today in Energy; OilPrice; Utility Dive; Renewable Energy World; **Offshore Technology, Power Technology, pv magazine, Carbon Brief, CleanTechnica, Oil & Gas 360, World Nuclear News, Energy Connects, gCaptain and Baird Maritime** |
 | **Official/reference context** | **13** | EIA, DOE, NRC, EU Energy, FERC Federal Register, PJM and ISO New England; low-volume or date-only; reviewed in an isolated **weekly** pipeline, not treated as daily journalism |
 | **Parked after upstream rate limiting** | **1** | Offshore Energy News (repeated 429). Do not change hosts or bypass publisher limits |
 | **Staged specialist candidates** | **7+** | LNG, gas, power, shipping, infrastructure sources pending activity and rights review; no automatic publishing |
@@ -58,17 +58,20 @@ The [weekly official-context workflow](https://github.com/AbdulHassan0/EnergyBre
 writes separate `state/reference_articles.json` and `reference_latest.md`;
 its **first hosted run passed** ([live reference workflow run](https://github.com/AbdulHassan0/EnergyBrew/actions/runs/46569476130)): 13/13 feeds connected and 26 archived reference URLs stored, all ineligible for daily newsletter news. GitHub cron is still best-effort; one working run does not prove future schedule reliability.
 
-**Hosted source baseline (12-feed bootstrap):** 12/12 connected. Before
-relevance-filter corrections, the 24-hour source diversity gate found publisher
-breadth in Power, Oil and Infrastructure; Natural Gas, LNG and Geopolitics were
-still OilPrice-dependent. We now test the classifier against actual recovered
-publisher headlines, including oil infrastructure, nuclear project milestones,
-solar generation and gas-supply events. Verified results from the next refreshed
-full scan supersede the pre-fix classification baseline.
+**Live source baseline (14-feed bootstrap):** 14/14 connected, 93
+fresh entries and 52 title-filtered energy leads. Five of six categories
+showed at least two direct editorial RSS outlets in this scan:
+**Natural Gas is still a single-publisher dependency.** The six-sector
+Google News RSS index is for finding missing publishers and stories, not
+for pretending additional direct sources are verified. Source rights,
+syndication origin, individual story fact checking and multi-day
+pre-7 AM delivery reliability remain unresolved.
 
-New sources are **title/link/date research only**; third-party feed access does
-not automatically grant commercial republication rights. No publisher article
-bodies, unverified summaries, or newsletter emails are generated.
+The research pipeline is **locked** to news sourcing and processing;
+the [strict readiness scorecard](https://github.com/AbdulHassan0/EnergyBrew/blob/collector-state/state/news_engine_readiness_latest.md)
+will not greenlight later stages when any operational, editorial or
+commercial-use condition is missing. New [Google sector source discovery](google_news_discovery.py)
+maintains six independent research queues and 429/403 cooldown.
 
 ## Six independent sector research agents
 
@@ -109,8 +112,10 @@ approved or sent, and GitHub cron remains best-effort.
 
 | Workflow | Function | Scheduled frequency |
 |---|---|---|
-| [Daily publisher RSS + research pipeline](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml) | 12 validated active publisher RSS sources; GDELT DOC/GAL, issuer leads; merged research desk and six-category coverage gaps; does **not** poll the 13 weekly reference feeds | Four times daily |
+| [Daily publisher RSS + research pipeline](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/live-collector.yml) | 14 validated active publisher RSS sources; GDELT DOC/GAL, issuer leads; merged research desk and six-category coverage gaps; does **not** poll the 13 weekly reference feeds | Four times daily |
 | [Frequent global discovery](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/frequent-gal.yml) | GDELT rolling Global Article List; preserve discoveries; refresh ranked research desk and reliability scorecard | Best-effort periodic, subject to GitHub delays |
+| [Google six-sector source-discovery](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/google-news-sector-discovery.yml) | Six energy-sector indexed publisher-link searches; 429 throttling and unverified timestamps held apart from direct reporting | Four opportunities/day |
+| [Strict news-engine readiness gate](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/news-engine-readiness-gate.yml) | Five-day morning evidence, all-six-beat publisher diversity, no duplicate news, quality-test pass, no phase unlock | After each research refresh |
 | [Critical 6-source authority event watch](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/official-event-watch.yml) | Pre-7 AM CT original-regulator/grid/agency material decisions; separate source status and 06:30 cutoff review artifact, never auto-approved as journalism | Early morning, best-effort |
 | [Weekly slow-source reference watcher](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/reference-sources.yml) | Non-daily regulatory, agency, statistical, operator feed updates; separate state and no editorial promotion | Weekly |
 | [Read-only daily-feed smoke](https://github.com/AbdulHassan0/EnergyBrew/actions/workflows/daily-source-smoke.yml) | Test real feed connectivity and six-category publisher diversity without changing production state | On source-code updates / manual |
