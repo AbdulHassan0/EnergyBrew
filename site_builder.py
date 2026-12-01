@@ -12,6 +12,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+from briefing import load_registry, match_brief
 
 CATEGORIES = ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy", "Infrastructure & Investment", "Geopolitics")
 ORIGINS = ("official_rss", "regulatory_notice", "global_discovery", "company_announcement")
@@ -44,7 +45,7 @@ def clean_text(value: object, limit: int = 200) -> str:
     return " ".join(str(value or "").split())[:limit]
 
 
-def export_story(row: object) -> dict | None:
+def export_story(row: object, registry: dict | None = None) -> dict | None:
     if not isinstance(row, dict):
         return None
     title = clean_text(row.get("title"), 300)
@@ -62,7 +63,7 @@ def export_story(row: object) -> dict | None:
     if category not in themes:
         themes.insert(0, category)
     flags = row.get("needs_editor_review")
-    return {
+    story = {
         "id": hashlib.sha256(url.encode("utf-8")).hexdigest()[:18],
         "title": title,
         "url": url,
@@ -77,15 +78,20 @@ def export_story(row: object) -> dict | None:
         "needs_editor_review": [clean_text(x, 80) for x in flags[:6]] if isinstance(flags, list) else [],
         "editorial_status": "research_only_not_approved",
     }
+    if match := match_brief(story, registry or {}):
+        story.update(match)
+    return story
 
 
-def build_data(desk: dict, metrics: dict | None = None, health: dict | None = None) -> dict:
+def build_data(desk: dict, metrics: dict | None = None, health: dict | None = None,
+               briefs: dict | None = None) -> dict:
     if not isinstance(desk.get("stories"), list):
         raise ValueError("No valid research desk stories. Refusing to invent a feed.")
     stories = []
     seen = set()
+    registry = load_registry(briefs) if briefs is not None else {}
     for row in desk["stories"]:
-        story = export_story(row)
+        story = export_story(row, registry)
         if story and story["id"] not in seen:
             seen.add(story["id"])
             stories.append(story)
@@ -96,6 +102,8 @@ def build_data(desk: dict, metrics: dict | None = None, health: dict | None = No
         counts = {}
     return {
         "status": "research_only_not_approved",
+        "briefing_status": "source_read_drafts_not_approved",
+        "source_grounded_brief_count": sum(s.get("brief_status") == "source_reviewed_draft_not_approved" for s in stories),
         "disclaimer": "Source-linked research leads only. Not independently verified, approved, or licensed for newsletter publication.",
         "generated_utc": clean_text(desk.get("generated_utc"), 50),
         "build_utc": datetime.now(timezone.utc).isoformat(),
@@ -118,8 +126,9 @@ def build_data(desk: dict, metrics: dict | None = None, health: dict | None = No
     }
 
 
-def create_site(desk: dict, metrics: dict, health: dict, assets: Path, destination: Path) -> dict:
-    payload = build_data(desk, metrics, health)
+def create_site(desk: dict, metrics: dict, health: dict, assets: Path, destination: Path,
+                briefs: dict | None = None) -> dict:
+    payload = build_data(desk, metrics, health, briefs=briefs)
     destination.mkdir(parents=True, exist_ok=True)
     for filename in ASSETS:
         source = assets / filename
@@ -158,10 +167,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--metrics", type=Path, required=True)
     parser.add_argument("--health", type=Path, required=True)
     parser.add_argument("--assets", type=Path, default=Path("frontend"))
+    parser.add_argument("--briefs", type=Path, help="Source-read original brief drafts; no automatic summary generation")
     parser.add_argument("--out", type=Path, default=Path("dist"))
     args = parser.parse_args(argv)
-    result = create_site(read_json(args.desk, required=True), read_json(args.metrics), read_json(args.health), args.assets, args.out)
-    print(f"Built {args.out} with {len(result['stories'])} real research leads.")
+    drafts = read_json(args.briefs, required=True) if args.briefs else None
+    result = create_site(read_json(args.desk, required=True), read_json(args.metrics), read_json(args.health), args.assets, args.out, briefs=drafts)
+    print(f"Built {args.out} with {len(result['stories'])} source-linked research leads and {result['source_grounded_brief_count']} source-read briefing drafts.")
     return 0
 
 
