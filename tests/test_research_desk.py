@@ -273,6 +273,7 @@ class DeskTests(unittest.TestCase):
             self.assertEqual(result["selected_research_links"],2)
             self.assertTrue((root/"out/desk.json").exists())
             self.assertIn("Not fact-checked", (root/"out/desk.md").read_text())
+            self.assertIn("Held from the main shortlist", (root/"out/desk.md").read_text())
 
 if __name__=="__main__":
     unittest.main()
