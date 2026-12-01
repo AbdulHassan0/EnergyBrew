@@ -40,8 +40,18 @@ Make the preview disclaimer and exact refresh date visible. If feed loading fail
 - Mobile-first semantic content order, desktop split hero, single-column reading on phones.
 - Controls reachable with keyboard and with 44px-ish hit areas.
 - Article headlines remain readable without cramped cards.
-- Search/filters only in the full desk view to preserve a focused five-minute reading mode.
+- Search/filters, publisher sorting and saved-only view remain in the full desk, while the six visible morning sections have quick-jump controls.
+- Morning / Full Desk links switch the actual reading mode, not only the URL anchor; keyboard focus stays meaningful after saving and marking stories read.
 - Respect reduced motion and never rely on color alone.
+
+## Reader-first refinement — December 2026
+- The morning feed is the destination, not a marketing afterthought: the home hero is compact and the page moves quickly into six real research sectors.
+- Keep Fraunces headlines and DM Sans controls. Strong espresso/cream contrast, sparse persimmon accent, warm paper and subtle rules organize the reading experience.
+- A slim sector-jump row, explicit per-sector counts and useful empty states make incomplete research coverage discoverable without padding or fake stories.
+- Show source attribution and time basis at every headline. Display a clear age warning when the research snapshot exceeds 24 hours; all displayed times are UTC, not implied publication clocks.
+- Full Desk exposes original research order, newest recorded source timestamps (may be index rather than publication time), publisher A–Z ordering, search, saved-only and clear filters.
+- On small screens, the navigation becomes a native details/summary menu. Controls are at least roughly 44px high, and the research text reflows to one readable column without horizontal card overflow.
+- Preserve focus across read/bookmark updates, persist preferences locally, retain reduced-motion support, and verify the deployed browser DOM plus desktop/mobile screenshots in GitHub Pages CI.
 
 ## Non-goals for this build
 No working email capture without a real backend, no fake article summaries, no made-up editorial narrative, no stock market charts or mock commodity prices.
