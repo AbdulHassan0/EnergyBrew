@@ -472,6 +472,19 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None):
         rows.append(f"- [{title}]({product['url'].replace(')', '%29')}) — data release notice only; not a news event")
     if not result["data_product_watch"]:
         rows.append("No recent official data product notifications observed.")
+    rows.extend(["", "## Held from the main shortlist (review watch only)", "",
+                 f"**{result['held_from_main_storylist_count']}** source-linked leads withheld from the public research shortlist.",
+                 "These metadata links remain available for analysts; none is automatically discarded from the upstream collector.",
+                 "Hold reasons: " + ", ".join(f"{reason}={count}" for reason,count in
+                     sorted(result["held_from_main_reason_counts"].items())) if
+                     result["held_from_main_reason_counts"] else "Hold reasons: none",
+                 ""])
+    for row in result["held_research_review_links"]:
+        label = row["title"].replace("[", "\\[").replace("]", "\\]").replace("|", "/")
+        uri = row["url"].replace(")", "%29")
+        rows.append(f"- [{label}]({uri}) — {row['category']} | {', '.join(row['hold_reasons'])}")
+    if not result["held_research_review_links"]:
+        rows.append("No sources held for review in this scan.")
     rows.extend(["", "## Extended research backlog (unapproved)", ""])
     if not result["stories"]:
         rows += ["No qualifying news leads observed. Check upstream collection reports."]
