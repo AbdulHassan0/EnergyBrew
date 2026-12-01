@@ -10,9 +10,9 @@ ROOT=Path(__file__).resolve().parent.parent
 REGISTRY=json.loads((ROOT/"editorial"/"briefs.json").read_text(encoding="utf-8"))
 
 class BriefingTests(unittest.TestCase):
-    def test_five_real_source_read_drafts_are_valid_but_not_approved(self):
+    def test_seven_real_source_read_drafts_are_valid_but_not_approved(self):
         briefs=load_registry(REGISTRY)
-        self.assertEqual(len(briefs),5)
+        self.assertEqual(len(briefs),7)
         self.assertTrue(all(v["brief_status"]==STATUS for v in briefs.values()))
         self.assertTrue(all(v["evidence_url"]==url for url,v in briefs.items()))
         self.assertNotIn("newsletter_approved",json.dumps(REGISTRY).lower())
