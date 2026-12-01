@@ -1,8 +1,8 @@
 {
-  "as_of_utc": "2026-12-01T04:29:16.773762+00:00",
+  "as_of_utc": "2026-12-01T05:06:08.725344+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
-  "remaining_blocker_count": 2,
+  "remaining_blocker_count": 7,
   "technical_checks": [
     {
       "id": "live_ingestion",
@@ -11,7 +11,7 @@
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.15,
+        "age_hours": 0.76,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
@@ -34,65 +34,83 @@
       "observed": {
         "qualified_links": 2,
         "distinct_editorial_outlets": 1,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "single_publisher_dependency"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": "Independent direct-source coverage for this sector is unproven; index hints and agency releases do not count."
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "sector_lng",
-      "pass": true,
+      "pass": false,
       "observed": {
         "qualified_links": 3,
         "distinct_editorial_outlets": 2,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": null
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "sector_power_and_electricity",
-      "pass": true,
+      "pass": false,
       "observed": {
         "qualified_links": 28,
         "distinct_editorial_outlets": 8,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": null
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "sector_oil_and_energy",
-      "pass": true,
+      "pass": false,
       "observed": {
         "qualified_links": 23,
         "distinct_editorial_outlets": 4,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": null
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "sector_infrastructure_and_investment",
-      "pass": true,
+      "pass": false,
       "observed": {
         "qualified_links": 3,
         "distinct_editorial_outlets": 3,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": null
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "sector_geopolitics",
-      "pass": true,
+      "pass": false,
       "observed": {
         "qualified_links": 3,
         "distinct_editorial_outlets": 2,
+        "distinct_independent_domains": 0,
+        "distinct_editorial_events": 0,
+        "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
-      "required": ">= 2 editorial feed outlets and >= 2 publisher-dated links within 24h",
-      "failure_reason": null
+      "required": ">= 2 independent publisher domains, >= 2 distinct publisher-dated editorial events within 24h",
+      "failure_reason": "Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count."
     },
     {
       "id": "coverage_snapshot_matches_scan",
@@ -109,7 +127,7 @@
       "pass": true,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 0.02,
+        "age_hours": 0.63,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
@@ -141,31 +159,49 @@
     "Natural Gas": {
       "qualified_links": 2,
       "distinct_editorial_outlets": 1,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "single_publisher_dependency"
     },
     "LNG": {
       "qualified_links": 3,
       "distinct_editorial_outlets": 2,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Power & Electricity": {
       "qualified_links": 28,
       "distinct_editorial_outlets": 8,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Oil & Energy": {
       "qualified_links": 23,
       "distinct_editorial_outlets": 4,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Infrastructure & Investment": {
       "qualified_links": 3,
       "distinct_editorial_outlets": 3,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Geopolitics": {
       "qualified_links": 3,
       "distinct_editorial_outlets": 2,
+      "distinct_independent_domains": 0,
+      "distinct_editorial_events": 0,
+      "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     }
   },
