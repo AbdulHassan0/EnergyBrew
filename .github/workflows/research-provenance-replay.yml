@@ -1,6 +1,9 @@
 name: EnergyBrew saved research provenance replay (READ ONLY)
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["EnergyBrew saved-state research desk refresh (NO COLLECTION OR EMAIL)"]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -13,6 +16,7 @@ permissions:
   contents: read
 jobs:
   original-metadata-replay:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
