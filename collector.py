@@ -196,6 +196,7 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
             continue
         quality = evaluate(title)  # stable title-only scoring: no transient excerpt dependence
         is_precise = date_precision == "timestamp"
+        data_product = source_name in DATA_PRODUCT_SOURCES
         category, score = quality["category"], quality["relevance_score"]
         identity = link.encode("utf-8")  # URL is stable even when publisher GUID or feed changes
         accepted.append({
@@ -205,9 +206,12 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
                              else "system_operator_primary" if source_name in SYSTEM_OPERATOR_SOURCES
                              else "official_agency"),
             "published_utc": dt.isoformat(), "category": category,
+            "source_role": ("official_data_product_notification" if data_product
+                            else "publisher_news_or_official_notice"),
             "published_precision": date_precision,
             "relevance_score": score, "keyword_matches": len(quality["evidence"]),
-            "editorial_candidate": bool(quality["editorial_candidate"] and is_precise),
+            "editorial_candidate": bool(quality["editorial_candidate"] and is_precise
+                                        and not data_product),
             "relevance_evidence": quality["evidence"],
             "status": "research_only_unverified" if is_precise else "research_date_only",
         })
@@ -285,10 +289,14 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     # previously missed pipeline notices without altering publication approval.
     for existing in articles.values():
         quality = evaluate(existing.get("title",""))  # never persist publisher excerpts
+        if existing.get("source") in DATA_PRODUCT_SOURCES:
+            # Clear earlier erroneously promoted recurring EIA data product releases.
+            existing["source_role"] = "official_data_product_notification"
         existing.update(category=quality["category"], relevance_score=quality["relevance_score"],
             editorial_candidate=bool(quality["editorial_candidate"]
                                      and not non_article_reason(existing.get("title",""), existing.get("url",""))
-                                     and existing.get("published_precision","timestamp") == "timestamp"),
+                                     and existing.get("published_precision","timestamp") == "timestamp"
+                                     and existing.get("source") not in DATA_PRODUCT_SOURCES),
             relevance_evidence=quality["evidence"],
             published_precision=existing.get("published_precision","timestamp"))
     old_source_health = previous.get("source_health", {})
@@ -337,6 +345,9 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
                     "fresh": sum(x["published_precision"] == "timestamp" for x in items),
                     "date_only": sum(x["published_precision"] == "day" for x in items),
                     "relevant": sum(x["editorial_candidate"] for x in items),
+                    "official_data_product_notifications": sum(
+                        x.get("source_role") == "official_data_product_notification"
+                        for x in items),
                     "rejected": rejected,
                     "newest_feed_published_utc": newest_stamp,
                     "recovered_after_retry": attempt > 1,
@@ -478,7 +489,11 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
            "transient_retries": sum(x["transient_retry_count"] for x in results),
            "feeds_connected": connected_count,
            "feeds_checked": len(results), "fresh_entries": sum(x["fresh"] for x in results),
-           "new_article_links": new_count, "relevant_fresh_entries": sum(x.get("relevant", 0) for x in results), "distinct_article_links_7d": len(retained),
+           "new_article_links": new_count,
+           "official_data_product_notifications": sum(
+               x.get("official_data_product_notifications", 0) for x in results),
+           "relevant_fresh_entries": sum(x.get("relevant", 0) for x in results),
+           "distinct_article_links_7d": len(retained),
            "approx_distinct_titles_7d": len(unique_titles),
            "date_only_entries": sum(x.get("date_only",0) for x in results),
            "editorial_candidate_links_7d": sum(x.get("editorial_candidate",False) for x in retained),
@@ -537,7 +552,7 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
              f"Upstream rate-limit cooldowns: **{run['feeds_skipped_upstream_rate_limit']}** skipped without network requests.",
              f"Observed publisher timestamp revisions for existing URLs: **{run['publisher_timestamp_conflicts']}** (earliest known publication time preserved).",
              f"Transient retry attempts: **{run['transient_retries']}**; sources recovered: **{run['feeds_recovered_after_retry']}**",
-             f"Fresh timestamped entries: **{run['fresh_entries']}**", f"Editorial candidates (in collection window): **{run['relevant_fresh_entries']}**", f"Editorial candidates (last 24h): **{run['editorial_candidates_24h']}**", f"Regulatory date-only feed entries: **{run['date_only_entries']}**", f"Regulatory watchlist links (7 days): **{run['regulatory_watch_links_7d']}**", f"New unique links (all precision levels): **{new_count}**",
+             f"Fresh timestamped entries: **{run['fresh_entries']}**", f"Official statistical-product alerts (not market-news headlines): **{run['official_data_product_notifications']}**", f"Editorial candidates (in collection window): **{run['relevant_fresh_entries']}**", f"Editorial candidates (last 24h): **{run['editorial_candidates_24h']}**", f"Regulatory date-only feed entries: **{run['date_only_entries']}**", f"Regulatory watchlist links (7 days): **{run['regulatory_watch_links_7d']}**", f"New unique links (all precision levels): **{new_count}**",
              f"Distinct article links in 7-day state: **{len(retained)}**", "",
              "| Source | Connected | Timestamped | Date-only | Candidates | New | Error |", "|---|---|---:|---:|---:|---:|---|"]
     for r in results:

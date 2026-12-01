@@ -102,6 +102,9 @@ class SourcingTests(unittest.TestCase):
 
     def test_infrastructure_agent_sees_material_project_cross_sector_and_dedups(self):
         p=publisher("Venture Global LNG terminal expansion reaches final investment decision")
+        # This fixture is a genuine energy project release from a publisher,
+        # not the EIA What's New statistical data-product notification feed.
+        p["source"]="EIA Today in Energy"
         lng=run_agent("lng",[p],[],[],now=NOW,snapshot_sha=SHA)
         infra=run_agent("infrastructure",[p],[],[],now=NOW,snapshot_sha=SHA)
         self.assertEqual(lng["publisher_dated_count"],1)
