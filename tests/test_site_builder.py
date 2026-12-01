@@ -152,6 +152,10 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn("assert stories,", workflow)
         self.assertNotIn("beats.issubset(", workflow)
         self.assertIn('len(stories)>=1', workflow)
+        self.assertIn("id: pages_deploy_first", workflow)
+        self.assertIn("steps.pages_deploy_first.outcome == 'failure'", workflow)
+        self.assertIn("Verify deployed page shell and rendered six-category stories", workflow)
+        self.assertIn("Capture actual desktop and mobile EnergyBrew rendering", workflow)
 
     def test_site_never_misrepresents_email_signup(self):
         root = Path(__file__).resolve().parent.parent / "frontend"
