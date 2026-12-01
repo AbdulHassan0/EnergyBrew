@@ -196,7 +196,8 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           js=Path('/tmp/energybrew-public.js').read_text(encoding='utf-8')
-          for marker in ('morning-sector-heading','LIVE_DESK_URL','slice(0, 3)','energybrew-build','installFeed'):
+          for marker in ('morning-sector-heading','LIVE_DESK_URL','MORNING_MAX_AGE_HOURS',
+                         'ageHours > MORNING_MAX_AGE_HOURS','energybrew-build','installFeed'):
               assert marker in js, f"Public JS is outdated: {marker}"
           print("PASS: deployed JS loads the fresh feed and renders six distinct story groups")
           PY
@@ -219,8 +220,19 @@ jobs:
           stories=expected['stories']
           assert sum(s['title'] in dom for s in stories) >= 1, "Browser did not render any collected research headline"
           assert 'Market brief pending source review' in dom or 'Market takeaway' in dom, "Neither source-reviewed market summaries nor transparent pending state is visible"
-          if any(s.get('summary') for s in stories):
-              assert 'Market takeaway' in dom, "Source-grounded brief was not rendered"
+          from datetime import datetime, timezone
+          now=datetime.now(timezone.utc)
+          def fresh_source(s):
+              try:
+                  ts=datetime.fromisoformat(s.get('observed_time_utc','').replace('Z','+00:00'))
+                  return ts.tzinfo is not None and 0 <= (now-ts).total_seconds() <= 48*3600
+              except (TypeError,ValueError):
+                  return False
+          if any(s.get('summary') and fresh_source(s) for s in stories):
+              assert 'Market takeaway' in dom, "Current source-grounded brief was not rendered"
+          for s in stories:
+              if s.get('summary') and not fresh_source(s):
+                  assert s['title'] not in dom, "An outdated research brief was incorrectly shown as current morning news"
           assert 'research preview' in dom.lower() and 'LNG' in dom and 'Geopolitics' in dom, "Unapproved research status or sector heading missing"
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
