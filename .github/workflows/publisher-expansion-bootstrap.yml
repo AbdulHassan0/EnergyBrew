@@ -1,0 +1,82 @@
+name: EnergyBrew publisher expansion bootstrap
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publisher-expansion-bootstrap.yml"
+permissions:
+  contents: write
+# One-time publisher-state refresh; never race GAL persist or daily collector.
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate twelve active source policies and the metadata-only collector
+        run: |
+          python -m unittest discover -s tests -p "test_collector.py" -q
+          python -m unittest discover -s tests -p "test_sector_source_coverage.py" -q
+          python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
+      - name: Restore original live source state and last collector history
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          for name in articles.json discovery.json press_releases.json; do
+            if git cat-file -e "FETCH_HEAD:state/$name" 2>/dev/null; then
+              git show "FETCH_HEAD:state/$name" > "state/$name"
+            fi
+          done
+      - name: Collect twelve live-tested original publisher RSS feeds
+        run: python collector.py --state state/articles.json --output output/bootstrapped_collector --hours 48
+      - name: Audit independent publishing across the six energy categories
+        run: python sector_source_coverage.py --rss state/articles.json --scan output/bootstrapped_collector/latest.json --output output/bootstrap_coverage
+      - name: Block unsafe source metadata before publishing any stored research
+        run: |
+          python public_collector_guard.py --sanitize-legacy --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json
+      - name: Report actual source counts, not configured feed counts
+        run: |
+          cat output/bootstrapped_collector/latest.md >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          cat output/bootstrap_coverage/sector_source_coverage.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-12-publisher-bootstrap-${{ github.run_id }}
+          path: |
+            output/bootstrapped_collector/
+            output/bootstrap_coverage/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Persist fresh twelve-source research history without touching discovery or subscribers
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-publisher-expansion"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "publisher-expansion-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/state/articles.json" state/articles.json
+          cp "$GITHUB_WORKSPACE/output/bootstrapped_collector/latest.json" state/latest.json
+          cp "$GITHUB_WORKSPACE/output/bootstrapped_collector/latest.md" state/latest.md
+          for report in volume_7d.json editorial_candidates.json editorial_candidates_24h.json regulatory_watch.json; do
+            if test -f "$GITHUB_WORKSPACE/output/bootstrapped_collector/$report"; then
+              cp "$GITHUB_WORKSPACE/output/bootstrapped_collector/$report" "state/$report"
+            fi
+          done
+          cp "$GITHUB_WORKSPACE/output/bootstrap_coverage/sector_source_coverage.json" state/sector_source_coverage_latest.json
+          cp "$GITHUB_WORKSPACE/output/bootstrap_coverage/sector_source_coverage.md" state/sector_source_coverage_latest.md
+          git config user.name "EnergyBrew publisher ingestion"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/articles.json state/latest.json state/latest.md state/volume_7d.json state/editorial_candidates.json state/editorial_candidates_24h.json state/regulatory_watch.json state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Ingest twelve daily energy publishers $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi
