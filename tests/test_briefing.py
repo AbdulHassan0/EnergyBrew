@@ -74,6 +74,42 @@ class BriefingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"timezone-aware"):
             load_registry(raw)
 
+    def test_structured_market_signals_and_related_event_group_are_explicit(self):
+        briefs=load_registry(REGISTRY)
+        for item in briefs.values():
+            self.assertGreaterEqual(len(item["key_signal"]),20)
+            self.assertTrue(item["market_lens"])
+            self.assertTrue(item["time_horizon"])
+            self.assertTrue(item["signal_kind"])
+            self.assertTrue(item["event_group"])
+        iraq=[b for b in REGISTRY["briefs"] if "Iraq" in b["title"]]
+        self.assertEqual(len(iraq),2)
+        self.assertEqual(iraq[0]["event_group"],iraq[1]["event_group"])
+        self.assertIn("forecast", REGISTRY["briefs"][1]["key_signal"].lower())
+
+    def test_invalid_status_and_unvalidated_numbers_fail_closed(self):
+        raw=copy.deepcopy(REGISTRY)
+        raw["briefs"][0]["signal_kind"]="Confirmed price increase"
+        with self.assertRaisesRegex(ValueError,"classify"):
+            load_registry(raw)
+        raw=copy.deepcopy(REGISTRY)
+        raw["briefs"][0]["key_signal"]="Guaranteed"
+        with self.assertRaisesRegex(ValueError,"key signal"):
+            load_registry(raw)
+        raw=copy.deepcopy(REGISTRY)
+        raw["briefs"][0]["event_group"]="../../../fake"
+        with self.assertRaisesRegex(ValueError,"grouping"):
+            load_registry(raw)
+
+    def test_read_mode_displays_market_context_and_deduplicates_events(self):
+        js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")
+        self.assertIn('make("p", "story-context")',js)
+        self.assertIn('make("p", "story-key-signal")',js)
+        self.assertIn('"Related perspective: "',js)
+        self.assertIn('const usedEvents = new Set()',js)
+        self.assertIn('usedEvents.has(eventKey)',js)
+        self.assertIn('item.event_group === story.event_group',js)
+
     def test_no_automated_title_only_summary_generation(self):
         source=(ROOT/"briefing.py").read_text(encoding="utf-8")
         js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")

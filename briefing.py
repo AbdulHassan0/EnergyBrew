@@ -8,6 +8,7 @@ and commercial reuse permissions remain a separate step.
 """
 from __future__ import annotations
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -15,6 +16,15 @@ from urllib.parse import urlsplit
 STATUS = "source_reviewed_draft_not_approved"
 FIELDS = ("summary", "market_takeaway", "watch")
 MAX_CHARS = {"summary": 460, "market_takeaway": 320, "watch": 220}
+SIGNAL_KINDS = frozenset(("Forecast", "Investment decision", "Negotiation",
+                         "Reported possibility", "Company plan", "Approved grid plan",
+                         "Preliminary vote"))
+MARKET_LENSES = frozenset(("US LNG feedgas", "US gas-fired power",
+                          "OPEC+ crude supply", "Global LNG flows",
+                          "US power grid", "Asian LNG demand", "Global LNG supply"))
+TIME_HORIZONS = frozenset(("Near term", "2027 transition", "June 2027 decision",
+                          "2028+", "Multi-year transition", "Multi-year build",
+                          "Through 2035"))
 
 def valid_url(value):
     if not isinstance(value, str) or len(value) > 2048:
@@ -59,6 +69,18 @@ def load_registry(source):
         except (ValueError, TypeError):
             raise ValueError("Briefing needs a dated, timezone-aware source")
         cleaned = {k: clean_field(row.get(k), k) for k in FIELDS}
+        key_signal = row.get("key_signal")
+        signal_kind = row.get("signal_kind")
+        market_lens = row.get("market_lens")
+        time_horizon = row.get("time_horizon")
+        event_group = row.get("event_group")
+        if (not isinstance(key_signal,str) or not 20 <= len(key_signal) <= 140
+                or key_signal != key_signal.strip() or "<" in key_signal or ">" in key_signal):
+            raise ValueError("Brief key signal requires a concise source-backed fact or labeled forecast")
+        if signal_kind not in SIGNAL_KINDS or market_lens not in MARKET_LENSES or time_horizon not in TIME_HORIZONS:
+            raise ValueError("Brief must classify status, affected market and time horizon")
+        if not isinstance(event_group,str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",event_group) or len(event_group)>80:
+            raise ValueError("Brief must provide a stable event grouping key")
         if cleaned["market_takeaway"] == cleaned["summary"]:
             raise ValueError("Market impact must add information, not duplicate summary")
         entries[url] = {
@@ -67,6 +89,11 @@ def load_registry(source):
             "evidence_url": evidence,
             "source_review_date": str(reviewed),
             "brief_status": STATUS,
+            "key_signal":key_signal,
+            "signal_kind":signal_kind,
+            "market_lens":market_lens,
+            "time_horizon":time_horizon,
+            "event_group":event_group,
             **cleaned,
         }
     return entries

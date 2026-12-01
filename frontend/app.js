@@ -28,13 +28,21 @@
       if (!story || story.brief_status !== BRIEF_STATUS ||
           story.evidence_url !== story.url ||
           !["summary", "market_takeaway", "watch"].every((key) =>
-            typeof story[key] === "string" && story[key].length >= 25)) continue;
+            typeof story[key] === "string" && story[key].length >= 25) ||
+          !["key_signal", "signal_kind", "market_lens", "time_horizon", "event_group"]
+            .every((key) => typeof story[key] === "string" && story[key].trim())) continue;
       sourceReadBriefs.set(story.url, {
         title: story.title,
         observed: story.observed_time_utc,
         summary: story.summary,
         market_takeaway: story.market_takeaway,
         watch: story.watch,
+        key_signal: story.key_signal,
+        signal_kind: story.signal_kind,
+        market_lens: story.market_lens,
+        time_horizon: story.time_horizon,
+        event_group: story.event_group,
+        source_review_date: story.source_review_date,
         evidence_url: story.evidence_url,
         brief_status: BRIEF_STATUS
       });
@@ -45,8 +53,10 @@
     if (!brief || brief.title !== story.title ||
         brief.observed !== story.observed_time_utc) return story;
     return { ...story, summary: brief.summary, market_takeaway: brief.market_takeaway,
-      watch: brief.watch, evidence_url: brief.evidence_url,
-      brief_status: brief.brief_status };
+      watch: brief.watch, key_signal: brief.key_signal, signal_kind: brief.signal_kind,
+      market_lens: brief.market_lens, time_horizon: brief.time_horizon,
+      event_group: brief.event_group, source_review_date: brief.source_review_date,
+      evidence_url: brief.evidence_url, brief_status: brief.brief_status };
   }
 
   const $ = (id) => document.getElementById(id);
@@ -127,10 +137,18 @@
     if (story.brief_status === BRIEF_STATUS &&
         story.evidence_url === story.url &&
         typeof story.summary === "string" &&
-        typeof story.market_takeaway === "string") {
+        typeof story.market_takeaway === "string" &&
+        typeof story.key_signal === "string") {
       block.classList.add("is-source-read");
-      const summary = make("p", "story-summary", story.summary);
-      block.append(summary);
+      const context = make("p", "story-context");
+      context.append(make("span", "story-context-kind", story.signal_kind || "Reported"));
+      context.append(make("span", "", story.market_lens || ""));
+      context.append(make("span", "", story.time_horizon || ""));
+      block.append(context);
+      block.append(make("p", "story-summary", story.summary));
+      const figure = make("p", "story-key-signal");
+      figure.append(make("strong", "", "Key signal"), document.createTextNode(" " + story.key_signal));
+      block.append(figure);
       const takeaway = make("p", "story-market-take");
       takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
       block.append(takeaway);
@@ -139,13 +157,28 @@
         watch.append(make("strong", "", "Watch"), document.createTextNode(" " + story.watch));
         block.append(watch);
       }
-      block.append(make("span", "story-brief-status", "Source-read draft · Editorial review pending"));
+      const reviewed = story.source_review_date ? " · Reviewed " + story.source_review_date : "";
+      block.append(make("span", "story-brief-status",
+        "Source-read draft" + reviewed + " · Editorial review pending"));
     } else {
       block.classList.add("is-pending");
       block.append(make("p", "story-brief-pending",
         "Market brief pending source review. Open the original report for details."));
     }
     return block;
+  }
+  function relatedAngle(story) {
+    if (!story.event_group) return null;
+    const related = model.stories.find((item) =>
+      item.url !== story.url &&
+      item.event_group === story.event_group &&
+      item.brief_status === BRIEF_STATUS &&
+      safeURL(item.url));
+    if (!related) return null;
+    const paragraph = make("p", "story-related");
+    paragraph.append(make("strong", "", "Related perspective: "));
+    paragraph.append(link(related, related.title, "related-link"));
+    return paragraph;
   }
   function storyActions(story) {
     const controls = make("div", "story-controls");
@@ -168,7 +201,10 @@
     article.append(make("div", "story-tag", (LABELS[story.category] || "ENERGY") + " · FIRST SIP"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    article.append(h, briefingBody(story), meta(story), storyActions(story));
+    article.append(h, briefingBody(story));
+    const related = relatedAngle(story);
+    if (related) article.append(related);
+    article.append(meta(story), storyActions(story));
     return article;
   }
   function storyArticle(story, index, morning = false) {
@@ -178,18 +214,27 @@
     if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    body.append(h, briefingBody(story), meta(story), storyActions(story));
+    body.append(h, briefingBody(story));
+    const related = relatedAngle(story);
+    if (related) body.append(related);
+    body.append(meta(story), storyActions(story));
     article.append(body);
     return article;
   }
   function morningCut(stories) {
-    // TLDR-style morning read = content first. Do not fill its five-minute
-    // sections with headline-only leads that lack a source-read market brief.
-    // Unreviewed research remains searchable in the full desk.
+    // Short, evidence-backed market briefings only. Avoid covering an event
+    // twice as though it were two independent market developments. Readers
+    // can still open both source perspectives in the full research desk.
+    const usedEvents = new Set();
     return CATEGORIES.flatMap((category) =>
       stories.filter((s) => s.category === category &&
-        s.brief_status === BRIEF_STATUS &&
-        s.evidence_url === s.url).slice(0, 3)
+        s.brief_status === BRIEF_STATUS && s.evidence_url === s.url)
+        .filter((s) => {
+          const eventKey = s.event_group || s.url;
+          if (usedEvents.has(eventKey)) return false;
+          usedEvents.add(eventKey);
+          return true;
+        }).slice(0, 3)
     );
   }
   function filtered() {
@@ -198,7 +243,8 @@
       const tags = Array.isArray(s.coverage_themes) ? s.coverage_themes : [s.category];
       if (model.category !== "All" && !tags.includes(model.category)) return false;
       if (model.savedOnly && !model.saved.has(s.id)) return false;
-      if (q && ![s.title, s.source, s.domain, s.category, s.summary || "", s.market_takeaway || ""].join(" ").toLowerCase().includes(q)) return false;
+      if (q && ![s.title, s.source, s.domain, s.category, s.summary || "", s.market_takeaway || "",
+        s.market_lens || "", s.key_signal || "", s.time_horizon || ""].join(" ").toLowerCase().includes(q)) return false;
       return true;
     });
     if (model.sort === "recent") {
@@ -416,6 +462,7 @@
     return JSON.stringify(data.stories.map((s) => [
       s.url, s.title, s.category, s.source, s.origin, s.time_basis,
       s.summary || "", s.market_takeaway || "", s.watch || "",
+      s.key_signal || "", s.signal_kind || "", s.market_lens || "", s.time_horizon || "",
       Array.isArray(s.needs_editor_review) ? s.needs_editor_review : []
     ]));
   }

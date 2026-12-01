@@ -91,3 +91,11 @@ The introductory hero and research masthead are complementary but not competing:
 - Use a narrow 1px dividing rule and the paper/cream shift for section boundaries; no busy card, second badge or ornamental concentric circles.
 - Keep the unapproved research disclaimer visible as a simple bordered text row; preserve verification claims and original-source links.
 - Spacing: vertical blocks follow an ~8px rhythm; top sections should not reserve heights larger than their content. Actual news should remain close to the top of the viewport.
+
+## Market usefulness and uncertainty — December 2026
+- Each reviewed story has a single **key signal** directly supported by its linked original report and plainly classified as forecast, investment decision, negotiation, company plan, preliminary vote, or reported possibility.
+- Group the impact by relevant commodity or transmission channel and an explicit time horizon. These identify **which market can be affected and when**, not a claim that a price move has occurred.
+- Put the event's facts ahead of conditional market reasoning. "Market takeaway" is a scenario rather than trading advice or a verified price direction.
+- Link related original reports about the same underlying event; do not count one OPEC negotiation twice in the five-minute morning selection. Distinct source links stay available in the Full Research Desk.
+- "Watch" names a measurable milestone, policy decision or observed data release whenever the underlying source supports one.
+- Missing details stay missing. The only route to a published briefing is source review, editorial approval and rights clearance.

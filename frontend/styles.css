@@ -929,3 +929,44 @@ h1,h2,h3 { font-optical-sizing: auto; }
   .story-brief-status { font-size: .75rem; }
   .story-item.is-morning { padding-block: 1rem 1.15rem; }
 }
+
+/* Read the event first, see the market exposure, then the conditional thesis.
+   Compact source-backed signal is an editorial line, not a badge or forecast. */
+.story-context {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.2rem .75rem;
+  align-items:baseline;
+  margin:0 0 .5rem !important;
+  font:600 .75rem/1.5 var(--font-ui);
+  color:#715a4c;
+}
+.story-context span + span::before {
+  content:"·";
+  margin-right:.75rem;
+  color:#9d897b;
+}
+.story-context-kind { color:#73432f; }
+.story-key-signal {
+  margin:.55rem 0 0 !important;
+  font:400 .925rem/1.55 var(--font-ui);
+  color:#3b3027;
+}
+.story-key-signal strong { font-weight:700; margin-right:.22rem; color:#38251d; }
+.story-related {
+  margin:.4rem 0 .5rem !important;
+  font:400 .8125rem/1.5 var(--font-ui);
+  color:#6b574b;
+}
+.story-related strong { font-weight:700; }
+.story-related a {
+  color:#7b3c29;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}
+.story-related a:hover { color:#3b281f; }
+@media(max-width:600px) {
+  .story-context { gap:.15rem .55rem; font-size:.75rem; }
+  .story-context span + span::before { margin-right:.55rem; }
+  .story-key-signal { font-size:.875rem; }
+}
