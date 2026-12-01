@@ -353,11 +353,19 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
                             new_date = datetime.fromisoformat(item["published_utc"])
                             if prior_date.tzinfo is None:
                                 raise ValueError("Earlier publisher timestamp lacks timezone")
-                            if new_date != prior_date:
-                                publisher_timestamp_conflicts += 1
-                                prior["publisher_timestamp_revision_observed"] = True
-                            if new_date < prior_date:
-                                prior["published_utc"] = new_date.isoformat()
+                            # Do not compare a government date-only
+                            # filing against a timestamped publisher report.
+                            # Midnight is only a date placeholder, never
+                            # evidence that an intraday story is older.
+                            if (prior.get("published_precision", "timestamp")
+                                    == item["published_precision"]):
+                                if new_date != prior_date:
+                                    publisher_timestamp_conflicts += 1
+                                    prior["publisher_timestamp_revision_observed"] = True
+                                if new_date < prior_date:
+                                    prior["published_utc"] = new_date.isoformat()
+                            else:
+                                prior["publisher_date_precision_conflict"] = True
                         except (KeyError, TypeError, ValueError):
                             # Malformed legacy records must not become fresh
                             # simply because a feed re-published the same URL.

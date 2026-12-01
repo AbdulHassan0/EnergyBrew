@@ -152,8 +152,26 @@ class PublisherFreshnessTests(unittest.TestCase):
             self.assertEqual(rec["published_utc"],"2026-11-29T10:00:00+00:00")
             self.assertTrue(rec["publisher_timestamp_revision_observed"])
             self.assertEqual(late["editorial_candidates_24h"],0)
-            self.assertEqual(late["publisher_timestamp_conflicts"],len(SOURCES))
+            self.assertEqual(late["publisher_timestamp_conflicts"],len(SOURCES)-1)
+            self.assertTrue(rec["publisher_date_precision_conflict"])
             self.assertEqual(late["new_article_links"],0)
+
+    def test_date_only_duplicate_does_not_move_timestamped_article_to_midnight(self):
+        timed = (
+            b'<rss><channel><item><title>FERC LNG natural gas infrastructure approval</title>'
+            b'<link>https://example.org/ferc/stable</link>'
+            b'<pubDate>Mon, 30 Nov 2026 13:45:00 GMT</pubDate>'
+            b'</item></channel></rss>'
+        )
+        with tempfile.TemporaryDirectory() as td:
+            state, out = Path(td)/"state.json", Path(td)/"out"
+            def same_url_all_sources(url):
+                return timed, 200
+            result = collect(state,out,now=NOW,fetcher=same_url_all_sources)
+            article = json.loads(state.read_text())["articles"][0]
+            self.assertEqual(article["published_utc"],"2026-11-30T13:45:00+00:00")
+            self.assertTrue(article["publisher_date_precision_conflict"])
+            self.assertEqual(result["publisher_timestamp_conflicts"],0)
 
     def test_day_precision_never_fabricates_intraday_release_clock(self):
         xml=(

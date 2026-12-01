@@ -234,7 +234,9 @@ class MorningHostTests(unittest.TestCase):
             before=(root/"morning/research_2026-11-19.json").read_text()
             with self.assertRaisesRegex(ValueError,"Immutable"):
                 run_morning(root,now=NOW+timedelta(minutes=2),
-                            fetcher=lambda _:(RSS.replace(b"prices rise",b"prices fall"),200))
+                            fetcher=lambda _:(RSS.replace(
+                                b"https://example.com/news/henry-hub",
+                                b"https://example.com/news/new-pipeline-decision"),200))
             self.assertEqual((root/"morning/research_2026-11-19.json").read_text(),before)
 
 if __name__=="__main__":
