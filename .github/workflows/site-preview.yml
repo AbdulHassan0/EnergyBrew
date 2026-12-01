@@ -69,3 +69,37 @@ jobs:
           path: dist
       - name: Deploy frontend website
         uses: actions/deploy-pages@v4
+      - name: Verify the public website actually serves the deployed six-sector feed
+        shell: bash
+        run: |
+          set -euo pipefail
+          # A green build is not enough: Pages may still show a previous edition.
+          site="https://abdulhassan0.github.io/EnergyBrew"
+          expected="$(python -c 'import json; print(json.load(open("dist/data/feed.json"))["generated_utc"])')"
+          ok=0
+          for attempt in 1 2 3 4 5 6; do
+            if curl --fail --silent --show-error --location --max-time 12 \
+                 -H 'Cache-Control: no-cache' \
+                 "$site/data/feed.json?deploy=${GITHUB_SHA}-${attempt}" -o /tmp/energybrew-live-feed.json; then
+              if EXPECTED="$expected" python - <<'PY'
+          import json, os, sys
+          d=json.load(open("/tmp/energybrew-live-feed.json"))
+          beats={"Natural Gas","LNG","Power & Electricity","Oil & Energy","Infrastructure & Investment","Geopolitics"}
+          stories=d.get("stories",[])
+          ok=(d.get("generated_utc")==os.environ["EXPECTED"] and
+              len(stories)>=6 and beats.issubset({s.get("category") for s in stories}))
+          print(f"Pages freshness: {d.get('generated_utc')}, records: {len(stories)}, all six beats: {ok}")
+          sys.exit(0 if ok else 1)
+          PY
+              then
+                ok=1
+                break
+              fi
+            fi
+            sleep 10
+          done
+          if [ "$ok" -ne 1 ]; then
+            echo "::error::GitHub Pages did not serve the freshly generated six-sector research feed. Verify Settings > Pages uses GitHub Actions and the site deploy job succeeded."
+            exit 1
+          fi
+          echo "Verified live six-sector research feed at $site" >> "$GITHUB_STEP_SUMMARY"
