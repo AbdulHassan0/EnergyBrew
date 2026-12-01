@@ -25,13 +25,13 @@ def digest(value):
     return hashlib.sha256(content).hexdigest()
 
 
-def issue_receipt(history, state, scan, desk, coverage, *, now=None):
+def issue_receipt(history, state, scan, desk, coverage, *, discovery=None, releases=None, now=None):
     """Only a validated, matched real scan produces a persisted receipt."""
     now = now or datetime.now(timezone.utc)
     if now.utcoffset() is None:
         raise ValueError("Receipt clock must be timezone-aware")
     now = now.astimezone(timezone.utc)
-    result = validate_research(state, scan, desk, coverage, now=now)
+    result = validate_research(state, scan, desk, coverage,\n                               discovery=discovery, releases=releases, now=now)
     cutoff = instant(result["scan_completed_utc"])
     local_finish = now.astimezone(ZONE)
     # After 06:50 there is insufficient time for a meaningful pre-07 editorial
@@ -96,6 +96,8 @@ def main(argv=None):
     for arg in ("state","scan","desk","coverage","output"):
         parser.add_argument("--"+arg, type=Path, required=True)
     parser.add_argument("--prior-history", type=Path)
+    parser.add_argument("--discovery-state", type=Path)
+    parser.add_argument("--releases-state", type=Path)
     args = parser.parse_args(argv)
     def load(path):
         val = json.loads(path.read_text(encoding="utf-8"))
@@ -103,8 +105,11 @@ def main(argv=None):
             raise ValueError("Expected research JSON object: "+str(path))
         return val
     history = load(args.prior_history) if args.prior_history and args.prior_history.exists() else {}
+    discovery = load(args.discovery_state) if args.discovery_state else {}
+    releases = load(args.releases_state) if args.releases_state else {}
     updated, receipt = issue_receipt(history, load(args.state), load(args.scan),
-                                     load(args.desk), load(args.coverage))
+                                     load(args.desk), load(args.coverage),
+                                     discovery=discovery,releases=releases)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(updated, indent=2, ensure_ascii=False)+"\n",encoding="utf-8")
     print(json.dumps({"receipt":receipt, "total_receipts":len(updated["receipts"]),
