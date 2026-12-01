@@ -124,6 +124,21 @@ SOURCE_CANDIDATES = {
         "beats": ["Natural Gas", "LNG"],
         "reason": "Live hosted probe: 10 fresh RSS links/24h. NGI site restricts automated extraction/redistribution of content and has contractual licensing; DO NOT enable recurring commercial use without written permission",
     },
+    "Pipeline & Gas Journal": {
+        "url": "https://www.pgjonline.com/news",
+        "beats": ["Natural Gas", "LNG", "Infrastructure & Investment", "Oil & Energy"],
+        "reason": "Official site carries dated daily midstream, gas-pipeline and LNG project news, including Nov 30 2026. HTML news page only; no verified original RSS endpoint or commercial syndication permission. Candidate research only, never automated scrape.",
+    },
+    "Gas Processing & LNG": {
+        "url": "https://www.gasprocessingnews.com/news/",
+        "beats": ["Natural Gas", "LNG", "Infrastructure & Investment"],
+        "reason": "Official industry news desk carries daily gas-processing and LNG developments. No verified daily RSS endpoint and no commercial collection/retention/republication clearance. Candidate source research only, not active.",
+    },
+    "Natural Gas World": {
+        "url": "https://www.naturalgasworld.com/news",
+        "beats": ["Natural Gas", "LNG", "Geopolitics"],
+        "reason": "Publisher terms restrict spidering, systematic storage and RSS to personal viewing. Limited summaries have separate attribution and daily-count conditions, not general commercial permission. Rights review needed; DO NOT automatically ingest or redistribute.",
+    },
     "S&P Global Energy Natural Gas": {
         "url": "https://www.spglobal.com/content/spglobal/energy/us/en/rss/natural-gas.xml",
         "beats": ["Natural Gas"],
