@@ -17,6 +17,38 @@
     company_announcement: { name: "Company announcement", date: "Release feed date" }
   };
   const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false };
+  // Only briefs emitted by the versioned static build may appear. The live
+  // collector-state URL is metadata-only and must not become a second author.
+  const sourceReadBriefs = new Map();
+  const BRIEF_STATUS = "source_reviewed_draft_not_approved";
+  function storeBuiltBriefs(data) {
+    if (!data || !Array.isArray(data.stories)) return;
+    sourceReadBriefs.clear();
+    for (const story of data.stories) {
+      if (!story || story.brief_status !== BRIEF_STATUS ||
+          story.evidence_url !== story.url ||
+          !["summary", "market_takeaway", "watch"].every((key) =>
+            typeof story[key] === "string" && story[key].length >= 25)) continue;
+      sourceReadBriefs.set(story.url, {
+        title: story.title,
+        observed: story.observed_time_utc,
+        summary: story.summary,
+        market_takeaway: story.market_takeaway,
+        watch: story.watch,
+        evidence_url: story.evidence_url,
+        brief_status: BRIEF_STATUS
+      });
+    }
+  }
+  function applyBuiltBrief(story) {
+    const brief = sourceReadBriefs.get(story.url);
+    if (!brief || brief.title !== story.title ||
+        brief.observed !== story.observed_time_utc) return story;
+    return { ...story, summary: brief.summary, market_takeaway: brief.market_takeaway,
+      watch: brief.watch, evidence_url: brief.evidence_url,
+      brief_status: brief.brief_status };
+  }
+
   const $ = (id) => document.getElementById(id);
   const make = (tag, klass, text) => {
     const n = document.createElement(tag);
@@ -90,6 +122,31 @@
     b.dataset[action] = story.id;
     return b;
   }
+  function briefingBody(story) {
+    const block = make("div", "story-brief");
+    if (story.brief_status === BRIEF_STATUS &&
+        story.evidence_url === story.url &&
+        typeof story.summary === "string" &&
+        typeof story.market_takeaway === "string") {
+      block.classList.add("is-source-read");
+      const summary = make("p", "story-summary", story.summary);
+      block.append(summary);
+      const takeaway = make("p", "story-market-take");
+      takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
+      block.append(takeaway);
+      if (typeof story.watch === "string" && story.watch.trim()) {
+        const watch = make("p", "story-watch");
+        watch.append(make("strong", "", "Watch"), document.createTextNode(" " + story.watch));
+        block.append(watch);
+      }
+      block.append(make("span", "story-brief-status", "Source-read draft · Editorial review pending"));
+    } else {
+      block.classList.add("is-pending");
+      block.append(make("p", "story-brief-pending",
+        "Market brief pending source review. Open the original report for details."));
+    }
+    return block;
+  }
   function storyActions(story) {
     const controls = make("div", "story-controls");
     const source = link(story, "Original source", "source-link");
@@ -111,7 +168,7 @@
     article.append(make("div", "story-tag", (LABELS[story.category] || "ENERGY") + " · FIRST SIP"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    article.append(h, meta(story), storyActions(story));
+    article.append(h, briefingBody(story), meta(story), storyActions(story));
     return article;
   }
   function storyArticle(story, index, morning = false) {
@@ -121,7 +178,7 @@
     if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    body.append(h, meta(story), storyActions(story));
+    body.append(h, briefingBody(story), meta(story), storyActions(story));
     article.append(body);
     return article;
   }
@@ -138,7 +195,7 @@
       const tags = Array.isArray(s.coverage_themes) ? s.coverage_themes : [s.category];
       if (model.category !== "All" && !tags.includes(model.category)) return false;
       if (model.savedOnly && !model.saved.has(s.id)) return false;
-      if (q && ![s.title, s.source, s.domain, s.category].join(" ").toLowerCase().includes(q)) return false;
+      if (q && ![s.title, s.source, s.domain, s.category, s.summary || "", s.market_takeaway || ""].join(" ").toLowerCase().includes(q)) return false;
       return true;
     });
     if (model.sort === "recent") {
@@ -355,16 +412,18 @@
     if (!data || !Array.isArray(data.stories)) return "";
     return JSON.stringify(data.stories.map((s) => [
       s.url, s.title, s.category, s.source, s.origin, s.time_basis,
+      s.summary || "", s.market_takeaway || "", s.watch || "",
       Array.isArray(s.needs_editor_review) ? s.needs_editor_review : []
     ]));
   }
-  function installFeed(data) {
+  function installFeed(data, isPackaged = false) {
     if (!data || !Array.isArray(data.stories) || !data.stories.length)
       throw new Error("No research leads in source");
-    // URL identity survives switching between the bundled and live snapshots.
+    // A first-party static build is the sole trusted source of brief drafts.
+    if (isPackaged) storeBuiltBriefs(data);
     model.stories = data.stories.filter((s) => s && typeof s.title === "string" &&
       CATEGORIES.includes(s.category) && safeURL(s.url)).map((s) => ({
-        ...s, id: safeURL(s.url)
+        ...applyBuiltBrief(s), id: safeURL(s.url)
       }));
     if (!model.stories.length) throw new Error("No recognized six-sector leads");
     model.morning = morningCut(model.stories);
@@ -394,7 +453,7 @@
     let bundled = null;
     try {
       bundled = await fetchJSON("./data/feed.json?v=" + encodeURIComponent(build));
-      installFeed(bundled);
+      installFeed(bundled, true);
     } catch (_) {
       const fallback = await live;
       if (fallback) {
@@ -419,7 +478,7 @@
       const bundleTime = snapshotTime(bundled);
       const newer = liveTime > bundleTime;
       const revisedSameScan = liveTime === bundleTime &&
-        storyFingerprint(fresh) !== storyFingerprint(bundled);
+        storyFingerprint({stories: fresh.stories.map(applyBuiltBrief)}) !== storyFingerprint(bundled);
       if (newer || revisedSameScan) {
         try { installFeed(fresh); } catch (_) { /* keep last valid snapshot */ }
       }
