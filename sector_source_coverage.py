@@ -18,6 +18,8 @@ from source_catalog import (DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES,
                             INDEPENDENT_EDITORIAL_PUBLISHERS)
 
 from sector_taxonomy import secondary_themes
+from event_dedup import same_event
+from editorial import normalized_event_title
 
 
 def utc(value):
@@ -32,6 +34,34 @@ def utc(value):
 
 def sector_labels(row):
     return secondary_themes(row.get("title",""), row.get("category"))
+
+
+def distinct_editorial_events(rows):
+    """Conservatively group likely same events within one 24-hour beat.
+
+    Multiple publisher URLs of the same announcement are review leads, not
+    evidence of two different market developments or two corroborated facts.
+    This uses source-supplied publication times, never discovery index times.
+    """
+    events = []
+    repeats = 0
+    for row in sorted(rows, key=lambda r: r["published_utc"]):
+        comparison = {
+            "url": row["url"],
+            "title": row["title"],
+            "observed_time_utc": row["published_utc"],
+        }
+        exact_title = normalized_event_title(row["title"])
+        duplicate = any(
+            (exact_title and exact_title == normalized_event_title(old["title"]))
+            or same_event(comparison, old)
+            for old in events
+        )
+        if duplicate:
+            repeats += 1
+        else:
+            events.append(comparison)
+    return len(events), repeats
 
 
 def audit(state, scan, *, now=None):
@@ -106,9 +136,17 @@ def audit(state, scan, *, now=None):
         editorial=sorted(set(pub) & INDEPENDENT_EDITORIAL_PUBLISHERS)
         primary_agency=sorted(set(pub)-INDEPENDENT_EDITORIAL_PUBLISHERS)
         domain=sorted({r["domain"] for r in rows})
+        independent_rows=[r for r in rows if r["source"] in INDEPENDENT_EDITORIAL_PUBLISHERS]
+        event_count, mirrored_links=distinct_editorial_events(independent_rows)
+        # Two purported publishers on the same destination domain do not
+        # demonstrate two distinct newsroom sources.
+        independent_domains=sorted({(r["domain"] or "").removeprefix("www.")
+                                    for r in independent_rows if r["domain"]})
         state_code=("no_recent_qualified_direct_story" if not rows else
                     "agency_only_no_independent_journalism" if not editorial else
                     "single_publisher_dependency" if len(editorial)<SECTOR_MIN_INDEPENDENT_PUBLISHERS
+                    else "single_domain_syndication_dependency" if len(independent_domains)<SECTOR_MIN_INDEPENDENT_PUBLISHERS
+                    else "insufficient_distinct_editorial_events" if event_count<2
                     else "publisher_diverse_research_only")
         beats[beat]={
             "status":state_code,
@@ -117,6 +155,10 @@ def audit(state, scan, *, now=None):
             "observed_sources":pub,
             "independent_editorial_publisher_count":len(editorial),
             "independent_editorial_publishers":editorial,
+            "independent_editorial_domain_count":len(independent_domains),
+            "independent_editorial_domains":independent_domains,
+            "distinct_editorial_events_24h":event_count,
+            "likely_republished_editorial_links_24h":mirrored_links,
             "official_primary_source_count":len(primary_agency),
             "official_primary_sources":primary_agency,
             "distinct_domains":domain,
@@ -157,10 +199,10 @@ def report(result, output):
            "Daily feeds: "+str(result["daily_feeds_configured"]) +
            "; reference-only: "+str(result["weekly_reference_feeds"]) +
            "; parked rate-limited: "+str(len(result["parked_rate_limited_feeds"])),"",
-           "| Beat | Qualified 24h links | Original sources | Independent editorial publishers | Gate |",
-           "|---|---:|---:|---:|---|"]
+           "| Beat | Qualified links/24h | Original sources | Independent editorial publishers | Distinct editorial events | Possible reposts | Gate |",
+           "|---|---:|---:|---:|---:|---:|---|"]
     for beat,v in result["beat_health"].items():
-        lines.append(f"| {beat} | {v['publisher_dated_leads_24h']} | {v['observed_source_count']} | {v['independent_editorial_publisher_count']} | {v['status']} |")
+        lines.append(f"| {beat} | {v['publisher_dated_leads_24h']} | {v['observed_source_count']} | {v['independent_editorial_publisher_count']} | {v['distinct_editorial_events_24h']} | {v['likely_republished_editorial_links_24h']} | {v['status']} |")
     lines+=["","Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.",
             "Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.",
             "A sector with zero qualifying links is an OBSERVED GAP, not proof that no major news occurred.",
