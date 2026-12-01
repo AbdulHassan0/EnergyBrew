@@ -178,6 +178,7 @@ MAX_REVIEW = 5
 MAX_PER_DOMAIN = 2
 MAX_EDITION = 18
 MAX_EDITION_PER_BEAT = 4
+MAX_EDITION_PER_DOMAIN = 5  # Do not turn source scarcity into a one-story field cap
 
 
 def utc(value):
@@ -322,11 +323,16 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
     for source in profile["preferred_sources"]:
         info = health.get(source) or {}
         until = utc(info.get("rate_limit_cooldown_until_utc"))
+        last_success = utc(info.get("last_success_utc"))
+        age_hours = ((now-last_success).total_seconds()/3600
+                     if last_success and last_success <= now else None)
         sources[source] = {
             "state": ("not_observed" if not info else
                       "rate_limited" if until and until > now else
-                      "last_scan_failed" if info.get("consecutive_failures",0)>0
-                      else "previously_connected"),
+                      "last_scan_failed" if info.get("consecutive_failures",0)>0 else
+                      "stale_poll_history" if age_hours is None or age_hours > 8 else
+                      "previously_connected"),
+            "last_success_age_hours": round(age_hours,1) if age_hours is not None else None,
             "last_success_utc": info.get("last_success_utc"),
             "rate_limit_cooldown_until_utc": info.get("rate_limit_cooldown_until_utc"),
         }
@@ -365,6 +371,15 @@ def combine_agents(results, *, limit=MAX_EDITION):
         found[slug] = result
     if set(found) != set(PROFILES):
         raise ValueError("Missing one or more sector research agents")
+    for slug,result in found.items():
+        for row in result.get("publisher_dated_candidates", []):
+            if (not isinstance(row,dict) or row.get("agent") != slug or
+                    row.get("category") != PROFILES[slug]["beat"] or
+                    row.get("origin") != "official_rss" or
+                    row.get("publisher_time_verified") is not True or
+                    not isinstance(row.get("url"),str) or
+                    not isinstance(row.get("title"),str)):
+                raise ValueError("Sector candidate violates provenance or category ownership")
     snapshots = {v.get("snapshot_sha") for v in found.values()}
     generated = {v.get("generated_utc") for v in found.values()}
     if len(snapshots) != 1 or None in snapshots or len(generated) != 1:
@@ -375,7 +390,8 @@ def combine_agents(results, *, limit=MAX_EDITION):
             return False
         cat, url, domain = row["category"], row["url"], row["domain"]
         if (per_beat[cat] >= MAX_EDITION_PER_BEAT or
-                per_domain[domain] >= 3 or any(same_event(row,old) for old in selected)):
+                per_domain[domain] >= MAX_EDITION_PER_DOMAIN or
+                any(same_event(row,old) for old in selected)):
             return False
         selected.append(row)
         per_beat[cat] += 1
@@ -395,6 +411,11 @@ def combine_agents(results, *, limit=MAX_EDITION):
                        key=lambda x: (-x["priority_score"], x["url"]))
     for row in remaining:
         add(row)
+    concentration = Counter(row["domain"] for row in selected)
+    concentration_warning = (
+        len(selected) >= 3 and bool(concentration) and
+        max(concentration.values()) / len(selected) >= .75
+    )
     grouped = {p["beat"]: [r for r in selected if r["category"] == p["beat"]]
                for p in PROFILE_DATA}
     return {
@@ -413,6 +434,13 @@ def combine_agents(results, *, limit=MAX_EDITION):
         } for p in PROFILE_DATA},
         "summary_count": 0, "fact_checked": False,
         "publication_approved": False, "no_single_story_category_cap": True,
+        "publisher_domain_concentration": dict(concentration),
+        "publisher_concentration_warning": (
+            "A single publisher supplies at least 75% of selected stories; "
+            "source diversity and corroboration require editorial review"
+            if concentration_warning else None
+        ),
+        "missing_primary_beats": [beat for beat,rows in grouped.items() if not rows],
     }
 
 

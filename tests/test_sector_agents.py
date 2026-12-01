@@ -108,6 +108,35 @@ class SectorAgentTests(unittest.TestCase):
         self.assertGreaterEqual(FOCUS_MAX_STORIES,18)
         self.assertGreaterEqual(FOCUS_MAX_PER_BEAT,4)
 
+    def test_sparse_single_publisher_still_allows_several_stories_in_each_field(self):
+        def one(i,title):
+            row=publisher(i,title,source="OilPrice.com News")
+            row["url"]=f"https://oilprice.com/news/{i}"
+            row["source_class"]="specialist_publisher"
+            return row
+        stories=[
+            one(1,"China LNG imports fall amid winter gas demand changes"),
+            one(2,"Qatar LNG project output recovers as export cargoes rise"),
+            one(3,"Iraq OPEC crude oil production quota negotiations begin"),
+            one(4,"Brent crude refinery shutdown disrupts diesel supply"),
+            one(5,"Russia LNG imports shift after European energy sanctions"),
+        ]
+        agents=[run_agent(slug,stories,[],[],now=NOW,snapshot_sha=SHA)
+                for slug in PROFILES]
+        result=combine_agents(agents)
+        self.assertGreaterEqual(result["per_category_counts"]["LNG"],2,result)
+        self.assertGreaterEqual(result["per_category_counts"]["Oil & Energy"],2,result)
+        self.assertIsNotNone(result["publisher_concentration_warning"])
+
+    def test_editor_rejects_forged_origin_in_a_primary_agent_candidate(self):
+        articles=[publisher(1,"Henry Hub natural gas storage draw")]
+        agents=[run_agent(slug,articles,[],[],now=NOW,snapshot_sha=SHA)
+                for slug in PROFILES]
+        natural=next(row for row in agents if row["agent"]=="natural_gas")
+        natural["publisher_dated_candidates"][0]["origin"]="global_discovery"
+        with self.assertRaisesRegex(ValueError,"provenance"):
+            combine_agents(agents)
+
     def test_no_copyrighted_text_or_summary_in_public_output(self):
         a=run_agent("natural_gas",[publisher(1,"Henry Hub natural gas storage draw")],
                     [],[],now=NOW,snapshot_sha=SHA)
