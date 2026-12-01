@@ -1,61 +1,585 @@
 {
-  "generated_utc": "2026-12-01T03:09:36.808256+00:00",
+  "generated_utc": "2026-12-01T04:20:31.776793+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 988,
+  "unique_relevant_urls_7d": 1070,
   "selected_research_links": 32,
-  "unique_domains_in_selection": 25,
+  "unique_domains_in_selection": 26,
   "queue_counts": {
-    "specialist_publisher_24h": 14,
-    "older_official_context": 53,
-    "timestamped_official": 3,
-    "discovery_unverified": 845,
+    "specialist_publisher_24h": 58,
+    "older_official_context": 76,
+    "discovery_unverified": 859,
+    "timestamped_official": 1,
     "company_release_unverified": 68,
-    "regulatory_date_only": 5
+    "regulatory_date_only": 5,
+    "official_data_product_notification": 3
   },
   "selected_category_counts": {
-    "Natural Gas": 4,
-    "LNG": 5,
+    "Natural Gas": 3,
+    "LNG": 4,
     "Power & Electricity": 8,
-    "Oil & Energy": 6,
+    "Oil & Energy": 8,
     "Infrastructure & Investment": 1,
     "Geopolitics": 8
   },
   "selected_topic_coverage_counts": {
-    "Natural Gas": 4,
-    "LNG": 6,
-    "Power & Electricity": 9,
-    "Oil & Energy": 8,
-    "Infrastructure & Investment": 7,
+    "Natural Gas": 3,
+    "LNG": 5,
+    "Power & Electricity": 8,
+    "Oil & Energy": 10,
+    "Infrastructure & Investment": 3,
     "Geopolitics": 8
   },
   "missing_categories": [],
-  "publisher_timestamped_official_24h": 3,
-  "publisher_timestamped_specialist_24h": 14,
+  "publisher_timestamped_official_24h": 1,
+  "publisher_timestamped_specialist_24h": 58,
   "system_operator_primary_24h": 0,
-  "likely_same_event_links_suppressed": 18,
+  "likely_same_event_links_suppressed": 2,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
+  "held_from_main_storylist_count": 306,
+  "held_from_main_reason_counts": {
+    "reference_source_no_daily_news": 10,
+    "speculative_geopolitical_headline": 3,
+    "translation_and_source_review": 79,
+    "low_commercial_impact": 16,
+    "energy_market_exposure_inferred": 203,
+    "scheduled_statistical_product_notification_not_news": 3
+  },
+  "held_research_review_links": [
+    {
+      "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+      "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+      "source": "US NRC Nuclear News",
+      "category": "Power & Electricity",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-11-30T10:00:00+00:00",
+      "hold_reasons": [
+        "reference_source_no_daily_news"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block",
+      "url": "https://www.offshore-energy.biz/2026/11/24/exxonmobil-signs-off-on-dollar4-billion-fid-as-new-discovery-signals-more-oil-potential-at-angolan-offshore-block",
+      "source": "Offshore Energy News",
+      "category": "Oil & Energy",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-11-24T14:44:31+00:00",
+      "hold_reasons": [
+        "reference_source_no_daily_news"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "How foreign navies could reshape Iran’s grip on Hormuz after the war",
+      "url": "https://www.al-monitor.com/originals/2026/11/how-foreign-navies-could-reshape-irans-grip-hormuz-after-war",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-27T19:46:00+00:00",
+      "hold_reasons": [
+        "speculative_geopolitical_headline"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Share Market Closed: ਪੱਛਮੀ ਏਸ਼ੀਆ 'ਚ ਤਣਾਅ ਕਾਰਨ ਸੈਂਸੇਕਸ 989 ਅੰਕ ਡਿੱਗਿਆ, ਨਿਫਟੀ ਵੀ ਲਾਲ ਨਿਸ਼ਾਨ 'ਤੇ ਬੰਦ - Stock Market Closing: Sensex Plunges 989 Points, Nifty Ends at 25,607 Amid West Asia Tensions and Rising Crude Oil Prices",
+      "url": "https://www.punjabijagran.com/business/general-stock-market-closing-sensex-plunges-989-points-nifty-ends-at-25607-amid-west-asia-tensions-and-rising-crude-oil-prices-9719749.html",
+      "source": "GDELT GAL RSS",
+      "category": "Oil & Energy",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-27T13:47:00+00:00",
+      "hold_reasons": [
+        "translation_and_source_review"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "NKT starts power cable production for IJmuiden Ver Beta offshore wind grid connection",
+      "url": "https://www.offshore-energy.biz/2026/11/24/nkt-starts-power-cable-production-for-ijmuiden-ver-beta-offshore-wind-grid-connection",
+      "source": "Offshore Energy News",
+      "category": "Power & Electricity",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-11-24T10:49:49+00:00",
+      "hold_reasons": [
+        "reference_source_no_daily_news"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "ðŸŽ¥U.S. forces destroy Iranian sea drone in the Strait of Hormuz",
+      "url": "https://hayspost.com/posts/78995a69-86c5-4f66-ba11-7a2561e77af2",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:31:00+00:00",
+      "hold_reasons": [
+        "translation_and_source_review"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "$2.3 billion integrated LNG-to-power project on the development agenda in South Africa",
+      "url": "https://www.offshore-energy.biz/2026/11/24/dollar23-billion-integrated-lng-to-power-project-on-the-development-agenda-in-south-africa",
+      "source": "Offshore Energy News",
+      "category": "LNG",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-11-24T10:06:57+00:00",
+      "hold_reasons": [
+        "reference_source_no_daily_news"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
+      "url": "https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html",
+      "source": "GDELT GAL RSS",
+      "category": "Oil & Energy",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T08:47:00+00:00",
+      "hold_reasons": [
+        "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Buy BPCL, IOCL shares as crude oil prices fall, risk reward favourable, says Jefferies - BusinessToday",
+      "url": "https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26",
+      "source": "GDELT GAL RSS",
+      "category": "Oil & Energy",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-26T02:47:00+00:00",
+      "hold_reasons": [
+        "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
+      "url": "https://news3lv.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-01T03:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
+      "url": "https://abc6onyourside.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-01T03:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran warns \"any point used to attack will be legitimate targets\", calls US naval blockade \"act of aggression\"",
+      "url": "https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-01T03:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Israel should not attack Iran before new govt: Trump",
+      "url": "https://www.singletonargus.com.au/story/9400974/israel-should-not-attack-iran-before-new-govt-trump",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T22:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russia won't renew grain supply until West meets its demands, Putin tells Erdogan | Russia-Ukraine War News",
+      "url": "https://www.digbycourier.ca/russia-wont-renew-grain-supply-until-west-meets-its-demands-putin-tells-erdogan-russia-ukraine-war-news",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran says it will keep seized Starlink terminals as U.S.-Iran tensions escalate over alleged attacks and a naval mine incident",
+      "url": "https://www.ibtimes.com/iran-seized-starlink-terminals-us-tensions-3810302",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump opposes renewed Israeli strikes on Iran before formation of new government",
+      "url": "https://aa.com.tr/en/us-israel-iran-war/trump-opposes-renewed-israeli-strikes-on-iran-before-formation-of-new-government/4142878",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iranian Navy commander says Iran will soon take steps against US blockade",
+      "url": "https://en.apa.az/asia/iranian-navy-commander-says-iran-will-soon-take-steps-against-us-blockade-539380",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine war: Four killed in Lviv as Russian strike hits apartment building in western city",
+      "url": "https://www.digbycourier.ca/ukraine-war-four-killed-in-lviv-as-russian-strike-hits-apartment-building-in-western-city",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US",
+      "url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T15:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump: Israel shouldn't attack Iran before new government is formed",
+      "url": "https://mobile.naharnet.com/stories/en/324096-trump-israel-shouldn-t-attack-iran-before-new-government-is-formed",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump's message to Israel: Government first, then a strike on Iran",
+      "url": "https://www.israelnationalnews.com/news/437459",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Trump says Israel should avoid attacks on Iran until new government is formed, reports Axios",
+      "url": "http://www.bignewsnetwork.com/news/279474863/trump-says-israel-should-avoid-attacks-on-iran-until-new-government-is-formed-reports-axios",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "US military fires on ship violating Iran blockade",
+      "url": "https://mobile.naharnet.com/stories/en/324079-us-military-fires-on-ship-violating-iran-blockade",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Donald Trump: Israel must wait for stable gov't before launching new strikes on Iran | The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916589",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-11-30T12:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    }
+  ],
   "editorial_focus": {
-    "generated_utc": "2026-12-01T03:09:36.808256+00:00",
+    "generated_utc": "2026-12-01T04:20:31.776793+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
     "primary_publisher_dated": [
       {
-        "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
-        "headline_word_count": 10,
+        "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+        "headline_word_count": 8,
         "headline_needs_condensing": false,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
-        "domain": "oilprice.com",
+        "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion",
+        "domain": "gcaptain.com",
         "category": "LNG",
+        "source": "gCaptain Maritime",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T19:23:09+00:00",
+        "priority_score": 120,
+        "explicit_market_signals": [
+          "investment_decision"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+        "domain": "oilprice.com",
+        "category": "Oil & Energy",
         "source": "OilPrice.com News",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-11-30T09:45:00+00:00",
-        "priority_score": 53,
+        "observed_time_utc": "2026-11-30T12:30:00+00:00",
+        "priority_score": 110,
         "explicit_market_signals": [
-          "commodity_price"
+          "material_capacity"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+        "headline_word_count": 13,
+        "headline_needs_condensing": false,
+        "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz",
+        "domain": "gcaptain.com",
+        "category": "Geopolitics",
+        "source": "gCaptain Maritime",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T16:42:32+00:00",
+        "priority_score": 93,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+        "domain": "www.utilitydive.com",
+        "category": "Power & Electricity",
+        "source": "Utility Dive News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T13:38:18+00:00",
+        "priority_score": 70,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+        "headline_word_count": 15,
+        "headline_needs_condensing": false,
+        "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
+        "domain": "www.pv-magazine.com",
+        "category": "Power & Electricity",
+        "source": "pv magazine Global",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T12:03:11+00:00",
+        "priority_score": 64,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Kenya targets first commercial oil production by end of December",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production",
+        "domain": "www.bairdmaritime.com",
+        "category": "Oil & Energy",
+        "source": "Baird Maritime",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-01T01:47:06+00:00",
+        "priority_score": 63,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Permian midstream consolidation gains momentum with Targa acquisition",
+        "headline_word_count": 8,
+        "headline_needs_condensing": false,
+        "url": "https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition",
+        "domain": "www.oilandgas360.com",
+        "category": "Oil & Energy",
+        "source": "Oil & Gas 360",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T21:30:22+00:00",
+        "priority_score": 63,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "U.S. emergency oil reserves fall to a 44-year low",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low",
+        "domain": "www.oilandgas360.com",
+        "category": "Oil & Energy",
+        "source": "Oil & Gas 360",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T22:30:07+00:00",
+        "priority_score": 63,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Taiwan votes in favour of return to nuclear energy",
+        "headline_word_count": 9,
+        "headline_needs_condensing": false,
+        "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+        "domain": "www.world-nuclear-news.org",
+        "category": "Power & Electricity",
+        "source": "World Nuclear News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T16:27:06+00:00",
+        "priority_score": 63,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Palisades enters cold shutdown on road to restart",
+        "headline_word_count": 8,
+        "headline_needs_condensing": false,
+        "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+        "domain": "www.world-nuclear-news.org",
+        "category": "Power & Electricity",
+        "source": "World Nuclear News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-11-30T15:51:43+00:00",
+        "priority_score": 48,
+        "explicit_market_signals": [
+          "supply_change"
         ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -92,20 +616,17 @@
         "related_reports": []
       }
     ],
-    "primary_count": 2,
+    "primary_count": 11,
     "primary_beats": {
       "Natural Gas": 1,
       "LNG": 1,
-      "Power & Electricity": 0,
-      "Oil & Energy": 0,
+      "Power & Electricity": 4,
+      "Oil & Energy": 4,
       "Infrastructure & Investment": 0,
-      "Geopolitics": 0
+      "Geopolitics": 1
     },
     "primary_missing_beats": [
-      "Power & Electricity",
-      "Oil & Energy",
-      "Infrastructure & Investment",
-      "Geopolitics"
+      "Infrastructure & Investment"
     ],
     "discovery_index_only_review": [
       {
@@ -120,7 +641,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-11-30T15:32:00+00:00",
-        "priority_score": 95,
+        "priority_score": 92,
         "explicit_market_signals": [
           "investment_decision"
         ],
@@ -135,43 +656,21 @@
         "related_reports": []
       },
       {
-        "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html",
-        "domain": "www.clevelandjewishnews.com",
-        "category": "Geopolitics",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-11-30T15:31:00+00:00",
-        "priority_score": 87,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
+        "title": "Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd",
         "headline_word_count": 13,
         "headline_needs_condensing": false,
-        "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
-        "domain": "aa.com.tr",
-        "category": "Power & Electricity",
+        "url": "https://www.trend.az/iran/4252354.html",
+        "domain": "www.trend.az",
+        "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-11-30T15:32:00+00:00",
-        "priority_score": 84,
-        "explicit_market_signals": [],
+        "priority_score": 88,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -207,11 +706,59 @@
         "related_reports": []
       },
       {
-        "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
-        "headline_word_count": 17,
+        "title": "​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears",
+        "headline_word_count": 23,
         "headline_needs_condensing": true,
-        "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
-        "domain": "londonlovesbusiness.com",
+        "url": "https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears",
+        "domain": "pragativadi.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T15:32:00+00:00",
+        "priority_score": 84,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms",
+        "headline_word_count": 13,
+        "headline_needs_condensing": false,
+        "url": "https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms",
+        "domain": "www.winnipegfreepress.com",
+        "category": "Geopolitics",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-11-30T12:32:00+00:00",
+        "priority_score": 84,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
+        "headline_word_count": 13,
+        "headline_needs_condensing": false,
+        "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
+        "domain": "aa.com.tr",
         "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
@@ -229,20 +776,22 @@
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
         "related_reports": []
-      },
+      }
+    ],
+    "issuer_claims_review": [
       {
-        "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html",
-        "domain": "www.teleborsa.it",
-        "category": "Oil & Energy",
-        "source": "GDELT GAL RSS",
+        "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+        "headline_word_count": 23,
+        "headline_needs_condensing": true,
+        "url": "https://finance.yahoo.com/energy/articles/tgi-solar-power-group-announces-211500380.html",
+        "domain": "finance.yahoo.com",
+        "category": "Power & Electricity",
+        "source": "Press Release Feed",
         "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-11-30T08:47:00+00:00",
-        "priority_score": 60,
+        "origin": "company_announcement",
+        "timestamp_basis": "third_party_release_feed_date_unverified",
+        "observed_time_utc": "2026-11-30T21:15:00+00:00",
+        "priority_score": 97,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -253,9 +802,7 @@
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
         "related_reports": []
-      }
-    ],
-    "issuer_claims_review": [
+      },
       {
         "title": "Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG",
         "headline_word_count": 12,
@@ -281,45 +828,112 @@
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
         "related_reports": []
-      },
-      {
-        "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
-        "headline_word_count": 23,
-        "headline_needs_condensing": true,
-        "url": "https://finance.yahoo.com/energy/articles/tgi-solar-power-group-announces-211500380.html",
-        "domain": "finance.yahoo.com",
-        "category": "Power & Electricity",
-        "source": "Press Release Feed",
-        "source_class": "unclassified",
-        "origin": "company_announcement",
-        "timestamp_basis": "third_party_release_feed_date_unverified",
-        "observed_time_utc": "2026-11-30T21:15:00+00:00",
-        "priority_score": 54,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
       }
     ],
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 784,
-      "below_materiality_threshold": 143,
-      "not_eligible_for_primary_or_review": 1,
-      "editorial_risk_flags": 31
+      "older_than_focus_window": 842,
+      "below_materiality_threshold": 147,
+      "not_eligible_for_primary_or_review": 5,
+      "editorial_risk_flags": 28
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
     "rule": "No source bodies stored. Two-sentence summaries require separately checked source evidence and editorial review; index dates and claims never confer publication approval."
   },
+  "data_product_watch": [
+    {
+      "title": "Natural Gas Monthly",
+      "url": "http://www.eia.gov/naturalgas/monthly",
+      "source": "EIA What's New",
+      "published_utc": "2026-11-30T05:00:00+00:00",
+      "editorial_status": "official_data_product_not_a_news_headline"
+    },
+    {
+      "title": "Natural Gas Annual",
+      "url": "http://www.eia.gov/naturalgas/annual",
+      "source": "EIA What's New",
+      "published_utc": "2026-11-30T05:00:00+00:00",
+      "editorial_status": "official_data_product_not_a_news_headline"
+    },
+    {
+      "title": "Petroleum Supply Monthly",
+      "url": "http://www.eia.gov/petroleum/supply/monthly",
+      "source": "EIA What's New",
+      "published_utc": "2026-11-30T05:00:00+00:00",
+      "editorial_status": "official_data_product_not_a_news_headline"
+    }
+  ],
   "stories": [
+    {
+      "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+      "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion",
+      "domain": "gcaptain.com",
+      "first_collector_observed_utc": "2026-12-01T04:20:31.776793+00:00",
+      "local_collection_time_known": true,
+      "source": "gCaptain Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "cheniere",
+        "lng",
+        "lng export",
+        "sabine pass"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T19:23:09+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 155
+    },
+    {
+      "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
+      "local_collection_time_known": true,
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "bpd",
+        "oil",
+        "oil production",
+        "opec"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T12:30:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 155
+    },
     {
       "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
       "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
@@ -328,6 +942,8 @@
       "local_collection_time_known": true,
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics",
@@ -353,26 +969,28 @@
       "rank": 145
     },
     {
-      "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
+      "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+      "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz",
+      "domain": "gcaptain.com",
+      "first_collector_observed_utc": "2026-12-01T04:20:31.776793+00:00",
       "local_collection_time_known": true,
-      "source": "OilPrice.com News",
+      "source": "gCaptain Maritime",
       "source_class": "specialist_publisher",
-      "category": "Oil & Energy",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
       "coverage_themes": [
-        "Oil & Energy"
+        "Geopolitics"
       ],
-      "relevance_score": 87,
+      "relevance_score": 90,
       "relevance_evidence": [
-        "bpd",
-        "oil production",
-        "opec"
+        "energy_market_hook:strait of hormuz",
+        "geopolitical_event:strike",
+        "world_context:iran"
       ],
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-30T12:30:00+00:00",
+      "observed_time_utc": "2026-11-30T16:42:32+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -381,95 +999,309 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
-      "rank": 142
+      "rank": 145
     },
     {
-      "title": "Natural Gas Monthly",
-      "url": "http://www.eia.gov/naturalgas/monthly",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
-      "local_collection_time_known": true,
-      "source": "EIA What's New",
-      "source_class": "official_agency",
-      "category": "Natural Gas",
-      "coverage_themes": [
-        "Natural Gas"
-      ],
-      "relevance_score": 39,
-      "relevance_evidence": [
-        "natural gas"
-      ],
-      "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-11-30T05:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "timestamped_official",
-      "rank": 114
-    },
-    {
-      "title": "Natural Gas Annual",
-      "url": "http://www.eia.gov/naturalgas/annual",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
-      "local_collection_time_known": true,
-      "source": "EIA What's New",
-      "source_class": "official_agency",
-      "category": "Natural Gas",
-      "coverage_themes": [
-        "Natural Gas"
-      ],
-      "relevance_score": 39,
-      "relevance_evidence": [
-        "natural gas"
-      ],
-      "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-11-30T05:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "timestamped_official",
-      "rank": 114
-    },
-    {
-      "title": "Global LNG Supply Crunch Set to Spill Into 2027",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Global-LNG-Supply-Crunch-Set-to-Spill-Into-2027.html",
+      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
       "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-11-25T14:34:16.503193+00:00",
+      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
       "local_collection_time_known": true,
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
-      "category": "LNG",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Geopolitics",
       "coverage_themes": [
+        "Geopolitics",
         "LNG"
       ],
-      "relevance_score": 84,
+      "relevance_score": 90,
       "relevance_evidence": [
-        "lng",
-        "lng supply"
+        "energy_market_hook:lng",
+        "geopolitical_event:import ban",
+        "world_context:russia"
       ],
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-25T08:30:00+00:00",
+      "observed_time_utc": "2026-11-30T11:30:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 145,
+      "related_reports": [
+        {
+          "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+          "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
+          "source": "GDELT GAL RSS",
+          "origin": "global_discovery",
+          "note": "Potential same-event source link; not independently corroborated"
+        }
+      ]
+    },
+    {
+      "title": "Permian midstream consolidation gains momentum with Targa acquisition",
+      "url": "https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition",
+      "domain": "www.oilandgas360.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "Oil & Gas 360",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 60,
+      "relevance_evidence": [
+        "midstream",
+        "permian"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T21:30:22+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 115
+    },
+    {
+      "title": "Taiwan votes in favour of return to nuclear energy",
+      "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+      "domain": "www.world-nuclear-news.org",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "World Nuclear News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 60,
+      "relevance_evidence": [
+        "nuclear",
+        "nuclear energy"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T16:27:06+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 115
+    },
+    {
+      "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+      "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+      "domain": "www.utilitydive.com",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "local_collection_time_known": true,
+      "source": "Utility Dive News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity",
+        "Infrastructure & Investment"
+      ],
+      "relevance_score": 60,
+      "relevance_evidence": [
+        "spp",
+        "transmission plan"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T13:38:18+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 115
+    },
+    {
+      "title": "Kenya targets first commercial oil production by end of December",
+      "url": "https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production",
+      "domain": "www.bairdmaritime.com",
+      "first_collector_observed_utc": "2026-12-01T04:20:31.776793+00:00",
+      "local_collection_time_known": true,
+      "source": "Baird Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 57,
+      "relevance_evidence": [
+        "oil",
+        "oil production"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-01T01:47:06+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 112
+    },
+    {
+      "title": "U.S. emergency oil reserves fall to a 44-year low",
+      "url": "https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low",
+      "domain": "www.oilandgas360.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "Oil & Gas 360",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 57,
+      "relevance_evidence": [
+        "oil",
+        "oil reserves"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T22:30:07+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 112
+    },
+    {
+      "title": "OPEC+ divisions expose uncertainty over future oil supply",
+      "url": "https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply",
+      "domain": "www.oilandgas360.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "Oil & Gas 360",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 57,
+      "relevance_evidence": [
+        "oil",
+        "opec"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 112
+    },
+    {
+      "title": "Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste",
+      "url": "https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project",
+      "domain": "www.offshore-technology.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "Offshore Technology",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 57,
+      "relevance_evidence": [
+        "oil",
+        "oil project"
+      ],
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-30T07:24:22+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 112
+    },
+    {
+      "title": "StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia",
+      "url": "http://www.philippinetimes.com/news/279467160/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia",
+      "domain": "www.philippinetimes.com",
+      "first_collector_observed_utc": "2026-11-27T19:54:04.021644+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "battery",
+        "bess",
+        "energy storage",
+        "grid"
+      ],
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-11-27T19:47:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 114
+      "queue": "discovery_unverified",
+      "rank": 112
     },
     {
       "title": "Crude oil prices near $97 as West Asia tensions revive supply fears; OPEC+ meeting in focus",
@@ -479,13 +1311,17 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Oil & Energy",
       "coverage_themes": [
         "Oil & Energy"
       ],
-      "relevance_score": 99,
+      "relevance_score": 100,
       "relevance_evidence": [
+        "crude",
         "crude oil",
+        "oil",
         "oil prices",
         "opec"
       ],
@@ -500,29 +1336,133 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "discovery_unverified",
-      "rank": 111
+      "rank": 112
     },
     {
-      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "title": "India Power Sector Investment Hits ₹50,241 Crore in Q3 2026 as Solar, Battery Storage and Grid Projects Expand - GreentechLead",
+      "url": "https://greentechlead.com/renewable-energy/india-power-sector-investment-hits-%E2%82%B950241-crore-in-q3-2026-as-solar-battery-storage-and-grid-projects-expand-56402",
+      "domain": "greentechlead.com",
+      "first_collector_observed_utc": "2026-11-27T03:44:10.830110+00:00",
       "local_collection_time_known": true,
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Power & Electricity",
       "coverage_themes": [
         "Power & Electricity",
         "Infrastructure & Investment"
       ],
-      "relevance_score": 51,
+      "relevance_score": 100,
       "relevance_evidence": [
+        "battery",
+        "battery storage",
         "grid",
-        "national grid"
+        "solar"
+      ],
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-11-27T03:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
+      "title": "U.S. Crude Oil Inventories See Further Upside",
+      "url": "https://www.finanzen.ch/nachrichten/rohstoffe/u-s-crude-oil-inventories-see-further-upside-1036800531",
+      "domain": "www.finanzen.ch",
+      "first_collector_observed_utc": "2026-11-25T18:10:16.041317+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "crude",
+        "crude oil",
+        "oil",
+        "oil inventories"
+      ],
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-11-25T18:02:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
+      "title": "Mumbai: BMC’s G-South Ward Saves ₹1.10 Lakh As Solar Power Cuts Electricity Bills By 47.73 Per Cent Across 8 Civic Properties",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-bmcs-g-south-ward-saves-110-lakh-as-solar-power-cuts-electricity-bills-by-4773-per-cent-across-8-civic-properties",
+      "domain": "www.freepressjournal.in",
+      "first_collector_observed_utc": "2026-11-25T14:35:19.718785+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "electricity",
+        "power cuts",
+        "solar",
+        "solar power"
+      ],
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-11-25T14:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
+      "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+      "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
+      "domain": "www.pv-magazine.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "local_collection_time_known": true,
+      "source": "pv magazine Global",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 54,
+      "relevance_evidence": [
+        "battery",
+        "solar"
       ],
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "observed_time_utc": "2026-11-30T12:03:11+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -531,7 +1471,7 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
-      "rank": 106
+      "rank": 109
     },
     {
       "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
@@ -541,6 +1481,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics"
@@ -572,6 +1514,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics"
@@ -596,38 +1540,6 @@
       "rank": 102
     },
     {
-      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-      "url": "https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban",
-      "domain": "baystreet.ca",
-      "first_collector_observed_utc": "2026-11-30T12:45:05.131003+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics",
-        "LNG"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:lng",
-        "geopolitical_event:import ban",
-        "world_context:russia"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-30T12:32:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 102
-    },
-    {
       "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
       "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
       "domain": "www.foxnews.com",
@@ -635,6 +1547,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics"
@@ -659,35 +1573,6 @@
       "rank": 102
     },
     {
-      "title": "Petroleum Supply Monthly",
-      "url": "http://www.eia.gov/petroleum/supply/monthly",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
-      "local_collection_time_known": true,
-      "source": "EIA What's New",
-      "source_class": "official_agency",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 27,
-      "relevance_evidence": [
-        "petroleum"
-      ],
-      "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-11-30T05:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "timestamped_official",
-      "rank": 102
-    },
-    {
       "title": "US military fires at a ship that violated blockade of Iranian ports | Hellenic Shipping News Worldwide",
       "url": "https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
       "domain": "www.hellenicshippingnews.com",
@@ -695,6 +1580,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics"
@@ -726,6 +1613,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
         "Geopolitics",
@@ -751,27 +1640,28 @@
       "rank": 102
     },
     {
-      "title": "Pakistan seeks tariff financing to curb electricity prices: energy minister | The Express Tribune",
-      "url": "https://tribune.com.pk/story/2642985/pakistan-seeks-tariff-financing-to-curb-electricity-prices-energy-minister",
-      "domain": "tribune.com.pk",
-      "first_collector_observed_utc": "2026-11-29T13:54:36.967202+00:00",
+      "title": "Sahaj Solar Ltd Receives Letter of Award from Central Electricity Board, Mauritius for Hybrid Renewable Energy Projects",
+      "url": "https://www.equitybulls.com/news/379775/sahaj-solar-ltd-receives-letter-award-central-electricity",
+      "domain": "www.equitybulls.com",
+      "first_collector_observed_utc": "2026-11-27T19:54:04.021644+00:00",
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
-      "category": "Geopolitics",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
       "coverage_themes": [
-        "Geopolitics",
         "Power & Electricity"
       ],
       "relevance_score": 90,
       "relevance_evidence": [
-        "energy_market_hook:energy",
-        "geopolitical_event:tariff",
-        "world_context:pakistan"
+        "electricity",
+        "renewable energy",
+        "solar"
       ],
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-29T13:46:00+00:00",
+      "observed_time_utc": "2026-11-27T19:46:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": false,
@@ -783,254 +1673,76 @@
       "rank": 102
     },
     {
-      "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
-      "url": "https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848",
-      "domain": "aa.com.tr",
-      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
+      "title": "Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-11-25T14:34:16.503193+00:00",
       "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Power & Electricity",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Natural Gas",
       "coverage_themes": [
-        "Power & Electricity"
+        "Natural Gas"
       ],
-      "relevance_score": 87,
+      "relevance_score": 72,
       "relevance_evidence": [
-        "data center",
-        "grid",
-        "power grid"
+        "gas demand",
+        "natural gas"
       ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-30T15:32:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 99
-    },
-    {
-      "title": "National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News | Londonlovesbusiness.com",
-      "url": "https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain",
-      "domain": "londonlovesbusiness.com",
-      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity",
-        "Infrastructure & Investment"
-      ],
-      "relevance_score": 84,
-      "relevance_evidence": [
-        "electricity",
-        "grid",
-        "national grid"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-30T15:32:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 96
-    },
-    {
-      "title": "Grid Operator Skipped Bidding On $3.8 Billion In Power Lines, Big Electricity Users Say",
-      "url": "https://dailycaller.com/2026/11/27/southwest-power-pool-ferc-complaint-competitive-bidding-transmission-lines",
-      "domain": "dailycaller.com",
-      "first_collector_observed_utc": "2026-11-28T00:06:26.805271+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 84,
-      "relevance_evidence": [
-        "electricity",
-        "grid",
-        "grid operator"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-28T00:01:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-11-25T06:45:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 96
+      "queue": "older_official_context",
+      "rank": 102
     },
     {
-      "title": "Electricity grid operator issues back-up power call for fourth day running",
-      "url": "https://www.milfordmercury.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-      "domain": "www.milfordmercury.co.uk",
-      "first_collector_observed_utc": "2026-11-27T13:12:26.016260+00:00",
+      "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+      "url": "https://www.newswire.com/news/tgi-solar-power-group-announces-pre-launch-of-tgi-gridnexus-a-two-22911581",
+      "domain": "www.newswire.com",
+      "first_collector_observed_utc": "2026-12-01T03:09:36.720597+00:00",
       "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
+      "source": "Press Release Feed",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Power & Electricity",
       "coverage_themes": [
         "Power & Electricity"
       ],
-      "relevance_score": 84,
+      "relevance_score": 100,
       "relevance_evidence": [
-        "electricity",
-        "grid",
-        "grid operator"
+        "energy storage",
+        "power generation",
+        "solar",
+        "solar power"
       ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-27T13:02:00+00:00",
+      "origin": "company_announcement",
+      "time_basis": "third_party_release_feed_date_unverified",
+      "observed_time_utc": "2026-11-30T21:15:00+00:00",
       "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
+      "date_confidence": "feed_only",
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 96,
+      "queue": "company_release_unverified",
+      "rank": 100,
       "related_reports": [
         {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.newsandstar.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.northsomersettimes.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.gazetteherald.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.thetottenhamindependent.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.hackneygazette.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.theboltonnews.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.yorkpress.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.dunmowbroadcast.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.bournemouthecho.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.dailyecho.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.whtimes.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.glasgowtimes.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.malverngazette.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.eppingforestguardian.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.gazetteseries.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.dunfermlinepress.com/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        },
-        {
-          "title": "Electricity grid operator issues back-up power call for fourth day running",
-          "url": "https://www.messengernewspapers.co.uk/news/national/26768051.electricity-grid-operator-issues-back-up-power-call-fourth-day-running",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
+          "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+          "url": "https://finance.yahoo.com/energy/articles/tgi-solar-power-group-announces-211500380.html",
+          "source": "Press Release Feed",
+          "origin": "company_announcement",
           "note": "Potential same-event source link; not independently corroborated"
         }
       ]
@@ -1043,10 +1755,11 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "LNG",
       "coverage_themes": [
-        "LNG",
-        "Infrastructure & Investment"
+        "LNG"
       ],
       "relevance_score": 81,
       "relevance_evidence": [
@@ -1074,10 +1787,11 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "LNG",
       "coverage_themes": [
-        "LNG",
-        "Infrastructure & Investment"
+        "LNG"
       ],
       "relevance_score": 81,
       "relevance_evidence": [
@@ -1105,10 +1819,11 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "LNG",
       "coverage_themes": [
-        "LNG",
-        "Infrastructure & Investment"
+        "LNG"
       ],
       "relevance_score": 81,
       "relevance_evidence": [
@@ -1129,34 +1844,35 @@
       "rank": 93
     },
     {
-      "title": "Midterms provide clarity on data center development: Vistra CEO",
-      "url": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626",
-      "domain": "www.utilitydive.com",
-      "first_collector_observed_utc": "2026-11-25T00:52:09.355050+00:00",
+      "title": "CIP secures funding for La Alegría Solar project in Mexico",
+      "url": "https://www.power-technology.com/news/cip-funding-la-alegria-solar-project-mexico",
+      "domain": "www.power-technology.com",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
       "local_collection_time_known": true,
-      "source": "Utility Dive News",
+      "source": "Power Technology",
       "source_class": "specialist_publisher",
-      "category": "Power & Electricity",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Infrastructure & Investment",
       "coverage_themes": [
-        "Power & Electricity"
+        "Infrastructure & Investment"
       ],
-      "relevance_score": 60,
+      "relevance_score": 30,
       "relevance_evidence": [
-        "data center",
-        "vistra"
+        "solar project"
       ],
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-24T15:54:55+00:00",
+      "observed_time_utc": "2026-11-30T12:23:18+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 90
+      "queue": "specialist_publisher_24h",
+      "rank": 85
     },
     {
       "title": "Russia, Türkiye extend natural gas supply deal for another three years | News.az",
@@ -1166,6 +1882,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Natural Gas",
       "coverage_themes": [
         "Natural Gas"
@@ -1189,36 +1907,6 @@
       "rank": 84
     },
     {
-      "title": "U.S. Crude Oil Inventories See Further Upside",
-      "url": "https://www.finanzen.ch/nachrichten/rohstoffe/u-s-crude-oil-inventories-see-further-upside-1036800531",
-      "domain": "www.finanzen.ch",
-      "first_collector_observed_utc": "2026-11-25T18:10:16.041317+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 72,
-      "relevance_evidence": [
-        "crude oil",
-        "oil inventories"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-25T18:02:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 84
-    },
-    {
       "title": "Renewable natural gas production facility planned for Randolph County - Inside INdiana Business",
       "url": "https://www.insideindianabusiness.com/articles/renewable-natural-gas-production-facility-planned-for-randolph-county",
       "domain": "www.insideindianabusiness.com",
@@ -1226,6 +1914,8 @@
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
       "category": "Natural Gas",
       "coverage_themes": [
         "Natural Gas"
@@ -1247,184 +1937,6 @@
       "independent_corroboration_verified": false,
       "queue": "discovery_unverified",
       "rank": 84
-    },
-    {
-      "title": "Global electricity generation more than doubled from 2000 to 2025",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-11-28T00:06:19.365071+00:00",
-      "local_collection_time_known": true,
-      "source": "EIA Today in Energy",
-      "source_class": "official_agency",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 33,
-      "relevance_evidence": [
-        "electricity"
-      ],
-      "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-11-27T14:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 83
-    },
-    {
-      "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
-      "url": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885",
-      "domain": "www.utilitydive.com",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
-      "local_collection_time_known": true,
-      "source": "Utility Dive News",
-      "source_class": "specialist_publisher",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 27,
-      "relevance_evidence": [
-        "nextera"
-      ],
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-11-30T16:37:21+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 82
-    },
-    {
-      "title": "Analisi Tecnica: Brent Crude Oil del 27/11/2026",
-      "url": "https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html",
-      "domain": "www.teleborsa.it",
-      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 69,
-      "relevance_evidence": [
-        "brent",
-        "crude oil"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-30T08:47:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 81
-    },
-    {
-      "title": "Buy BPCL, IOCL shares as crude oil prices fall, risk reward favourable, says Jefferies - BusinessToday",
-      "url": "https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26",
-      "domain": "www.businesstoday.in",
-      "first_collector_observed_utc": "2026-11-26T02:53:22.608087+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 69,
-      "relevance_evidence": [
-        "crude oil",
-        "oil prices"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-26T02:47:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 81
-    },
-    {
-      "title": "Ibom LNG Partners with Afreximbank to support US$1.5 billion LNG project in Akwa Ibom",
-      "url": "https://afreximbank.africa-newsroom.com/press/ibom-lng-partners-with-afreximbank-to-support-us15-billion-lng-project-in-akwa-ibom?lang=en",
-      "domain": "afreximbank.africa-newsroom.com",
-      "first_collector_observed_utc": "2026-11-26T00:31:53.994625+00:00",
-      "local_collection_time_known": true,
-      "source": "Press Release Feed",
-      "source_class": "unclassified",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG",
-        "Infrastructure & Investment"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "lng",
-        "lng project"
-      ],
-      "origin": "company_announcement",
-      "time_basis": "third_party_release_feed_date_unverified",
-      "observed_time_utc": "2026-11-25T14:34:41+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "feed_only",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "company_release_unverified",
-      "rank": 81
-    },
-    {
-      "title": "Alberta-to-B.C. pipeline project to increase flow has been completed",
-      "url": "https://www.bnnbloomberg.ca/business/2026/11/27/project-to-increase-trans-mountain-pipeline-flows-starts-up-ahead-of-schedule",
-      "domain": "www.bnnbloomberg.ca",
-      "first_collector_observed_utc": "2026-11-30T12:45:05.131003+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "category": "Infrastructure & Investment",
-      "coverage_themes": [
-        "Infrastructure & Investment"
-      ],
-      "relevance_score": 30,
-      "relevance_evidence": [
-        "pipeline project"
-      ],
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-11-30T12:32:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 42
     }
   ],
   "definitions": {
