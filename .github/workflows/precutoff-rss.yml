@@ -2,10 +2,10 @@ name: EnergyBrew free pre-cutoff publisher scan (NO EMAIL)
 on:
   workflow_dispatch:
   schedule:
-    # Three opportunities at 05:12, 05:42 and 06:12 America/Chicago.
+    # Seven days/week: three opportunities at 05:12, 05:42 and 06:12 America/Chicago.
     # Both UTC hours are scheduled for DST compatibility; a local-time gate
     # rejects inactive hours and late dispatches without faking coverage.
-    - cron: "12,42 10,11,12 * * 1-5"
+    - cron: "12,42 10,11,12 * * *"
 permissions:
   contents: write
 # Shared state writers must never replace another waiting polling run.
