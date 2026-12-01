@@ -90,7 +90,14 @@ def audit(google_state, publisher_state, *, now=None):
             if link in g["index_urls"]:
                 continue
             comparison={"url":link,"title":title,"observed_time_utc":when.isoformat()}
-            if any(same_event(comparison,old) for old in g["raw_event_comparisons"]):
+            # Short titles can be identical yet contain fewer than six
+            # distinctive words for the conservative event-cluster heuristic.
+            # Exact normalized title equality remains deterministic dedup.
+            if any(
+                comparison["title"].casefold().strip()==old["title"].casefold().strip()
+                or same_event(comparison,old)
+                for old in g["raw_event_comparisons"]
+            ):
                 denied["possible_same_publisher_repost"]+=1
                 continue
             g["raw_event_comparisons"].append(comparison)
