@@ -114,6 +114,10 @@ def low_market_impact_signal(title):
         r"\b(?:person|pedestrian|driver|motorist)\b.{0,85}\b(?:hit by (?:a )?vehicle|vehicle crash|car accident)\b",
         r"\brare second chance to get in\b",
         r"\b(?:best|top) (?:energy|oil|gas) stocks? to buy\b",
+        # Brokerage tips and commodity chart recaps are not physical news.
+        r"\b(?:buy|sell|hold)\b.{0,100}\b(?:stocks?|shares?)\b",
+        r"\b(?:stocks?|shares?)\b.{0,100}\b(?:buy|sell|hold|analyst rating)\b",
+        r"\b(?:analisi tecnica|technical analysis|chart analysis)\b.{0,100}\b(?:oil|crude|brent|wti|gas|lng)\b",
     ))
 
 from sector_taxonomy import secondary_themes
