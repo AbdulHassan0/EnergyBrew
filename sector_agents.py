@@ -353,15 +353,14 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
                 buckets["data_product"].append(
                     (data_score, row, list(data_signals)))
             continue
-        if flags & BLOCKED_EDITORIAL_FLAGS:
-            excluded["editorial_review_required"] += 1
-            continue
-        # Archived reference feeds may remain in publisher state for seven
-        # days, but cannot be promoted to today's daily publisher headlines.
-        # Routine statistical-product alerts are separated earlier above.
+        # Preserve a specific operational exclusion for legacy/weekly feeds
+        # before the broader editorial-risk flags are evaluated.
         if (row["origin"] == "official_rss" and
                 row.get("source") not in dict(DAILY_SOURCES)):
             excluded["non_daily_publisher_source"] += 1
+            continue
+        if flags & BLOCKED_EDITORIAL_FLAGS:
+            excluded["editorial_review_required"] += 1
             continue
         priority = _priority(row, now)
         if priority is None:
