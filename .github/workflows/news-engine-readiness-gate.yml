@@ -1,0 +1,78 @@
+name: EnergyBrew news engine proof-of-readiness gate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "news_engine_readiness.py"
+      - "tests/test_news_engine_readiness.py"
+      - ".github/workflows/news-engine-readiness-gate.yml"
+  workflow_run:
+    workflows: ["EnergyBrew six independent sector agents (RESEARCH ONLY)"]
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  readiness:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test strict fail-closed news readiness decisions
+        run: |
+          python -m unittest discover -s tests -p "test_news_engine_readiness.py" -v
+          python -m unittest discover -s tests -p "test_real_rss_corpus.py" -q
+          python -m unittest discover -s tests -p "test_google_sector_agent_integration.py" -q
+      - name: Fetch latest saved publisher, research, diversity and index evidence
+        run: |
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          for file in articles.json latest.json sector_source_coverage_latest.json field_updates_latest.json google_news_latest.json; do
+            if git cat-file -e "FETCH_HEAD:state/$file" 2>/dev/null; then
+              git show "FETCH_HEAD:state/$file" > "state/$file"
+            else
+              printf '%s\n' '{}' > "state/$file"
+            fi
+          done
+      - name: Enforce source diversity, 5-day reliability and editorial provenance
+        run: |
+          python news_engine_readiness.py \
+            --rss state/articles.json \
+            --scan state/latest.json \
+            --coverage state/sector_source_coverage_latest.json \
+            --agents state/field_updates_latest.json \
+            --google state/google_news_latest.json \
+            --quality-tests-passed \
+            --output output/news_readiness
+          cat output/news_readiness/readiness.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-bulletproof-source-readiness-${{ github.run_id }}
+          path: output/news_readiness/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Save blocking report for objective progress tracking
+        run: |
+          STATE_DIR="$RUNNER_TEMP/energybrew-source-readiness"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$STATE_DIR" FETCH_HEAD
+          cd "$STATE_DIR"
+          git switch -c "source-readiness-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/output/news_readiness/readiness.json" state/news_engine_readiness_latest.json
+          cp "$GITHUB_WORKSPACE/output/news_readiness/readiness.md" state/news_engine_readiness_latest.md
+          git config user.name "EnergyBrew news gate"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/news_engine_readiness_latest.json state/news_engine_readiness_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "News engine scope stays locked until verified $GITHUB_RUN_ID"
+            git push origin HEAD:collector-state
+          fi

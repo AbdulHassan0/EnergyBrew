@@ -1,0 +1,111 @@
+"""Proof-of-readiness must fail closed until true five-day, six-beat evidence."""
+import tempfile
+import unittest
+from datetime import datetime,timedelta,timezone
+from pathlib import Path
+
+from news_engine_readiness import evaluate,render
+from source_catalog import DAILY_SOURCES,SECTOR_SOURCE_PLAN
+
+NOW=datetime(2026,11,30,12,40,tzinfo=timezone.utc)
+N=len(DAILY_SOURCES)
+
+
+def everything_ok():
+    runs=[]
+    for days in range(5):
+        day=NOW.date()-timedelta(days=days)
+        for hour in (6,12):
+            run=datetime.combine(day,datetime.min.time(),timezone.utc).replace(hour=hour)
+            runs.append({"completed_utc":run.isoformat(),"feeds_checked":N,
+                         "feeds_connected":N,"scan_state":"healthy"})
+    scan={"completed_utc":(NOW-timedelta(minutes=5)).isoformat(),
+          "feeds_connected":N,"feeds_checked":N,"scan_state":"healthy"}
+    coverage={"generated_utc":scan["completed_utc"],"beat_health":{
+        b:{"status":"publisher_diverse_research_only",
+           "independent_editorial_publisher_count":2,
+           "publisher_dated_leads_24h":3}
+        for b in SECTOR_SOURCE_PLAN
+    }}
+    selected=[]
+    for i,beat in enumerate(SECTOR_SOURCE_PLAN):
+        selected.append({
+            "title":f"Energy commodity sector {i} reports a unique investment milestone",
+            "url":f"https://sector{i}.example.com/story-{i}",
+            "domain":f"sector{i}.example.com",
+            "category":beat,
+            "origin":"official_rss","publisher_time_verified":True,
+            "source":"Independent Publisher",
+        })
+    agents={"status":"six_field_research_not_publishable",
+            "publication_approved":False,"fact_checked":False,
+            "edition_research_candidates":selected}
+    google={"completed_utc":(NOW-timedelta(minutes=8)).isoformat(),
+            "status":"source_research_only",
+            "feeds_connected":6,"newsletter_eligible":0,
+            "stored_index_urls":800}
+    return {"runs":runs},scan,coverage,agents,google
+
+
+class NewsEngineReadinessTests(unittest.TestCase):
+    def test_fails_closed_on_missing_or_unverified_evidence(self):
+        state=evaluate({}, {}, {}, {}, {},now=NOW)
+        self.assertFalse(state["technical_gate_passed"])
+        self.assertFalse(state["newsletter_launch_ready"])
+        self.assertFalse(state["next_phase_unlocked"])
+        self.assertGreater(state["remaining_blocker_count"],7)
+        self.assertEqual(state["status"],"BLOCKED_NEWS_ENGINE_NOT_PROVEN")
+
+    def test_full_synthetic_week_can_pass_technical_gate_but_not_publish(self):
+        args=everything_ok()
+        got=evaluate(*args,now=NOW,quality_tests_passed=True)
+        self.assertTrue(got["technical_gate_passed"],got["technical_checks"])
+        self.assertEqual(got["remaining_blocker_count"],0)
+        self.assertFalse(got["next_phase_unlocked"])
+        self.assertFalse(got["newsletter_launch_ready"])
+        self.assertFalse(got["editorial_and_permissions_checks"]["commercial_source_reuse_review_completed"])
+
+    def test_one_day_of_14_perfect_feeds_cannot_claim_bulletproof(self):
+        args=list(everything_ok())
+        args[0]["runs"]=args[0]["runs"][:2]
+        got=evaluate(*args,now=NOW,quality_tests_passed=True)
+        checks={x["id"]:x for x in got["technical_checks"]}
+        self.assertFalse(checks["seven_day_operating_pilot"]["pass"])
+        self.assertTrue(checks["live_ingestion"]["pass"])
+
+    def test_google_index_can_have_million_links_but_not_fill_lng_independent_reporters(self):
+        args=list(everything_ok())
+        args[2]["beat_health"]["LNG"]["independent_editorial_publisher_count"]=1
+        args[2]["beat_health"]["LNG"]["status"]="single_publisher_dependency"
+        args[4]["stored_index_urls"]=1000000
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        failures={x["id"] for x in result["technical_checks"] if not x["pass"]}
+        self.assertIn("sector_lng",failures)
+        self.assertFalse(result["next_phase_unlocked"])
+
+    def test_old_or_missing_google_rss_is_visible_not_covered(self):
+        args=list(everything_ok())
+        args[4]["completed_utc"]=(NOW-timedelta(days=2)).isoformat()
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        failures={x["id"] for x in result["technical_checks"] if not x["pass"]}
+        self.assertIn("independent_index_blindspot_watch",failures)
+
+    def test_duplicate_or_dominant_publisher_blocks_research_pass(self):
+        args=list(everything_ok())
+        args[3]["edition_research_candidates"][1]["url"]=args[3]["edition_research_candidates"][0]["url"]
+        args[3]["edition_research_candidates"][1]["domain"]=args[3]["edition_research_candidates"][0]["domain"]
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        checks={x["id"]:x for x in result["technical_checks"]}
+        self.assertFalse(checks["multi_source_research_shortlist"]["pass"])
+
+    def test_report_writes_actionable_blockers_without_any_newsletter(self):
+        result=evaluate({}, {}, {}, {}, {},now=NOW)
+        with tempfile.TemporaryDirectory() as td:
+            render(result,Path(td))
+            text=(Path(td)/"readiness.md").read_text()
+            self.assertIn("BLOCKED",text)
+            self.assertIn("publisher",text.lower())
+            self.assertTrue((Path(td)/"readiness.json").exists())
+
+if __name__=="__main__":
+    unittest.main()
