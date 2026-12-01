@@ -71,6 +71,31 @@ class EventDedupTests(unittest.TestCase):
         b=item("China Gas and Venture Global signed LNG supply agreement", "https://b.test/b")
         self.assertTrue(same_event(a, b))
 
+    def test_actual_argentina_lng_fid_rounded_billion_reposts_merge(self):
+        a=item("YPF Sociedad Anonima (YPF): Argentina LNG Project reaches final investment decision, $50.75B",
+               "https://news.google.com/rss/articles/ARGFID1")
+        b=item("Argentina's $51bn LNG project reaches FID as political risk rises",
+               "https://news.google.com/rss/articles/ARGFID2")
+        c=item("XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project",
+               "https://news.google.com/rss/articles/ARGFID3")
+        self.assertTrue(same_event(a,b))
+        self.assertTrue(same_event(b,c))
+        self.assertTrue(same_event(a,c))
+
+    def test_argentina_lng_other_fid_amount_year_phase_not_silenced(self):
+        a=item("Argentina LNG project reaches final investment decision for $51bn",
+               "https://a.test/a")
+        cases=[
+            "Argentina LNG project reaches final investment decision for $40bn",
+            "Argentina LNG project reaches final investment decision for $51bn in 2027",
+            "Argentina LNG phase 2 project reaches final investment decision for $51bn",
+            "Brazil LNG project reaches final investment decision for $51bn",
+            "Argentina LNG project signs long-term supply contract for $51bn",
+        ]
+        for i,text in enumerate(cases):
+            with self.subTest(title=text):
+                self.assertFalse(same_event(a,item(text,"https://a.test/"+str(i))))
+
     def test_missing_urls_are_not_identity_evidence(self):
         a=item("Iran tanker disruption lifts crude oil prices",None)
         b=item("FERC approves new natural gas pipeline project",None)

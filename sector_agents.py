@@ -398,7 +398,17 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         buckets[bucket].append((score, row, signals +
                                  ["sector_priority_"+i for i in matched_signals]))
     primary, duplicates = choose(buckets["publisher"], MAX_PRIMARY, slug)
-    index, _ = choose(buckets["index"], MAX_REVIEW, slug, index_research=True)
+    # If a source was already recovered directly via its publisher's RSS,
+    # don't waste scarce Google/GDELT research slots on the same development.
+    # Index dates remain non-publisher dates even when a match is found.
+    unverified_without_direct=[]
+    duplicates_already_publisher_dated=0
+    for source_row in buckets["index"]:
+        if any(same_event(source_row[1],direct) for direct in primary):
+            duplicates_already_publisher_dated+=1
+        else:
+            unverified_without_direct.append(source_row)
+    index, _ = choose(unverified_without_direct, MAX_REVIEW, slug, index_research=True)
     issuer, _ = choose(buckets["issuer"], 2, slug)
     regulatory, _ = choose(buckets["regulatory"], 3, slug)
     data_updates, _ = choose(buckets["data_product"], 4, slug)
@@ -461,7 +471,9 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         "snapshot_sha": snapshot_sha, "generated_utc": now.isoformat(),
         "status": "independent_metadata_research_only_unapproved",
         "publisher_dated_candidates": primary, "publisher_dated_count": len(primary),
-        "index_only_review": index, "issuer_claims_review": issuer,
+        "index_only_review": index,
+        "discovery_duplicates_already_in_direct_rss_suppressed": duplicates_already_publisher_dated,
+        "issuer_claims_review": issuer,
         "regulatory_date_only_review": regulatory,
         "official_data_product_updates": data_updates,
         "source_health": sources,

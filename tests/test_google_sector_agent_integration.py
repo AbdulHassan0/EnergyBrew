@@ -79,6 +79,25 @@ class GoogleSectorResearchIntegrationTests(unittest.TestCase):
         self.assertGreaterEqual(len(set(x["aggregator_publisher_hint_unverified"]
                                      for x in found["index_only_review"])),4)
 
+    def test_direct_rss_prevents_duplicate_google_review_of_same_chaniere_story(self):
+        title="Cheniere Greenlights Major Sabine Pass LNG Export Expansion"
+        rss={
+            "title":title,
+            "url":"https://gcaptain.com/cheniere-sabine-pass-lng-export-expansion/",
+            "source":"gCaptain Maritime",
+            "source_class":"specialist_publisher",
+            "published_utc":(NOW-timedelta(hours=2)).isoformat(),
+            "first_collector_observed_utc":(NOW-timedelta(hours=1)).isoformat(),
+            "published_precision":"timestamp",
+            "editorial_candidate":True,
+        }
+        index=lead(title)
+        index["publisher_hint"]="gCaptain"
+        result=run_agent("lng",[rss],[index],[],now=NOW,snapshot_sha=SHA)
+        self.assertEqual(result["publisher_dated_count"],1)
+        self.assertEqual(result["index_only_review"],[])
+        self.assertEqual(result["discovery_duplicates_already_in_direct_rss_suppressed"],1)
+
     def test_late_google_index_results_cannot_backfill_morning_cutoff(self):
         item=lead()
         item["first_collector_observed_utc"]=(NOW+timedelta(minutes=1)).isoformat()

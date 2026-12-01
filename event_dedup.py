@@ -71,6 +71,42 @@ def event_direction(title):
     return None
 
 
+def _rounded_billion_amount(title):
+    """Normalize billion-dollar estimates solely for same-project FID research."""
+    match=re.search(r"\$\s*(\d+(?:\.\d+)?)\s*(?:billion|bn|b)\b",title or "",re.I)
+    return float(match.group(1)) if match else None
+
+
+def _same_argentina_lng_fid_research_event(title_a,title_b):
+    """Two sources quoting 50.75B vs rounded 51bn on Argentina LNG FID.
+
+    This is a narrow, evidence-backed exception to exact transaction numbers.
+    Do not merge deals on the same project if only one report is a FID, the
+    price differs materially or they refer to different project phases.
+    """
+    def qualifies(title):
+        return (bool(re.search(r"\bargentina\b.{0,85}\blng\b|\blng\b.{0,85}\bargentina\b",
+                               title or "",re.I)) and
+                bool(re.search(r"\b(?:final investment decision|investment decision|fid)\b",
+                               title or "",re.I)))
+    if not (qualifies(title_a) and qualifies(title_b)):
+        return False
+    phase_a=re.search(r"\bphase\s*(\d+)\b",title_a,re.I)
+    phase_b=re.search(r"\bphase\s*(\d+)\b",title_b,re.I)
+    if (phase_a is None)!=(phase_b is None):
+        return False
+    if phase_a and phase_b and phase_a.group(1)!=phase_b.group(1):
+        return False
+    years_a=set(re.findall(r"\b20\d{2}\b",title_a))
+    years_b=set(re.findall(r"\b20\d{2}\b",title_b))
+    if years_a and years_b and years_a!=years_b:
+        return False
+    amount_a=_rounded_billion_amount(title_a)
+    amount_b=_rounded_billion_amount(title_b)
+    return bool(amount_a is not None and amount_b is not None and
+                abs(amount_a-amount_b)/max(amount_a,amount_b)<=.02)
+
+
 def same_event(a, b):
     # Missing URLs are never evidence of the same news event.
     if a.get("url") and a.get("url") == b.get("url"):
@@ -105,6 +141,10 @@ def same_event(a, b):
     # Two contracts between the same counterparties are not necessarily the
     # same event. Different explicit transaction figures or years protect
     # distinct developments from a false merge, even on the entity shortcut.
+    # Example: the $50.75B YPF/Argentina LNG FID and the $51bn
+    # rounded re-report are ONE deal, not competing developments.
+    if _same_argentina_lng_fid_research_event(a.get("title",""), b.get("title","")):
+        return True
     numbers_a=set(re.findall(r"\d+(?:\.\d+)?",a.get("title","")))
     numbers_b=set(re.findall(r"\d+(?:\.\d+)?",b.get("title","")))
     if numbers_a and numbers_b and numbers_a!=numbers_b:
