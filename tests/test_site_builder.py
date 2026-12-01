@@ -116,6 +116,31 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn("@media(max-width:600px)", css)
         self.assertIn("prefers-reduced-motion:reduce", css)
 
+    def test_news_reader_has_keyboard_navigation_and_working_refinements(self):
+        root = Path(__file__).resolve().parent.parent / "frontend"
+        html = (root / "index.html").read_text(encoding="utf-8")
+        js = (root / "app.js").read_text(encoding="utf-8")
+        css = (root / "styles.css").read_text(encoding="utf-8")
+        for marker in ('class="mobile-nav"', 'class="mobile-menu"',
+                       'id="sector-jumps"', 'id="sort-order"', 'id="clear-filters"',
+                       'id="snapshot-warning"', 'id="progress-track"',
+                       'role="status"', 'aria-live="polite"'):
+            self.assertIn(marker, html)
+        for marker in ("renderSectorJumps", "data.jumpCategory", "sectorId(category)",
+                       "source-link", "restoreFocusAfterAction", "resetFilters",
+                       'model.sort === "recent"', 'model.sort === "source"',
+                       'model.search.trim()', "snapshot-warning", "revisedSameScan"):
+            self.assertIn(marker, js)
+        self.assertIn("focus({ preventScroll: true })", js)
+        self.assertIn('aria-pressed', js)
+        self.assertIn("source-linked leads", html.lower())
+        self.assertIn("UTC", html)
+        self.assertIn("research_only_not_approved", js)
+        self.assertIn("scroll-margin-top: 115px", css)
+        self.assertIn("min-height: 44px", css)
+        self.assertIn("prefers-reduced-motion: reduce", css)
+        self.assertNotIn('type="email"', html)
+
     def test_morning_pages_build_does_not_demand_artificial_six_beat_filler(self):
         workflow = (Path(__file__).resolve().parent.parent /
                     ".github/workflows/site-preview.yml").read_text(encoding="utf-8")
