@@ -1,9 +1,12 @@
 """Pre-cutoff publisher-to-research handoff must fail closed on time and provenance."""
 import unittest
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 from precutoff_integrity import validate_scan, validate_research
 from source_catalog import DAILY_SOURCES
+from research_desk import assemble
+from sector_source_coverage import audit
 
 
 CUT = datetime.fromisoformat("2026-12-01T12:12:00+00:00")  # 06:12 Central
@@ -99,6 +102,49 @@ class PrecutoffIntegrityTests(unittest.TestCase):
         desk["generated_utc"] = (CUT+timedelta(minutes=3)).isoformat()
         with self.assertRaisesRegex(ValueError, "fabricated"):
             validate_research(state, scan, desk, coverage, now=CUT+timedelta(minutes=3))
+
+    def test_end_to_end_rebuild_uses_early_observation_not_late_article(self):
+        state, scan, _, _ = evidence()
+        articles = [
+            {"source": "OilPrice.com News", "source_class": "specialist_publisher",
+             "source_role": "publisher_news_or_official_notice",
+             "published_precision": "timestamp", "editorial_candidate": True,
+             "title": "Cheniere LNG terminal expansion reaches investment decision",
+             "url": "https://oilprice.com/news/lng-expansion",
+             "category": "LNG", "relevance_score": 70,
+             "published_utc": (CUT - timedelta(minutes=40)).isoformat(),
+             "first_collector_observed_utc": (CUT-timedelta(minutes=2)).isoformat()},
+            {"source": "OilPrice.com News", "source_class": "specialist_publisher",
+             "source_role": "publisher_news_or_official_notice",
+             "published_precision": "timestamp", "editorial_candidate": True,
+             "title": "Natural gas pipeline outage reduces Henry Hub supplies",
+             "url": "https://oilprice.com/news/gas-outage",
+             "category": "Natural Gas", "relevance_score": 70,
+             "published_utc": (CUT - timedelta(minutes=20)).isoformat(),
+             "first_collector_observed_utc": (CUT+timedelta(minutes=4)).isoformat()}
+        ]
+        state["articles"] = articles
+        desk = assemble(articles, [], [], now=CUT, strict_cutoff=True)
+        cov = audit(state, scan, now=CUT)
+        self.assertEqual(desk["selected_research_links"], 1)
+        self.assertNotIn("gas-outage", " ".join(x["url"] for x in desk["stories"]))
+        self.assertEqual(cov["beat_health"]["Natural Gas"]["publisher_dated_leads_24h"], 0)
+        self.assertGreaterEqual(cov["excluded_reason_counts"].get(
+            "not_proven_observed_before_cutoff", 0), 1)
+        result = validate_research(state, scan, desk, cov, now=CUT+timedelta(minutes=3))
+        self.assertEqual(result["selected_leads"], 1)
+
+    def test_workflow_atomically_persists_pre_cutoff_research_and_coverage(self):
+        workflow = (Path(__file__).resolve().parent.parent /
+                    ".github/workflows/precutoff-rss.yml").read_text(encoding="utf-8")
+        for required in ("precutoff_integrity.py", "research_desk.py",
+                         "--as-of-utc", "sector_source_coverage.py",
+                         "state/desk_latest.json", "state/sector_source_coverage_latest.json",
+                         "steps.ontime.outcome == 'success'",
+                         "steps.research.outcome == 'success'"):
+            self.assertIn(required, workflow)
+        self.assertIn("Commit publisher RSS AND its matched research desk atomically",
+                      workflow)
 
     def test_held_and_duplicate_articles_never_published(self):
         state, scan, desk, coverage = evidence()
