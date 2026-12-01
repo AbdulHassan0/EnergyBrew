@@ -170,6 +170,10 @@ def entry(record, kind, now):
     if quality["relevance_score"] < 22:
         return None
     flagged = []
+    if record.get("source") == "EIA What's New" or record.get("source_role") == "official_data_product_notification":
+        # Public EIA statistical-product alerts are useful research inputs,
+        # but routine release titles are NOT new market developments.
+        flagged.append("scheduled_statistical_product_notification_not_news")
     if marketing_signal(title):
         flagged.append("promotional_or_generic_marketing")
     if low_market_impact_signal(title):
@@ -195,6 +199,11 @@ def entry(record, kind, now):
             local_first_observed.isoformat() if local_first_observed else None),
         "local_collection_time_known": local_first_observed is not None,
         "source": str(source), "source_class": record.get("source_class") or "unclassified",
+        "source_role": (
+            "official_data_product_notification"
+            if "scheduled_statistical_product_notification_not_news" in flagged
+            else record.get("source_role") or "publisher_or_research_news_link"
+        ),
         "category": quality["category"],
         "coverage_themes": coverage_themes(title, quality["category"]),
         "relevance_score": quality["relevance_score"],
@@ -245,7 +254,8 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
     all_rows = list(index.values())
     for x in all_rows:
         x["queue"] = (
-            "system_operator_primary_24h" if x["origin"] == "official_rss" and x.get("source_class") == "system_operator_primary" and x["within_24h_on_own_time_basis"]
+            "official_data_product_notification" if x.get("source_role") == "official_data_product_notification"
+            else "system_operator_primary_24h" if x["origin"] == "official_rss" and x.get("source_class") == "system_operator_primary" and x["within_24h_on_own_time_basis"]
             else "specialist_publisher_24h" if x["origin"] == "official_rss" and x.get("source_class") == "specialist_publisher" and x["within_24h_on_own_time_basis"]
             else "timestamped_official" if x["origin"] == "official_rss" and x["within_24h_on_own_time_basis"]
             else "regulatory_date_only" if x["origin"] == "regulatory_notice"
@@ -264,6 +274,8 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
             x["rank"] -= 45
         if "low_commercial_impact" in x["needs_editor_review"]:
             x["rank"] -= 40
+        if "scheduled_statistical_product_notification_not_news" in x["needs_editor_review"]:
+            x["rank"] -= 65
         if "energy_market_exposure_inferred" in x["needs_editor_review"]:
             x["rank"] -= 18
         if "speculative_geopolitical_headline" in x["needs_editor_review"]:
@@ -295,6 +307,8 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
             return False
         if "promotional_or_generic_marketing" in x["needs_editor_review"]:
             return False
+        if "scheduled_statistical_product_notification_not_news" in x["needs_editor_review"]:
+            return False
         selected.append(x)
         processed_urls.add(x["url"])
         if x["origin"] == "company_announcement":
@@ -316,6 +330,11 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
             consider(row)
     selected.sort(key=lambda x: (x["rank"], x["observed_time_utc"]), reverse=True)
     focus = curate_focus(all_rows, now=now)
+    statistical_notifications = [
+        x for x in all_rows
+        if x.get("source_role") == "official_data_product_notification"
+    ]
+    statistical_notifications.sort(key=lambda x: x["observed_time_utc"], reverse=True)
     queue_count = Counter(x["queue"] for x in all_rows)
     beats = Counter(x["category"] for x in selected)
     themes = Counter(t for x in selected for t in x["coverage_themes"])
@@ -336,6 +355,12 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
         "discovery_publisher_dates_verified": 0,
         "promotional_or_language_review_count": sum(bool(x["needs_editor_review"]) for x in selected),
         "editorial_focus": focus,
+        "data_product_watch": [
+            {"title": x["title"], "url": x["url"],
+             "source": x["source"], "published_utc": x["observed_time_utc"],
+             "editorial_status": "official_data_product_not_a_news_headline"}
+            for x in statistical_notifications[:12]
+        ],
         "stories": selected,
         "definitions": {
             "timestamped_official": "Publisher-supplied publication datetime on original feeds (official agencies and specialist publishers); content not independently fact-checked",
@@ -396,8 +421,14 @@ def generate(rss_file, discovered_file, release_file, output_dir, now=None):
         f"Issuer announcements held for separate review: **{len(focus['issuer_claims_review'])}**.",
         f"Date-only regulatory leads held for separate review: **{len(focus['regulatory_date_only_review'])}**.",
         "",
-        "## Extended research backlog (unapproved)", "",
+        "## Official statistical product updates (NOT market news)", "",
     ])
+    for product in result["data_product_watch"]:
+        title = product["title"].replace("[", "\\[").replace("]", "\\]")
+        rows.append(f"- [{title}]({product['url'].replace(')', '%29')}) — data release notice only; not a news event")
+    if not result["data_product_watch"]:
+        rows.append("No recent official data product notifications observed.")
+    rows.extend(["", "## Extended research backlog (unapproved)", ""])
     if not result["stories"]:
         rows += ["No qualifying news leads observed. Check upstream collection reports."]
     for i, x in enumerate(result["stories"], 1):

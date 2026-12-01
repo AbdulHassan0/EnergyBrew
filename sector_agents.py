@@ -277,7 +277,8 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
     profile = PROFILES[slug]
     prompt_hash = prompt_fingerprint(profile, prompt_root)
     matched, excluded = 0, Counter()
-    buckets = {"publisher": [], "index": [], "issuer": [], "regulatory": []}
+    buckets = {"publisher": [], "index": [], "issuer": [], "regulatory": [],
+               "data_product": []}
     positive = [re.compile(p, re.I) for p in profile["signals"]]
     negative = [re.compile(p, re.I) for p in profile["exclude"]]
     for row in input_rows(rss or [], discovery or [], releases or [], now):
@@ -310,7 +311,17 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         if any(regex.search(row["title"]) for regex in negative):
             excluded["sector_specific_false_positive"] += 1
             continue
-        if set(row.get("needs_editor_review") or []) & BLOCKED_EDITORIAL_FLAGS:
+        flags = set(row.get("needs_editor_review") or [])
+        if "scheduled_statistical_product_notification_not_news" in flags:
+            # Data products may be useful to a specialist analyst, but a
+            # routine statistical release must not pad the newsletter.
+            measured = _priority(row, now)
+            if measured is not None:
+                data_score, data_signals, _ = measured
+                buckets["data_product"].append(
+                    (data_score, row, list(data_signals)))
+            continue
+        if flags & BLOCKED_EDITORIAL_FLAGS:
             excluded["editorial_review_required"] += 1
             continue
         priority = _priority(row, now)
@@ -341,6 +352,9 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
     index, _ = choose(buckets["index"], MAX_REVIEW, slug)
     issuer, _ = choose(buckets["issuer"], 2, slug)
     regulatory, _ = choose(buckets["regulatory"], 3, slug)
+    data_updates, _ = choose(buckets["data_product"], 4, slug)
+    for row in data_updates:
+        row["editorial_status"] = "official_data_product_notification_not_news"
     health = source_health if isinstance(source_health, dict) else {}
     sources = {}
     for source in profile["preferred_sources"]:
@@ -400,6 +414,7 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
         "publisher_dated_candidates": primary, "publisher_dated_count": len(primary),
         "index_only_review": index, "issuer_claims_review": issuer,
         "regulatory_date_only_review": regulatory,
+        "official_data_product_updates": data_updates,
         "source_health": sources,
         "discovery_topic_health": topic_sources,
         "global_discovery_cooldown_until_utc": discovery_provider_cooldown,
@@ -487,6 +502,8 @@ def combine_agents(results, *, limit=MAX_EDITION):
             "discovery_review": len(found[p["slug"]]["index_only_review"]),
             "issuer_claims_review": len(found[p["slug"]]["issuer_claims_review"]),
             "regulatory_review": len(found[p["slug"]]["regulatory_date_only_review"]),
+            "official_data_product_updates": len(
+                found[p["slug"]].get("official_data_product_updates", [])),
             "gaps": found[p["slug"]]["gaps"],
         } for p in PROFILE_DATA},
         "summary_count": 0, "fact_checked": False,

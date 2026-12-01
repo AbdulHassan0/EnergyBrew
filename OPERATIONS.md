@@ -178,3 +178,24 @@ government sources, delayed GitHub Actions GAL sampling and lack of
 authorized high-volume independent sector reporting. The changes
 improve input diversity and observability; they do not establish
 full 24-hour or production-level source coverage.
+
+
+### Data-product quality gate (December 1, 2026)
+
+The first real EIA What's New scan returned **5 recent links**, but
+the three initially marked "relevant" were statistical publication
+notifications: *Natural Gas Monthly*, *Natural Gas Annual*, and
+*Petroleum Supply Monthly*. These are **not three new independent
+reporting stories**. The collector now explicitly marks that source
+as \`official_data_product_notification\`, excludes those records
+from editorial candidate counts, and preserves them in a separate
+official data-release watch for the Natural Gas/Oil specialists.
+A legacy-state migration prevents those alerts from remaining
+incorrectly promoted on subsequent scans. Actual supply disruptions,
+regulatory actions and market news from other feeds remain eligible.
+
+The accurate interpretation is **new direct-source activity**,
+not proof of three more newsworthy editorial events. Even after adding
+working feed connectivity, OilPrice still dominates independently
+reported qualifying daily headlines. Further authorized specialist
+news sourcing is a critical product requirement.

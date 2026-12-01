@@ -7,7 +7,7 @@ import threading
 from unittest.mock import patch
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
-from collector import clean_url, collect, parse_feed, published_date, SOURCES, DAY_PRECISION_SOURCES, SPECIALIST_NEWS_SOURCES, SYSTEM_OPERATOR_SOURCES
+from collector import clean_url, collect, parse_feed, published_date, SOURCES, DAY_PRECISION_SOURCES, SPECIALIST_NEWS_SOURCES, SYSTEM_OPERATOR_SOURCES, DATA_PRODUCT_SOURCES
 from editorial import evaluate
 from xml.etree import ElementTree as ET
 
@@ -285,8 +285,8 @@ class CollectorTests(unittest.TestCase):
             fetch = fixture_fetch
             first = collect(state, out, now=NOW, fetcher=fetch)
             self.assertEqual(first["feeds_connected"], len(SOURCES))
-            self.assertEqual(first["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES))
-            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES))
+            self.assertEqual(first["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
             self.assertEqual(first["new_article_links"], len(SOURCES))  # source identities are independent
             second = collect(state, out, now=NOW + timedelta(hours=1), fetcher=fetch)
             self.assertEqual(second["new_article_links"], 0)
@@ -319,13 +319,13 @@ class CollectorTests(unittest.TestCase):
             state, out = Path(d)/"state.json", Path(d)/"out"
             report = collect(state, out, now=NOW, fetcher=fixture_fetch)
             volumes = json.loads((out/"volume_7d.json").read_text())
-            self.assertEqual(report["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES))
+            self.assertEqual(report["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
             self.assertEqual(report["date_only_entries"], 1)
-            self.assertEqual(report["editorial_candidates_24h"], len(SOURCES)-len(DAY_PRECISION_SOURCES))
-            self.assertEqual(len(json.loads((out/"editorial_candidates_24h.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES))
-            self.assertEqual(volumes["days"][0]["editorial_candidates"], len(SOURCES)-len(DAY_PRECISION_SOURCES))
+            self.assertEqual(report["editorial_candidates_24h"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(len(json.loads((out/"editorial_candidates_24h.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(volumes["days"][0]["editorial_candidates"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
             self.assertEqual(volumes["days"][0]["regulatory_date_only_leads"], 1)
-            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES))
+            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
 
     def test_old_federal_register_duplication_is_folded_by_url(self):
         with tempfile.TemporaryDirectory() as d:
