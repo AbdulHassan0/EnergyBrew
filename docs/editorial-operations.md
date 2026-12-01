@@ -33,3 +33,7 @@ The RSS/collector engine identifies energy news URLs and records timestamps. It 
 - [ ] Independent coverage not confused with syndication of one report
 - [ ] A measurable date/milestone tells the reader what to monitor
 - [ ] Original source link correct, draft review date correct, no publishing approval assumed
+
+## Intelligence-led review prioritization
+
+The queue recomputes headline-only intelligence from each source title. Within a comparable source timestamp tier, reported outages, recoveries and incidents receive verification priority. No headline label establishes a confirmed event or price direction. Literal figures are displayed as figures to check, and each candidate carries a targeted research question. Sectors without a current briefing and without recent eligible leads are marked for source expansion; those with available leads are marked for source review. Statistical notifications and held editorial leads remain excluded.

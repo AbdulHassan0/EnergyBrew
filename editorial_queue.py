@@ -13,6 +13,11 @@ from pathlib import Path
 
 from briefing import STATUS, load_registry, match_brief
 from site_builder import CATEGORIES
+from market_intelligence import headline_intelligence
+from news_quality import BLOCKED_EDITORIAL_FLAGS
+from briefing import valid_url
+import math
+from collections import Counter
 
 MAX_MORNING_AGE_HOURS = 48
 REVIEW_LIMIT_PER_BEAT = 5
@@ -59,9 +64,11 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
         if not isinstance(story, dict):
             continue
         url = story.get("url")
-        if not isinstance(url, str) or not url.startswith(("https://", "http://")) or url in used_urls:
+        if not valid_url(url) or url in used_urls:
             continue
         if not isinstance(story.get("title"), str) or story.get("category") not in CATEGORIES:
+            continue
+        if story.get("source_role") == "official_data_product_notification" or set(story.get("needs_editor_review") or ()) & BLOCKED_EDITORIAL_FLAGS:
             continue
         used_urls.add(url)
         normalized.append(story)
@@ -90,8 +97,8 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
                 continue
             original_date = story.get("publisher_time_verified") is True and story.get("origin") == "official_rss"
             rank = story.get("relevance_score")
-            rank = max(0, min(int(rank), 100)) if isinstance(rank, (int, float)) and not isinstance(rank, bool) else 0
-            observed = instant(story.get("observed_time_utc"))
+            rank = max(0, min(int(rank), 100)) if isinstance(rank, (int, float)) and not isinstance(rank, bool) and math.isfinite(rank) else 0
+            intelligence = headline_intelligence(story["title"], beat)
             pending.append({
                 "title": story["title"],
                 "original_source_url": story["url"],
@@ -102,9 +109,10 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
                 "source_time_status": "publisher_rss_time" if original_date else "provider_index_or_unverified_time",
                 "original_publisher_time_verified": bool(original_date),
                 "collector_relevance_heuristic": rank,
+                "market_intelligence": intelligence,
                 "review_required": [
                     "Read original and confirm publisher identity, facts, numbers and event date",
-                    "Check whether a forecast, proposal, approval or completed change",
+                    intelligence["research_question"],
                     "Explain supply/demand, prices or infrastructure pathways without inventing impacts",
                     "Write an original summary, conditional market takeaway and measurable watch item",
                 ],
@@ -114,6 +122,7 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
         # discovery links, but do NOT become evidence of editorial approval.
         pending.sort(key=lambda x: (
             not x["original_publisher_time_verified"],
+            x["market_intelligence"]["editorial_triage"] != "priority_source_verification",
             -x["collector_relevance_heuristic"],
             x["source_age_hours_on_own_basis"],
             x["title"],
@@ -123,6 +132,9 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
             "current_source_read_briefs": len(brief_selection),
             "older_source_read_briefs": len(stale_briefs),
             "current_unreviewed_leads": len(pending),
+            "priority_verification_leads": sum(x["market_intelligence"]["editorial_triage"] == "priority_source_verification" for x in pending),
+            "event_stage_counts": dict(Counter(x["market_intelligence"]["event_stage"] for x in pending)),
+            "coverage_action": ("review_available_sources" if pending else "expand_source_coverage") if not brief_selection else "maintain_coverage",
             "coverage_gap": len(brief_selection) == 0,
             "candidates": pending[:max_per_beat],
             "further_candidates_not_shown": max(0, len(pending) - max_per_beat),
@@ -130,6 +142,7 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
 
     groups = sorted(CATEGORIES, key=lambda c: (
         not by_beat[c]["coverage_gap"],
+        -by_beat[c]["priority_verification_leads"],
         -by_beat[c]["current_unreviewed_leads"],
         CATEGORIES.index(c),
     ))
@@ -145,6 +158,8 @@ def review_queue(desk, briefs, *, now=None, max_per_beat=REVIEW_LIMIT_PER_BEAT):
         "beats_with_zero_current_briefs": [b for b in CATEGORIES if by_beat[b]["coverage_gap"]],
         "total_current_unreviewed_leads": sum(by_beat[b]["current_unreviewed_leads"] for b in CATEGORIES),
         "review_priority_order": groups,
+        "total_priority_verification_leads": sum(by_beat[b]["priority_verification_leads"] for b in CATEGORIES),
+        "beats_needing_source_expansion": [b for b in CATEGORIES if by_beat[b]["coverage_action"] == "expand_source_coverage"],
         "by_beat": by_beat,
         "source_requests_made": 0,
         "article_bodies_retrieved": 0,
@@ -170,6 +185,8 @@ def markdown_report(q):
         f"Snapshot age: {q['source_snapshot_age_hours']} hours; current within 24h: {q['snapshot_current']}",
         f"Current distinct market briefs: {q['current_briefs_without_duplicate_market_events']}; sectors covered: {q['beats_with_current_briefs']}/6",
         f"Fresh unreviewed source links: {q['total_current_unreviewed_leads']}",
+        f"Urgent source-verification leads: {q['total_priority_verification_leads']}",
+        "Headline event labels and quantities are unverified screening signals, not market conclusions.",
         "**Not approved for publishing. No source scraping, fact-checking claims or newsletter delivery.**",
         "",
     ]
@@ -178,18 +195,23 @@ def markdown_report(q):
         lines += [
             f"## {beat}",
             f"Current briefs: {section['current_source_read_briefs']} | Older briefs: {section['older_source_read_briefs']} | Pending recent leads: {section['current_unreviewed_leads']}",
+            f"Coverage action: {section['coverage_action']} | Priority verification leads: {section['priority_verification_leads']}",
             "",
         ]
         if not section["candidates"]:
-            lines.append("No recent unreviewed leads in the saved source shortlist. This is a coverage gap, not an excuse to create an article.")
+            lines.append("No recent unreviewed leads in the saved source shortlist. Expand sources if coverage is missing; never invent an article.")
             lines.append("")
             continue
         for i, story in enumerate(section["candidates"], 1):
+            intel = story["market_intelligence"]
             lines += [
                 f"{i}. **{story['title']}**",
                 f"   - Source: {story['publisher_or_provider']} | {story['source_time_status']} | {story['source_date_utc']}",
                 f"   - [Read original]({story['original_source_url']})",
                 f"   - Collector relevance heuristic: {story['collector_relevance_heuristic']} (not an editorial rating)",
+                f"   - Headline-only event label: {intel['event_stage']}",
+                f"   - Figures to check: {', '.join(intel['quantities_quoted_from_headline']) or 'None stated'}",
+                f"   - Verify: {intel['research_question']}",
             ]
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"

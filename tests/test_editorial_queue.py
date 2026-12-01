@@ -97,6 +97,60 @@ class EditorialQueueTests(unittest.TestCase):
         self.assertIn("Read original",note)
         self.assertIn("not an editorial rating",note)
 
+    def test_operational_lead_prioritized_within_same_source_tier(self):
+        outage=entry("Natural Gas","Natural gas pipeline shuts down after outage",hours=4)
+        outage["relevance_score"]=40
+        forecast=entry("Natural Gas","Analysts expect natural gas demand growth",hours=1)
+        forecast["relevance_score"]=99
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[forecast,outage]},REGISTRY,now=NOW)
+        beat=out["by_beat"]["Natural Gas"]
+        self.assertEqual(beat["candidates"][0]["title"],outage["title"])
+        self.assertEqual(beat["priority_verification_leads"],1)
+        self.assertEqual(beat["event_stage_counts"]["forecast_or_scenario"],1)
+        self.assertEqual(out["total_priority_verification_leads"],1)
+
+    def test_discovery_outage_does_not_override_publisher_date(self):
+        outage=entry("LNG","LNG terminal shuts down",hours=1,verified=False)
+        plan=entry("LNG","LNG terminal expansion approved",hours=2)
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[outage,plan]},REGISTRY,now=NOW)
+        self.assertEqual(out["by_beat"]["LNG"]["candidates"][0]["title"],plan["title"])
+
+    def test_targeted_questions_and_unverified_figures_are_exposed(self):
+        x=entry("Power & Electricity","Analysts expect 52 GW of electricity demand by 2028")
+        x["market_intelligence"]={"market_impact_verified":True}
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[x]},REGISTRY,now=NOW)
+        lead=out["by_beat"]["Power & Electricity"]["candidates"][0]
+        intel=lead["market_intelligence"]
+        self.assertFalse(intel["market_impact_verified"])
+        self.assertEqual(intel["quantities_quoted_from_headline"],["52 GW"])
+        self.assertIn(intel["research_question"],lead["review_required"])
+        self.assertIn("52 GW",markdown_report(out))
+        self.assertNotIn("summary",lead)
+
+    def test_coverage_actions_distinguish_review_from_source_expansion(self):
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[entry("LNG")]},REGISTRY,now=NOW)
+        self.assertEqual(out["by_beat"]["LNG"]["coverage_action"],"review_available_sources")
+        self.assertEqual(out["by_beat"]["Natural Gas"]["coverage_action"],"expand_source_coverage")
+        self.assertIn("Natural Gas",out["beats_needing_source_expansion"])
+        self.assertNotIn("LNG",out["beats_needing_source_expansion"])
+
+    def test_held_and_statistical_items_cannot_reenter_editorial_queue(self):
+        held=entry("Natural Gas",hours=1)
+        held["needs_editor_review"]=["low_commercial_impact"]
+        data=entry("Natural Gas",hours=2)
+        data["source_role"]="official_data_product_notification"
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[held,data]},REGISTRY,now=NOW)
+        self.assertEqual(out["total_current_unreviewed_leads"],0)
+
+    def test_nonfinite_score_and_credential_url(self):
+        good=entry("LNG",hours=1)
+        good["relevance_score"]=float("nan")
+        bad=entry("LNG",hours=2)
+        bad["url"]="https://user:password@example.org/story"
+        out=review_queue({"generated_utc":NOW.isoformat(),"stories":[good,bad]},REGISTRY,now=NOW)
+        self.assertEqual(out["total_current_unreviewed_leads"],1)
+        self.assertEqual(out["by_beat"]["LNG"]["candidates"][0]["collector_relevance_heuristic"],0)
+
     def test_unsafe_or_duplicate_urls_never_become_more_stories(self):
         first=entry("LNG")
         dup=copy.deepcopy(first)
