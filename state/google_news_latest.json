@@ -1,0 +1,98 @@
+{
+  "run_utc": "2026-12-01T04:13:40.379388+00:00",
+  "completed_utc": "2026-12-01T04:13:49.123505+00:00",
+  "status": "source_research_only",
+  "feeds_connected": 6,
+  "feeds_configured": 6,
+  "urls_new_to_state": 277,
+  "stored_index_urls": 277,
+  "index_leads_by_sector_24h": {
+    "Natural Gas": {
+      "links": 60,
+      "high_signal": 55,
+      "publisher_hints": 40
+    },
+    "LNG": {
+      "links": 51,
+      "high_signal": 48,
+      "publisher_hints": 39
+    },
+    "Power & Electricity": {
+      "links": 51,
+      "high_signal": 40,
+      "publisher_hints": 39
+    },
+    "Oil & Energy": {
+      "links": 44,
+      "high_signal": 35,
+      "publisher_hints": 34
+    },
+    "Infrastructure & Investment": {
+      "links": 49,
+      "high_signal": 47,
+      "publisher_hints": 41
+    },
+    "Geopolitics": {
+      "links": 24,
+      "high_signal": 11,
+      "publisher_hints": 20
+    }
+  },
+  "source_checks": [
+    {
+      "beat": "Natural Gas",
+      "connected": true,
+      "url_count": 60,
+      "high_signal": 55,
+      "rejected": {
+        "beat_cap": 1
+      },
+      "http_status": 200
+    },
+    {
+      "beat": "LNG",
+      "connected": true,
+      "url_count": 51,
+      "high_signal": 48,
+      "rejected": {},
+      "http_status": 200
+    },
+    {
+      "beat": "Power & Electricity",
+      "connected": true,
+      "url_count": 51,
+      "high_signal": 40,
+      "rejected": {},
+      "http_status": 200
+    },
+    {
+      "beat": "Oil & Energy",
+      "connected": true,
+      "url_count": 44,
+      "high_signal": 35,
+      "rejected": {},
+      "http_status": 200
+    },
+    {
+      "beat": "Infrastructure & Investment",
+      "connected": true,
+      "url_count": 49,
+      "high_signal": 47,
+      "rejected": {},
+      "http_status": 200
+    },
+    {
+      "beat": "Geopolitics",
+      "connected": true,
+      "url_count": 24,
+      "high_signal": 11,
+      "rejected": {},
+      "http_status": 200
+    }
+  ],
+  "provider_cooldown_until_utc": null,
+  "publisher_publication_dates_verified": 0,
+  "independent_publisher_stories_verified": 0,
+  "newsletter_eligible": 0,
+  "disclaimer": "Google News RSS is a third-party discovery index; news.google.com wrapper URLs, publisher hints and provider RSS dates are NOT direct journalist/newsroom verification."
+}
