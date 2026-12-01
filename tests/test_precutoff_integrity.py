@@ -28,7 +28,19 @@ def evidence(completed=CUT, connected=14):
                 "first_collector_observed_utc": iso, "needs_editor_review": [],
                 "editorial_status": "research_only_not_approved",
             }]}
-    coverage = {"generated_utc": iso, "status": "insufficient_for_six_field_daily_brief"}
+    state["articles"].append({
+        "title": desk["stories"][0]["title"],
+        "url": desk["stories"][0]["url"],
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "published_precision": "timestamp",
+        "editorial_candidate": True,
+        "relevance_score": 60,
+        "category": "Natural Gas",
+        "published_utc": desk["stories"][0]["observed_time_utc"],
+        "first_collector_observed_utc": iso,
+    })
+    coverage = audit(state, scan, now=completed)
     return state, scan, desk, coverage
 
 
@@ -91,6 +103,10 @@ class PrecutoffIntegrityTests(unittest.TestCase):
                                   "origin": "regulatory_notice",
                                   "publisher_time_verified": False,
                                   "time_basis": "official_publication_date_only"})
+        state["articles"][0]["source"] = "Federal Register notices"
+        state["articles"][0]["published_precision"] = "day"
+        state["articles"][0]["editorial_candidate"] = False
+        coverage = audit(state, scan, now=CUT)
         result = validate_research(state, scan, desk, coverage, now=CUT+timedelta(minutes=1))
         self.assertEqual(result["selected_leads"], 1)
         self.assertFalse(result["publication_approved"])
@@ -150,6 +166,26 @@ class PrecutoffIntegrityTests(unittest.TestCase):
                       workflow)
         self.assertIn('cron: "12,42 10,11,12 * * *"', workflow)
         self.assertNotIn('cron: "12,42 10,11,12 * * 1-5"', workflow)
+
+    def test_fabricated_or_misdated_story_does_not_validate_as_real(self):
+        state, scan, desk, coverage = evidence()
+        desk["stories"][0]["url"]="https://publisher.example.com/never-collected"
+        with self.assertRaisesRegex(ValueError, "matching original source"):
+            validate_research(state,scan,desk,coverage,now=CUT+timedelta(minutes=1))
+        desk["stories"][0]["url"]=state["articles"][0]["url"]
+        desk["stories"][0]["title"]="Invented LNG expansion approved by regulators"
+        with self.assertRaisesRegex(ValueError, "matching original source"):
+            validate_research(state,scan,desk,coverage,now=CUT+timedelta(minutes=1))
+        desk["stories"][0]["title"]=state["articles"][0]["title"]
+        desk["stories"][0]["observed_time_utc"]=(CUT-timedelta(minutes=30)).isoformat()
+        with self.assertRaisesRegex(ValueError, "matching original source"):
+            validate_research(state,scan,desk,coverage,now=CUT+timedelta(minutes=1))
+
+    def test_fabricated_publisher_diversity_cannot_pass(self):
+        state, scan, desk, coverage = evidence()
+        coverage["beat_health"]["Natural Gas"]["independent_editorial_publisher_count"]=7
+        with self.assertRaisesRegex(ValueError,"diversity report mismatches"):
+            validate_research(state,scan,desk,coverage,now=CUT+timedelta(minutes=1))
 
     def test_held_and_duplicate_articles_never_published(self):
         state, scan, desk, coverage = evidence()
