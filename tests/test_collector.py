@@ -175,7 +175,7 @@ class CollectorTests(unittest.TestCase):
                 return (empty,200) if url==SOURCES[0][1] else fixture_fetch(url)
             report=collect(Path(d)/"db.json",Path(d)/"out",now=NOW,fetcher=fake)
             self.assertEqual(report["feeds_connected"],len(SOURCES)-1)
-            self.assertEqual(report["scan_state"],"degraded")
+            self.assertEqual(report["scan_state"],"critical")
             self.assertIn("required channel",report["sources"][0]["error"])
 
     @patch("collector.SOURCES", SOURCES+[("PJM Inside Lines","https://insidelines.pjm.com/feed/")])
@@ -289,8 +289,8 @@ class CollectorTests(unittest.TestCase):
             fetch = fixture_fetch
             first = collect(state, out, now=NOW, fetcher=fetch)
             self.assertEqual(first["feeds_connected"], len(SOURCES))
-            self.assertEqual(first["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
-            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(first["relevant_fresh_entries"], (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
+            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
             self.assertEqual(first["new_article_links"], len(SOURCES))  # source identities are independent
             second = collect(state, out, now=NOW + timedelta(hours=1), fetcher=fetch)
             self.assertEqual(second["new_article_links"], 0)
@@ -323,13 +323,13 @@ class CollectorTests(unittest.TestCase):
             state, out = Path(d)/"state.json", Path(d)/"out"
             report = collect(state, out, now=NOW, fetcher=fixture_fetch)
             volumes = json.loads((out/"volume_7d.json").read_text())
-            self.assertEqual(report["relevant_fresh_entries"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(report["relevant_fresh_entries"], (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
             self.assertEqual(report["date_only_entries"], 0)
-            self.assertEqual(report["editorial_candidates_24h"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
-            self.assertEqual(len(json.loads((out/"editorial_candidates_24h.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
-            self.assertEqual(volumes["days"][0]["editorial_candidates"], len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(report["editorial_candidates_24h"], (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
+            self.assertEqual(len(json.loads((out/"editorial_candidates_24h.json").read_text())), (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
+            self.assertEqual(volumes["days"][0]["editorial_candidates"], (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
             self.assertEqual(volumes["days"][0]["regulatory_date_only_leads"], 0)
-            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), len(SOURCES)-len(DAY_PRECISION_SOURCES)-len(DATA_PRODUCT_SOURCES))
+            self.assertEqual(len(json.loads((out/"editorial_candidates.json").read_text())), (len(SOURCES)-len(set(dict(SOURCES)) & DAY_PRECISION_SOURCES)-len(set(dict(SOURCES)) & DATA_PRODUCT_SOURCES)))
 
     def test_old_federal_register_duplication_is_folded_by_url(self):
         with tempfile.TemporaryDirectory() as d:

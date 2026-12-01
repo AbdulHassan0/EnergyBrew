@@ -6,6 +6,7 @@ initial eager prefetch for a publisher whose 429 cooldown has not expired.
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -152,10 +153,11 @@ class PublisherFreshnessTests(unittest.TestCase):
             self.assertEqual(rec["published_utc"],"2026-11-29T10:00:00+00:00")
             self.assertTrue(rec["publisher_timestamp_revision_observed"])
             self.assertEqual(late["editorial_candidates_24h"],0)
-            self.assertEqual(late["publisher_timestamp_conflicts"],len(SOURCES)-1)
-            self.assertTrue(rec["publisher_date_precision_conflict"])
+            self.assertEqual(late["publisher_timestamp_conflicts"],len(SOURCES))
+            self.assertNotIn("publisher_date_precision_conflict",rec)
             self.assertEqual(late["new_article_links"],0)
 
+    @patch("collector.SOURCES", SOURCES + [("Federal Register notices", "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission")])
     def test_date_only_duplicate_does_not_move_timestamped_article_to_midnight(self):
         timed = (
             b'<rss><channel><item><title>FERC LNG natural gas infrastructure approval</title>'
