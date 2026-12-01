@@ -104,28 +104,12 @@ def low_market_impact_signal(title):
         r"\b(?:best|top) (?:energy|oil|gas) stocks? to buy\b",
     ))
 
+from sector_taxonomy import secondary_themes
+
+
 def coverage_themes(title, primary):
-    # Secondary topic labels indicate subject overlap, not independent news events.
-    themes = [primary]
-    s = (title or "").lower()
-    infrastructure = ("pipeline", "terminal", "expansion", "construction",
-                      "interconnection", "infrastructure", "acquisition",
-                      "investment", "project", "grid reliability", "capital expenditure")
-    if any(k in s for k in infrastructure) and "Infrastructure & Investment" not in themes:
-        themes.append("Infrastructure & Investment")
-    if primary == "Geopolitics":
-        # A single geopolitical event can impact several commodity markets.
-        impacts = {
-            "Natural Gas": ("natural gas", "gas transit", "gas pipeline"),
-            "LNG": ("lng", "liquefied natural gas", "regasification"),
-            "Oil & Energy": ("oil", "crude", "refinery", "refineries", "tanker", "brent"),
-            "Power & Electricity": ("power grid", "electricity", "power plant", "solar panels"),
-        }
-        for beat, terms in impacts.items():
-            if any(re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", s) for k in terms):
-                if beat not in themes:
-                    themes.append(beat)
-    return themes
+    return secondary_themes(title, primary)
+
 
 def entry(record, kind, now):
     if not isinstance(record, dict):

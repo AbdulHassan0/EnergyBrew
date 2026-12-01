@@ -266,21 +266,13 @@ def run_agent(slug, rss, discovery, releases, *, now, source_health=None,
     negative = [re.compile(p, re.I) for p in profile["exclude"]]
     for row in input_rows(rss or [], discovery or [], releases or [], now):
         if row["category"] != profile["beat"]:
-            # Infrastructure projects legitimately span gas, LNG and power.
-            # The generic classifier picks one primary field; this specialist
-            # should still independently inspect real physical project news.
-            # Keep original classification visible and let the final editor
-            # deduplicate the same URL across sectors.
-            if (slug != "infrastructure" or
-                "Infrastructure & Investment" not in row.get("coverage_themes", []) or
-                not re.search(
-                    r"\b(?:pipeline|construction|terminal expansion|transmission|"
-                    r"substation|interconnection|final investment decision|"
-                    r"permit|capacity expansion|project financing|acquisition)\b",
-                    row["title"], re.I)):
+            # Cross-sector events belong to independent specialist research
+            # queues when their *title* explicitly signals another commodity
+            # or asset. Final editor de-duplicates same URL/event across beats.
+            if profile["beat"] not in row.get("coverage_themes", []):
                 continue
             row = dict(row, original_primary_sector=row["category"],
-                       category="Infrastructure & Investment")
+                       category=profile["beat"])
         matched += 1
         first = utc(row.get("first_collector_observed_utc"))
         if first is not None and first > now:

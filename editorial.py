@@ -52,6 +52,10 @@ BEATS = {
         "nextera": 9, "eversource": 9, "national grid": 9,
         "siemens energy": 9, "ge vernova": 9, "renewables": 8,
         "energy storage": 9, "capacity auction": 10,
+        "spp": 10, "transmission plan": 10,
+        "transmission investment": 12,
+        "uranium enrichment": 12, "nuclear fuel": 11,
+        "solar power": 9, "wind power": 9,
     },
     "Oil & Energy": {
         "crude oil": 12, "brent": 11, "wti": 11, "oil prices": 11,
@@ -66,6 +70,7 @@ BEATS = {
         "fracking": 9, "enquest": 9, "adnoc": 9,
         "supertanker": 9, "supertankers": 9, "bpd": 9,
         "petrobras": 9, "refining": 8,
+        "oil fields": 10, "oil field": 10, "kurdistan oil": 11,
     },
     "Infrastructure & Investment": {
         "pipeline project": 10, "pipeline expansion": 12,
@@ -75,6 +80,9 @@ BEATS = {
         "gas infrastructure": 10, "grid expansion": 10,
         "transmission project": 10, "ferc": 7,
         "pipeline approval": 12, "lng project": 10,
+        "transmission plan": 12, "transmission investment": 12,
+        "grid investment": 10, "power distribution": 9,
+        "data center construction": 10,
         "kinder morgan": 10, "energy transfer": 9,
         "williams companies": 9, "pipeline takeaway": 10,
     },

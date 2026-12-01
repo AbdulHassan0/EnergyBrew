@@ -16,12 +16,7 @@ from source_catalog import (DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES,
                             SOURCE_CANDIDATES, SECTOR_SOURCE_PLAN,
                             SECTOR_MIN_INDEPENDENT_PUBLISHERS)
 
-INFRASTRUCTURE_ACTION = re.compile(
-    r"\b(?:pipeline (?:expansion|construction|project|capacity|approval)"
-    r"|transmission (?:line|project|plan|upgrade|expansion)"
-    r"|substation|interconnection|in.service date|infrastructure "
-    r"(?:investment|project|construction)|final investment decision"
-    r"|energy (?:project|facility) (?:financing|investment))\b",re.I)
+from sector_taxonomy import secondary_themes
 
 
 def utc(value):
@@ -35,13 +30,7 @@ def utc(value):
 
 
 def sector_labels(row):
-    beat=row.get("category")
-    names=([beat] if beat in SECTOR_SOURCE_PLAN else [])
-    if (beat in ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy",
-                 "Cross-sector") and INFRASTRUCTURE_ACTION.search(
-                     row.get("title",""))):
-        names.append("Infrastructure & Investment")
-    return sorted(set(names))
+    return secondary_themes(row.get("title",""), row.get("category"))
 
 
 def audit(state, scan, *, now=None):
