@@ -7,7 +7,9 @@ on:
       - "frontend/**"
       - "site_builder.py"
       - "briefing.py"
+      - "editorial_queue.py"
       - "editorial/briefs.json"
+      - "tests/test_editorial_queue.py"
       - "tests/test_briefing.py"
       - "tests/test_site_builder.py"
       - "newsletter.py"
@@ -60,6 +62,29 @@ jobs:
       - name: Build frontend with real research leads
         run: |
           python site_builder.py --desk latest-state/desk_latest.json --metrics latest-state/metrics_latest.json --health latest-state/health_latest.json --briefs editorial/briefs.json --assets frontend --out dist
+      - name: Prepare offline source-review work queue for next morning's editors
+        run: |
+          set -euo pipefail
+          python editorial_queue.py --desk latest-state/desk_latest.json --briefs editorial/briefs.json --out output/editorial-review/queue.json --markdown output/editorial-review/queue.md
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          q=json.loads(Path('output/editorial-review/queue.json').read_text(encoding='utf-8'))
+          desk=json.loads(Path('latest-state/desk_latest.json').read_text(encoding='utf-8'))
+          assert q["source_desk_cutoff_utc"].replace("+00:00","Z")==desk["generated_utc"].replace("+00:00","Z")
+          assert len(q["by_beat"])==6
+          assert q["summaries_generated"]==0
+          assert q["source_requests_made"]==0
+          assert q["article_bodies_retrieved"]==0
+          assert q["editorial_approval_granted"] is False
+          print("PASS: source-only editorial queue; no source requests or fictional market analysis")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-editorial-review-queue
+          path: output/editorial-review/
+          retention-days: 7
+          if-no-files-found: error
       - name: Reject stale or non-news research leads in exported site feed
         run: |
           python - <<'PY'
