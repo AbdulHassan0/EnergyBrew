@@ -84,7 +84,14 @@ def choose_sector_topics(topic_state, max_queries):
         attempts = [_datetime(topic_state.get(topic, {}).get("last_attempt_utc"))
                     for topic, _ in tasks]
         beat_last[beat] = max((x for x in attempts if x is not None), default=missing)
-    beats = sorted(BEAT_PRIORITY, key=lambda b:(beat_last[b], BEAT_PRIORITY.index(b)))
+    # Prioritize sectors with never-tried topics before re-querying a field
+    # whose only topic has already been sampled. Within that constraint the
+    # oldest sector receives the first slot. No increase in request budget.
+    beats = sorted(BEAT_PRIORITY, key=lambda b:(
+        0 if any(_datetime(topic_state.get(t, {}).get("last_attempt_utc")) is None
+                 for t, _ in assigned[b]) else 1,
+        beat_last[b], BEAT_PRIORITY.index(b)
+    ))
     ordered = []
     for beat in beats:
         assigned[beat].sort(key=lambda t:(

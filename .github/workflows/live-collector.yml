@@ -1,15 +1,6 @@
 name: EnergyBrew live RSS collection
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      # Validate material source-ingestion changes on a real hosted network
-      # without running a live collector for every editorial/test/doc tweak.
-      - "collector.py"
-      - "discovery.py"
-      - "public_collector_guard.py"
-      - ".github/workflows/live-collector.yml"
   schedule:
     - cron: "17 4,10,16,22 * * *"
 permissions:
