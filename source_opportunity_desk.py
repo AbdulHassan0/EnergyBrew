@@ -78,6 +78,9 @@ def audit(google_state, publisher_state, *, now=None):
     all_direct=publisher_state.get("articles",[])
     if not isinstance(all_direct,list):
         raise ValueError("Broken publisher state, not a legitimate empty scan")
+    google_leads=google_state.get("leads")
+    if not isinstance(google_leads,list):
+        raise ValueError("Broken Google index state, not a legitimate empty research set")
     groups={b:{} for b in BEATS}
     denied=Counter()
     direct_events=[]
@@ -103,7 +106,10 @@ def audit(google_state, publisher_state, *, now=None):
             continue
         direct_events.append({"title":title,"url":url,
                               "observed_time_utc":pub.isoformat()})
-    for raw in google_state.get("leads",[]):
+    for raw in google_leads:
+        if not isinstance(raw,dict):
+            denied["malformed_google_index_record"]+=1
+            continue
         if not isinstance(raw,dict) or raw.get("discovery_provider")!="Google News RSS Search":
             denied["not_google_index"]+=1
             continue
@@ -232,12 +238,21 @@ def main(argv=None):
     p.add_argument("--google",type=Path,required=True)
     p.add_argument("--rss",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--as-of-utc",default=None,
+                   help="Reprocess persisted Google index using its original completed timestamp, never claim a new source scan")
     args=p.parse_args(argv)
+    asof=utc(args.as_of_utc) if args.as_of_utc else None
+    if args.as_of_utc and asof is None:
+        p.error("--as-of-utc must be a timezone-aware ISO 8601 timestamp")
     g=json.loads(args.google.read_text(encoding="utf-8"))
     d=json.loads(args.rss.read_text(encoding="utf-8"))
     if not isinstance(g,dict) or not isinstance(d,dict):
         raise ValueError("Missing parsed source state objects")
-    result=audit(g,d)
+    result=audit(g,d,now=asof)
+    if asof:
+        result["saved_index_reprocessing_only"]=True
+        result["new_provider_requests_made"]=0
+        result["note"]+=" Report reprocessed from persisted index at its actual scan cutoff; not a new live collection."
     report(result,args.output)
     print(json.dumps({"status":result["status"],
                       "natural_gas_candidates":len(result["sector_top_missing_publishers"]["Natural Gas"]),
