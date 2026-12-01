@@ -382,7 +382,7 @@
             Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) <= MORNING_MAX_AGE_HOURS * 3600000);
           section.append(make("p", "sector-gap", recent.length
             ? recent.length + " recent source-linked leads await briefing or are covered under another sector."
-            : "No recent eligible source-linked updates in this snapshot."));
+            : "No source-read market briefing yet. No recent eligible source-linked updates in this snapshot."));
           if (recent.length) {
             const leads = make("ul", "sector-pending-leads");
             for (const lead of recent.slice(0, 2)) {

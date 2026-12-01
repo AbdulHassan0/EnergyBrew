@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install reviewer dependency
+        run: python -m pip install -r requirements-reviewer.txt
       - name: Test newsletter approval and rendering logic
         run: python -m unittest discover -s tests -q
       - name: Check approved edition and recipient configuration
@@ -42,4 +44,4 @@ jobs:
           if not Path("newsletter/editions", date + ".json").is_file():
               raise EditorialError("No approved edition file for that date")
           PY
-          python newsletter_delivery.py --edition "newsletter/editions/$EDITION_DATE.json" --send-test
+          python newsletter_delivery.py --edition "newsletter/editions/$EDITION_DATE.json" --evidence "newsletter/review_evidence/$EDITION_DATE.json" --send-test
