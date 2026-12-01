@@ -73,6 +73,7 @@ jobs:
           # Do not poll them here, fabricate new observation clocks or send.
           python research_desk.py --rss-state state/articles.json --discovery-state state/discovery.json --releases-state state/press_releases.json --output output/precutoff-desk --as-of-utc "$scan_time"
           python sector_source_coverage.py --rss state/articles.json --scan output/precutoff-rss/latest.json --output output/precutoff-coverage
+          python ops_metrics.py --rss state/articles.json --discovery state/discovery.json --releases state/press_releases.json --output output/precutoff-operations
           python precutoff_integrity.py --state state/articles.json --scan output/precutoff-rss/latest.json --desk output/precutoff-desk/desk.json --coverage output/precutoff-coverage/sector_source_coverage.json
       - name: Commit publisher RSS AND its matched research desk atomically
         if: ${{ steps.gate.outputs.active == 'true' && steps.rss.outcome == 'success' && steps.guard.outcome == 'success' && steps.ontime.outcome == 'success' && steps.research.outcome == 'success' }}
@@ -90,9 +91,11 @@ jobs:
           cp "$GITHUB_WORKSPACE/output/precutoff-desk/desk.md" state/desk_latest.md
           cp "$GITHUB_WORKSPACE/output/precutoff-coverage/sector_source_coverage.json" state/sector_source_coverage_latest.json
           cp "$GITHUB_WORKSPACE/output/precutoff-coverage/sector_source_coverage.md" state/sector_source_coverage_latest.md
+          cp "$GITHUB_WORKSPACE/output/precutoff-operations/metrics.json" state/metrics_latest.json
+          cp "$GITHUB_WORKSPACE/output/precutoff-operations/metrics.md" state/metrics_latest.md
           git config user.name "EnergyBrew publisher collector"
           git config user.email "energybrew-bot@users.noreply.github.com"
-          git add -f state/articles.json state/latest.json state/latest.md state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md
+          git add -f state/articles.json state/latest.json state/latest.md state/desk_latest.json state/desk_latest.md state/sector_source_coverage_latest.json state/sector_source_coverage_latest.md state/metrics_latest.json state/metrics_latest.md
           if ! git diff --cached --quiet; then
             git commit -m "Save verified pre-cutoff RSS and rebuilt six-sector research $GITHUB_RUN_ID"
             git push origin HEAD:collector-state
@@ -121,6 +124,7 @@ jobs:
             output/precutoff-rss/
             output/precutoff-desk/
             output/precutoff-coverage/
+            output/precutoff-operations/
           retention-days: 7
           if-no-files-found: warn
       - name: Signal missed cutoff or unsafe morning research refresh
