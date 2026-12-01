@@ -188,9 +188,12 @@ class DeskTests(unittest.TestCase):
         x=global_lead(title="Ελλάδα LNG export terminal expansion")
         y=release(title="Vendor launches SEO services for power grid operators")
         r=assemble([], [x],[y],now=NOW)
-        self.assertTrue(any("translation_and_source_review" in row["needs_editor_review"] for row in r["stories"]))
+        self.assertEqual(r["selected_research_links"],0)
+        self.assertTrue(any("translation_and_source_review" in row["hold_reasons"]
+                            for row in r["held_research_review_links"]))
         self.assertIn("promotional_or_generic_marketing", entry(y, "company_announcement", NOW)["needs_editor_review"])
-        self.assertFalse(any("promotional_or_generic_marketing" in row["needs_editor_review"] for row in r["stories"]))
+        self.assertTrue(any("promotional_or_generic_marketing" in row["hold_reasons"]
+                            for row in r["held_research_review_links"]))
 
     def test_domain_cap(self):
         leads=[global_lead(url=f"https://same.org/news/{n}",title=f"LNG export terminal expansion project {n}") for n in range(10)]
@@ -247,11 +250,14 @@ class DeskTests(unittest.TestCase):
         y=official(url="https://news2.example.com/oil-strikes",
                    title="Iranian missile attacks hit oil tankers in Strait of Hormuz")
         result=assemble([x,y],[],[],now=NOW)
-        a=next(row for row in result["stories"] if "looming" in row["title"])
+        a=entry(x,"official_rss",NOW)
         b=next(row for row in result["stories"] if "oil tankers" in row["title"])
         self.assertIn("energy_market_exposure_inferred",a["needs_editor_review"])
         self.assertIn("speculative_geopolitical_headline",a["needs_editor_review"])
-        self.assertLess(a["rank"],b["rank"])
+        self.assertEqual(result["selected_research_links"],1)
+        self.assertEqual(result["held_from_main_storylist_count"],1)
+        self.assertTrue(any("looming" in row["title"] for row in result["held_research_review_links"]))
+        self.assertEqual(b["editorial_status"],"research_only_not_approved")
 
     def test_infrastructure_as_secondary_topic(self):
         r=assemble([official(title="Gas pipeline expansion for LNG exports")], [], [], now=NOW)
