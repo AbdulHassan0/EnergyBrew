@@ -17,6 +17,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from collections import Counter
 from editorial import evaluate, normalized_event_title, non_article_reason
+from rss_cooldown import cooldown_until, backoff_seconds, skipped_feed_urls
 
 SOURCES = [
     ("EIA Today in Energy", "https://www.eia.gov/rss/todayinenergy.xml"),
@@ -176,6 +177,10 @@ def parse_feed(xml_bytes, source_name, now, hours, date_precision="timestamp"):
         if dt > now + timedelta(minutes=10):
             rejected["future"] += 1
             continue
+        if date_precision == "day":
+            # A regulatory publication date is never an intraday timestamp,
+            # even when the upstream RSS puts an arbitrary clock on it.
+            dt = datetime.combine(dt.date(), datetime.min.time(), tzinfo=timezone.utc)
         if dt < now - timedelta(hours=hours):
             rejected["old"] += 1
             continue
@@ -283,12 +288,21 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     if not isinstance(old_source_health, dict):
         raise ValueError("Existing source health malformed; refusing overwrite")
     results, new_count = [], 0
+    publisher_timestamp_conflicts = 0
     new_article_ids = set()  # never invent first-seen times for legacy state
     observed_article_ids = set()  # only URLs reobserved in a parsed feed
     for name, url in SOURCES:
         row = {"source": name, "url": url, "connected": False, "items_seen": 0,
                "fresh": 0, "new": 0, "request_attempts": 0,
                "transient_retry_count": 0, "recovered_after_retry": False}
+        previous_health = old_source_health.get(name, {})
+        active_cooldown = cooldown_until(previous_health, now)
+        if active_cooldown is not None:
+            row.update(skipped_upstream_rate_limit=True,
+                       rate_limit_cooldown_until_utc=active_cooldown.isoformat(),
+                       error="Publisher HTTP 429 cooldown; no request attempted")
+            results.append(row)
+            continue
         # Keep every ordinary retry on the configured primary; only the final
         # attempt for a persistently transient failure may request the validated
         # alternate from that SAME official publisher. Never evade a 429.
@@ -329,16 +343,27 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
                             prior.setdefault("also_seen_in", [])
                             if name not in prior["also_seen_in"]:
                                 prior["also_seen_in"].append(name)
-                        # Prefer the newer original timestamp; preserve one URL.
-                        if prior.get("published_utc", "") <= item["published_utc"]:
-                            item["id"] = prior_id
-                            item["also_seen_in"] = prior.get("also_seen_in", [])
-                            # Preserve earliest actual collection time if known.
-                            if prior.get("first_collected_utc"):
-                                item["first_collected_utc"] = prior["first_collected_utc"]
-                            if prior.get("first_collector_observed_utc"):
-                                item["first_collector_observed_utc"] = prior["first_collector_observed_utc"]
-                            articles[prior_id] = item
+                        # RSS pubDate is sometimes changed on edits. Re-observing
+                        # the same URL MUST NOT promote an old article as new.
+                        # Keep the earliest publisher-supplied date known and
+                        # explicitly flag later timestamp revisions for review.
+                        try:
+                            prior_date = datetime.fromisoformat(
+                                str(prior["published_utc"]).replace("Z", "+00:00"))
+                            new_date = datetime.fromisoformat(item["published_utc"])
+                            if prior_date.tzinfo is None:
+                                raise ValueError("Earlier publisher timestamp lacks timezone")
+                            if new_date != prior_date:
+                                publisher_timestamp_conflicts += 1
+                                prior["publisher_timestamp_revision_observed"] = True
+                            if new_date < prior_date:
+                                prior["published_utc"] = new_date.isoformat()
+                        except (KeyError, TypeError, ValueError):
+                            # Malformed legacy records must not become fresh
+                            # simply because a feed re-published the same URL.
+                            prior["publisher_timestamp_revision_observed"] = True
+                        if item["title"] != prior.get("title"):
+                            prior["publisher_title_revision_observed"] = True
                         continue
                     if item["id"] not in articles:
                         new_count += 1
@@ -350,6 +375,16 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
                 break
             except Exception as exc:
                 row["error"] = f"{type(exc).__name__}: {str(exc)[:220]}"
+                if isinstance(exc, (FeedHTTPStatusError, HTTPError)):
+                    row["last_http_status"] = (exc.status if isinstance(
+                        exc, FeedHTTPStatusError) else exc.code)
+                    if row["last_http_status"] == 429:
+                        row["retry_after_seconds"] = (
+                            backoff_seconds(
+                                max(0, int(old_source_health.get(name, {}).get(
+                                    "rate_limit_streak", 0))) + 1,
+                                getattr(exc, "headers", None), now)
+                        )
                 if attempt == len(attempt_urls) or not retryable_feed_error(exc):
                     break
                 row["transient_retry_count"] += 1
@@ -365,15 +400,27 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
         prior = old_source_health.get(name, {})
         prior = prior if isinstance(prior, dict) else {}
         success = bool(row["connected"])
+        skipped = bool(row.get("skipped_upstream_rate_limit"))
+        hit_limit = row.get("last_http_status") == 429
+        streak = (int(prior.get("rate_limit_streak", 0)) if skipped else
+                  max(0, int(prior.get("rate_limit_streak", 0))) + 1
+                  if hit_limit else 0)
+        pause_until = (prior.get("rate_limit_cooldown_until_utc") if skipped
+                       else (now + timedelta(seconds=row["retry_after_seconds"])).isoformat()
+                       if hit_limit else None)
         source_health[name] = {
-            "last_attempt_utc": now.isoformat(),
+            "last_attempt_utc": prior.get("last_attempt_utc") if skipped else now.isoformat(),
+            "rate_limit_streak": streak,
+            "rate_limit_cooldown_until_utc": pause_until,
+            "last_http_status": prior.get("last_http_status") if skipped else row.get("last_http_status", 200 if success else None),
+            "skipped_upstream_rate_limit": skipped,
             "last_success_utc": now.isoformat() if success else prior.get("last_success_utc"),
-            "last_failure_utc": prior.get("last_failure_utc") if success else now.isoformat(),
-            "consecutive_failures": 0 if success else max(0, int(prior.get("consecutive_failures", 0))) + 1,
-            "consecutive_successes": max(0, int(prior.get("consecutive_successes", 0))) + 1 if success else 0,
+            "last_failure_utc": prior.get("last_failure_utc") if success or skipped else now.isoformat(),
+            "consecutive_failures": 0 if success else max(0, int(prior.get("consecutive_failures", 0))) + (0 if skipped else 1),
+            "consecutive_successes": max(0, int(prior.get("consecutive_successes", 0))) + 1 if success else int(prior.get("consecutive_successes", 0)) if skipped else 0,
             "last_items_seen": row.get("items_seen") if success else prior.get("last_items_seen"),
             "newest_feed_published_utc": row.get("newest_feed_published_utc") if success else prior.get("newest_feed_published_utc"),
-            "last_error_type": None if success else row.get("error", "").split(":", 1)[0][:80],
+            "last_error_type": None if success else prior.get("last_error_type") if skipped else row.get("error", "").split(":", 1)[0][:80],
             "last_request_attempts": row["request_attempts"],
             "last_fallback_used": bool(row.get("fallback_used")),
             "last_actual_feed_url": row.get("actual_feed_url", url) if success else None,
@@ -406,6 +453,9 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
         raise ValueError("Publisher collection completion clock must have timezone")
     completed_utc = completed_utc.astimezone(timezone.utc)
     run = {"run_utc": now.isoformat(), "completed_utc": completed_utc.isoformat(),
+           "publisher_timestamp_conflicts": publisher_timestamp_conflicts,
+           "feeds_network_attempted": sum(x["request_attempts"] > 0 for x in results),
+           "feeds_skipped_upstream_rate_limit": sum(bool(x.get("skipped_upstream_rate_limit")) for x in results),
            "scan_state": scan_state,
            "connection_ratio": round(connection_ratio, 3),
            "feeds_failed": len(results) - connected_count,
@@ -468,7 +518,9 @@ def collect(state_path, outdir, hours=48, now=None, fetcher=None, completion_clo
     (outdir / "regulatory_watch.json").write_text(json.dumps(regulatory_watch,indent=2) + "\n",encoding="utf-8")
     lines = ["# EnergyBrew — live RSS collection", "",
              f"Run: {run['run_utc']}", f"Successfully parsed feeds: **{run['feeds_connected']}/{run['feeds_checked']}**",
-             f"Source connectivity: **{run['scan_state']}** ({run['feeds_failed']} feeds failed)",
+             f"Source connectivity: **{run['scan_state']}** ({run['feeds_failed']} feeds unavailable)",
+             f"Upstream rate-limit cooldowns: **{run['feeds_skipped_upstream_rate_limit']}** skipped without network requests.",
+             f"Observed publisher timestamp revisions for existing URLs: **{run['publisher_timestamp_conflicts']}** (earliest known publication time preserved).",
              f"Transient retry attempts: **{run['transient_retries']}**; sources recovered: **{run['feeds_recovered_after_retry']}**",
              f"Fresh timestamped entries: **{run['fresh_entries']}**", f"Editorial candidates (in collection window): **{run['relevant_fresh_entries']}**", f"Editorial candidates (last 24h): **{run['editorial_candidates_24h']}**", f"Regulatory date-only feed entries: **{run['date_only_entries']}**", f"Regulatory watchlist links (7 days): **{run['regulatory_watch_links_7d']}**", f"New unique links (all precision levels): **{new_count}**",
              f"Distinct article links in 7-day state: **{len(retained)}**", "",
@@ -491,12 +543,14 @@ def main(argv=None):
     # All public publisher requests begin in bounded parallel batches,
     # rather than serially waiting on each slow or failing source.
     from rss_fetch_pool import concurrent_first_fetches
+    scan_time = datetime.now(timezone.utc)
     pool, fetcher = concurrent_first_fetches(
         sources=SOURCES, fetcher=fetch_feed,
-        on_demand_urls=tuple(SOURCE_FALLBACKS.values()))
+        on_demand_urls=tuple(SOURCE_FALLBACKS.values()),
+        skip_urls=skipped_feed_urls(SOURCES, Path(args.state), scan_time))
     try:
         result = collect(Path(args.state), Path(args.output),
-                         hours=args.hours, fetcher=fetcher)
+                         hours=args.hours, now=scan_time, fetcher=fetcher)
     finally:
         pool.shutdown(wait=True, cancel_futures=True)
     print(json.dumps({k: v for k, v in result.items() if k != "sources"}, indent=2))

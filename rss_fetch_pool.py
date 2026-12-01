@@ -11,14 +11,15 @@ from concurrent.futures import ThreadPoolExecutor
 
 
 def concurrent_first_fetches(*, sources, fetcher, workers=5, sleep=None,
-                             on_demand_urls=()):
+                             on_demand_urls=(), skip_urls=()):
     if not 1 <= workers <= 10:
         raise ValueError("RSS worker count must be 1..10")
     if not callable(fetcher):
         raise ValueError("RSS network fetcher required")
     # URLs are de-duplicated before network requests even if several source
     # labels accidentally point to the same endpoint.
-    urls=list(dict.fromkeys(url for _label,url in sources))
+    skip = set(skip_urls)
+    urls=list(dict.fromkeys(url for _label,url in sources if url not in skip))
     # The fallback allowlist is authored in code, not learned from untrusted
     # feed items or redirects. It is NEVER prefetched when primary feeds work.
     on_demand=set(on_demand_urls) - set(urls)
@@ -33,6 +34,8 @@ def concurrent_first_fetches(*, sources, fetcher, workers=5, sleep=None,
     pause=sleep if sleep is not None else time.sleep
 
     def get(url):
+        if url in skip:
+            raise RuntimeError("Upstream rate-limit cooldown forbids network request")
         if url in on_demand:
             return fetcher(url)
         if url not in first:

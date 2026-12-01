@@ -18,6 +18,7 @@ from collector import SOURCES, SOURCE_FALLBACKS, collect, fetch_feed
 from morning_readiness import local_schedule, prepare, write_preparation
 from newsletter import research_queue
 from public_collector_guard import ensure_sources_public, validate_records
+from rss_cooldown import skipped_feed_urls
 from research_desk import as_time
 
 
@@ -31,11 +32,13 @@ def read_json(path):
     return data
 
 
-def concurrent_first_fetches(*, workers=5):
+def concurrent_first_fetches(*, workers=5, state_path=None, now=None):
     """Share the same bounded source-aware fanout as the GitHub RSS CLI."""
     return _concurrent_first_fetches(
         sources=SOURCES, fetcher=fetch_feed, workers=workers,
-        on_demand_urls=tuple(SOURCE_FALLBACKS.values()))
+        on_demand_urls=tuple(SOURCE_FALLBACKS.values()),
+        skip_urls=skipped_feed_urls(SOURCES, state_path, now)
+        if state_path is not None and now is not None else ())
 
 
 def recover_abandoned_rss_stage(state_path):
@@ -73,7 +76,7 @@ def refresh_rss_safely(state_path, output, *, now, fetcher=None,
     live_network = fetcher is None
     try:
         if live_network:
-            pool, fetcher = concurrent_first_fetches()
+            pool, fetcher = concurrent_first_fetches(state_path=state_path, now=now)
         # A caller-provided start time is not permission to pretend the
         # real network job completed at that time.
         effective_clock = (completion_clock or
