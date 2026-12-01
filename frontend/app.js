@@ -2,10 +2,12 @@
 (function () {
   "use strict";
   const LABELS = {
-    "Natural Gas & LNG": "NATURAL GAS & LNG",
+    "Natural Gas": "NATURAL GAS",
+    "LNG": "LNG",
     "Power & Electricity": "POWER & ELECTRICITY",
     "Oil & Energy": "OIL & ENERGY",
-    "Infrastructure & Investment": "INFRASTRUCTURE"
+    "Infrastructure & Investment": "INFRASTRUCTURE",
+    "Geopolitics": "GEOPOLITICS"
   };
   const CATEGORIES = Object.keys(LABELS);
   const ORIGIN = {
@@ -96,19 +98,21 @@
     return article;
   }
   function morningCut(stories) {
-    // Preserve original ranked order *within* category; intentionally diversify
-    // the opening six source-linked leads without claiming editorial verification.
-    const chosen = [];
+    // Up to three ranked, unique source leads per beat. Do not pad thin beats.
+    const selected = [];
     const seen = new Set();
     for (const category of CATEGORIES) {
-      const candidate = stories.find((s) => (s.category === category) && !seen.has(s.id));
-      if (candidate) { chosen.push(candidate); seen.add(candidate.id); }
+      let count = 0;
+      for (const story of stories) {
+        if (count >= 3) break;
+        const tags = Array.isArray(story.coverage_themes) ? story.coverage_themes : [story.category];
+        if (!tags.includes(category) || seen.has(story.id)) continue;
+        selected.push(story);
+        seen.add(story.id);
+        count++;
+      }
     }
-    for (const story of stories) {
-      if (chosen.length >= 6) break;
-      if (!seen.has(story.id)) { chosen.push(story); seen.add(story.id); }
-    }
-    return chosen.slice(0, 6);
+    return selected;
   }
   function filtered() {
     const q = model.search.trim().toLowerCase();
@@ -143,11 +147,11 @@
     $("desk-tools").hidden = morning;
     $("reading-progress").hidden = !morning;
     $("open-all-stories").hidden = !morning;
-    $("mode-caption").textContent = morning ? "Six source-linked headlines for a quick scan" : "Dig deeper into the collector's research links";
+    $("mode-caption").textContent = morning ? "Up to three source-linked leads per sector; gaps are not padded" : "Dig deeper into the collector's research links";
     $("saved-filter").textContent = (model.savedOnly ? "★ " : "☆ ") + "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
-    $("results-label").textContent = morning ? "YOUR MORNING RESEARCH CUT · " + stories.length + " LEADS" : stories.length + " RESEARCH " + (stories.length === 1 ? "LEAD" : "LEADS");
+    $("results-label").textContent = morning ? "SIX-SECTOR MORNING RESEARCH · " + stories.length + " LEADS" : stories.length + " RESEARCH " + (stories.length === 1 ? "LEAD" : "LEADS");
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
     if (!stories.length) {
