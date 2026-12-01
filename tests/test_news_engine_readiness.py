@@ -24,6 +24,9 @@ def everything_ok():
     coverage={"generated_utc":scan["completed_utc"],"beat_health":{
         b:{"status":"publisher_diverse_research_only",
            "independent_editorial_publisher_count":2,
+           "independent_editorial_domain_count":2,
+           "distinct_editorial_events_24h":3,
+           "likely_republished_editorial_links_24h":0,
            "publisher_dated_leads_24h":3}
         for b in SECTOR_SOURCE_PLAN
     }}
@@ -82,6 +85,26 @@ class NewsEngineReadinessTests(unittest.TestCase):
         failures={x["id"] for x in result["technical_checks"] if not x["pass"]}
         self.assertIn("sector_lng",failures)
         self.assertFalse(result["next_phase_unlocked"])
+
+    def test_two_publisher_reposts_do_not_count_as_two_independent_events(self):
+        args=list(everything_ok())
+        gas=args[2]["beat_health"]["Natural Gas"]
+        gas["distinct_editorial_events_24h"]=1
+        gas["likely_republished_editorial_links_24h"]=2
+        gas["status"]="insufficient_distinct_editorial_events"
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        checks={x["id"]:x for x in result["technical_checks"]}
+        self.assertFalse(checks["sector_natural_gas"]["pass"])
+        self.assertEqual(checks["sector_natural_gas"]["observed"]["possible_reposts"],2)
+        self.assertFalse(result["technical_gate_passed"])
+
+    def test_two_newsroom_names_from_same_domain_are_not_independent(self):
+        args=list(everything_ok())
+        gas=args[2]["beat_health"]["Natural Gas"]
+        gas["independent_editorial_domain_count"]=1
+        result=evaluate(*args,now=NOW,quality_tests_passed=True)
+        failures={c["id"] for c in result["technical_checks"] if not c["pass"]}
+        self.assertIn("sector_natural_gas",failures)
 
     def test_old_or_missing_google_rss_is_visible_not_covered(self):
         args=list(everything_ok())
