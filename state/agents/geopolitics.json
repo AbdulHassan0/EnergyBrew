@@ -3,7 +3,7 @@
   "beat": "Geopolitics",
   "mission": "Global conflict, sanctions, transport chokepoints and geopolitics with an explicit energy-market impact.",
   "prompt_path": "agents/geopolitics.md",
-  "prompt_sha256_prefix": "47043f3a5633f2c5",
+  "prompt_sha256_prefix": "5d0e1580c5c7993a",
   "preferred_sources": [
     "OilPrice.com News",
     "Offshore Technology",
@@ -16,8 +16,8 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "71e419bbeabfb9f617bf9efef3082a6390a17799",
-  "generated_utc": "2026-12-01T04:02:38.725690+00:00",
+  "snapshot_sha": "10fc3a4bea01534a0a1c8acfb9253feebe0fc8cd",
+  "generated_utc": "2026-12-01T04:07:51.920888+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -148,15 +148,15 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 3.0,
+      "publication_age_hours": 3.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:00+00:00",
       "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -164,25 +164,25 @@
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
-      "publication_age_hours": 5.5,
+      "publication_age_hours": 5.6,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:53:56+00:00",
-      "publication_age_hours": 11.1,
+      "publication_age_hours": 11.2,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 9.8,
+      "publication_age_hours": 9.9,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -227,7 +227,7 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 133.5,
+      "hours_since_success": 133.6,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -239,7 +239,7 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 289.4,
+      "hours_since_success": 289.5,
       "state": "old_query_success"
     }
   },

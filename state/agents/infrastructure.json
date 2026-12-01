@@ -3,7 +3,7 @@
   "beat": "Infrastructure & Investment",
   "mission": "Energy pipelines, grid buildout, permits, investment commitments, capacity and in-service milestones.",
   "prompt_path": "agents/infrastructure.md",
-  "prompt_sha256_prefix": "e9203278344fd499",
+  "prompt_sha256_prefix": "ef1f3a98248d6e05",
   "preferred_sources": [
     "Utility Dive News",
     "Renewable Energy World",
@@ -19,8 +19,8 @@
     "energy_investment",
     "energy_policy"
   ],
-  "snapshot_sha": "71e419bbeabfb9f617bf9efef3082a6390a17799",
-  "generated_utc": "2026-12-01T04:02:38.725690+00:00",
+  "snapshot_sha": "10fc3a4bea01534a0a1c8acfb9253feebe0fc8cd",
+  "generated_utc": "2026-12-01T04:07:51.920888+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -94,23 +94,23 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "publication_age_hours": 11.4,
+      "publication_age_hours": 11.5,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T21:34:35+00:00",
-      "publication_age_hours": 6.5,
+      "publication_age_hours": 6.6,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:00+00:00",
       "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -118,7 +118,7 @@
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:18+00:00",
       "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -126,33 +126,33 @@
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T17:00:00+00:00",
-      "publication_age_hours": 11.0,
+      "publication_age_hours": 11.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:27:06+00:00",
-      "publication_age_hours": 11.6,
+      "publication_age_hours": 11.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
-      "publication_age_hours": 5.5,
+      "publication_age_hours": 5.6,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 9.8,
+      "publication_age_hours": 9.9,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -201,13 +201,13 @@
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 12.3,
+      "hours_since_success": 12.4,
       "state": "recent_query_success"
     },
     "energy_investment": {
       "last_attempt_utc": "2026-11-28T13:13:23.021637+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 297.7,
+      "hours_since_success": 297.8,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -218,10 +218,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 19,
+  "sector_leads_examined": 20,
   "excluded_reason_counts": {
-    "outside_research_window": 13,
-    "below_materiality_threshold": 3
+    "below_materiality_threshold": 4,
+    "outside_research_window": 13
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

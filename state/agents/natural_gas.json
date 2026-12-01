@@ -3,7 +3,7 @@
   "beat": "Natural Gas",
   "mission": "Natural-gas fundamentals, storage, regional production, basis, pipeline balances and physical supply-demand.",
   "prompt_path": "agents/natural_gas.md",
-  "prompt_sha256_prefix": "69f359b9fddeee94",
+  "prompt_sha256_prefix": "af31c090995239b4",
   "preferred_sources": [
     "OilPrice.com News",
     "EIA Today in Energy",
@@ -16,8 +16,8 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "71e419bbeabfb9f617bf9efef3082a6390a17799",
-  "generated_utc": "2026-12-01T04:02:38.725690+00:00",
+  "snapshot_sha": "10fc3a4bea01534a0a1c8acfb9253feebe0fc8cd",
+  "generated_utc": "2026-12-01T04:07:51.920888+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -87,23 +87,23 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 3.0,
+      "publication_age_hours": 3.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
-      "publication_age_hours": 14.0,
+      "publication_age_hours": 14.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:00+00:00",
       "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -111,17 +111,17 @@
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T22:30:07+00:00",
-      "publication_age_hours": 5.5,
+      "publication_age_hours": 5.6,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 9.8,
+      "publication_age_hours": 9.9,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -186,7 +186,7 @@
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 12.3,
+      "hours_since_success": 12.4,
       "state": "recent_query_success"
     },
     "energy_policy": {
@@ -197,10 +197,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 65,
+  "sector_leads_examined": 66,
   "excluded_reason_counts": {
-    "outside_research_window": 57,
-    "below_materiality_threshold": 5
+    "below_materiality_threshold": 6,
+    "outside_research_window": 57
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

@@ -3,7 +3,7 @@
   "beat": "Power & Electricity",
   "mission": "Electricity markets, grid reliability, generation, transmission, large loads and data-center demand.",
   "prompt_path": "agents/power.md",
-  "prompt_sha256_prefix": "6e0ffa0440a89a85",
+  "prompt_sha256_prefix": "67416bce367e18cc",
   "preferred_sources": [
     "Utility Dive News",
     "Renewable Energy World",
@@ -20,8 +20,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "71e419bbeabfb9f617bf9efef3082a6390a17799",
-  "generated_utc": "2026-12-01T04:02:38.725690+00:00",
+  "snapshot_sha": "10fc3a4bea01534a0a1c8acfb9253feebe0fc8cd",
+  "generated_utc": "2026-12-01T04:07:51.920888+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -41,6 +41,27 @@
       "sector_signals": [
         "material_capacity",
         "sector_priority_1",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Taiwan votes in favour of return to nuclear energy",
+      "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "World Nuclear News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.world-nuclear-news.org",
+      "observed_time_utc": "2026-11-30T16:27:06+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 78,
+      "sector_signals": [
         "sector_priority_3"
       ],
       "agent": "power",
@@ -69,6 +90,69 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+      "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "pv magazine Global",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.pv-magazine.com",
+      "observed_time_utc": "2026-11-30T12:03:11+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 72,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Palisades enters cold shutdown on road to restart",
+      "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "World Nuclear News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.world-nuclear-news.org",
+      "observed_time_utc": "2026-11-30T15:51:43+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 56,
+      "sector_signals": [
+        "supply_change"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "StarCharge links 1GW/4GWh BESS in Inner Mongolia to grid",
+      "url": "https://www.power-technology.com/news/starcharge-links-bess-to-grid",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Power Technology",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.power-technology.com",
+      "observed_time_utc": "2026-11-30T10:25:02+00:00",
+      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 48,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "Big Oil Turns Electricity Supplier to Big Tech",
       "url": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
       "category": "Power & Electricity",
@@ -88,7 +172,7 @@
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "publisher_dated_count": 3,
+  "publisher_dated_count": 7,
   "index_only_review": [
     {
       "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
@@ -131,6 +215,25 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "Explosion Reported at Solar Power Plant in Central Occupied Palestine - World news - Tasnim News Agency | Cedar News",
+      "url": "https://cedarnews.net/newstasks/1215142/explosion-reported-solar-power-plant-central-occupied",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "cedarnews.net",
+      "observed_time_utc": "2026-11-30T08:46:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 75,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "U.S. Army Seeks Power Generation and Data Center Development at Nine Bases",
       "url": "https://natlawreview.com/article/us-army-seeks-power-generation-and-data-center-development-nine-bases",
       "category": "Power & Electricity",
@@ -148,25 +251,6 @@
         "sector_priority_2",
         "sector_priority_3"
       ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Explosion Reported at Solar Power Plant in Central Occupied Palestine - World news - Tasnim News Agency | Cedar News",
-      "url": "https://cedarnews.net/newstasks/1215142/explosion-reported-solar-power-plant-central-occupied",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "origin": "global_discovery",
-      "domain": "cedarnews.net",
-      "observed_time_utc": "2026-11-30T08:46:00+00:00",
-      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 48,
-      "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -212,7 +296,7 @@
       "first_collector_observed_utc": "2026-12-01T03:09:36.720597+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 85,
+      "priority_score": 104,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -228,19 +312,19 @@
       ]
     },
     {
-      "title": "Why Australia’s Electricity Grid Is Waiting on Factories, Not Policy",
-      "url": "https://news.marketersmedia.com/why-australias-electricity-grid-is-waiting-on-factories-not-policy/89211163",
+      "title": "China Top 6 Leading Solar Battery Storage System Exporters",
+      "url": "https://www.einpresswire.com/article/959775838/china-top-6-leading-solar-battery-storage-system-exporters",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
       "source": "Press Release Feed",
       "source_class": "unclassified",
       "origin": "company_announcement",
-      "domain": "news.marketersmedia.com",
-      "observed_time_utc": "2026-11-30T10:34:36+00:00",
+      "domain": "www.einpresswire.com",
+      "observed_time_utc": "2026-11-30T05:28:49+00:00",
       "first_collector_observed_utc": "2026-11-30T15:43:27.520622+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 51,
+      "priority_score": 72,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -252,23 +336,23 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "publication_age_hours": 11.4,
+      "publication_age_hours": 11.5,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T21:34:35+00:00",
-      "publication_age_hours": 6.5,
+      "publication_age_hours": 6.6,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T12:23:18+00:00",
       "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -276,23 +360,23 @@
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T17:00:00+00:00",
-      "publication_age_hours": 11.0,
+      "publication_age_hours": 11.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:27:06+00:00",
-      "publication_age_hours": 11.6,
+      "publication_age_hours": 11.7,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T03:40:55+00:00",
       "publication_age_hours": 0.4,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
@@ -300,25 +384,25 @@
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T16:53:56+00:00",
-      "publication_age_hours": 11.1,
+      "publication_age_hours": 11.2,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 3.0,
+      "publication_age_hours": 3.1,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.1,
       "newest_feed_published_utc": "2026-11-30T18:16:01+00:00",
-      "publication_age_hours": 9.8,
+      "publication_age_hours": 9.9,
       "last_success_utc": "2026-12-01T04:02:22.221988+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -367,7 +451,7 @@
     "data_centers": {
       "last_attempt_utc": "2026-11-27T13:59:06.073605+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 297.7,
+      "hours_since_success": 297.8,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
@@ -378,11 +462,12 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 370,
+  "sector_leads_examined": 394,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 61,
-    "editorial_review_required": 1,
-    "outside_research_window": 296
+    "below_materiality_threshold": 70,
+    "editorial_review_required": 2,
+    "outside_research_window": 301,
+    "insufficient_origin_evidence": 1
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],
