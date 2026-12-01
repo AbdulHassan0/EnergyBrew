@@ -2,8 +2,8 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-01T07:02:37.489590+00:00
-Distinct relevant URLs in retained data: **1091**
+Generated (UTC): 2026-12-01T07:01:44.865295+00:00
+Distinct relevant URLs in retained data: **986**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **1**
 Specialist-publisher timestamped links within 24h: **60**
@@ -47,14 +47,38 @@ No source text is available here to write evidence-backed summaries; none is aut
 13. **[The role of AI, natural gas and ESG in the future energy mix](https://www.energyconnects.com/opinion/interviews/2026/november/the-role-of-ai-natural-gas-and-esg-in-the-future-energy-mix)** — Natural Gas | Energy Connects | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
+## Market-intelligence screening (headline-only)
+
+Heuristic labels and literal title figures are NOT verified events, market outcomes or publishable summaries.
+The research questions identify facts to check in the original source.
+
+- [Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html) — incident_reported | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Verify the incident and whether operations or energy flows were actually affected.
+- [Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms) — incident_reported | headline figures: none | gdelt_gal_rss_provider_time_unverified
+  - Verify: Verify the incident and whether operations or energy flows were actually affected.
+- [US military fires at a ship that violated blockade of Iranian ports / Hellenic Shipping News Worldwide](https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports) — incident_reported | headline figures: none | gdelt_gal_rss_provider_time_unverified
+  - Verify: Verify the incident and whether operations or energy flows were actually affected.
+- [Japan opens talks with South Korea on LNG carrier construction restart](https://www.bairdmaritime.com/shipping/tankers/gas/japan-lng-carrier-restart-talks) — operational_recovery_report | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Which asset resumed, at what operating level, and when was service restored?
+- [Cheniere Greenlights Major Sabine Pass LNG Export Expansion](https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion) — approval_or_investment_decision | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: What was approved, what approvals remain, and when could capacity enter service?
+- [Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) — proposal_or_intent | headline figures: 5.9 Million Bpd | specialist_publisher_rss_timestamp
+  - Verify: Is this a proposal, binding commitment, or funded project? Verify decision and timing.
+- [Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) — risk_or_possibility | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Is this only a reported risk, or has a concrete action occurred? Check primary evidence.
+- [Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production) — proposal_or_intent | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Is this a proposal, binding commitment, or funded project? Verify decision and timing.
+- [Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste](https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project) — forecast_or_scenario | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Who made the forecast, for which year and assumptions, and what is actually observed?
+
 ## Discovery-only leads requiring verification
 
 1. [XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project](https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project) — LNG | INDEX TIME ONLY
-2. [Mine-Strike Reports Deepen Strait of Hormuz Shipping Fears / EconoTimes](https://econotimes.com/Mine-Strike-Reports-Deepen-Strait-of-Hormuz-Shipping-Fears-1782006) — Geopolitics | INDEX TIME ONLY
-3. [Russia Strikes Ukrainian Rail, Energy and Logistics Targets Overnight](https://sputnikglobe.com/20261201/russia-strikes-ukrainian-rail-energy-and-logistics-targets-overnight-1125167996.html) — Geopolitics | INDEX TIME ONLY
-4. [Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd](https://www.trend.az/iran/4252354.html) — Oil & Energy | INDEX TIME ONLY
-5. [​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears](https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears) — Oil & Energy | INDEX TIME ONLY
-6. [Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848) — Power & Electricity | INDEX TIME ONLY
+2. [Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd](https://www.trend.az/iran/4252354.html) — Oil & Energy | INDEX TIME ONLY
+3. [​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears](https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears) — Oil & Energy | INDEX TIME ONLY
+4. [US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html) — Geopolitics | INDEX TIME ONLY
+5. [Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848) — Power & Electricity | INDEX TIME ONLY
+6. [US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says](https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says) — Geopolitics | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **2**.
 Date-only regulatory leads held for separate review: **0**.
@@ -67,9 +91,9 @@ Date-only regulatory leads held for separate review: **0**.
 
 ## Held from the main shortlist (review watch only)
 
-**304** source-linked leads withheld from the public research shortlist.
+**269** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=200, low_commercial_impact=16, reference_source_no_daily_news=10, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=3, translation_and_source_review=80
+Hold reasons: energy_market_exposure_inferred=169, low_commercial_impact=16, reference_source_no_daily_news=10, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=3, translation_and_source_review=75
 
 - [NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant](https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf) — Power & Electricity | reference_source_no_daily_news
 - [ExxonMobil signs off on $4 billion FID as new discovery signals more oil potential at Angolan offshore block](https://www.offshore-energy.biz/2026/11/24/exxonmobil-signs-off-on-dollar4-billion-fid-as-new-discovery-signals-more-oil-potential-at-angolan-offshore-block) — Oil & Energy | reference_source_no_daily_news
@@ -80,7 +104,6 @@ Hold reasons: energy_market_exposure_inferred=200, low_commercial_impact=16, ref
 - [$2.3 billion integrated LNG-to-power project on the development agenda in South Africa](https://www.offshore-energy.biz/2026/11/24/dollar23-billion-integrated-lng-to-power-project-on-the-development-agenda-in-south-africa) — LNG | reference_source_no_daily_news
 - [Analisi Tecnica: Brent Crude Oil del 27/11/2026](https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Buy BPCL, IOCL shares as crude oil prices fall, risk reward favourable, says Jefferies - BusinessToday](https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26) — Oil & Energy | low_commercial_impact
-- [Baghaei likens Bessent's Iran financial war pride to Hitler's naval blockade, accuses US of](http://www.britainnews.net/news/279476365/baghaei-likens-bessent-iran-financial-war-pride-to-hitler-naval-blockade-accuses-us-of-economic-terrorism) — Geopolitics | energy_market_exposure_inferred
 - [Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation](https://news3lv.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu) — Geopolitics | energy_market_exposure_inferred
 - [Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation](https://abc6onyourside.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu) — Geopolitics | energy_market_exposure_inferred
 - [Iran warns "any point used to attack will be legitimate targets", calls US naval blockade "act of aggression"](https://aninews.in/news/world/middle-east/iran-warns-any-point-used-to-attack-will-be-legitimate-targets-calls-us-naval-blockade-act-of-aggression20261201033852) — Geopolitics | energy_market_exposure_inferred
@@ -95,6 +118,7 @@ Hold reasons: energy_market_exposure_inferred=200, low_commercial_impact=16, ref
 - [Trump's message to Israel: Government first, then a strike on Iran](https://www.israelnationalnews.com/news/437459) — Geopolitics | energy_market_exposure_inferred
 - [Trump says Israel should avoid attacks on Iran until new government is formed, reports Axios](http://www.bignewsnetwork.com/news/279474863/trump-says-israel-should-avoid-attacks-on-iran-until-new-government-is-formed-reports-axios) — Geopolitics | energy_market_exposure_inferred
 - [US military fires on ship violating Iran blockade](https://mobile.naharnet.com/stories/en/324079-us-military-fires-on-ship-violating-iran-blockade) — Geopolitics | energy_market_exposure_inferred
+- [Donald Trump: Israel must wait for stable gov't before launching new strikes on Iran / The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-916589) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -126,26 +150,26 @@ Hold reasons: energy_market_exposure_inferred=200, low_commercial_impact=16, ref
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T14:09:40+00:00). Editorial status: **unapproved**.
 14. **[Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste](https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T07:24:22+00:00). Editorial status: **unapproved**.
-15. **[Crude oil price today : Brent futures gain as OPEC+ delays 2027 production decision](https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-as-opec-delays-2027-production-decision/article71759722.ece)** — Oil & Energy | global_discovery | score 100
-   - Timestamp basis: discovery_index_first_seen_only (2026-11-30T05:15:00+00:00). Editorial status: **unapproved**.
-16. **[StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia](http://www.philippinetimes.com/news/279467160/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia)** — Power & Electricity | global_discovery | score 100
+15. **[StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia](http://www.philippinetimes.com/news/279467160/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:47:00+00:00). Editorial status: **unapproved**.
+16. **[Crude oil prices near $97 as West Asia tensions revive supply fears; OPEC+ meeting in focus](https://economictimes.indiatimes.com/markets/commodities/crude-oil-prices-near-97-as-west-asia-tensions-revive-supply-fears-opec-meeting-in-focus/articleshow/136222227.cms)** — Oil & Energy | global_discovery | score 100
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T13:01:00+00:00). Editorial status: **unapproved**.
 17. **[India Power Sector Investment Hits ₹50,241 Crore in Q3 2026 as Solar, Battery Storage and Grid Projects Expand - GreentechLead](https://greentechlead.com/renewable-energy/india-power-sector-investment-hits-%E2%82%B950241-crore-in-q3-2026-as-solar-battery-storage-and-grid-projects-expand-56402)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T03:32:00+00:00). Editorial status: **unapproved**.
 18. **[Mumbai: BMC’s G-South Ward Saves ₹1.10 Lakh As Solar Power Cuts Electricity Bills By 47.73 Per Cent Across 8 Civic Properties](https://www.freepressjournal.in/mumbai/mumbai-bmcs-g-south-ward-saves-110-lakh-as-solar-power-cuts-electricity-bills-by-4773-per-cent-across-8-civic-properties)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-25T14:32:00+00:00). Editorial status: **unapproved**.
 19. **[EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt](https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt)** — Power & Electricity | official_rss | score 54
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T12:03:11+00:00). Editorial status: **unapproved**.
-20. **[Russia Strikes Ukrainian Rail, Energy and Logistics Targets Overnight](https://sputnikglobe.com/20261201/russia-strikes-ukrainian-rail-energy-and-logistics-targets-overnight-1125167996.html)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-01T06:47:00+00:00). Editorial status: **unapproved**.
-21. **[Mine-Strike Reports Deepen Strait of Hormuz Shipping Fears / EconoTimes](https://econotimes.com/Mine-Strike-Reports-Deepen-Strait-of-Hormuz-Shipping-Fears-1782006)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-01T06:46:00+00:00). Editorial status: **unapproved**.
-22. **[US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html)** — Geopolitics | global_discovery | score 90
+20. **[US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T15:31:00+00:00). Editorial status: **unapproved**.
-23. **[Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms)** — Geopolitics | global_discovery | score 90
+21. **[Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T12:32:00+00:00). Editorial status: **unapproved**.
-24. **[Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban)** — Geopolitics | global_discovery | score 90
+22. **[Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://baystreet.ca/commodities/9128/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban)** — Geopolitics | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T12:32:00+00:00). Editorial status: **unapproved**.
+23. **[US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says](https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T08:46:00+00:00). Editorial status: **unapproved**.
+24. **[US military fires at a ship that violated blockade of Iranian ports / Hellenic Shipping News Worldwide](https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T00:16:00+00:00). Editorial status: **unapproved**.
 25. **[Sahaj Solar Ltd Receives Letter of Award from Central Electricity Board, Mauritius for Hybrid Renewable Energy Projects](https://www.equitybulls.com/news/379775/sahaj-solar-ltd-receives-letter-award-central-electricity)** — Power & Electricity | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-27T19:46:00+00:00). Editorial status: **unapproved**.
 26. **[Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom](https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-US-Natural-Gas-Demand-Surging-on-Data-Center-Boom.html)** — Natural Gas | official_rss | score 72
