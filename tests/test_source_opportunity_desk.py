@@ -26,7 +26,8 @@ class OpportunityDeskTests(unittest.TestCase):
         data={"leads":[g(1),g(2,title="Henry Hub gas storage unexpectedly plunges"),
                        g(3,source="Hart Energy"),
                        g(4,source="TradingView"),
-                       g(5,source="OilPrice.com News")]}
+                       g(5,source="OilPrice.com News"),
+                       g(6,source="Crude Oil Prices Today | OilPrice.com")]}
         got=audit(data,{"articles":[]},now=NOW)
         hints=got["sector_top_missing_publishers"]["Natural Gas"]
         self.assertEqual(hints[0]["publisher_hint_unverified"],"Natural Gas Intelligence")
@@ -34,6 +35,7 @@ class OpportunityDeskTests(unittest.TestCase):
         self.assertIn("Hart Energy",[x["publisher_hint_unverified"] for x in hints])
         self.assertNotIn("TradingView",[x["publisher_hint_unverified"] for x in hints])
         self.assertNotIn("OilPrice.com News",[x["publisher_hint_unverified"] for x in hints])
+        self.assertNotIn("Crude Oil Prices Today | OilPrice.com",[x["publisher_hint_unverified"] for x in hints])
         self.assertFalse(hints[0]["licensed_for_commercial_syndication"])
         self.assertFalse(hints[0]["direct_rss_feed_verified"])
         self.assertIn("written permission",hints[0]["existing_candidate_review"].lower())

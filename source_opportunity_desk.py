@@ -41,13 +41,32 @@ def hint_key(s):
     return " ".join(str(s or "").casefold().replace(".com","").split())
 
 
+def already_configured_direct_source(publisher_hint):
+    """Explicit alias matching only; don't guess publisher ownership.
+
+    Google frequently says 'Crude Oil Prices Today | OilPrice.com' for an
+    existing OilPrice.com source. A name mismatch must not inflate gaps.
+    """
+    key=hint_key(publisher_hint)
+    labels={hint_key(n) for n,_ in DAILY_SOURCES}
+    if key in labels:
+        return True
+    aliases={
+        "oilprice", "oilprice news", "crude oil prices today | oilprice",
+        "gcaptain", "baird maritime",
+        "utility dive", "renewable energy world", "power technology",
+        "offshore technology", "pv magazine", "world nuclear news",
+        "energy connects", "cleantechnica", "carbon brief", "oil & gas 360",
+    }
+    return key in aliases
+
+
 def audit(google_state, publisher_state, *, now=None):
     now=now or datetime.now(timezone.utc)
     if now.tzinfo is None or now.utcoffset() is None:
         raise ValueError("Require aware clock")
     now=now.astimezone(timezone.utc)
     since=now-timedelta(hours=24)
-    live_direct={hint_key(n) for n,_ in DAILY_SOURCES}
     all_direct=publisher_state.get("articles",[])
     if not isinstance(all_direct,list):
         raise ValueError("Broken publisher state, not a legitimate empty scan")
@@ -75,7 +94,7 @@ def audit(google_state, publisher_state, *, now=None):
         if label in {hint_key(x) for x in BANNED_HINTS}:
             denied["market_technical_analysis_or_reprint"]+=1
             continue
-        if label in live_direct:
+        if already_configured_direct_source(publisher):
             denied["known_direct_RSS_source"]+=1
             continue
         topics=raw.get("topics") if isinstance(raw.get("topics"),list) else []
