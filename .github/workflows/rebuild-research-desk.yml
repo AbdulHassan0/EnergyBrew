@@ -111,6 +111,27 @@ jobs:
             git commit -m "Reprocess saved energy research at existing source cutoff $SOURCE_SCAN_CUTOFF"
             git push origin HEAD:collector-state
           fi
+      - name: Confirm the public collector-state feed exposes the rebuilt research
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://raw.githubusercontent.com/AbdulHassan0/EnergyBrew/collector-state/state/desk_latest.json"
+          verified=0
+          for n in 1 2 3 4 5 6; do
+            if curl -fLsS --max-time 12 -H 'Cache-Control: no-cache' \
+                 "$url?refresh=$GITHUB_RUN_ID-$n" -o /tmp/energybrew-rebuilt-desk.json; then
+              if cmp -s output/desk/desk.json /tmp/energybrew-rebuilt-desk.json; then
+                verified=1
+                break
+              fi
+            fi
+            sleep 4
+          done
+          if test "$verified" -ne 1; then
+            echo "::error::Public research feed did not match the reprocessed source snapshot"
+            exit 1
+          fi
+          echo "Verified public raw research feed has the newly processed content" >> "$GITHUB_STEP_SUMMARY"
       - name: Record non-publishing evidence
         run: |
           echo "No RSS sources polled, no newsletters sent, no editorial approval inferred." >> "$GITHUB_STEP_SUMMARY"
