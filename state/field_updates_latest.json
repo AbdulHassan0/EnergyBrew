@@ -1,27 +1,29 @@
 {
-  "generated_utc": "2026-12-01T05:42:26.664714+00:00",
-  "snapshot_sha": "05771de531f402a732b54690f387f9806638788f",
+  "generated_utc": "2026-12-01T07:02:59.396889+00:00",
+  "snapshot_sha": "363b5bb7eb6e0650278229319d62f1a3ed1844b6",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
   "edition_candidate_cap": 18,
   "edition_research_candidates": [
     {
-      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
-      "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+      "title": "The role of AI, natural gas and ESG in the future energy mix",
+      "url": "https://www.energyconnects.com/opinion/interviews/2026/november/the-role-of-ai-natural-gas-and-esg-in-the-future-energy-mix",
       "category": "Natural Gas",
       "original_primary_sector": "Natural Gas",
-      "source": "OilPrice.com News",
+      "source": "Energy Connects",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
-      "domain": "oilprice.com",
+      "domain": "www.energyconnects.com",
       "observed_time_utc": "2026-12-01T00:00:00+00:00",
-      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 53,
-      "sector_signals": [],
+      "priority_score": 58,
+      "sector_signals": [
+        "commodity_price"
+      ],
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -87,7 +89,7 @@
       "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 136,
+      "priority_score": 133,
       "sector_signals": [
         "material_capacity",
         "sector_priority_1",
@@ -112,7 +114,7 @@
       "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 64,
+      "priority_score": 61,
       "sector_signals": [
         "material_capacity"
       ],
@@ -139,6 +141,26 @@
         "sector_priority_1"
       ],
       "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+      "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-01T00:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 50,
+      "sector_signals": [],
+      "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
@@ -200,7 +222,7 @@
       "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 115,
+      "priority_score": 112,
       "sector_signals": [
         "sector_priority_1",
         "sector_priority_2"
@@ -232,6 +254,48 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "Japan opens talks with South Korea on LNG carrier construction restart",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/gas/japan-lng-carrier-restart-talks",
+      "category": "LNG",
+      "original_primary_sector": "LNG",
+      "source": "Baird Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "www.bairdmaritime.com",
+      "observed_time_utc": "2026-12-01T05:51:20+00:00",
+      "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 77,
+      "sector_signals": [
+        "supply_change"
+      ],
+      "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "The U.S. will break 10% of electricity from solar in the coming months",
+      "url": "https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "pv magazine Global",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "www.pv-magazine.com",
+      "observed_time_utc": "2026-12-01T05:59:41+00:00",
+      "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 74,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "OPEC+ divisions expose uncertainty over future oil supply",
       "url": "https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply",
       "category": "Oil & Energy",
@@ -245,7 +309,7 @@
       "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 75,
+      "priority_score": 72,
       "sector_signals": [
         "sector_priority_1"
       ],
@@ -267,31 +331,9 @@
       "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 72,
+      "priority_score": 69,
       "sector_signals": [
         "material_capacity"
-      ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Palisades enters cold shutdown on road to restart",
-      "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "World Nuclear News",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "www.world-nuclear-news.org",
-      "observed_time_utc": "2026-11-30T15:51:43+00:00",
-      "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 56,
-      "sector_signals": [
-        "supply_change"
       ],
       "agent": "power",
       "source_facts_verified": false,
@@ -300,6 +342,28 @@
   ],
   "category_updates": {
     "Natural Gas": [
+      {
+        "title": "The role of AI, natural gas and ESG in the future energy mix",
+        "url": "https://www.energyconnects.com/opinion/interviews/2026/november/the-role-of-ai-natural-gas-and-esg-in-the-future-energy-mix",
+        "category": "Natural Gas",
+        "original_primary_sector": "Natural Gas",
+        "source": "Energy Connects",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "www.energyconnects.com",
+        "observed_time_utc": "2026-12-01T00:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 58,
+        "sector_signals": [
+          "commodity_price"
+        ],
+        "agent": "natural_gas",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      },
       {
         "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
         "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
@@ -314,7 +378,7 @@
         "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 53,
+        "priority_score": 50,
         "sector_signals": [],
         "agent": "natural_gas",
         "source_facts_verified": false,
@@ -362,6 +426,28 @@
         "priority_score": 102,
         "sector_signals": [
           "sector_priority_1"
+        ],
+        "agent": "lng",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      },
+      {
+        "title": "Japan opens talks with South Korea on LNG carrier construction restart",
+        "url": "https://www.bairdmaritime.com/shipping/tankers/gas/japan-lng-carrier-restart-talks",
+        "category": "LNG",
+        "original_primary_sector": "LNG",
+        "source": "Baird Maritime",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "www.bairdmaritime.com",
+        "observed_time_utc": "2026-12-01T05:51:20+00:00",
+        "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 77,
+        "sector_signals": [
+          "supply_change"
         ],
         "agent": "lng",
         "source_facts_verified": false,
@@ -416,6 +502,26 @@
         "editorial_status": "unapproved_research_lead"
       },
       {
+        "title": "The U.S. will break 10% of electricity from solar in the coming months",
+        "url": "https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months",
+        "category": "Power & Electricity",
+        "original_primary_sector": "Power & Electricity",
+        "source": "pv magazine Global",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "www.pv-magazine.com",
+        "observed_time_utc": "2026-12-01T05:59:41+00:00",
+        "first_collector_observed_utc": "2026-12-01T07:01:44.865295+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 74,
+        "sector_signals": [],
+        "agent": "power",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      },
+      {
         "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
         "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
         "category": "Power & Electricity",
@@ -429,31 +535,9 @@
         "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 72,
+        "priority_score": 69,
         "sector_signals": [
           "material_capacity"
-        ],
-        "agent": "power",
-        "source_facts_verified": false,
-        "editorial_status": "unapproved_research_lead"
-      },
-      {
-        "title": "Palisades enters cold shutdown on road to restart",
-        "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
-        "category": "Power & Electricity",
-        "original_primary_sector": "Power & Electricity",
-        "source": "World Nuclear News",
-        "source_class": "specialist_publisher",
-        "aggregator_publisher_hint_unverified": null,
-        "origin": "official_rss",
-        "domain": "www.world-nuclear-news.org",
-        "observed_time_utc": "2026-11-30T15:51:43+00:00",
-        "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
-        "time_basis": "specialist_publisher_rss_timestamp",
-        "publisher_time_verified": true,
-        "priority_score": 56,
-        "sector_signals": [
-          "supply_change"
         ],
         "agent": "power",
         "source_facts_verified": false,
@@ -475,7 +559,7 @@
         "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 136,
+        "priority_score": 133,
         "sector_signals": [
           "material_capacity",
           "sector_priority_1",
@@ -500,7 +584,7 @@
         "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 115,
+        "priority_score": 112,
         "sector_signals": [
           "sector_priority_1",
           "sector_priority_2"
@@ -545,7 +629,7 @@
         "first_collector_observed_utc": "2026-12-01T04:02:22.221988+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 75,
+        "priority_score": 72,
         "sector_signals": [
           "sector_priority_1"
         ],
@@ -569,7 +653,7 @@
         "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 64,
+        "priority_score": 61,
         "sector_signals": [
           "material_capacity"
         ],
@@ -604,8 +688,8 @@
     ]
   },
   "per_category_counts": {
-    "Natural Gas": 1,
-    "LNG": 2,
+    "Natural Gas": 2,
+    "LNG": 3,
     "Power & Electricity": 4,
     "Oil & Energy": 4,
     "Infrastructure & Investment": 1,
@@ -613,7 +697,7 @@
   },
   "agent_activity": {
     "Natural Gas": {
-      "publisher_dated": 1,
+      "publisher_dated": 2,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
@@ -621,7 +705,7 @@
       "gaps": []
     },
     "LNG": {
-      "publisher_dated": 3,
+      "publisher_dated": 4,
       "discovery_review": 5,
       "issuer_claims_review": 1,
       "regulatory_review": 0,
@@ -666,13 +750,14 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "oilprice.com": 5,
+    "www.energyconnects.com": 1,
     "gcaptain.com": 2,
     "www.utilitydive.com": 1,
-    "www.world-nuclear-news.org": 2,
-    "www.bairdmaritime.com": 1,
-    "www.oilandgas360.com": 1,
-    "www.pv-magazine.com": 1
+    "oilprice.com": 5,
+    "www.world-nuclear-news.org": 1,
+    "www.bairdmaritime.com": 2,
+    "www.pv-magazine.com": 2,
+    "www.oilandgas360.com": 1
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": []
