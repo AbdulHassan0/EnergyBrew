@@ -186,6 +186,16 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn("font-optical-sizing: auto", css)
 
 
+    def test_reader_restores_compact_cards_and_print(self):
+        root = Path(__file__).resolve().parent.parent / "frontend"
+        js=(root/"app.js").read_text()
+        css=(root/"styles.css").read_text()
+        self.assertIn("if (!morning) block.append(figure)",js)
+        self.assertIn("briefingBody(story, morning)",js)
+        self.assertIn("@media print",css)
+        self.assertIn("position: static !important",css)
+        self.assertIn("break-inside: avoid",css)
+
     def test_compact_morning_intro_has_no_oversized_duplicate_artwork(self):
         root = Path(__file__).resolve().parent.parent / "frontend"
         html = (root / "index.html").read_text(encoding="utf-8")

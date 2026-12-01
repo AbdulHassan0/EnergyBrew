@@ -138,7 +138,7 @@
     b.dataset[action] = story.id;
     return b;
   }
-  function briefingBody(story) {
+  function briefingBody(story, morning = false) {
     const block = make("div", "story-brief");
     if (story.brief_status === BRIEF_STATUS &&
         story.evidence_url === story.url &&
@@ -158,16 +158,16 @@
         context.append(make("span", "story-context-age",
           "Earlier context · " + ageDays + (ageDays === 1 ? " day" : " days") + " before snapshot"));
       }
-      block.append(context);
+      if (!morning) block.append(context);
       block.append(make("p", "story-summary", story.summary));
       const figure = make("p", "story-key-signal");
       figure.append(make("strong", "", "Key signal"), document.createTextNode(" " + story.key_signal));
-      block.append(figure);
+      if (!morning) block.append(figure);
       const takeaway = make("p", "story-market-take");
       takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
       block.append(takeaway);
       const reviewed = story.source_review_date ? " · Reviewed " + story.source_review_date : "";
-      block.append(make("span", "story-brief-status",
+      if (!morning) block.append(make("span", "story-brief-status",
         "Source-read draft" + reviewed + " · Editorial review pending"));
     } else {
       block.classList.add("is-pending");
@@ -223,10 +223,14 @@
     if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    body.append(h, briefingBody(story));
+    body.append(h, briefingBody(story, morning));
     const related = relatedAngle(story);
-    if (related) body.append(related);
-    body.append(meta(story), storyActions(story));
+    if (related && !morning) body.append(related);
+    if (morning) {
+      const footer = make("div", "morning-story-footer");
+      footer.append(meta(story), storyActions(story));
+      body.append(footer);
+    } else body.append(meta(story), storyActions(story));
     article.append(body);
     return article;
   }
@@ -334,8 +338,9 @@
     $("open-all-stories").hidden = !morning;
     $("sector-jumps").hidden = !morning;
     $("clear-filters").hidden = model.category === "All" && !model.savedOnly && !model.search.trim() && model.sort === "rank";
+    document.body.classList.toggle("reading-morning", morning);
     if (morning) renderSectorJumps();
-    $("mode-caption").textContent = morning ? "Short source-read market briefings; unreviewed leads stay in the research desk" : "All source-linked research, including leads still awaiting a market briefing";
+    $("mode-caption").textContent = morning ? "Concise source-linked briefs" : "All source-linked research, including leads still awaiting a market briefing";
     $("saved-filter").textContent = "Saved (" + model.saved.size + ")";
     $("saved-filter").setAttribute("aria-pressed", String(model.savedOnly));
     const stories = morning ? model.morning : filtered();
@@ -381,18 +386,9 @@
             Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) >= 0 &&
             Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) <= MORNING_MAX_AGE_HOURS * 3600000);
           section.append(make("p", "sector-gap", recent.length
-            ? recent.length + " recent source-linked leads await briefing or are covered under another sector."
+            ? "No separate reviewed brief in this edition. Recent research is available in the desk."
             : "No source-read market briefing yet. No recent eligible source-linked updates in this snapshot."));
-          if (recent.length) {
-            const leads = make("ul", "sector-pending-leads");
-            for (const lead of recent.slice(0, 2)) {
-              const item = make("li");
-              item.append(link(lead, lead.title, "article-link"));
-              item.append(make("span", "story-brief-status", " · Source review pending"));
-              leads.append(item);
-            }
-            section.append(leads);
-          }
+
         } else {
           for (const story of sectorStories) {
             index++;

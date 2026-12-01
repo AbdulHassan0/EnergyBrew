@@ -981,3 +981,71 @@ h1,h2,h3 { font-optical-sizing: auto; }
   .story-context-age { flex-basis:100%; }
   .story-context-age::before { content:""; margin-right:0; }
 }
+
+/* Reader restoration: one continuous editorial column, diagnostic details in desk. */
+body.reading-morning .edition-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+body.reading-morning .primary-column { max-width: 820px; width: 100%; margin-inline: auto; min-width: 0; }
+body.reading-morning .edition-rail { display: none; }
+body.reading-morning .hero .hero-layout { padding-block: 1.15rem; }
+body.reading-morning .hero h1 { font-size: clamp(2rem, 3vw, 2.6rem); margin-bottom: .3rem; }
+body.reading-morning .edition-section { padding-block: 1.35rem 2rem; }
+body.reading-morning .edition-head { margin-bottom: .75rem; }
+body.reading-morning .edition-head h2 { font-size: clamp(1.85rem, 2.8vw, 2.35rem); }
+body.reading-morning .research-notice { padding-block: .5rem; margin-bottom: .75rem; }
+body.reading-morning .mode-caption { display: none; }
+body.reading-morning .sector-jumps { display: flex; flex-wrap: wrap; overflow: visible; gap: .35rem; margin-inline: 0; padding-inline: 0; }
+body.reading-morning .sector-jump { min-height: 2.75rem; padding-inline: .65rem; }
+body.reading-morning .morning-sector { margin: 1.15rem 0 1.5rem; }
+body.reading-morning .morning-sector-heading { padding: .35rem 0 .55rem; gap: .5rem; }
+body.reading-morning .morning-sector .story-item { padding: .85rem 0 .9rem; }
+body.reading-morning .story-item h3 { font-family: var(--font-ui); font-size: 1.125rem; font-weight: 700; line-height: 1.38; max-width: none; margin-bottom: .4rem; letter-spacing: -.012em; }
+body.reading-morning .story-brief { margin: 0 0 .4rem; max-width: 75ch; }
+body.reading-morning .story-summary, body.reading-morning .story-market-take { font-size: .9375rem; line-height: 1.55; }
+body.reading-morning .story-market-take { margin-top: .35rem !important; }
+.morning-story-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 .75rem; }
+.morning-story-footer .article-meta, .morning-story-footer .article-meta .publisher-name { font-size: .75rem; margin: 0; padding: 0; }
+.morning-story-footer .story-controls { margin: 0 !important; gap: .25rem; }
+.morning-story-footer .story-controls a, .morning-story-footer .story-controls button { border: 0; background: transparent; font-size: .75rem; min-height: 44px; padding: .4rem .45rem; }
+.morning-story-footer .story-flag { display: none; }
+body.reading-morning .sector-gap { margin: .65rem 0 .1rem; font-size: .8125rem; }
+body.reading-morning .sector-explore { margin-top: .15rem; }
+body.reading-morning .about-section, body.reading-morning .closing { display: none; }
+body.reading-morning .footer-inner { padding-block: 1rem; }
+@media(max-width:600px) {
+  body.reading-morning .hero .hero-layout { padding-block: .85rem; }
+  body.reading-morning .hero h1 { font-size: 1.85rem; }
+  body.reading-morning .edition-section { padding-top: .9rem; }
+  body.reading-morning .sector-jump { flex: 1 1 29%; font-size: .75rem; justify-content: space-between; }
+  body.reading-morning .story-item h3 { font-size: 1.0625rem; }
+  .morning-story-footer { display: block; }
+}
+@media print {
+  @page { margin: 13mm 15mm; }
+  html, body { background: white !important; color: #28211c !important; scroll-padding: 0 !important; }
+  .container { width: 100% !important; max-width: none !important; }
+  .site-header { position: static !important; top: auto !important; box-shadow: none !important; }
+  .header-content { min-height: 0 !important; padding: 0 0 8pt !important; }
+  .top-note, .nav-links, .header-cta, .mobile-nav, .skip-link, .hero, .edition-deck,
+  .refresh-feed, .refresh-status, .mode-bar, .reading-progress, .sector-jumps, .desk-tools,
+  .story-controls, .sector-explore, .story-actions-bottom, .edition-rail, .about-section,
+  .closing, .footer, .toast, .story-index, .list-meta span:last-child { display: none !important; }
+  .edition-section { padding: 8pt 0 0 !important; }
+  .edition-grid { display: block !important; }
+  .primary-column { width: 100% !important; max-width: none !important; }
+  .edition-head { display: block !important; margin: 0 0 5pt !important; }
+  .edition-head h2 { font-size: 19pt !important; margin: 0 0 3pt !important; }
+  .edition-tools { display: block !important; }
+  .edition-date { text-align: left !important; }
+  .research-notice { margin: 0 0 6pt !important; padding: 4pt 0 !important; }
+  .research-notice p { font-size: 8.5pt !important; }
+  .list-meta { position: static !important; width: auto !important; height: auto !important; clip-path: none !important; }
+  .morning-sector { margin: 8pt 0 10pt !important; }
+  .morning-sector-heading { break-after: avoid; padding: 3pt 0 !important; }
+  .story-item { display: block !important; break-inside: avoid; padding: 6pt 0 !important; }
+  .story-item h3 { font-size: 12pt !important; margin-bottom: 3pt !important; }
+  .story-summary, .story-market-take { font-size: 10pt !important; line-height: 1.4 !important; }
+  .story-brief { margin: 0 0 3pt !important; max-width: none !important; }
+  .morning-story-footer .article-meta { font-size: 8pt !important; }
+  .sector-gap { font-size: 9pt !important; }
+  a { color: #28211c !important; }
+}
