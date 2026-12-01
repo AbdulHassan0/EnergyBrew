@@ -124,6 +124,16 @@ SOURCE_CANDIDATES = {
         "beats": ["Natural Gas", "LNG"],
         "reason": "Live hosted probe: 10 fresh RSS links/24h. NGI site restricts automated extraction/redistribution of content and has contractual licensing; DO NOT enable recurring commercial use without written permission",
     },
+    "EnergyNow.com": {
+        "url": "https://energynow.com/news/",
+        "beats": ["Natural Gas", "LNG", "Oil & Energy", "Infrastructure & Investment", "Geopolitics"],
+        "reason": "Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom reporting cannot be assumed, and US/Canadian syndication/automated republication rights require written confirmation. No verified direct daily RSS feed. Candidate only.",
+    },
+    "Hart Energy": {
+        "url": "https://www.hartenergy.com/",
+        "beats": ["Natural Gas", "LNG", "Oil & Energy", "Infrastructure & Investment"],
+        "reason": "Independent trade publisher of gas, LNG, shale and midstream reporting with paid subscriber content. Current public RSS endpoint, 24h publication volume and commercial indexing/reuse permission NOT verified. Candidate research only.",
+    },
     "Pipeline & Gas Journal": {
         "url": "https://www.pgjonline.com/news",
         "beats": ["Natural Gas", "LNG", "Infrastructure & Investment", "Oil & Energy"],
