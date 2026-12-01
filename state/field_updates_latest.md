@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 31d9f339150101d80e9a96f3162eff98480d67f4
+News snapshot: 71e419bbeabfb9f617bf9efef3082a6390a17799
 
 ## Natural Gas
 
@@ -18,6 +18,7 @@ News snapshot: 31d9f339150101d80e9a96f3162eff98480d67f4
 ## Oil & Energy
 
 - [Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [OPEC+ divisions expose uncertainty over future oil supply](https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
