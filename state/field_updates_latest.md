@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 7bf84582ad8585d6eebf9fdcbdc259acda8c5631
+News snapshot: 87775be27de67da58ae1d4f48767d061f0029e0f
 
 ## Natural Gas
 
@@ -9,6 +9,7 @@ News snapshot: 7bf84582ad8585d6eebf9fdcbdc259acda8c5631
 
 ## LNG
 
+- [Cheniere Greenlights Major Sabine Pass LNG Export Expansion](https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
@@ -21,9 +22,9 @@ News snapshot: 7bf84582ad8585d6eebf9fdcbdc259acda8c5631
 ## Oil & Energy
 
 - [Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production) — Baird Maritime; specialist_publisher_rss_timestamp
 - [OPEC+ divisions expose uncertainty over future oil supply](https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Finder Energy, TIMOR GAP reach FID on KTJ oil project in Timor-Leste](https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project) — Offshore Technology; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -31,6 +32,6 @@ News snapshot: 7bf84582ad8585d6eebf9fdcbdc259acda8c5631
 
 ## Geopolitics
 
-- [Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
