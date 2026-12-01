@@ -1,0 +1,109 @@
+name: EnergyBrew offline source opportunity rebuild (NO PROVIDER REQUESTS)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "source_opportunity_desk.py"
+      - "source_catalog.py"
+      - "tests/test_source_opportunity_desk.py"
+      - ".github/workflows/source-opportunities-rebuild.yml"
+permissions:
+  contents: write
+concurrency:
+  group: energybrew-live-collector
+  cancel-in-progress: false
+  queue: max
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prove source-candidate scoring is not publication verification
+        run: |
+          python -m unittest discover -s tests -p "test_source_opportunity_desk.py" -v
+          python -m unittest discover -s tests -p "test_public_collector_guard.py" -q
+      - name: Restore last real Google index and direct RSS state (NO HTTP NEWS COLLECTION)
+        run: |
+          set -euo pipefail
+          mkdir -p state
+          git fetch --no-tags origin collector-state
+          for name in google_news.json google_news_latest.json articles.json; do
+            if ! git cat-file -e "FETCH_HEAD:state/$name" 2>/dev/null; then
+              echo "::error::Missing persisted source-index state/$name"
+              exit 1
+            fi
+            git show "FETCH_HEAD:state/$name" > "state/$name"
+          done
+      - name: Preserve actual index evidence time and refuse stale/future snapshots
+        run: |
+          python - <<'PY'
+          import json,os
+          from datetime import datetime,timezone,timedelta
+          from pathlib import Path
+          latest=json.loads(Path('state/google_news_latest.json').read_text())
+          raw=latest.get('completed_utc')
+          if not isinstance(raw,str):
+              raise ValueError('Missing original Google source-index collection time')
+          stamp=datetime.fromisoformat(raw.replace('Z','+00:00'))
+          now=datetime.now(timezone.utc)
+          if stamp.tzinfo is None or not timedelta(0)<=now-stamp<=timedelta(hours=24):
+              raise ValueError('Saved Google index too old/future: cannot claim current source opportunities')
+          google=json.loads(Path('state/google_news.json').read_text())
+          rss=json.loads(Path('state/articles.json').read_text())
+          if not isinstance(google.get('leads'),list) or not isinstance(rss.get('articles'),list):
+              raise ValueError('Corrupt saved source data; never invent an empty index')
+          with open(os.environ['GITHUB_ENV'],'a',encoding='utf-8') as f:
+              f.write('ORIGINAL_INDEX_CUTOFF='+stamp.isoformat()+'\n')
+          print('Reprocessing existing index cutoff:',stamp.isoformat())
+          PY
+      - name: Recalculate missing publisher opportunities using only saved metadata
+        run: |
+          set -euo pipefail
+          python source_opportunity_desk.py --google state/google_news.json --rss state/articles.json --output output/source_opportunities --as-of-utc "$ORIGINAL_INDEX_CUTOFF"
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          d=json.loads(Path('output/source_opportunities/source_opportunities.json').read_text())
+          assert d.get('generated_utc')==os.environ['ORIGINAL_INDEX_CUTOFF']
+          assert d.get('saved_index_reprocessing_only') is True
+          assert d.get('new_provider_requests_made') == 0
+          assert d.get('independent_newsroom_count_added') == 0
+          assert d.get('commercial_rights_granted') is False
+          assert d.get('publisher_date_verified') is False
+          assert len(d.get('sector_top_missing_publishers',{}))==6
+          print('PASS: source review regenerated without polling RSS or Google')
+          PY
+      - name: Save provenance-preserving review to collector-state only
+        run: |
+          set -euo pipefail
+          folder="$RUNNER_TEMP/energybrew-offline-source-review"
+          git fetch --no-tags origin collector-state
+          git worktree add --detach "$folder" FETCH_HEAD
+          cd "$folder"
+          git switch -c "source-review-$GITHUB_RUN_ID"
+          mkdir -p state
+          cp "$GITHUB_WORKSPACE/output/source_opportunities/source_opportunities.json" state/source_opportunities_latest.json
+          cp "$GITHUB_WORKSPACE/output/source_opportunities/source_opportunities.md" state/source_opportunities_latest.md
+          git config user.name "EnergyBrew source review"
+          git config user.email "energybrew-bot@users.noreply.github.com"
+          git add -f state/source_opportunities_latest.json state/source_opportunities_latest.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Offline six-beat source opportunity review for original index $ORIGINAL_INDEX_CUTOFF"
+            git push origin HEAD:collector-state
+          fi
+      - name: Explain this is source research, not fresh reporting or a newsletter
+        run: |
+          echo "No publisher feeds polled, no Google requests, no stories approved, no email sent." >> "$GITHUB_STEP_SUMMARY"
+          echo "Original Google index cutoff: $ORIGINAL_INDEX_CUTOFF" >> "$GITHUB_STEP_SUMMARY"
+          sed -n '1,36p' output/source_opportunities/source_opportunities.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-offline-source-review
+          path: output/source_opportunities/
+          if-no-files-found: error
+          retention-days: 7
