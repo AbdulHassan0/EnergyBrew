@@ -1,0 +1,55 @@
+name: EnergyBrew daily publisher RSS source smoke (READ ONLY)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "source_catalog.py"
+      - "collector.py"
+      - "sector_source_coverage.py"
+      - ".github/workflows/daily-source-smoke.yml"
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate daily feed allowlist and category source diversity logic
+        run: |
+          python -m unittest discover -s tests -p "test_sector_source_coverage.py" -q
+          python -c "from public_collector_guard import ensure_sources_public; ensure_sources_public()"
+      - name: Collect ONLY live daily publisher feeds from this host (no persistent state)
+        id: live
+        continue-on-error: true
+        run: |
+          mkdir -p state/source_smoke
+          python collector.py --state state/source_smoke/articles.json --output output/source_smoke --hours 48
+      - name: Evaluate real live six-field publisher diversity without source inflation
+        if: always()
+        run: |
+          if test ! -s state/source_smoke/articles.json; then
+            echo "::error::Source smoke failed before producing public source state"
+            exit 1
+          fi
+          python sector_source_coverage.py --rss state/source_smoke/articles.json --scan output/source_smoke/latest.json --output output/source_smoke_coverage
+          cat output/source_smoke_coverage/sector_source_coverage.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: energybrew-daily-source-smoke-${{ github.run_id }}
+          path: |
+            output/source_smoke/latest.json
+            output/source_smoke/latest.md
+            output/source_smoke_coverage/
+          retention-days: 10
+          if-no-files-found: warn
+      - name: Fail visibly if live publisher collection was critical
+        if: steps.live.outcome == 'failure'
+        run: |
+          echo "::error::Daily RSS collection source quorum failed"
+          exit 1
