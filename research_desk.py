@@ -170,13 +170,12 @@ def entry(record, kind, now):
                       else "discovery_index_first_seen_only")
         date_verification = "not_verified"
         has_publisher_date = False
-    # A retrospective or morning-cutoff rebuild cannot include a source
-    # link first discovered after that cutoff, nor a future-dated publisher
-    # item. The article's RSS date alone does not prove we knew it then.
+    # Normal research keeps post-cutoff arrivals so downstream monitoring can
+    # explicitly audit what arrived late. The saved-state retrospective rebuild
+    # applies a stricter exclusion before calling this function.
     first_seen = as_time(record.get("first_collector_observed_utc")
                          or record.get("first_collected_utc"))
-    if (stamp is None or stamp > now or stamp < now - timedelta(days=7)
-            or (first_seen is not None and first_seen > now)):
+    if stamp is None or stamp > now + timedelta(hours=1) or stamp < now - timedelta(days=7):
         return None
     quality = evaluate(title, record.get("summary_excerpt", "") if kind == "official_rss" else "",
                        source=record.get("source","") if kind == "official_rss" else "")
@@ -242,24 +241,51 @@ def entry(record, kind, now):
         "independent_corroboration_verified": False,
     }
 
-def assemble(rss, discovered, releases, now=None, max_stories=32):
+def assemble(rss, discovered, releases, now=None, max_stories=32, strict_cutoff=False):
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
         raise ValueError("now must have timezone")
     rows = []
+    # Historical rebuilds never back-date a source seen after the cutoff.
+    # Ordinary live research retains those records for the audit trail instead
+    # of silently erasing evidence of a late collector arrival.
+    def within_cutoff(record, kind):
+        if not strict_cutoff:
+            return True
+        if not isinstance(record,dict):
+            return False
+        first=as_time(record.get("first_collector_observed_utc")
+                      or record.get("first_collected_utc"))
+        if first is not None and first>now:
+            return False
+        if kind=="rss":
+            publication=as_time(record.get("published_utc"))
+        elif kind=="discovery":
+            publication=as_time(record.get("google_news_feed_utc")
+                                if record.get("discovery_provider")=="Google News RSS Search"
+                                else record.get("gdelt_first_seen_utc"))
+        else:
+            publication=as_time(record.get("feed_published_utc"))
+        return publication is not None and publication<=now
     rss = rss or []
     for a in rss:
         if not isinstance(a, dict):
+            continue
+        if not within_cutoff(a,"rss"):
             continue
         kind = "regulatory_notice" if a.get("published_precision") == "day" else "official_rss"
         x = entry(a, kind, now)
         if x:
             rows.append(x)
     for a in discovered or []:
+        if not within_cutoff(a,"discovery"):
+            continue
         x = entry(a, "global_discovery", now)
         if x:
             rows.append(x)
     for a in releases or []:
+        if not within_cutoff(a,"release"):
+            continue
         x = entry(a, "company_announcement", now)
         if x:
             rows.append(x)
@@ -422,9 +448,9 @@ def assemble(rss, discovered, releases, now=None, max_stories=32):
         "disclaimer": "This is a research desk, not a publishable newsletter. Source permissions and facts require editorial review."
     }
 
-def generate(rss_file, discovered_file, release_file, output_dir, now=None):
+def generate(rss_file, discovered_file, release_file, output_dir, now=None, strict_cutoff=False):
     result = assemble(load(rss_file, "articles"), load(discovered_file, "leads"),
-                      load(release_file, "leads"), now=now)
+                      load(release_file, "leads"), now=now, strict_cutoff=strict_cutoff)
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "desk.json").write_text(json.dumps(result, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
@@ -528,7 +554,7 @@ def main(argv=None):
     if args.as_of_utc and as_of is None:
         p.error("--as-of-utc requires an offset-aware ISO 8601 timestamp")
     r=generate(args.rss_state,args.discovery_state,args.releases_state,
-               args.output,now=as_of)
+               args.output,now=as_of,strict_cutoff=as_of is not None)
     print(json.dumps({k:r[k] for k in ("unique_relevant_urls_7d","selected_research_links","queue_counts","missing_categories")},indent=2))
     return 0
 
