@@ -450,6 +450,12 @@ html { scroll-padding-top: 106px; }
 .refresh-status:empty{display:none}
 .jump-count{min-width:32px;font-variant-numeric:tabular-nums}
 @media(max-width:600px){
+ .hero-text{padding:14px 0 12px}
+ .hero h1{font-size:clamp(32px,8.6vw,40px);margin-bottom:8px}
+ .hero-description{font-size:12px;line-height:1.44;margin-bottom:0}
+ .hero-actions{display:none}
+ .edition-deck{display:none}
+ .list-meta{padding:8px 0}
  .edition-byline{align-items:center;gap:4px 8px}
  .edition-byline .edition-date{font-size:10px;letter-spacing:0}
  .refresh-feed{min-height:40px;padding:4px 4px;font-size:10px}
