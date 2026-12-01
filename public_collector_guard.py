@@ -22,6 +22,7 @@ RIGHTS_BLOCKED_DIRECT_FEED_HOSTS = frozenset({
     "lngprime.com", "energy-storage.news", "rigzone.com", "ogj.com",
     "spglobal.com", "interfaxenergy.com", "datacenterdynamics.com",
     "canarymedia.com", "naturalgasintel.com", "oilandgasiq.com",
+    "naturalgasworld.com", "pgjonline.com", "gasprocessingnews.com",
 })
 
 PUBLIC_FEED_HOSTS = frozenset({
