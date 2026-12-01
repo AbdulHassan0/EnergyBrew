@@ -57,7 +57,17 @@ Make the preview disclaimer and exact refresh date visible. If feed loading fail
 - Preserve focus across read/bookmark updates, persist preferences locally, retain reduced-motion support, and verify the deployed browser DOM plus desktop/mobile screenshots in GitHub Pages CI.
 
 ## Non-goals for this build
-No working email capture without a real backend, no fake article summaries, no made-up editorial narrative, no stock market charts or mock commodity prices.
+No working email capture without a real backend, no invented article summaries, no unsupported market-impact claims, no stock market charts or mock commodity prices.
+
+## Market briefing cards — December 2026
+- Read mode emphasizes the content, not a giant headline: 21px desktop / 19px mobile Fraunces title; original 15–16px DM Sans sourced summary and separate explanatory market takeaway.
+- Every sourced market brief is an original short write-up, grounded in a directly read URL and tied to exact source title and publisher timestamp in `editorial/briefs.json`.
+- `briefing.py` validates URLs, editorial source metadata, explicit status, and length; `site_builder.py` only attaches briefs when title, URL and original source time all match.
+- Briefs remain unapproved editorial drafts, never automatic email or independently fact-checked claims. The "market takeaway" is explicitly analytical context and avoids asserting unverified prices.
+- Live raw collector state never supplies invented summaries. The browser carries vetted briefs forward only for an exact URL/title/timestamp match and shows a compact pending-review message for other stories.
+- Card reading order is headline → two-sentence source summary → market takeaway → watch item → source attribution/time → saved/read actions. Fallback links remain visible when source details cannot be verified.
+- No scraped commercial article bodies are retained or republished; five original paraphrased briefs were prepared after reviewing their linked reports, with review dates and source evidence preserved.
+
 
 ## Editorial typography — verified design roles, December 2026
 

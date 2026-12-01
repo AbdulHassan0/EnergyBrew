@@ -6,6 +6,9 @@ on:
     paths:
       - "frontend/**"
       - "site_builder.py"
+      - "briefing.py"
+      - "editorial/briefs.json"
+      - "tests/test_briefing.py"
       - "tests/test_site_builder.py"
       - "newsletter.py"
       - "newsletter_delivery.py"
@@ -56,7 +59,7 @@ jobs:
           done
       - name: Build frontend with real research leads
         run: |
-          python site_builder.py --desk latest-state/desk_latest.json --metrics latest-state/metrics_latest.json --health latest-state/health_latest.json --assets frontend --out dist
+          python site_builder.py --desk latest-state/desk_latest.json --metrics latest-state/metrics_latest.json --health latest-state/health_latest.json --briefs editorial/briefs.json --assets frontend --out dist
       - name: Reject stale or non-news research leads in exported site feed
         run: |
           python - <<'PY'
@@ -67,6 +70,13 @@ jobs:
                  "Infrastructure & Investment","Geopolitics"}
           stories=payload["stories"]
           assert payload["status"]=="research_only_not_approved"
+          assert payload.get("briefing_status")=="source_read_drafts_not_approved"
+          briefing=[s for s in stories if s.get("brief_status")=="source_reviewed_draft_not_approved"]
+          assert payload.get("source_grounded_brief_count")==len(briefing)
+          for s in briefing:
+              assert s.get("evidence_url")==s["url"], "Unmatched source evidence on market brief"
+              assert all(len(s.get(k,""))>=25 for k in ("summary","market_takeaway","watch"))
+              assert s.get("editorial_status")=="research_only_not_approved"
           assert stories, "No real research leads: fail closed rather than inventing daily news"
           assert all(row.get("category") in beats for row in stories), "Unknown energy beat"
           # A thin sector must show an honest on-page gap, not fail the whole
@@ -183,6 +193,9 @@ jobs:
           assert 'class="mobile-nav"' in dom, "Mobile navigation missing"
           stories=expected['stories']
           assert sum(s['title'] in dom for s in stories) >= 1, "Browser did not render any collected research headline"
+          assert 'Market brief pending source review' in dom or 'Market takeaway' in dom, "Neither source-reviewed market summaries nor transparent pending state is visible"
+          if any(s.get('summary') for s in stories):
+              assert 'Market takeaway' in dom, "Source-grounded brief was not rendered"
           assert 'research preview' in dom.lower() and 'LNG' in dom and 'Geopolitics' in dom, "Unapproved research status or sector heading missing"
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY

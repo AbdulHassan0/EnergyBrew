@@ -24,7 +24,7 @@ A memorable morning ritual where energy markets meet coffee: a short, skimmable 
 - Site uses plain HTML, CSS and JavaScript; no npm build required.
 - Real current lead data comes from site_builder.py and source-linked metadata.
 - Story facts, publisher dates and newsletter rights are **not** yet independently verified.
-- No live subscriber signup, mailing service, paid plan or editorially approved summary currently exists.
+- No live subscriber signup, mailing service, paid plan or editorially approved newsletter currently exists. Source-read, original market briefing drafts may appear but remain unapproved.
 - Research leads may use original publisher RSS dates, date-only regulatory dates, GDELT indexing dates or company release-feed dates; these must remain distinguishable.
 - Make a small morning selection easy to read but do not falsely label unapproved leads as a finished curated newsletter.
 
