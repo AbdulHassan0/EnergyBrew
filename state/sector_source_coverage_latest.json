@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-01T04:08:09.889146+00:00",
+  "generated_utc": "2026-12-01T04:20:31.776793+00:00",
   "status": "insufficient_for_six_field_daily_brief",
-  "feed_connection_successes": 12,
-  "daily_feeds_configured": 12,
+  "feed_connection_successes": 14,
+  "daily_feeds_configured": 14,
   "weekly_reference_feeds": 13,
   "parked_rate_limited_feeds": [
     "Offshore Energy News"
@@ -128,6 +128,24 @@
       "feed_links_48h": 7,
       "eligible_editorial_feed_entries_48h": 4,
       "error": null
+    },
+    "gCaptain Maritime": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-11-30T21:29:16+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 12,
+      "eligible_editorial_feed_entries_48h": 2,
+      "error": null
+    },
+    "Baird Maritime": {
+      "connected": true,
+      "last_http_status": 200,
+      "newest_publisher_item_utc": "2026-12-01T02:16:32+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 1,
+      "error": null
     }
   },
   "beat_health": {
@@ -187,33 +205,50 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 2,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 3,
+      "observed_source_count": 2,
       "observed_sources": [
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "gCaptain Maritime"
       ],
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
+        "gcaptain.com",
         "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
         "Oil & Gas 360",
-        "Energy Connects"
+        "Energy Connects",
+        "gCaptain Maritime",
+        "Baird Maritime"
       ],
       "missing_target_sources": [
+        "Baird Maritime",
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360"
       ],
       "candidate_links": [
+        {
+          "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+          "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion",
+          "source": "gCaptain Maritime",
+          "domain": "gcaptain.com",
+          "published_utc": "2026-11-30T19:23:09+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-01T04:20:31.776793+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
           "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
@@ -410,16 +445,18 @@
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 22,
-      "observed_source_count": 4,
+      "publisher_dated_leads_24h": 23,
+      "observed_source_count": 5,
       "observed_sources": [
+        "Baird Maritime",
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 4,
       "independent_editorial_publishers": [
+        "Baird Maritime",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
@@ -430,6 +467,7 @@
       ],
       "distinct_domains": [
         "oilprice.com",
+        "www.bairdmaritime.com",
         "www.energyconnects.com",
         "www.offshore-technology.com",
         "www.oilandgas360.com"
@@ -439,12 +477,26 @@
         "EIA Today in Energy",
         "Offshore Technology",
         "Oil & Gas 360",
-        "Energy Connects"
+        "Energy Connects",
+        "gCaptain Maritime",
+        "Baird Maritime"
       ],
       "missing_target_sources": [
-        "EIA Today in Energy"
+        "EIA Today in Energy",
+        "gCaptain Maritime"
       ],
       "candidate_links": [
+        {
+          "title": "Kenya targets first commercial oil production by end of December",
+          "url": "https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-01T01:47:06+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-01T04:20:31.776793+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "U.S. emergency oil reserves fall to a 44-year low",
           "url": "https://www.oilandgas360.com/u-s-emergency-oil-reserves-fall-to-a-44-year-low",
@@ -543,17 +595,6 @@
           "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Oil rebounds as recovering Middle East exports weigh on monthly prices",
-          "url": "https://www.oilandgas360.com/oil-rebounds-as-recovering-middle-east-exports-weigh-on-monthly-prices",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-11-30T17:30:31+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-01T04:02:22.221988+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -588,14 +629,18 @@
         "pv magazine Global",
         "World Nuclear News",
         "Oil & Gas 360",
-        "Energy Connects"
+        "Energy Connects",
+        "gCaptain Maritime",
+        "Baird Maritime"
       ],
       "missing_target_sources": [
+        "Baird Maritime",
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "Renewable Energy World",
         "World Nuclear News",
+        "gCaptain Maritime",
         "pv magazine Global"
       ],
       "candidate_links": [
@@ -636,19 +681,22 @@
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 2,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 3,
+      "observed_source_count": 2,
       "observed_sources": [
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "gCaptain Maritime"
       ],
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
+        "gcaptain.com",
         "oilprice.com"
       ],
       "configured_daily_source_targets": [
@@ -656,9 +704,12 @@
         "Offshore Technology",
         "Oil & Gas 360",
         "Carbon Brief",
-        "Energy Connects"
+        "Energy Connects",
+        "gCaptain Maritime",
+        "Baird Maritime"
       ],
       "missing_target_sources": [
+        "Baird Maritime",
         "Carbon Brief",
         "Energy Connects",
         "Offshore Technology",
@@ -673,6 +724,17 @@
           "published_utc": "2026-11-30T18:00:00+00:00",
           "category": "Geopolitics",
           "original_collector_observation_utc": "2026-12-01T03:09:14.835585+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+          "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz",
+          "source": "gCaptain Maritime",
+          "domain": "gcaptain.com",
+          "published_utc": "2026-11-30T16:42:32+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-01T04:20:31.776793+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         },
@@ -692,12 +754,10 @@
     }
   },
   "beat_gaps": {
-    "Natural Gas": "single_publisher_dependency",
-    "LNG": "single_publisher_dependency",
-    "Geopolitics": "single_publisher_dependency"
+    "Natural Gas": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 67,
+    "not_eligible_timestamped_editorial": 82,
     "not_daily_source": 47,
     "outside_pubdate_window": 70
   },

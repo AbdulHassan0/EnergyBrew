@@ -1,18 +1,18 @@
 # EnergyBrew six-field source diversity audit
 
-As of 2026-12-01T04:08:09.889146+00:00 (UTC). Research only; no editorial approval.
+As of 2026-12-01T04:20:31.776793+00:00 (UTC). Research only; no editorial approval.
 **insufficient_for_six_field_daily_brief**
 
-Daily feeds: 12; reference-only: 13; parked rate-limited: 1
+Daily feeds: 14; reference-only: 13; parked rate-limited: 1
 
 | Beat | Qualified 24h links | Original sources | Independent editorial publishers | Gate |
 |---|---:|---:|---:|---|
 | Natural Gas | 2 | 1 | 1 | single_publisher_dependency |
-| LNG | 2 | 1 | 1 | single_publisher_dependency |
+| LNG | 3 | 2 | 2 | publisher_diverse_research_only |
 | Power & Electricity | 28 | 9 | 8 | publisher_diverse_research_only |
-| Oil & Energy | 22 | 4 | 3 | publisher_diverse_research_only |
+| Oil & Energy | 23 | 5 | 4 | publisher_diverse_research_only |
 | Infrastructure & Investment | 3 | 3 | 3 | publisher_diverse_research_only |
-| Geopolitics | 2 | 1 | 1 | single_publisher_dependency |
+| Geopolitics | 3 | 2 | 2 | publisher_diverse_research_only |
 
 Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.
 Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.
@@ -34,3 +34,5 @@ A sector with zero qualifying links is an OBSERVED GAP, not proof that no major 
 | Oil & Gas 360 | True | 6 | 2026-11-30T22:30:07+00:00 |
 | World Nuclear News | True | 5 | 2026-11-30T16:27:06+00:00 |
 | Energy Connects | True | 4 | 2026-11-30T18:16:01+00:00 |
+| gCaptain Maritime | True | 2 | 2026-11-30T21:29:16+00:00 |
+| Baird Maritime | True | 1 | 2026-12-01T02:16:32+00:00 |
