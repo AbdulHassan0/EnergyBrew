@@ -30,12 +30,15 @@ class DailySourceCoverageTests(unittest.TestCase):
         self.assertIn("Offshore Energy News",PARKED_SOURCES)
         self.assertIn("Canary Media",SOURCE_CANDIDATES)
         for candidate in ("Natural Gas Intelligence", "S&P Global Energy Natural Gas",
-                          "S&P Global Energy LNG", "Interfax Energy Gas"):
+                          "S&P Global Energy LNG", "Interfax Energy Gas",
+                          "Pipeline & Gas Journal", "Gas Processing & LNG", "Natural Gas World"):
             self.assertIn(candidate,SOURCE_CANDIDATES)
             self.assertNotIn(candidate,a)
             self.assertIn("Natural Gas" if candidate != "S&P Global Energy LNG" else "LNG",
                           SOURCE_CANDIDATES[candidate]["beats"])
         self.assertIn("non-commercial",SOURCE_CANDIDATES["Interfax Energy Gas"]["reason"])
+        self.assertIn("DO NOT",SOURCE_CANDIDATES["Natural Gas World"]["reason"])
+        self.assertIn("no verified original RSS",SOURCE_CANDIDATES["Pipeline & Gas Journal"]["reason"])
         self.assertEqual(len(SECTOR_SOURCE_PLAN),6)
 
     def test_single_provider_in_sector_is_a_gap_not_healthy_category(self):
