@@ -35,7 +35,7 @@ jobs:
         run: |
           mkdir -p state
           git fetch --no-tags origin collector-state
-          for file in articles.json latest.json sector_source_coverage_latest.json field_updates_latest.json google_news_latest.json; do
+          for file in articles.json latest.json sector_source_coverage_latest.json field_updates_latest.json google_news_latest.json morning_handoff_history.json; do
             if git cat-file -e "FETCH_HEAD:state/$file" 2>/dev/null; then
               git show "FETCH_HEAD:state/$file" > "state/$file"
             else
@@ -50,6 +50,7 @@ jobs:
             --coverage state/sector_source_coverage_latest.json \
             --agents state/field_updates_latest.json \
             --google state/google_news_latest.json \
+            --handoffs state/morning_handoff_history.json \
             --quality-tests-passed \
             --output output/news_readiness
           cat output/news_readiness/readiness.md >> "$GITHUB_STEP_SUMMARY"
