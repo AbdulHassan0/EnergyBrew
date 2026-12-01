@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from research_desk import assemble, generate, entry
+from research_desk import assemble, generate, entry, main as desk_main
 
 NOW = datetime(2026, 11, 18, 19, 0, tzinfo=timezone.utc)
 def dt(hours=0):
@@ -281,6 +281,29 @@ class DeskTests(unittest.TestCase):
         r=assemble([official(title="Gas pipeline expansion for LNG exports")], [], [], now=NOW)
         self.assertEqual(r["selected_topic_coverage_counts"]["Infrastructure & Investment"],1)
         self.assertNotIn("Infrastructure & Investment",r["missing_categories"])
+
+    def test_saved_state_rebuild_honors_original_scan_timestamp(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            publisher=official(url="https://www.eia.gov/news/hub",
+                               title="Henry Hub natural gas storage draw raises price")
+            late=official(url="https://www.eia.gov/news/late",
+                          title="Natural gas pipeline outage halts deliveries")
+            late["first_collector_observed_utc"]=(NOW+timedelta(minutes=2)).isoformat()
+            (root/"rss.json").write_text(json.dumps({"articles":[publisher,late]}))
+            (root/"discovery.json").write_text(json.dumps({"leads":[]}))
+            (root/"releases.json").write_text(json.dumps({"leads":[]}))
+            rc=desk_main(["--rss-state",str(root/"rss.json"),
+                          "--discovery-state",str(root/"discovery.json"),
+                          "--releases-state",str(root/"releases.json"),
+                          "--output",str(root/"out"),
+                          "--as-of-utc",NOW.isoformat()])
+            self.assertEqual(rc,0)
+            out=json.loads((root/"out"/"desk.json").read_text())
+            self.assertEqual(out["generated_utc"],NOW.isoformat())
+            self.assertEqual(out["selected_research_links"],1)
+            with self.assertRaises(SystemExit):
+                desk_main(["--as-of-utc","2026-11-18T19:00:00"])
 
     def test_report_files(self):
         with tempfile.TemporaryDirectory() as tmp:
