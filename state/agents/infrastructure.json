@@ -14,67 +14,84 @@
     "energy_investment",
     "energy_policy"
   ],
-  "snapshot_sha": "eea8102a70323045c51c490166a4ef622ad1cba4",
-  "generated_utc": "2026-12-01T03:29:45.011008+00:00",
+  "snapshot_sha": "9ea0f72305bbcbaab7339cd7d897d56108ded334",
+  "generated_utc": "2026-12-01T03:44:01.742408+00:00",
   "status": "independent_metadata_research_only_unapproved",
-  "publisher_dated_candidates": [],
-  "publisher_dated_count": 0,
+  "publisher_dated_candidates": [
+    {
+      "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+      "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+      "category": "Infrastructure & Investment",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Utility Dive News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.utilitydive.com",
+      "observed_time_utc": "2026-11-30T13:38:18+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 78,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "infrastructure",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+      "category": "Infrastructure & Investment",
+      "original_primary_sector": "Power & Electricity",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 72,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "infrastructure",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    }
+  ],
+  "publisher_dated_count": 2,
   "index_only_review": [
     {
-      "title": "XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project",
-      "url": "https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project",
+      "title": "U.S. Army Seeks Power Generation and Data Center Development at Nine Bases",
+      "url": "https://natlawreview.com/article/us-army-seeks-power-generation-and-data-center-development-nine-bases",
       "category": "Infrastructure & Investment",
-      "original_primary_sector": "LNG",
+      "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "origin": "global_discovery",
-      "domain": "tradearabia.com",
-      "observed_time_utc": "2026-11-30T15:32:00+00:00",
-      "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
+      "domain": "natlawreview.com",
+      "observed_time_utc": "2026-11-30T08:46:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 102,
-      "sector_signals": [
-        "investment_decision",
-        "sector_priority_2"
-      ],
+      "priority_score": 48,
+      "sector_signals": [],
       "agent": "infrastructure",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "issuer_claims_review": [
-    {
-      "title": "Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG",
-      "url": "https://www.webwire.com/ViewPressRel.asp?aId=364861",
-      "category": "Infrastructure & Investment",
-      "original_primary_sector": "LNG",
-      "source": "Press Release Feed",
-      "source_class": "unclassified",
-      "origin": "company_announcement",
-      "domain": "www.webwire.com",
-      "observed_time_utc": "2026-11-30T20:56:51+00:00",
-      "first_collector_observed_utc": "2026-12-01T03:09:36.720597+00:00",
-      "time_basis": "third_party_release_feed_date_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 66,
-      "sector_signals": [
-        "investment_decision",
-        "sector_priority_2"
-      ],
-      "agent": "infrastructure",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    }
-  ],
+  "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "publication_age_hours": 10.9,
+      "publication_age_hours": 11.1,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
@@ -88,9 +105,9 @@
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.5,
+      "publication_age_hours": 2.7,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -117,19 +134,35 @@
         "Infrastructure & Investment"
       ],
       "status": "Original government URL unreachable on hosted probe"
+    },
+    "Data Center Dynamics": {
+      "beats": [
+        "Power & Electricity",
+        "Infrastructure & Investment"
+      ],
+      "status": "Frequent data-center headlines; rights and sponsored-content exclusions need source-specific review"
+    },
+    "Oil & Gas IQ": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Infrastructure & Investment",
+        "Oil & Energy"
+      ],
+      "status": "Publisher explicitly limits RSS to non-commercial use; license required for commercial newsletter"
     }
   },
   "discovery_topic_health": {
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 11.8,
+      "hours_since_success": 12.0,
       "state": "recent_query_success"
     },
     "energy_investment": {
       "last_attempt_utc": "2026-11-28T13:13:23.021637+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 297.1,
+      "hours_since_success": 297.4,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -140,16 +173,13 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 25,
+  "sector_leads_examined": 19,
   "excluded_reason_counts": {
-    "outside_research_window": 19,
-    "below_materiality_threshold": 4
+    "outside_research_window": 13,
+    "below_materiality_threshold": 3
   },
   "potential_same_event_duplicates": 0,
-  "gaps": [
-    "no_qualifying_publisher_dated_story",
-    "direct_source_coverage_incomplete"
-  ],
+  "gaps": [],
   "model_used": false,
   "summaries_written": 0,
   "source_text_available": false,

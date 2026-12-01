@@ -12,8 +12,8 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "eea8102a70323045c51c490166a4ef622ad1cba4",
-  "generated_utc": "2026-12-01T03:29:45.011008+00:00",
+  "snapshot_sha": "9ea0f72305bbcbaab7339cd7d897d56108ded334",
+  "generated_utc": "2026-12-01T03:44:01.742408+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -70,7 +70,7 @@
       "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 94,
+      "priority_score": 91,
       "sector_signals": [
         "sector_priority_1"
       ],
@@ -144,9 +144,9 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.5,
+      "publication_age_hours": 2.7,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -167,13 +167,31 @@
         "Geopolitics"
       ],
       "status": "Hosted probe parsed RSS but observed zero fresh links; publisher rights review pending"
+    },
+    "The Maritime Executive": {
+      "beats": [
+        "LNG",
+        "Oil & Energy",
+        "Geopolitics"
+      ],
+      "status": "Frequent maritime/shipping news but energy-only signal and commercial reuse rights not cleared"
+    },
+    "Energy Intelligence": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Oil & Energy",
+        "Power & Electricity",
+        "Geopolitics"
+      ],
+      "status": "Dedicated energy publisher; subscriptions and permitted reuse require review, not automatic publishing"
     }
   },
   "discovery_topic_health": {
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-11-25T14:34:16.602920+00:00",
       "last_success_utc": "2026-11-25T14:34:16.602920+00:00",
-      "hours_since_success": 132.9,
+      "hours_since_success": 133.2,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -185,7 +203,7 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 288.9,
+      "hours_since_success": 289.1,
       "state": "old_query_success"
     }
   },

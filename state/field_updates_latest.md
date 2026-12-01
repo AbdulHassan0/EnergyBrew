@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: eea8102a70323045c51c490166a4ef622ad1cba4
+News snapshot: 9ea0f72305bbcbaab7339cd7d897d56108ded334
 
 ## Natural Gas
 
@@ -9,11 +9,11 @@ News snapshot: eea8102a70323045c51c490166a4ef622ad1cba4
 
 ## LNG
 
-- [China Cuts LNG Imports as High Global Gas Prices Bite](https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-- [UK National Grid Plans $15.7 Billion Investment in Power Distribution](https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [SPP expands with new Colorado member, $22.8B transmission plan](https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853) — Utility Dive News; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
@@ -21,7 +21,7 @@ News snapshot: eea8102a70323045c51c490166a4ef622ad1cba4
 
 ## Infrastructure & Investment
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [UK National Grid Plans $15.7 Billion Investment in Power Distribution](https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Geopolitics
 

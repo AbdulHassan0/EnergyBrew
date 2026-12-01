@@ -14,10 +14,33 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "eea8102a70323045c51c490166a4ef622ad1cba4",
-  "generated_utc": "2026-12-01T03:29:45.011008+00:00",
+  "snapshot_sha": "9ea0f72305bbcbaab7339cd7d897d56108ded334",
+  "generated_utc": "2026-12-01T03:44:01.742408+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
+    {
+      "title": "SPP expands with new Colorado member, $22.8B transmission plan",
+      "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Utility Dive News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "www.utilitydive.com",
+      "observed_time_utc": "2026-11-30T13:38:18+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 92,
+      "sector_signals": [
+        "material_capacity",
+        "sector_priority_1",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
     {
       "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
@@ -59,7 +82,7 @@
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "publisher_dated_count": 2,
+  "publisher_dated_count": 3,
   "index_only_review": [
     {
       "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
@@ -74,7 +97,7 @@
       "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 91,
+      "priority_score": 88,
       "sector_signals": [
         "sector_priority_3"
       ],
@@ -95,7 +118,7 @@
       "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 81,
+      "priority_score": 78,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -124,6 +147,25 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "Explosion Reported at Solar Power Plant in Central Occupied Palestine - World news - Tasnim News Agency | Cedar News",
+      "url": "https://cedarnews.net/newstasks/1215142/explosion-reported-solar-power-plant-central-occupied",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "origin": "global_discovery",
+      "domain": "cedarnews.net",
+      "observed_time_utc": "2026-11-30T08:46:00+00:00",
+      "first_collector_observed_utc": "2026-11-30T08:57:10.662167+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 48,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory",
       "url": "https://tradearabia.com:443/News/490641/Siemens-Energy-signs-$1.5bn-Saudi-grid-deal-expands-Dammam-factory/OGN",
       "category": "Power & Electricity",
@@ -136,7 +178,7 @@
       "first_collector_observed_utc": "2026-11-30T15:43:26.158270+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 48,
+      "priority_score": 45,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -164,7 +206,7 @@
       "first_collector_observed_utc": "2026-12-01T03:09:36.720597+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 58,
+      "priority_score": 85,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -204,9 +246,9 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
-      "publication_age_hours": 10.9,
+      "publication_age_hours": 11.1,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
@@ -220,9 +262,9 @@
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
-      "publication_age_hours": 2.5,
+      "publication_age_hours": 2.7,
       "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -242,6 +284,23 @@
         "LNG"
       ],
       "status": "Two fresh links on probe; automated syndication of Canary stories is restricted. Do not auto-publish."
+    },
+    "Data Center Dynamics": {
+      "beats": [
+        "Power & Electricity",
+        "Infrastructure & Investment"
+      ],
+      "status": "Frequent data-center headlines; rights and sponsored-content exclusions need source-specific review"
+    },
+    "Energy Intelligence": {
+      "beats": [
+        "Natural Gas",
+        "LNG",
+        "Oil & Energy",
+        "Power & Electricity",
+        "Geopolitics"
+      ],
+      "status": "Dedicated energy publisher; subscriptions and permitted reuse require review, not automatic publishing"
     }
   },
   "discovery_topic_health": {
@@ -254,7 +313,7 @@
     "data_centers": {
       "last_attempt_utc": "2026-11-27T13:59:06.073605+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 297.1,
+      "hours_since_success": 297.4,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
@@ -265,10 +324,11 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
-  "sector_leads_examined": 361,
+  "sector_leads_examined": 366,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 58,
-    "outside_research_window": 293
+    "below_materiality_threshold": 57,
+    "non_daily_publisher_source": 1,
+    "outside_research_window": 296
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],
