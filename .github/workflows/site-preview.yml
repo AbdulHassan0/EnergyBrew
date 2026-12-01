@@ -235,7 +235,7 @@ jobs:
           if any(s.get('summary') and fresh_source(s) for s in stories):
               assert 'Market takeaway' in dom, "Current source-grounded brief was not rendered"
           import re
-          article_headers=re.findall(r'<h3\\b[^>]*>.*?</h3>',dom,re.S)
+          article_headers=re.findall(r'<h3\b[^>]*>.*?</h3>',dom,re.S)
           for s in stories:
               if s.get('summary') and not fresh_source(s):
                   assert not any(s['title'] in heading for heading in article_headers), (
