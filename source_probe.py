@@ -74,6 +74,16 @@ CANDIDATES = (
     ("EnergyNow Canada", "https://energynow.ca/feed/"),
     ("World Energy News", "https://www.worldenergynews.com/rss"),
     ("LNG Industry RSS alternate", "https://www.lngindustry.com/rss/"),
+    # Last-mile independent gas/midstream sources; no direct parser or 
+    # commercial reuse enabled unless live quality and access review passes.
+    ("Pipeline Gas Journal rss", "https://pgjonline.com/rss"),
+    ("Pipeline Gas Journal feed", "https://pgjonline.com/feed/"),
+    ("World Pipelines feed", "https://www.worldpipelines.com/feed/"),
+    ("World Pipelines rss", "https://www.worldpipelines.com/rss/"),
+    ("Gas Pathways", "https://gaspathways.com/feed/"),
+    ("OilGasDaily", "https://www.oilgasdaily.com/oilgasdaily.xml"),
+    ("Energy News Network", "https://energynews.us/feed/"),
+    ("Oil Gas 360 Natural Gas category", "https://www.oilandgas360.com/category/natural-gas/feed/"),
     # Staged feeds: connection/volume probe ONLY, not production-enabled or licensed.
     ("POWER Magazine", "https://www.powermag.com/feed/"),
     ("Power Engineering", "https://www.power-eng.com/feed/"),
@@ -86,6 +96,14 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "Pipeline Gas Journal rss": "metadata_probe_only_no_reuse_clearance",
+    "Pipeline Gas Journal feed": "metadata_probe_only_no_reuse_clearance",
+    "World Pipelines feed": "metadata_probe_only_no_reuse_clearance",
+    "World Pipelines rss": "metadata_probe_only_no_reuse_clearance",
+    "Gas Pathways": "metadata_probe_only_no_reuse_clearance",
+    "OilGasDaily": "metadata_probe_only_no_reuse_clearance",
+    "Energy News Network": "metadata_probe_only_no_reuse_clearance",
+    "Oil Gas 360 Natural Gas category": "metadata_probe_only_no_reuse_clearance",
     "Natural Gas Intelligence": "rights_review_pending",
     "RBN Energy": "metadata_probe_only_no_reuse_clearance",
     "Hart Energy": "metadata_probe_only_no_reuse_clearance",
