@@ -58,6 +58,11 @@ CANDIDATES = (
     ("Oil & Gas 360", "https://www.oilandgas360.com/feed/"),
     ("Energy Capital & Power", "https://energycapitalpower.com/feed/"),
     ("World Nuclear News", "https://world-nuclear-news.org/rss"),
+    ("Gas Processing & LNG", "https://www.gasprocessingnews.com/rss/"),
+    ("Pipeline Journal", "https://www.pipeline-journal.net/rss.xml"),
+    ("Hellenic Shipping LNG", "https://www.hellenicshippingnews.com/category/lng/feed/"),
+    ("LNG Global", "https://lngglobal.com/lng-news/feed/"),
+    ("Energy Connects", "https://www.energyconnects.com/feed/"),
     # Staged feeds: connection/volume probe ONLY, not production-enabled or licensed.
     ("POWER Magazine", "https://www.powermag.com/feed/"),
     ("Power Engineering", "https://www.power-eng.com/feed/"),
@@ -70,6 +75,11 @@ CANDIDATES = (
 # Blocking is for adding a DIRECT AUTOMATED source to collection; a public link
 # discovered through a search index remains a source for human verification.
 PROBE_RIGHTS_STATUS = {
+    "Gas Processing & LNG": "metadata_probe_only_no_reuse_clearance",
+    "Pipeline Journal": "metadata_probe_only_no_reuse_clearance",
+    "Hellenic Shipping LNG": "metadata_probe_only_no_reuse_clearance",
+    "LNG Global": "metadata_probe_only_no_reuse_clearance",
+    "Energy Connects": "metadata_probe_only_no_reuse_clearance",
     "Energy Voice": "metadata_probe_only_no_reuse_clearance",
     "Offshore Technology": "now_active_daily_do_not_reprobe",
     "Power Technology": "now_active_daily_do_not_reprobe",
