@@ -76,6 +76,42 @@ class NewsEngineReadinessTests(unittest.TestCase):
         self.assertFalse(checks["seven_day_operating_pilot"]["pass"])
         self.assertTrue(checks["live_ingestion"]["pass"])
 
+    def test_0400_and_0630_local_scans_cannot_fake_five_early_mornings(self):
+        args=list(everything_ok())
+        history=[]
+        for days in range(5):
+            day=NOW.date()-timedelta(days=days)
+            for hour,minute in ((10,0),(12,30)):  # Nov CST: 04:00 and 06:30
+                instant=datetime.combine(day,datetime.min.time(),timezone.utc).replace(
+                    hour=hour,minute=minute)
+                history.append({"completed_utc":instant.isoformat(),
+                                "feeds_checked":N,"feeds_connected":N,
+                                "scan_state":"healthy"})
+        args[0]["runs"]=history
+        got=evaluate(*args,now=NOW,quality_tests_passed=True)
+        check=next(c for c in got["technical_checks"]
+                   if c["id"]=="seven_day_operating_pilot")
+        self.assertFalse(check["pass"])
+        self.assertEqual(check["observed"]["good_runs"],10)
+        self.assertEqual(check["observed"]["before_0630_CT_days"],0)
+
+    def test_0629_local_completion_counts_but_0630_does_not(self):
+        args=list(everything_ok())
+        args[0]["runs"]=[]
+        for days in range(5):
+            day=NOW.date()-timedelta(days=days)
+            for hour,minute in ((12,29),(13,0)):  # Nov CST: 06:29 and 07:00
+                instant=datetime.combine(day,datetime.min.time(),timezone.utc).replace(
+                    hour=hour,minute=minute)
+                args[0]["runs"].append({"completed_utc":instant.isoformat(),
+                                         "feeds_checked":N,"feeds_connected":N,
+                                         "scan_state":"healthy"})
+        got=evaluate(*args,now=NOW,quality_tests_passed=True)
+        check=next(c for c in got["technical_checks"]
+                   if c["id"]=="seven_day_operating_pilot")
+        self.assertEqual(check["observed"]["before_0630_CT_days"],5)
+        self.assertTrue(check["pass"])
+
     def test_google_index_can_have_million_links_but_not_fill_lng_independent_reporters(self):
         args=list(everything_ok())
         args[2]["beat_health"]["LNG"]["independent_editorial_publisher_count"]=1
