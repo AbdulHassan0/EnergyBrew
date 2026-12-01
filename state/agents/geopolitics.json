@@ -16,10 +16,29 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
-  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
+  "snapshot_sha": "6c3bee504c90b922bb88c8c110d1c2ca6b48e557",
+  "generated_utc": "2026-12-01T03:11:00.780824+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
+    {
+      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-11-30T18:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 101,
+      "sector_signals": [],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
     {
       "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
@@ -40,7 +59,7 @@
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "publisher_dated_count": 1,
+  "publisher_dated_count": 2,
   "index_only_review": [
     {
       "title": "US destroys Iranian mine-laying drone in Strait of Hormuz",
@@ -127,43 +146,43 @@
   "regulatory_date_only_review": [],
   "source_health": {
     "European Commission DG Energy": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
-      "newest_feed_published_utc": "2026-11-25T23:00:00+00:00",
-      "publication_age_hours": 124.2,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-29T23:00:00+00:00",
+      "publication_age_hours": 28.2,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
-      "newest_feed_published_utc": "2026-11-30T15:30:00+00:00",
-      "publication_age_hours": 11.7,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-01T01:00:00+00:00",
+      "publication_age_hours": 2.2,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Energy News": {
-      "state": "last_scan_failed",
+      "state": "rate_limited",
       "last_success_age_hours": 146.3,
       "newest_feed_published_utc": "2026-11-24T15:38:31+00:00",
       "publication_age_hours": 155.5,
       "last_success_utc": "2026-11-25T00:52:03.757060+00:00",
-      "rate_limit_cooldown_until_utc": null
+      "rate_limit_cooldown_until_utc": "2026-12-01T09:09:14.835585+00:00"
     },
     "DOE Energy News": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-11-20T22:49:34+00:00",
-      "publication_age_hours": 244.3,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "publication_age_hours": 244.4,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Hydrocarbons Releases": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-11-04T05:00:00+00:00",
       "publication_age_hours": 646.2,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -181,17 +200,17 @@
       "state": "attempted_no_success"
     },
     "geo_energy_conflict": {
-      "last_attempt_utc": "2026-11-24T14:58:13.452794+00:00",
+      "last_attempt_utc": "2026-12-01T03:09:16.922732+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
       "hours_since_success": 288.5,
       "state": "old_query_success"
     }
   },
-  "global_discovery_cooldown_until_utc": "2026-11-30T17:12:38.985293+00:00",
-  "sector_leads_examined": 303,
+  "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
+  "sector_leads_examined": 307,
   "excluded_reason_counts": {
     "outside_research_window": 272,
-    "editorial_review_required": 25,
+    "editorial_review_required": 28,
     "insufficient_origin_evidence": 1
   },
   "potential_same_event_duplicates": 0,

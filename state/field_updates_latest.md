@@ -1,25 +1,25 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: fca5c74631e98870ffdbd1e555d548ebc6a84e59
+News snapshot: 6c3bee504c90b922bb88c8c110d1c2ca6b48e557
 
 ## Natural Gas
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [El Niño Is Spoiling the Party for Natural Gas Bulls](https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Natural Gas Annual](http://www.eia.gov/naturalgas/annual) — EIA What's New; publisher_feed_publication_time
+- [Natural Gas Monthly](http://www.eia.gov/naturalgas/monthly) — EIA What's New; publisher_feed_publication_time
 
 ## LNG
 
 - [China Cuts LNG Imports as High Global Gas Prices Bite](https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises](https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [UK National Grid Plans $15.7 Billion Investment in Power Distribution](https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
 - [Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota](https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -27,6 +27,6 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.

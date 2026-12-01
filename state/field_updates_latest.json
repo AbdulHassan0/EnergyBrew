@@ -1,11 +1,30 @@
 {
-  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
-  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
+  "generated_utc": "2026-12-01T03:11:00.780824+00:00",
+  "snapshot_sha": "6c3bee504c90b922bb88c8c110d1c2ca6b48e557",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
   "edition_candidate_cap": 18,
   "edition_research_candidates": [
+    {
+      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+      "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-01T00:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 53,
+      "sector_signals": [],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
     {
       "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
@@ -24,6 +43,27 @@
         "commodity_price"
       ],
       "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 64,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
@@ -52,68 +92,123 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
       "category": "Geopolitics",
       "original_primary_sector": "Geopolitics",
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "origin": "official_rss",
       "domain": "oilprice.com",
-      "observed_time_utc": "2026-11-30T11:30:00+00:00",
-      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
+      "observed_time_utc": "2026-11-30T18:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 98,
+      "priority_score": 101,
       "sector_signals": [],
       "agent": "geopolitics",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "category": "LNG",
-      "original_primary_sector": "LNG",
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
+      "title": "Natural Gas Annual",
+      "url": "http://www.eia.gov/naturalgas/annual",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "EIA What's New",
+      "source_class": "official_agency",
       "origin": "official_rss",
-      "domain": "oilprice.com",
-      "observed_time_utc": "2026-11-29T22:00:00+00:00",
-      "first_collector_observed_utc": "2026-11-29T22:43:42.344689+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
+      "domain": "www.eia.gov",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "publisher_feed_publication_time",
       "publisher_time_verified": true,
-      "priority_score": 47,
+      "priority_score": 52,
       "sector_signals": [],
-      "agent": "lng",
+      "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-      "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
+      "title": "Natural Gas Monthly",
+      "url": "http://www.eia.gov/naturalgas/monthly",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "EIA What's New",
+      "source_class": "official_agency",
       "origin": "official_rss",
-      "domain": "oilprice.com",
-      "observed_time_utc": "2026-11-30T06:35:00+00:00",
-      "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
+      "domain": "www.eia.gov",
+      "observed_time_utc": "2026-11-30T05:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "publisher_feed_publication_time",
       "publisher_time_verified": true,
-      "priority_score": 79,
-      "sector_signals": [
-        "sector_priority_1",
-        "sector_priority_2"
-      ],
-      "agent": "oil",
+      "priority_score": 52,
+      "sector_signals": [],
+      "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
   ],
   "category_updates": {
-    "Natural Gas": [],
+    "Natural Gas": [
+      {
+        "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+        "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+        "category": "Natural Gas",
+        "original_primary_sector": "Natural Gas",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "domain": "oilprice.com",
+        "observed_time_utc": "2026-12-01T00:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 53,
+        "sector_signals": [],
+        "agent": "natural_gas",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      },
+      {
+        "title": "Natural Gas Annual",
+        "url": "http://www.eia.gov/naturalgas/annual",
+        "category": "Natural Gas",
+        "original_primary_sector": "Natural Gas",
+        "source": "EIA What's New",
+        "source_class": "official_agency",
+        "origin": "official_rss",
+        "domain": "www.eia.gov",
+        "observed_time_utc": "2026-11-30T05:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+        "time_basis": "publisher_feed_publication_time",
+        "publisher_time_verified": true,
+        "priority_score": 52,
+        "sector_signals": [],
+        "agent": "natural_gas",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      },
+      {
+        "title": "Natural Gas Monthly",
+        "url": "http://www.eia.gov/naturalgas/monthly",
+        "category": "Natural Gas",
+        "original_primary_sector": "Natural Gas",
+        "source": "EIA What's New",
+        "source_class": "official_agency",
+        "origin": "official_rss",
+        "domain": "www.eia.gov",
+        "observed_time_utc": "2026-11-30T05:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+        "time_basis": "publisher_feed_publication_time",
+        "publisher_time_verified": true,
+        "priority_score": 52,
+        "sector_signals": [],
+        "agent": "natural_gas",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      }
+    ],
     "LNG": [
       {
         "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
@@ -135,28 +230,31 @@
         "agent": "lng",
         "source_facts_verified": false,
         "editorial_status": "unapproved_research_lead"
-      },
+      }
+    ],
+    "Power & Electricity": [
       {
-        "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-        "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-        "category": "LNG",
-        "original_primary_sector": "LNG",
+        "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+        "category": "Power & Electricity",
+        "original_primary_sector": "Power & Electricity",
         "source": "OilPrice.com News",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "domain": "oilprice.com",
-        "observed_time_utc": "2026-11-29T22:00:00+00:00",
-        "first_collector_observed_utc": "2026-11-29T22:43:42.344689+00:00",
+        "observed_time_utc": "2026-11-30T18:30:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 47,
-        "sector_signals": [],
-        "agent": "lng",
+        "priority_score": 64,
+        "sector_signals": [
+          "material_capacity"
+        ],
+        "agent": "power",
         "source_facts_verified": false,
         "editorial_status": "unapproved_research_lead"
       }
     ],
-    "Power & Electricity": [],
     "Oil & Energy": [
       {
         "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
@@ -181,46 +279,24 @@
         "agent": "oil",
         "source_facts_verified": false,
         "editorial_status": "unapproved_research_lead"
-      },
-      {
-        "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-        "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-        "category": "Oil & Energy",
-        "original_primary_sector": "Oil & Energy",
-        "source": "OilPrice.com News",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "domain": "oilprice.com",
-        "observed_time_utc": "2026-11-30T06:35:00+00:00",
-        "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
-        "time_basis": "specialist_publisher_rss_timestamp",
-        "publisher_time_verified": true,
-        "priority_score": 79,
-        "sector_signals": [
-          "sector_priority_1",
-          "sector_priority_2"
-        ],
-        "agent": "oil",
-        "source_facts_verified": false,
-        "editorial_status": "unapproved_research_lead"
       }
     ],
     "Infrastructure & Investment": [],
     "Geopolitics": [
       {
-        "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+        "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
         "category": "Geopolitics",
         "original_primary_sector": "Geopolitics",
         "source": "OilPrice.com News",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "domain": "oilprice.com",
-        "observed_time_utc": "2026-11-30T11:30:00+00:00",
-        "first_collector_observed_utc": "2026-11-30T15:42:38.891676+00:00",
+        "observed_time_utc": "2026-11-30T18:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 98,
+        "priority_score": 101,
         "sector_signals": [],
         "agent": "geopolitics",
         "source_facts_verified": false,
@@ -229,38 +305,34 @@
     ]
   },
   "per_category_counts": {
-    "Natural Gas": 0,
-    "LNG": 2,
-    "Power & Electricity": 0,
-    "Oil & Energy": 2,
+    "Natural Gas": 3,
+    "LNG": 1,
+    "Power & Electricity": 1,
+    "Oil & Energy": 1,
     "Infrastructure & Investment": 0,
     "Geopolitics": 1
   },
   "agent_activity": {
     "Natural Gas": {
-      "publisher_dated": 0,
+      "publisher_dated": 3,
       "discovery_review": 0,
-      "issuer_claims_review": 0,
-      "regulatory_review": 0,
-      "gaps": [
-        "no_qualifying_publisher_dated_story",
-        "direct_source_coverage_incomplete"
-      ]
-    },
-    "LNG": {
-      "publisher_dated": 2,
-      "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "gaps": []
     },
-    "Power & Electricity": {
-      "publisher_dated": 0,
-      "discovery_review": 4,
+    "LNG": {
+      "publisher_dated": 2,
+      "discovery_review": 5,
       "issuer_claims_review": 1,
       "regulatory_review": 0,
+      "gaps": []
+    },
+    "Power & Electricity": {
+      "publisher_dated": 1,
+      "discovery_review": 4,
+      "issuer_claims_review": 2,
+      "regulatory_review": 0,
       "gaps": [
-        "no_qualifying_publisher_dated_story",
         "direct_source_coverage_incomplete"
       ]
     },
@@ -274,7 +346,7 @@
     "Infrastructure & Investment": {
       "publisher_dated": 0,
       "discovery_review": 1,
-      "issuer_claims_review": 0,
+      "issuer_claims_review": 1,
       "regulatory_review": 0,
       "gaps": [
         "no_qualifying_publisher_dated_story",
@@ -282,7 +354,7 @@
       ]
     },
     "Geopolitics": {
-      "publisher_dated": 1,
+      "publisher_dated": 2,
       "discovery_review": 4,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
@@ -294,12 +366,11 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "oilprice.com": 5
+    "oilprice.com": 5,
+    "www.eia.gov": 2
   },
-  "publisher_concentration_warning": "A single publisher supplies at least 75% of selected stories; source diversity and corroboration require editorial review",
+  "publisher_concentration_warning": null,
   "missing_primary_beats": [
-    "Natural Gas",
-    "Power & Electricity",
     "Infrastructure & Investment"
   ]
 }

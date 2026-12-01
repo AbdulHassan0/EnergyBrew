@@ -18,11 +18,33 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "fca5c74631e98870ffdbd1e555d548ebc6a84e59",
-  "generated_utc": "2026-12-01T03:09:12.592839+00:00",
+  "snapshot_sha": "6c3bee504c90b922bb88c8c110d1c2ca6b48e557",
+  "generated_utc": "2026-12-01T03:11:00.780824+00:00",
   "status": "independent_metadata_research_only_unapproved",
-  "publisher_dated_candidates": [],
-  "publisher_dated_count": 0,
+  "publisher_dated_candidates": [
+    {
+      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-11-30T18:30:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:14.835585+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 64,
+      "sector_signals": [
+        "material_capacity"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    }
+  ],
+  "publisher_dated_count": 1,
   "index_only_review": [
     {
       "title": "Data center boom strains Paris region’s power grid, raises pollution concerns: Report",
@@ -115,6 +137,34 @@
   ],
   "issuer_claims_review": [
     {
+      "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+      "url": "https://finance.yahoo.com/energy/articles/tgi-solar-power-group-announces-211500380.html",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Press Release Feed",
+      "source_class": "unclassified",
+      "origin": "company_announcement",
+      "domain": "finance.yahoo.com",
+      "observed_time_utc": "2026-11-30T21:15:00+00:00",
+      "first_collector_observed_utc": "2026-12-01T03:09:36.720597+00:00",
+      "time_basis": "third_party_release_feed_date_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 61,
+      "sector_signals": [
+        "sector_priority_2"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "TGI Solar Power Group Announces Pre-Launch of TGI GRIDNEXUS(TM), a Two-Sided Verified B2B Marketplace for Power Generation, Energy Storage and Infrastructure Sourcing",
+          "url": "https://www.newswire.com/news/tgi-solar-power-group-announces-pre-launch-of-tgi-gridnexus-a-two-22911581",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
+    },
+    {
       "title": "Why Australia’s Electricity Grid Is Waiting on Factories, Not Policy",
       "url": "https://news.marketersmedia.com/why-australias-electricity-grid-is-waiting-on-factories-not-policy/89211163",
       "category": "Power & Electricity",
@@ -137,59 +187,59 @@
   "regulatory_date_only_review": [],
   "source_health": {
     "EIA What's New": {
-      "state": "not_observed",
-      "last_success_age_hours": null,
-      "newest_feed_published_utc": null,
-      "publication_age_hours": null,
-      "last_success_utc": null,
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-30T05:00:00+00:00",
+      "publication_age_hours": 22.2,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "ISO New England Newswire": {
-      "state": "not_observed",
-      "last_success_age_hours": null,
-      "newest_feed_published_utc": null,
-      "publication_age_hours": null,
-      "last_success_utc": null,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-23T15:02:11+00:00",
+      "publication_age_hours": 180.1,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "PJM Inside Lines": {
-      "state": "last_scan_failed",
-      "last_success_age_hours": 28.4,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-11-23T18:31:53+00:00",
-      "publication_age_hours": 176.6,
-      "last_success_utc": "2026-11-29T22:43:41.394637+00:00",
+      "publication_age_hours": 176.7,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Utility Dive News": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
-      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
-      "publication_age_hours": 17.2,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-30T16:37:21+00:00",
+      "publication_age_hours": 10.6,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
-      "newest_feed_published_utc": "2026-11-27T14:00:00+00:00",
-      "publication_age_hours": 85.2,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-30T14:00:00+00:00",
+      "publication_age_hours": 13.2,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "DOE Grid Deployment": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-10-30T14:42:15+00:00",
-      "publication_age_hours": 756.4,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "publication_age_hours": 756.5,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "US NRC Nuclear News": {
-      "state": "stale_poll_history",
-      "last_success_age_hours": 11.4,
-      "newest_feed_published_utc": "2026-11-25T10:00:00+00:00",
-      "publication_age_hours": 137.2,
-      "last_success_utc": "2026-11-30T15:42:34.168698+00:00",
+      "state": "recent_publisher_activity",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-11-30T10:00:00+00:00",
+      "publication_age_hours": 17.2,
+      "last_success_utc": "2026-12-01T03:09:14.835585+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -213,15 +263,14 @@
       "state": "attempted_no_success"
     }
   },
-  "global_discovery_cooldown_until_utc": "2026-11-30T17:12:38.985293+00:00",
-  "sector_leads_examined": 349,
+  "global_discovery_cooldown_until_utc": "2026-12-01T06:09:16.922732+00:00",
+  "sector_leads_examined": 361,
   "excluded_reason_counts": {
-    "outside_research_window": 278,
-    "below_materiality_threshold": 65
+    "below_materiality_threshold": 74,
+    "outside_research_window": 278
   },
   "potential_same_event_duplicates": 0,
   "gaps": [
-    "no_qualifying_publisher_dated_story",
     "direct_source_coverage_incomplete"
   ],
   "model_used": false,
