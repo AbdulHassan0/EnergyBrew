@@ -78,8 +78,10 @@ def evaluate(rss_state,latest_scan,coverage,agents,google,*,now=None,
             row.get("scan_state")=="healthy"):
             runs.append(completed)
     days={x.astimezone(ZONE).date().isoformat() for x in runs}
+    # Morning reliability is measured by ACTUAL source completion in the
+    # collection window, not a 04:00 source scan or a 06:30 late finish.
     morning_days={x.astimezone(ZONE).date().isoformat() for x in runs
-                  if tod(4,0) <= x.astimezone(ZONE).time().replace(tzinfo=None) < tod(6,31)}
+                  if tod(5,5) <= x.astimezone(ZONE).time().replace(tzinfo=None) < tod(6,30)}
     enough=(len(runs)>=MIN_STABLE_RUNS and
             len(days)>=MIN_STABLE_DAYS and len(morning_days)>=MIN_STABLE_DAYS)
     check(checks,"seven_day_operating_pilot",enough,
