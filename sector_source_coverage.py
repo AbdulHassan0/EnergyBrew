@@ -1,0 +1,195 @@
+"""Six-sector DAILY publisher source gap audit (not a count of global events).
+
+Independent of RSS HTTP connectivity. Reports publisher-dated, collector-seen
+and headline-only research candidates; never promotes index-only, date-only,
+retired, data-product or unverified company announcements to daily news.
+"""
+from __future__ import annotations
+import argparse
+import json
+import re
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+from source_catalog import (DAILY_SOURCES, REFERENCE_SOURCES, PARKED_SOURCES,
+                            SOURCE_CANDIDATES, SECTOR_SOURCE_PLAN,
+                            SECTOR_MIN_INDEPENDENT_PUBLISHERS)
+
+INFRASTRUCTURE_ACTION = re.compile(
+    r"\b(?:pipeline (?:expansion|construction|project|capacity|approval)"
+    r"|transmission (?:line|project|plan|upgrade|expansion)"
+    r"|substation|interconnection|in.service date|infrastructure "
+    r"(?:investment|project|construction)|final investment decision"
+    r"|energy (?:project|facility) (?:financing|investment))\b",re.I)
+
+
+def utc(value):
+    if not isinstance(value,str):
+        return None
+    try:
+        val=datetime.fromisoformat(value.replace("Z","+00:00"))
+        return val.astimezone(timezone.utc) if val.tzinfo else None
+    except ValueError:
+        return None
+
+
+def sector_labels(row):
+    beat=row.get("category")
+    names=([beat] if beat in SECTOR_SOURCE_PLAN else [])
+    if (beat in ("Natural Gas", "LNG", "Power & Electricity", "Oil & Energy",
+                 "Cross-sector") and INFRASTRUCTURE_ACTION.search(
+                     row.get("title",""))):
+        names.append("Infrastructure & Investment")
+    return sorted(set(names))
+
+
+def audit(state, scan, *, now=None):
+    now=now or utc(scan.get("completed_utc")) or utc(scan.get("run_utc"))
+    if not isinstance(now,datetime) or now.utcoffset() is None:
+        raise ValueError("Need aware real scan cutoff")
+    now=now.astimezone(timezone.utc)
+    horizon=now-timedelta(hours=24)
+    allowed=set(dict(DAILY_SOURCES))
+    per_beat={beat:[] for beat in SECTOR_SOURCE_PLAN}
+    bad=Counter()
+    sources={}
+    for row in scan.get("sources",[]):
+        if row.get("source") not in allowed:
+            continue
+        stamp=utc(row.get("newest_feed_published_utc"))
+        sources[row["source"]]={
+            "connected":row.get("connected") is True,
+            "last_http_status":row.get("http_status") or row.get("last_http_status"),
+            "newest_publisher_item_utc":row.get("newest_feed_published_utc"),
+            "published_within_48h":bool(stamp and horizon-timedelta(hours=24)<=stamp<=now),
+            "feed_links_48h":row.get("fresh",0),
+            "eligible_editorial_feed_entries_48h":row.get("relevant",0),
+            "error":row.get("error"),
+        }
+    seen=set()
+    for row in state.get("articles",[]):
+        if not isinstance(row,dict):
+            continue
+        source=row.get("source")
+        if source not in allowed:
+            bad["not_daily_source"]+=1
+            continue
+        if row.get("source_role") in (
+            "official_data_product_notification", "reference_only_not_daily"):
+            bad["noneditorial_source_role"]+=1
+            continue
+        if row.get("published_precision","timestamp")!="timestamp" or row.get("editorial_candidate") is not True:
+            bad["not_eligible_timestamped_editorial"]+=1
+            continue
+        published=utc(row.get("published_utc"))
+        first=utc(row.get("first_collector_observed_utc") or row.get("first_collected_utc"))
+        if not published or not horizon<=published<=now:
+            bad["outside_pubdate_window"]+=1
+            continue
+        if first is None or first>now:
+            bad["not_proven_observed_before_cutoff"]+=1
+            continue
+        url=row.get("url")
+        if not isinstance(url,str) or not url.startswith("https://") and not url.startswith("http://"):
+            bad["invalid_link"]+=1
+            continue
+        if url in seen:
+            bad["duplicate_url"]+=1
+            continue
+        seen.add(url)
+        safe={
+            "title":row.get("title","")[:300],
+            "url":url,"source":source,
+            "domain":urlsplit(url).hostname or "",
+            "published_utc":published.isoformat(),
+            "category":row.get("category"),
+            "original_collector_observation_utc":first.isoformat(),
+            "source_facts_verified":False,"editorial_approved":False,
+        }
+        for beat in sector_labels(row):
+            per_beat[beat].append(safe)
+    beats={}
+    for beat in SECTOR_SOURCE_PLAN:
+        rows=per_beat[beat]
+        pub=sorted({r["source"] for r in rows})
+        domain=sorted({r["domain"] for r in rows})
+        state_code=("no_recent_qualified_direct_story" if not rows else
+                    "single_publisher_dependency" if len(pub)<SECTOR_MIN_INDEPENDENT_PUBLISHERS
+                    else "publisher_diverse_research_only")
+        beats[beat]={
+            "status":state_code,
+            "publisher_dated_leads_24h":len(rows),
+            "observed_source_count":len(pub),
+            "observed_sources":pub,
+            "distinct_domains":domain,
+            "configured_daily_source_targets":list(SECTOR_SOURCE_PLAN[beat]),
+            "missing_target_sources":sorted(set(SECTOR_SOURCE_PLAN[beat])-set(pub)),
+            "candidate_links":sorted(rows,key=lambda x:x["published_utc"],reverse=True)[:10],
+            "coverage_proven":False,
+        }
+    return {
+        "generated_utc":now.isoformat(),
+        "status":"insufficient_for_six_field_daily_brief" if any(
+            r["status"]!="publisher_diverse_research_only" for r in beats.values()
+        ) else "diverse_research_inputs_not_fact_checked",
+        "feed_connection_successes":sum(x["connected"] for x in sources.values()),
+        "daily_feeds_configured":len(DAILY_SOURCES),
+        "weekly_reference_feeds":len(REFERENCE_SOURCES),
+        "parked_rate_limited_feeds":list(PARKED_SOURCES),
+        "staged_source_candidates":list(SOURCE_CANDIDATES),
+        "source_health":sources,
+        "beat_health":beats,
+        "beat_gaps":{beat:val["status"] for beat,val in beats.items()
+                     if val["status"]!="publisher_diverse_research_only"},
+        "excluded_reason_counts":dict(bad),
+        "independently_verified_source_facts":0,
+        "newsletter_sent":False,
+        "note":"Daily publisher-date leads are research only. Official context, notices, index-only links and parked feeds do NOT count as independent daily journalism.",
+    }
+
+
+def report(result, output):
+    output=Path(output)
+    output.mkdir(parents=True,exist_ok=True)
+    (output/"sector_source_coverage.json").write_text(
+        json.dumps(result,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    lines=["# EnergyBrew six-field source diversity audit","",
+           "As of "+result["generated_utc"]+" (UTC). Research only; no editorial approval.",
+           "**"+result["status"]+"**","",
+           "Daily feeds: "+str(result["daily_feeds_configured"]) +
+           "; reference-only: "+str(result["weekly_reference_feeds"]) +
+           "; parked rate-limited: "+str(len(result["parked_rate_limited_feeds"])),"",
+           "| Beat | Qualified 24h links | Independent feeds | Gate |",
+           "|---|---:|---:|---|"]
+    for beat,v in result["beat_health"].items():
+        lines.append(f"| {beat} | {v['publisher_dated_leads_24h']} | {v['observed_source_count']} | {v['status']} |")
+    lines+=["","Qualified feeds are **not proof of complete coverage**. The gate is publisher diversity of observed eligible records, not whether their RSS returned HTTP 200.",
+            "Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.",
+            "A sector with zero qualifying links is an OBSERVED GAP, not proof that no major news occurred.",
+            "", "## Publisher RSS health", "",
+            "| Feed | Connected | Eligible entries/48h | Latest publisher item |",
+            "|---|---|---:|---|"]
+    for source,data in result["source_health"].items():
+        lines.append(f"| {source} | {data['connected']} | {data['eligible_editorial_feed_entries_48h']} | {data['newest_publisher_item_utc'] or 'unavailable'} |")
+    (output/"sector_source_coverage.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+
+def main(argv=None):
+    p=argparse.ArgumentParser()
+    p.add_argument("--rss",type=Path,default=Path("state/articles.json"))
+    p.add_argument("--scan",type=Path,default=Path("output/collector/latest.json"))
+    p.add_argument("--output",type=Path,default=Path("output/sector_coverage"))
+    args=p.parse_args(argv)
+    state=json.loads(args.rss.read_text(encoding="utf-8"))
+    scan=json.loads(args.scan.read_text(encoding="utf-8"))
+    result=audit(state,scan)
+    report(result,args.output)
+    print(json.dumps({"status":result["status"],
+                      "beat_gaps":result["beat_gaps"],
+                      "daily_feeds":result["daily_feeds_configured"]},indent=2))
+    return 0 # Missing category coverage is reported, not papered over as test failure.
+
+
+if __name__=="__main__":
+    raise SystemExit(main())
