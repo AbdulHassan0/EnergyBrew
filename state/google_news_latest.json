@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-12-01T05:42:02.546075+00:00",
-  "completed_utc": "2026-12-01T05:42:09.206778+00:00",
-  "status": "degraded_research",
-  "feeds_connected": 4,
+  "run_utc": "2026-12-01T05:42:28.159329+00:00",
+  "completed_utc": "2026-12-01T05:42:28.162603+00:00",
+  "status": "failed_or_cooldown",
+  "feeds_connected": 0,
   "feeds_configured": 6,
-  "urls_new_to_state": 28,
+  "urls_new_to_state": 0,
   "stored_index_urls": 355,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
@@ -41,46 +41,48 @@
   "source_checks": [
     {
       "beat": "Natural Gas",
-      "connected": true,
-      "url_count": 60,
-      "high_signal": 55,
-      "rejected": {
-        "beat_cap": 1
-      },
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     },
     {
       "beat": "LNG",
-      "connected": true,
-      "url_count": 39,
-      "high_signal": 37,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     },
     {
       "beat": "Power & Electricity",
-      "connected": true,
-      "url_count": 49,
-      "high_signal": 40,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     },
     {
       "beat": "Oil & Energy",
-      "connected": true,
-      "url_count": 60,
-      "high_signal": 48,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     },
     {
       "beat": "Infrastructure & Investment",
       "connected": false,
       "url_count": 0,
       "high_signal": 0,
-      "error": "HTTP 429",
-      "provider_backoff_until_utc": "2026-12-01T13:42:02.546075+00:00",
-      "skipped_remaining_queries": true
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-01T13:42:02.546075+00:00"
     },
     {
       "beat": "Geopolitics",
