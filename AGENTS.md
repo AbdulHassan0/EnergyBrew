@@ -1,8 +1,16 @@
 # EnergyBrew — active development scope
 
-## Binding user instruction (November 18, 2026)
+## Binding user instruction (December 1, 2026)
 
-**WORK ON NEWS COLLECTION AND NEWS LOGIC ONLY.** Do not start, modify, or refactor the frontend, newsletter design, newsletter publishing, email delivery, subscriber features, monetization, marketing, or unrelated product work until the user expressly gives permission.
+The prior news-collection-only restriction is superseded by express user authorization. In addition to the previously permitted news engineering work, the approved Reviewer integration scope includes `review_pipeline.py`, `review_adapters.py`, `reviewer.py`, `morning_review.py`, `site_builder.py`, `newsletter.py`, `frontend/*`, workflows, and new modules `evidence_fetch.py` and `brief_writer.py`. Work must follow the approved gate order; no next gate may begin without the user's explicit `Approved, proceed` reply. Frontend and newsletter rendering changes are deferred until after the Gate 7 live preview run. Gate 1 also authorizes creation of `GATE_REPORT.md`; later gates authorize their specified tests and private-store configuration. Unrelated product work remains outside scope.
+
+### Five binding prohibitions
+
+1. No subscriber sends.
+2. No enabling paid services.
+3. No removing `public_collector_guard`.
+4. No bypassing paywalls or source restrictions; Rigzone and Oil & Gas Journal remain blocked.
+5. No storing article bodies in the public repository.
 
 Permitted work: public-source discovery, feed/API vetting, live collection, resilient scheduling, safe state, rate-limit and error handling, ranking, classification, deduplication, source/date provenance, news relevance and accuracy, measured coverage, CI tests, false positives/negatives, telemetry, and operational reliability.
 
@@ -25,7 +33,7 @@ Permitted work: public-source discovery, feed/API vetting, live collection, resi
 4. Improve precision/recall with adversarial headline tests, source diversity, and transparent rankings.
 5. Keep user-visible reports honest about source limitations, date basis and rights.
 
-This file guides future engineering and is not a promise of unrequested background work. Only the user's express approval can lift the news-only scope.
+This file guides future engineering and is not a promise of unrequested background work. Only the user's express approval can change the active scope or release a subsequent gate.
 
 ## Six independent sector research agents
 
