@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - "newsletter.py"
+      - "review_pipeline.py"
+      - "review_adapters.py"
+      - "reviewer.py"
+      - "evidence_fetch.py"
+      - "editorial/evidence_sources.json"
       - "cutoff_desk.py"
       - "pilot_audit.py"
       - "brief_compiler.py"
@@ -68,48 +73,32 @@ jobs:
         if: steps.window.outputs.run == 'yes'
         run: |
           python cutoff_desk.py --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --output latest-state/cutoff_desk.json --zone America/Chicago
+      - name: Run private Reviewer in preview mode only
+        if: steps.window.outputs.run == 'yes'
+        env:
+          CI: "true"
+        run: |
+          python review_pipeline.py preview --desk latest-state/cutoff_desk.json --out "$RUNNER_TEMP/energybrew-review" --reviewer-model ""
+      - name: Export only non-sensitive review status
+        if: steps.window.outputs.run == 'yes'
+        run: |
           mkdir -p output/newsletter
-          cp latest-state/cutoff_desk.json output/newsletter/MORNING_CUTOFF_DESK.json
-      - name: Make complete source-evidence packet for authoring future briefs
-        if: steps.window.outputs.run == 'yes'
-        run: |
-          python morning_evidence.py --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --output output/newsletter/MORNING_SOURCE_EVIDENCE.json --zone America/Chicago
-      - name: Supply original-authority watch as separate pre-cutoff editorial review
-        if: steps.window.outputs.run == 'yes'
-        run: |
-          python official_event_handoff.py --events latest-state/official_events_latest.json --output output/newsletter/OFFICIAL_AUTHORITY_REVIEW.json --zone America/Chicago
-          echo "Original-source actions are review-only; NOT independent publisher news." >> "$GITHUB_STEP_SUMMARY"
-      - name: Preserve collected source headlines for the editor
-        if: steps.window.outputs.run == 'yes'
-        run: |
-          python newsletter.py prepare --desk latest-state/cutoff_desk.json --out output/newsletter/review_queue.json
-      - name: Render fully written pilot email when today's curated issue exists
-        if: steps.window.outputs.run == 'yes'
-        run: |
-          # Source summaries are authored from publisher articles, not from
-          # headline-only templates. Do not make placeholder emails for dates
-          # without content.
-          TODAY="$(TZ=America/Chicago date +%F)"
-          PILOT=""
-          if test -f "newsletter/briefs/${TODAY}.json"; then
-            # Compile only source-backed, already-authored briefs.
-            python brief_compiler.py --desk latest-state/cutoff_desk.json --briefs "newsletter/briefs/${TODAY}.json" --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --out output/newsletter/COMPILED_PILOT.json
-            PILOT=output/newsletter/COMPILED_PILOT.json
-          elif test -f "newsletter/pilots/${TODAY}.json"; then
-            PILOT="newsletter/pilots/${TODAY}.json"
-          fi
-          if test -n "$PILOT"; then
-            python pilot_audit.py --pilot "$PILOT" --desk latest-state/cutoff_desk.json --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --output output/newsletter/PILOT_QUALITY_REPORT.json
-            python newsletter.py pilot-preview --edition "$PILOT" --html output/newsletter/PILOT_email_preview.html --text output/newsletter/PILOT_email_preview.txt
-            sed -n '1,38p' output/newsletter/PILOT_QUALITY_REPORT.md >> "$GITHUB_STEP_SUMMARY"
-            echo "PILOT preview generated with complete copy; NO email sent." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "No source-backed complete brief bank for ${TODAY}; research queue only, no fake summaries." >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Archive unapproved draft; NEVER email or publish
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"energybrew-review"
+          decision=json.loads((root/"decision.json").read_text())
+          review=json.loads((root/"review.json").read_text())
+          assert decision["mode"]=="preview" and decision["sent"] is False and decision["forced"] is False
+          status={"mode":"preview","verdict":review["verdict"],"category_status":review["category_status"],
+                  "scores":{k:v["score"] for k,v in review["scores"].items()},
+                  "draft_model_calls":decision["draft_model_calls"],"reviewer_model_calls":decision["reviewer_model_calls"],"sent":False}
+          Path("output/newsletter/status.json").write_text(json.dumps(status,indent=2))
+          PY
+      - name: Archive preview status only
         if: steps.window.outputs.run == 'yes'
         uses: actions/upload-artifact@v4
         with:
-          name: energybrew-editorial-draft-unapproved
-          path: output/newsletter/
+          name: energybrew-editorial-preview-status
+          path: output/newsletter/status.json
           retention-days: 7
