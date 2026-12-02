@@ -50,6 +50,18 @@ class FetchTests(unittest.TestCase):
         self.assertGreaterEqual(replay.calls[1][1] - replay.calls[0][1], 2)
         validate_record(record)
 
+
+    def test_sentence_end_unit_and_invalid_numeric_tokens(self):
+        from evidence_fetch import _numbers, _Page, _extract
+        page = _Page()
+        page.feed("<main><p>Reported gas supply reached 10 Bcf/d.</p>"
+                  "<p>Additional synthetic background is intentionally long enough "
+                  "to support the bounded extraction policy without copying the page.</p></main>")
+        facts = _extract(page, ORIGINAL)
+        self.assertEqual(facts[0]["numbers"], [{"value": "10", "unit": "Bcf/d"}])
+        for bad in ("5.2.3", "10.5x"):
+            self.assertFalse(any(n["unit"] for n in _numbers(bad)))
+
     def test_paywall(self):
         replay = Replay("paywall")
         fetcher = replay.fetcher()
