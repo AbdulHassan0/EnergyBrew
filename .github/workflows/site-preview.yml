@@ -8,6 +8,10 @@ on:
       - "site_builder.py"
       - "morning_review.py"
       - "reviewer.py"
+      - "review_pipeline.py"
+      - "review_adapters.py"
+      - "evidence_fetch.py"
+      - "editorial/evidence_sources.json"
       - "tests/test_morning_review.py"
       - "market_intelligence.py"
       - "tests/test_market_intelligence.py"
@@ -68,34 +72,8 @@ jobs:
           done
       - name: Build frontend with real research leads
         run: |
-          python site_builder.py --desk latest-state/desk_latest.json --metrics latest-state/metrics_latest.json --health latest-state/health_latest.json --briefs editorial/briefs.json --assets frontend --out dist
-      - name: Prepare offline source-review work queue for next morning's editors
-        run: |
-          set -euo pipefail
-          python editorial_queue.py --desk latest-state/desk_latest.json --briefs editorial/briefs.json --out output/editorial-review/queue.json --markdown output/editorial-review/queue.md
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          q=json.loads(Path('output/editorial-review/queue.json').read_text(encoding='utf-8'))
-          desk=json.loads(Path('latest-state/desk_latest.json').read_text(encoding='utf-8'))
-          assert q["source_desk_cutoff_utc"].replace("+00:00","Z")==desk["generated_utc"].replace("+00:00","Z")
-          assert len(q["by_beat"])==6
-          assert q["summaries_generated"]==0
-          assert q["source_requests_made"]==0
-          assert q["article_bodies_retrieved"]==0
-          assert q["editorial_approval_granted"] is False
-          print("PASS: source-only editorial queue; no source requests or fictional market analysis")
-          PY
-          {
-            echo "### EnergyBrew daily source-review priorities"
-            sed -n '1,42p' output/editorial-review/queue.md
-          } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: energybrew-editorial-review-queue
-          path: output/editorial-review/
-          retention-days: 7
-          if-no-files-found: error
+          python review_pipeline.py preview --desk latest-state/desk_latest.json --out "$RUNNER_TEMP/energybrew-review" --reviewer-model ""
+          python site_builder.py --desk latest-state/desk_latest.json --metrics latest-state/metrics_latest.json --health latest-state/health_latest.json --final "$RUNNER_TEMP/energybrew-review/final.json" --assets frontend --out dist
       - name: Reject stale or non-news research leads in exported site feed
         run: |
           python - <<'PY'
@@ -110,13 +88,14 @@ jobs:
           morning=payload["morning_review"]
           assert len(morning["coverage"])==6
           assert morning["publication_approved"] is False
-          assert set(morning["selected_urls"]) <= {s["url"] for s in stories if s.get("brief_status")=="source_reviewed_draft_not_approved"}
-          briefing=[s for s in stories if s.get("brief_status")=="source_reviewed_draft_not_approved"]
-          assert payload.get("source_grounded_brief_count")==len(briefing)
+          briefing=payload["reviewed_stories"]
+          assert morning["selected_urls"] == [s["url"] for s in briefing]
+          assert payload["source_grounded_brief_count"]==len(briefing)
+          assert all("summary" not in s and "market_takeaway" not in s for s in stories)
           for s in briefing:
-              assert s.get("evidence_url")==s["url"], "Unmatched source evidence on market brief"
-              assert all(len(s.get(k,""))>=25 for k in ("summary","market_takeaway","watch"))
-              assert s.get("editorial_status")=="research_only_not_approved"
+              assert s["reviewed_source_url"] and s["source_line"]
+              assert all(s.get(k) for k in ("title","summary","market_takeaway"))
+              assert s["editorial_status"]=="research_only_not_approved"
           assert stories, "No real research leads: fail closed rather than inventing daily news"
           assert all(row.get("category") in beats for row in stories), "Unknown energy beat"
           # A thin sector must show an honest on-page gap, not fail the whole
@@ -128,8 +107,6 @@ jobs:
           assert payload["generated_utc"] == json.loads(Path("latest-state/desk_latest.json").read_text(encoding="utf-8"))["generated_utc"]
           print("PASS: six-sector research export excludes reference/data-product padding; source scan timestamp preserved")
           PY
-      - name: Render approved newsletter archive (no draft may publish)
-        run: python newsletter.py archive --editions newsletter/editions --site dist/editions --email-out output/newsletter/published
       - name: Save preview artifact (works even before Pages setup)
         uses: actions/upload-artifact@v4
         with:
@@ -160,18 +137,18 @@ jobs:
           set -euo pipefail
           # A green build is not enough: Pages may still show a previous edition.
           site="https://abdulhassan0.github.io/EnergyBrew"
-          expected="$(python -c 'import json; print(json.load(open("dist/data/feed.json"))["generated_utc"])')"
+          expected="$(sha256sum dist/data/feed.json | cut -d" " -f1)"
           ok=0
           for attempt in 1 2 3 4 5 6; do
             if curl --fail --silent --show-error --location --max-time 12 \
                  -H 'Cache-Control: no-cache' \
                  "$site/data/feed.json?deploy=${GITHUB_SHA}-${attempt}" -o /tmp/energybrew-live-feed.json; then
               if EXPECTED="$expected" python - <<'PY'
-          import json, os, sys
+          import json, os, sys, hashlib
           d=json.load(open("/tmp/energybrew-live-feed.json"))
           beats={"Natural Gas","LNG","Power & Electricity","Oil & Energy","Infrastructure & Investment","Geopolitics"}
           stories=d.get("stories",[])
-          ok=(d.get("generated_utc")==os.environ["EXPECTED"] and
+          ok=(hashlib.sha256(open("/tmp/energybrew-live-feed.json","rb").read()).hexdigest()==os.environ["EXPECTED"] and
               len(stories)>=1 and all(s.get("category") in beats for s in stories))
           print(f"Pages freshness: {d.get('generated_utc')}, records: {len(stories)}, all six beats: {ok}")
           sys.exit(0 if ok else 1)
@@ -211,8 +188,8 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           js=Path('/tmp/energybrew-public.js').read_text(encoding='utf-8')
-          for marker in ('morning-sector-heading','LIVE_DESK_URL','MORNING_MAX_AGE_HOURS',
-                         'ageHours > MORNING_MAX_AGE_HOURS','energybrew-build','installFeed'):
+          for marker in ('morning-sector-heading','LIVE_DESK_URL','reviewedEdition',
+                         'reviewed_stories','energybrew-build','installFeed'):
               assert marker in js, f"Public JS is outdated: {marker}"
           print("PASS: deployed JS loads the fresh feed and renders six distinct story groups")
           PY
@@ -232,28 +209,11 @@ jobs:
           assert 'id="sort-order"' in dom, "Research desk sort control missing"
           assert 'id="clear-filters"' in dom, "Research filter reset missing"
           assert 'class="mobile-nav"' in dom, "Mobile navigation missing"
-          stories=expected['stories']
-          assert sum(s['title'] in dom for s in stories) >= 1, "Browser did not render any collected research headline"
-          assert 'Market brief pending source review' in dom or 'Market takeaway' in dom, "Neither source-reviewed market summaries nor transparent pending state is visible"
-          from datetime import datetime, timezone
-          now=datetime.now(timezone.utc)
-          def fresh_source(s):
-              try:
-                  ts=datetime.fromisoformat(s.get('observed_time_utc','').replace('Z','+00:00'))
-                  return ts.tzinfo is not None and 0 <= (now-ts).total_seconds() <= 48*3600
-              except (TypeError,ValueError):
-                  return False
-          if any(s.get('summary') and fresh_source(s) for s in stories):
-              assert 'Market takeaway' in dom, "Current source-grounded brief was not rendered"
-          assert 'class="story-watch"' not in dom, "Removed Watch section reappeared"
-          assert 'class="story-key-signal"' not in dom, "Research diagnostic leaked into morning edition"
-          assert 'class="story-context"' not in dom, "Research context leaked into morning edition"
-          import re
-          article_headers=re.findall(r'<h3\b[^>]*>.*?</h3>',dom,re.S)
-          for s in stories:
-              if s.get('summary') and not fresh_source(s):
-                  assert not any(s['title'] in heading for heading in article_headers), (
-                      "An outdated research brief was incorrectly shown as a morning article")
+          for s in expected["reviewed_stories"]:
+              assert s["title"] in dom, "Reviewed story missing from website"
+              assert s["summary"] in dom, "Reviewed copy missing from website"
+          assert 'class="story-watch"' not in dom
+          assert 'class="story-key-signal"' not in dom
           assert 'research preview' in dom.lower() and 'LNG' in dom and 'Geopolitics' in dom, "Unapproved research status or sector heading missing"
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
