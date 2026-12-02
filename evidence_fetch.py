@@ -1,6 +1,6 @@
 """Gate 2: conservative, deterministic evidence extraction; no model or publishing.
 
-Only catalogued US federal primary-source hosts are eligible for article reads.
+Catalogued US federal primary-source hosts and explicitly user-approved hosts are eligible for article reads.
 Commercial RSS availability is not article extraction permission. All HTTP
 bodies are transient in memory; only bounded fact spans and provenance may be
 written to the private store. A supplied alternative is a separate source, not
@@ -96,7 +96,34 @@ def _matches(host, domains):
     return any(host == d or host.endswith("." + d) for d in domains)
 
 
-def check_rights(url, policy_path=None):
+def approved_publishers(path=None):
+    """Read exact-host user grants; malformed configuration fails closed."""
+    path = Path(path or ROOT / "editorial" / "evidence_sources.json")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("schema_version") != 1 or not isinstance(data.get("publishers"), list):
+            raise ValueError("Invalid publisher registry")
+        result = {}
+        for entry in data["publishers"]:
+            if not isinstance(entry, dict) or set(entry) != {
+                    "host", "publisher", "permission_reference", "approved_by_user"}:
+                raise ValueError("Invalid grant schema")
+            host = entry["host"]
+            publisher = entry["publisher"]
+            if (not isinstance(host, str) or not re.fullmatch(
+                    r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}", host)
+                    or host.startswith("www.") or ".." in host or host in result
+                    or not isinstance(publisher, str) or not 1 <= len(publisher) <= 120
+                    or SENSITIVE.search(publisher) or entry["approved_by_user"] is not True
+                    or not _valid_url(entry["permission_reference"])):
+                raise ValueError("Invalid publisher grant")
+            result[host] = publisher
+        return result
+    except (OSError, ValueError, TypeError, AttributeError):
+        raise AccessError("rights_policy_unavailable") from None
+
+
+def check_rights(url, policy_path=None, approved_path=None):
     """Return catalog publisher or raise; inspect both rights inventories each time."""
     if not _valid_url(url):
         raise AccessError("invalid_url")
@@ -122,6 +149,9 @@ def check_rights(url, policy_path=None):
     for publisher, endpoint in (*source_catalog.DAILY_SOURCES, *source_catalog.REFERENCE_SOURCES):
         if host == _host(endpoint) and host in FEDERAL_HOSTS:
             return publisher
+    grants = approved_publishers(approved_path)
+    if host in grants:
+        return grants[host]
     raise AccessError("rights_blocked")
 
 
@@ -297,18 +327,19 @@ def _publication(page):
 
 
 class EvidenceFetcher:
-    def __init__(self, *, timeout=10, cooldown=2, transport=None, policy_path=None,
+    def __init__(self, *, timeout=10, cooldown=2, transport=None, policy_path=None, approved_path=None,
                  clock=time.monotonic, sleeper=time.sleep):
         if not 0 < timeout <= 30 or not 0 < cooldown <= 30:
             raise ValueError("timeout and cooldown must be positive and bounded")
         self.timeout, self.cooldown = timeout, cooldown
         self.transport, self.policy_path = transport or _transport, policy_path
+        self.approved_path = approved_path
         self.clock, self.sleeper = clock, sleeper
         self.next_at, self.denied = {}, {}
         self.lock = threading.RLock()
 
     def _request(self, url, limit, delay=0, robots=False):
-        check_rights(url, self.policy_path)
+        check_rights(url, self.policy_path, self.approved_path)
         host = _host(url)
         if host in self.denied:
             raise AccessError("cooldown")
@@ -350,7 +381,7 @@ class EvidenceFetcher:
             if alternative_url is not None and (_matches(_host(chosen), {_host(original_url)})
                     or _matches(_host(original_url), {_host(chosen)})):
                 raise AccessError("alternative_not_independent")
-            record["publisher"] = check_rights(chosen, self.policy_path)
+            record["publisher"] = check_rights(chosen, self.policy_path, self.approved_path)
             with self.lock:
                 origin = urlsplit(chosen)
                 robots_url = "https://" + origin.netloc + "/robots.txt"
