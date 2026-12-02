@@ -140,6 +140,28 @@ class ReviewerTests(unittest.TestCase):
         self.assertEqual(result.category_status,baseline.category_status)
         self.assertEqual({i.id for i in result.issues},{i.id for i in baseline.issues})
 
+
+    def test_span_verbatim_accepted(self):
+        d,e=fixture()
+        self.assertEqual(review(d,e).verdict,"approve")
+
+    def test_span_changed_figure_rejected(self):
+        d,e=fixture();d["stories"][0]["summary"]=d["stories"][0]["summary"].replace("10 Bcf/d","11 Bcf/d")
+        self.assertTrue(any(i.severity=="blocker" and "numeric" in i.problem for i in review(d,e).issues))
+
+    def test_span_changed_unit_rejected(self):
+        d,e=fixture();d["stories"][0]["summary"]=d["stories"][0]["summary"].replace("10 Bcf/d","10 MMcf/d")
+        self.assertTrue(any(i.severity=="blocker" and "numeric" in i.problem for i in review(d,e).issues))
+
+    def test_span_direction_reversal_rejected(self):
+        d,e=fixture();r=e["records"][0];s=d["stories"][0]
+        original="Natural gas supply rose to 10 Bcf/d during the current reporting period."
+        f=fact(r["url"],original);r["facts"][1]=f
+        s["summary"]=original;s["fact_citations"]["summary"]=[[f["id"]]]
+        self.assertEqual(review(d,e).verdict,"approve")
+        s["summary"]=original.replace("rose","fell")
+        self.assertTrue(any(i.severity=="blocker" and "Qualitative" in i.problem for i in review(d,e).issues))
+
     def test_strict_review_schema_rejects_extra_and_coerced_score(self):
         d,e=fixture();report=review(d,e).model_dump()
         report["unexpected"]=True
