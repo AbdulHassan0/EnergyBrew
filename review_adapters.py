@@ -1,62 +1,167 @@
-"""Private run adapters for deterministic sector repair and optional model review."""
+"""Private revision orchestration and event-aware editorial allocation."""
 from __future__ import annotations
-import asyncio, json, os, ssl, smtplib
+import asyncio, copy, json, os, ssl, smtplib, math, re
+from datetime import datetime
+from collections import Counter
 from email.message import EmailMessage
 from pathlib import Path
 from urllib.request import Request, urlopen
-from reviewer import BEATS, digest, validate_report
+from reviewer import BEATS, digest, validate_report, source_evidence, grounding_errors, same_record_event
+from evidence_fetch import EvidenceFetcher, EvidenceError
+from brief_writer import write_brief
 
-def candidate(record, previous=None):
-    fields=("title","summary","why_it_matters")
-    if not all(isinstance(record.get("reviewed_"+k),str) and record["reviewed_"+k].strip() for k in fields):
+FIELDS=("title","summary","why_it_matters","fact_citations")
+APPROVAL_FIELDS=("original_source_checked","publisher_date_checked","facts_checked","summary_rights_checked")
+
+def candidate(record, previous=None, brief=None):
+    """Only independent fact-validated new copy or unchanged validated copy."""
+    try:
+        packet=source_evidence(record)
+    except EvidenceError:
         return None
-    if not record.get("source_date") or not record.get("publisher"):
+    if brief is None:
+        brief={k:(previous or {}).get(k) for k in FIELDS}
+    if not packet["publication_date_verified"] or grounding_errors(brief,record):
         return None
     out=dict(previous or {})
-    out.update({k:record["reviewed_"+k] for k in fields})
-    out.update(section=record["category"],source_url=record["url"],source_date=record["source_date"],publisher=record["publisher"])
-    # Human approvals are not transferable to changed prose or new stories.
-    if any(out.get(k)!= (previous or {}).get(k) for k in ("title","summary","why_it_matters","section","source_url","source_date","publisher")):
-        for k in ("original_source_checked","publisher_date_checked","facts_checked","summary_rights_checked"):
-            out[k]=False
+    out.update({k:copy.deepcopy(brief[k]) for k in FIELDS})
+    out.update({"reviewed_"+k:out[k] for k in FIELDS[:3]})
+    out.update(section=record["category"],source_url=packet["original_url"],
+               reviewed_source_url=packet["reviewed_source_url"],source_kind=packet["source_kind"],
+               source_date=packet["publication_date"],publisher=packet["publisher"],
+               event_group=record.get("event_group"),observed_time_utc=record.get("observed_time_utc"),
+               source_title=record.get("title"),material=record.get("material") is True,
+               priority=record.get("priority",0),category_fit=record.get("category_fit",0))
+    if any(out.get(k)!=(previous or {}).get(k) for k in (*FIELDS,"section","source_url",
+            "reviewed_source_url","source_kind","source_date","publisher")):
+        out.update({k:False for k in APPROVAL_FIELDS})
         out["fact_check_evidence_urls"]=[]
         out["verification_notes"]=""
     return out
 
-async def revise(target,prompt,draft,issues,evidence):
-    records={x["url"]:x for x in evidence["records"] if isinstance(x,dict) and "url" in x}
+async def revise(target,prompt,draft,issues,evidence,*,fetcher=None,client=None,env=None):
+    """Fetch independently, then draft with the injectable writer client.
+    Returns evidence updates separately from public story copy. Never mutate
+    the caller's evidence. An unavailable source cannot generate a story.
+    """
     if target=="editor":
-        return {"editor_issues":issues}
+        return {"editor_issues":issues,"model_calls":0}
     beat=next(k for k,v in BEATS.items() if v==target)
-    existing=[s for s in draft["stories"] if s.get("section")==beat]
-    relevant={s.get("source_url"):s for s in existing}
-    revised=[]
-    for r in records.values():
-        if r.get("category")!=beat or not (r.get("material") is True or r["url"] in relevant): continue
-        item=candidate(r,relevant.get(r["url"]))
-        if item is not None: revised.append(item)
-    return {"section":beat,"stories":revised}
+    existing={s.get("source_url"):s for s in draft["stories"] if s.get("section")==beat}
+    records=[r for r in evidence["records"] if isinstance(r,dict) and r.get("category")==beat
+             and isinstance(r.get("url"),str) and (r.get("material") is True or r["url"] in existing)]
+    env=os.environ if env is None else env
+    # CI must never contact a live publisher or model by default.
+    if fetcher is None and env.get("CI","").lower() not in ("true","1"):
+        fetcher=EvidenceFetcher()
+    async def one(r):
+        old=existing.get(r["url"])
+        flagged=any(i.get("location")==beat or i.get("location","").startswith(
+            "stories["+str(n)+"]") for n,s in enumerate(draft["stories"])
+            if s.get("source_url")==r["url"] and s.get("section")==beat for i in issues)
+        if old and not flagged and candidate(r,old) is not None:
+            return candidate(r,old),None,0,None
+        if fetcher is None:
+            return None,None,0,{"url":r["url"],"reason":"fetch_unavailable"}
+        packet=await asyncio.to_thread(fetcher.fetch,r["url"],alternative_url=r.get("alternative_url"))
+        updated=dict(r,**packet)
+        if packet.get("evidence_status")!="available":
+            return None,updated,0,{"url":r["url"],"reason":packet.get("access_error")}
+        updated["source_date"]=packet.get("publication_date")
+        result=await asyncio.to_thread(write_brief,prompt,updated,client=client,env=env)
+        brief=result["brief"]
+        if brief is None:
+            return None,updated,result["model_calls"],{"url":r["url"],"reason":result["reason"]}
+        item=candidate(updated,old,brief)
+        if item is None:
+            return None,updated,result["model_calls"],{"url":r["url"],"reason":"post_check_failed"}
+        return item,updated,result["model_calls"],None
+    outcomes=await asyncio.gather(*(one(r) for r in records))
+    return {"section":beat,"stories":[s for s,_,_,_ in outcomes if s is not None],
+            "evidence_updates":[u for _,u,_,_ in outcomes if u is not None],
+            "model_calls":sum(n for _,_,n,_ in outcomes),
+            "omissions":[m for _,_,_,m in outcomes if m is not None]}
 
-async def assemble(draft,changes):
-    from event_dedup import same_event
+def _event(s):
+    return {"url":s.get("source_url"),"event_group":s.get("event_group"),
+            "title":s.get("source_title") or s.get("title"),"observed_time_utc":s.get("observed_time_utc")}
+
+def _numeric(value):
+    return float(value) if type(value) in (int,float) and math.isfinite(value) else 0.0
+
+def _fresh(s):
+    try:
+        d=datetime.fromisoformat(str(s.get("observed_time_utc")).replace("Z","+00:00"))
+        return d.timestamp() if d.utcoffset() is not None else 0
+    except (TypeError,ValueError,OverflowError):
+        return 0
+
+def _fit(s):
+    explicit=_numeric(s.get("category_fit"))
+    # OPEC output policy belongs to oil; geopolitical conflict/sanctions are
+    # separate events. This is routing only, not a factual assertion.
+    title=str(s.get("source_title") or s.get("title") or "").lower()
+    oil=bool(re.search(r"\bopec\b",title) and re.search(r"\b(output|production|quota|supply|cuts?)\b",title))
+    return (explicit, int(oil and s.get("section")=="Oil & Energy"))
+
+def _rank(s):
+    return (int(s.get("material") is True),_numeric(s.get("priority")),_fresh(s),
+            str(s.get("source_url") or ""))
+
+async def assemble(draft,changes,*,cap=8):
+    if type(cap) is not int or cap<1:
+        raise ValueError("Story cap must be a positive integer")
     old=digest(draft)
+    pool=list(draft["stories"])
+    gaps={}
     for key,value in changes.items():
         if key=="editor": continue
         beat=value["section"]
-        draft["stories"]=[x for x in draft["stories"] if x.get("section")!=beat]+value["stories"]
-    seen=set(); unique=[]
-    for s in draft["stories"]:
-        url=s.get("source_url")
-        if url not in seen:
-            unique.append(s); seen.add(url)
-    draft["stories"]=unique[:8]
+        pool=[x for x in pool if x.get("section")!=beat]+value["stories"]
+        if value.get("omissions"): gaps[beat]=copy.deepcopy(value["omissions"])
+    # Cluster using both explicit group and same_event. Merge overlapping groups
+    # conservatively, retaining every member for category-fit comparison.
+    clusters=[]
+    for story in pool:
+        if story.get("section") not in BEATS: continue
+        matches=[i for i,g in enumerate(clusters) if any(same_record_event(_event(story),_event(x)) for x in g)]
+        combined=[story]
+        for i in reversed(matches): combined.extend(clusters.pop(i))
+        clusters.append(combined)
+    assigned={b:[] for b in BEATS}
+    dropped=[]
+    for group in clusters:
+        winner=max(group,key=lambda s:(_fit(s),_rank(s),-list(BEATS).index(s["section"])))
+        assigned[winner["section"]].append(winner)
+        for other in group:
+            if other is winner: continue
+            dropped.append({"url":other.get("source_url"),"section":other.get("section"),
+                            "retained_url":winner.get("source_url"),"retained_section":winner["section"]})
+    selected=[]; sources=Counter()
+    order=sorted(BEATS,key=lambda b:(len(assigned[b]),list(BEATS).index(b)))
+    while len(selected)<cap and any(assigned.values()):
+        for beat in order:
+            if len(selected)>=cap: break
+            if not assigned[beat]: continue
+            best=max(assigned[beat],key=lambda s:(_rank(s)[0],_rank(s)[1],
+                -sources[s.get("publisher")],_fresh(s),_rank(s)[3]))
+            assigned[beat].remove(best); selected.append(best);sources[best.get("publisher")]+=1
+    for beat in BEATS:
+        if not any(s["section"]==beat for s in selected) and any(s.get("section")==beat for s in pool):
+            gaps.setdefault(beat,[]).append({"reason":"no_distinct_event_selected"})
+    draft["stories"]=selected
+    draft["allocation"]={"duplicates":dropped,"omissions":gaps,"cap":cap}
     if digest(draft)!=old:
-        draft["status"]="draft"
-        draft["approval"]={}
+        draft["status"]="draft";draft["approval"]={}
+        for s in draft["stories"]:
+            s.update({k:False for k in APPROVAL_FIELDS})
+            s["fact_check_evidence_urls"]=[];s["verification_notes"]=""
     return draft
 
 def model_review(edition,evidence,baseline,model):
     """Optional private API call. Cannot weaken deterministic issues or statuses."""
+    if os.environ.get("DRAFT_MODEL","").strip().casefold()==model.strip().casefold():
+        raise RuntimeError("DRAFT_MODEL and REVIEWER_MODEL must differ")
     key=os.environ.get("OPENAI_API_KEY")
     if not key: raise RuntimeError("REVIEWER_MODEL requires OPENAI_API_KEY")
     prompt=(Path(__file__).parent/"agents/reviewer.md").read_text()
