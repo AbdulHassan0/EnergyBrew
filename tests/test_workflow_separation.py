@@ -156,8 +156,8 @@ class WorkflowSeparationTests(unittest.TestCase):
         self.assertIn("morning_evidence_brief_template.json",research.replace(
             "morning_evidence.json","morning_evidence_brief_template.json"))
         self.assertIn("steps.evidence.outcome != 'success'",research)
-        self.assertIn("python morning_evidence.py --rss",editorial)
-        self.assertIn("MORNING_SOURCE_EVIDENCE.json",editorial)
+        self.assertIn("python review_pipeline.py preview --desk",editorial)
+        self.assertIn("path: output/newsletter/status.json",editorial)
         self.assertNotIn("newsletter_delivery.py",research)
         self.assertNotIn("newsletter_delivery.py",editorial)
 
@@ -165,29 +165,24 @@ class WorkflowSeparationTests(unittest.TestCase):
         editorial=workflow("morning-editorial.yml")
         self.assertIn("python cutoff_desk.py --rss latest-state/articles.json", editorial)
         self.assertIn("latest-state/cutoff_desk.json", editorial)
-        self.assertIn("MORNING_CUTOFF_DESK.json", editorial)
+        self.assertIn("--desk latest-state/cutoff_desk.json", editorial)
         self.assertNotIn("git show FETCH_HEAD:state/desk_latest.json", editorial)
         self.assertNotIn("--desk latest-state/desk_latest.json", editorial)
         self.assertIn("post_cutoff = now.hour > 6", editorial)
         self.assertLess(editorial.index("python cutoff_desk.py --rss"),
-                        editorial.index("python newsletter.py prepare --desk"))
+                        editorial.index("python review_pipeline.py preview --desk"))
         self.assertNotIn("newsletter_delivery.py", editorial)
 
     def test_pilot_editorial_action_renders_complete_email_without_sending(self):
         flow=workflow("morning-editorial.yml")
-        self.assertIn("python pilot_audit.py --pilot",flow)
-        self.assertIn("python brief_compiler.py --desk",flow)
-        self.assertIn('newsletter/briefs/**',flow)
-        self.assertIn("COMPILED_PILOT.json",flow)
-        self.assertIn("PILOT_QUALITY_REPORT.json",flow)
+        self.assertIn("python review_pipeline.py preview --desk",flow)
         self.assertIn('cron: "45 11,12 * * 1-5"',flow)
         self.assertIn('40 <= now.minute < 55',flow)
-        self.assertIn("newsletter/pilots/**",flow)
-        self.assertIn("python newsletter.py pilot-preview --edition",flow)
-        self.assertIn("PILOT_email_preview.html",flow)
-        self.assertNotIn("python newsletter.py preview --draft",flow)
+        self.assertIn('path: output/newsletter/status.json',flow)
         self.assertNotIn("newsletter_delivery.py",flow)
-        self.assertIn("no fake summaries",flow)
+        self.assertNotIn("review_pipeline.py full",flow)
+        self.assertNotIn("--send-test",flow)
+        self.assertNotIn("path: output/newsletter/\n",flow)
 
     def test_no_collection_guard_is_removed_to_silence_notifications(self):
         s=workflow("live-collector.yml")
