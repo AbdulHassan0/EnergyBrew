@@ -7,7 +7,8 @@ from email.message import EmailMessage
 from pathlib import Path
 from urllib.request import Request, urlopen
 from reviewer import BEATS, digest, validate_report, source_evidence, grounding_errors, same_record_event
-from evidence_fetch import EvidenceFetcher, EvidenceError
+from evidence_fetch import EvidenceFetcher, EvidenceError, AccessError, check_rights, source_credit, _host
+from event_dedup import entities, same_event
 from brief_writer import write_brief
 
 FIELDS=("title","summary","why_it_matters","fact_citations")
@@ -30,14 +31,55 @@ def candidate(record, previous=None, brief=None):
                reviewed_source_url=packet["reviewed_source_url"],source_kind=packet["source_kind"],
                source_date=packet["publication_date"],publisher=packet["publisher"],
                event_group=record.get("event_group"),observed_time_utc=record.get("observed_time_utc"),
+               source_line=source_credit(packet["reviewed_source_url"],packet["publisher"],
+                                         alternative=packet["source_kind"]=="alternative",
+                                         publication_date=packet["publication_date"]),
                source_title=record.get("title"),material=record.get("material") is True,
                priority=record.get("priority",0),category_fit=record.get("category_fit",0))
     if any(out.get(k)!=(previous or {}).get(k) for k in (*FIELDS,"section","source_url",
-            "reviewed_source_url","source_kind","source_date","publisher")):
+            "reviewed_source_url","source_kind","source_date","publisher","source_line")):
         out.update({k:False for k in APPROVAL_FIELDS})
         out["fact_check_evidence_urls"]=[]
         out["verification_notes"]=""
     return out
+
+PRIMARY_DOMAINS=frozenset({"sec.gov","energy.gov","ferc.gov","federalregister.gov","eia.gov"})
+
+def resolve_primary(record, records, *, approved_path=None):
+    """Return one unambiguous official document from saved feed records only.
+    Shared entity and same_event are both necessary; no keyword-only matching,
+    web search, or arbitrary same-domain substitutes. No network here.
+    """
+    original=record.get("url")
+    title=record.get("title") or ""
+    named=entities(title)
+    if not named or not isinstance(original,str):
+        return None
+    matches={}
+    for other in records:
+        if not isinstance(other,dict): continue
+        url=other.get("url")
+        if not isinstance(url,str) or url==original: continue
+        host=_host(url)
+        if host not in PRIMARY_DOMAINS: continue
+        # Feed metadata must actually identify a primary document, not a
+        # discovery headline pointing at the domain's home page.
+        if other.get("origin") not in ("official_rss","regulatory_notice","official_event","edgar_8k"):
+            continue
+        if host=="sec.gov" and (other.get("form")!="8-K" or other.get("energy_sector") is not True
+                or not set(other.get("items") or ()) & {"1.01","2.01","2.03","8.01"}):
+            continue
+        if not (named & entities(other.get("title") or "")) or not same_event(record,other):
+            continue
+        try:
+            check_rights(url,approved_path=approved_path)
+        except AccessError:
+            continue
+        matches[url]=other
+    # Multiple candidate filings/documents may refer to different legal acts;
+    # prefer omission over arbitrary attribution.
+    return next(iter(matches)) if len(matches)==1 else None
+
 
 async def revise(target,prompt,draft,issues,evidence,*,fetcher=None,client=None,env=None):
     """Fetch independently, then draft with the injectable writer client.
@@ -63,7 +105,15 @@ async def revise(target,prompt,draft,issues,evidence,*,fetcher=None,client=None,
             return candidate(r,old),None,0,None
         if fetcher is None:
             return None,None,0,{"url":r["url"],"reason":"fetch_unavailable"}
-        packet=await asyncio.to_thread(fetcher.fetch,r["url"],alternative_url=r.get("alternative_url"))
+        alternative=None
+        try:
+            check_rights(r["url"],approved_path=getattr(fetcher,"approved_path",None))
+        except AccessError:
+            alternative=resolve_primary(r,[*evidence["records"],*evidence.get("primary_feed_records",[])],
+                                        approved_path=getattr(fetcher,"approved_path",None))
+            if alternative is None:
+                return None,None,0,{"url":r["url"],"reason":"no_approved_primary_match"}
+        packet=await asyncio.to_thread(fetcher.fetch,r["url"],alternative_url=alternative)
         updated=dict(r,**packet)
         if packet.get("evidence_status")!="available":
             return None,updated,0,{"url":r["url"],"reason":packet.get("access_error")}
