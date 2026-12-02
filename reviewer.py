@@ -17,7 +17,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, StrictInt
 from sector_agents import PROFILES
 from event_dedup import same_event
-from evidence_fetch import RECORD_KEYS, EvidenceError, validate_record, _numbers
+from evidence_fetch import RECORD_KEYS, EvidenceError, validate_record, _numbers, approved_publishers, source_credit, _host, AccessError
 
 BEATS = {v["beat"]: k for k,v in PROFILES.items()}
 CRITERIA = ("information","accuracy","six_category_compliance","impactfulness","breadth")
@@ -167,6 +167,7 @@ def grounding_errors(story, record):
 
 def same_record_event(a,b):
     return bool(a.get("url") and a.get("url")==b.get("url")) or bool(
+        a.get("reviewed_source_url") and a.get("reviewed_source_url")==b.get("reviewed_source_url")) or bool(
         a.get("event_group") and a.get("event_group")==b.get("event_group")) or same_event(a,b)
 
 
@@ -258,6 +259,15 @@ def review(edition, evidence, *, threshold=4):
             if (s.get("reviewed_source_url")!=packet["reviewed_source_url"] or
                     s.get("source_kind")!=packet["source_kind"]):
                 block(loc,"Reviewed source provenance mismatch",f"records[{url}].source_kind={packet['source_kind']!r}","Label original versus alternative and the actual reviewed URL.",target)
+            try:
+                grant=approved_publishers().get(_host(packet["reviewed_source_url"]))
+                required=source_credit(packet["reviewed_source_url"],packet["publisher"],
+                    alternative=packet["source_kind"]=="alternative",publication_date=original)
+                if (grant or packet["source_kind"]=="alternative") and s.get("source_line")!=required:
+                    block(loc,"Required source credit or licence missing","Reviewed source attribution policy",
+                          "Restore exact source credit and alternative-source label.",target)
+            except AccessError:
+                block(loc,"Source rights policy unavailable","Registry unavailable","Do not present unverified credit.",target)
         for field,problem,proof in grounding_errors(s,r):
             block(loc+"."+field,problem,proof,"Use independently supported cited spans or omit.",target)
         if (not isinstance(s.get("title"),str) or not s["title"].strip() or
