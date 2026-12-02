@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "publishers": [],
+  "example_only": {
+    "host": "publisher.example",
+    "publisher": "Example publisher",
+    "permission_reference": "https://publisher.example/terms",
+    "approved_by_user": true
+  },
+  "instructions": "Only the user may add entries to publishers. Each entry needs the exact host, publisher, permission_reference (public HTTPS URL documenting authorized automated factual extraction), and approved_by_user=true. The example is never consulted as permission. Existing blocks, robots rules and access restrictions override approval."
+}
