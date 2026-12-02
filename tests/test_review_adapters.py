@@ -143,14 +143,19 @@ class AllocationTests(unittest.TestCase):
 
 class PublisherTests(unittest.TestCase):
     def test_empty_registry_no_new_permission(self):
-        with self.assertRaises(AccessError):check_rights("https://publisher.example/article")
-        self.assertTrue(check_rights(ORIGINAL))
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"sources.json";path.write_text(json.dumps({"schema_version":2,"publishers":[]}))
+            with self.assertRaises(AccessError):check_rights("https://publisher.example/article",approved_path=path)
+            self.assertTrue(check_rights(ORIGINAL,approved_path=path))
 
     def test_user_grant_and_block_precedence(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"sources.json"
-            path.write_text(json.dumps({"schema_version":1,"publishers":[
-                {"host":h,"publisher":"Synthetic publisher","permission_reference":"https://publisher.example/terms","approved_by_user":True}
+            path.write_text(json.dumps({"schema_version":2,"publishers":[
+                {"host":h,"publisher":"Synthetic publisher","permission_reference":"https://publisher.example/terms","approved_by_user":True,
+                 "clause":"Synthetic permission","licence_name":"Synthetic licence","attribution_required":"Synthetic credit",
+                 "path_allow":["/*"],"path_deny":[],"min_interval_seconds":2,"max_words_per_page":150,
+                 "tier":"A","owner_confirmation":"confirmed","access_mode":"html"}
                 for h in ("publisher.example","ogj.com")]}))
             replay=Replay()
             f=EvidenceFetcher(transport=replay,clock=lambda:replay.now,sleeper=replay.sleep,approved_path=path)
