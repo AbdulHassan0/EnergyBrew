@@ -9,6 +9,10 @@ a retry, mirror or proof that the original was read.
 from __future__ import annotations
 
 import hashlib
+import copy
+import fnmatch
+from html import unescape
+from urllib.parse import unquote
 import json
 import os
 import re
@@ -97,30 +101,113 @@ def _matches(host, domains):
 
 
 def approved_publishers(path=None):
-    """Read exact-host user grants; malformed configuration fails closed."""
+    """Return structured exact-host grants. Pending entries never authorize access."""
     path = Path(path or ROOT / "editorial" / "evidence_sources.json")
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-        if data.get("schema_version") != 1 or not isinstance(data.get("publishers"), list):
+        version = data.get("schema_version")
+        if version not in (1,2) or not isinstance(data.get("publishers"), list):
             raise ValueError("Invalid publisher registry")
         result = {}
+        base = {"host","publisher","permission_reference","approved_by_user"}
+        extra = {"clause","licence_name","attribution_required","path_allow","path_deny",
+                 "min_interval_seconds","max_words_per_page","tier","owner_confirmation","access_mode"}
         for entry in data["publishers"]:
-            if not isinstance(entry, dict) or set(entry) != {
-                    "host", "publisher", "permission_reference", "approved_by_user"}:
+            if not isinstance(entry,dict) or set(entry) != (base if version==1 else base|extra):
                 raise ValueError("Invalid grant schema")
-            host = entry["host"]
-            publisher = entry["publisher"]
-            if (not isinstance(host, str) or not re.fullmatch(
-                    r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}", host)
-                    or host.startswith("www.") or ".." in host or host in result
-                    or not isinstance(publisher, str) or not 1 <= len(publisher) <= 120
-                    or SENSITIVE.search(publisher) or entry["approved_by_user"] is not True
-                    or not _valid_url(entry["permission_reference"])):
+            host=entry["host"]; publisher=entry["publisher"]
+            if (not isinstance(host,str) or not re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}",host)
+                or host.startswith("www.") or ".." in host or host in result
+                or not isinstance(publisher,str) or not 1<=len(publisher)<=120
+                or SENSITIVE.search(publisher) or entry["approved_by_user"] is not True
+                or not _valid_url(entry["permission_reference"])):
                 raise ValueError("Invalid publisher grant")
-            result[host] = publisher
+            if version==1:
+                # Legacy grants are metadata only, never live authorization.
+                continue
+            for key in ("clause","licence_name","attribution_required"):
+                if not isinstance(entry[key],str) or not entry[key].strip() or SENSITIVE.search(entry[key]):
+                    raise ValueError("Invalid attribution or terms")
+            if len(entry["clause"].split())>=15 or entry["tier"] not in ("A","B") or entry["owner_confirmation"] not in ("confirmed","pending"):
+                raise ValueError("Invalid approval")
+            if entry["access_mode"] not in ("html","explicit_cc","edgar","api_only"):
+                raise ValueError("Invalid access mode")
+            for key in ("path_allow","path_deny"):
+                if not isinstance(entry[key],list) or any(not isinstance(x,str) or not x.startswith("/") for x in entry[key]):
+                    raise ValueError("Invalid path policy")
+            if not entry["path_allow"] or type(entry["max_words_per_page"]) is not int or not 1<=entry["max_words_per_page"]<=150:
+                raise ValueError("Invalid excerpt budget")
+            delay=entry["min_interval_seconds"]
+            if type(delay) not in (int,float) or not 0.2<=delay<=86400:
+                raise ValueError("Invalid interval")
+            result[host]=dict(entry)
         return result
-    except (OSError, ValueError, TypeError, AttributeError):
+    except (OSError,ValueError,TypeError,AttributeError):
         raise AccessError("rights_policy_unavailable") from None
+
+
+def source_credit(url, publisher, *, alternative=False, publication_date=None, approved_path=None):
+    grant=approved_publishers(approved_path).get(_host(url))
+    credit=(grant["attribution_required"]+" — "+grant["licence_name"]) if grant else publisher
+    if publication_date:
+        credit+=" — "+publication_date
+    return ("Facts from primary source: " if alternative else "Source: ")+credit
+
+
+def _path_allowed(url, grant):
+    path=unquote(urlsplit(url).path or "/")
+    if "\\" in path or any(x in (".","..") for x in path.split("/")) or "%" in path:
+        return False
+    if path=="/robots.txt":
+        return True
+    return (any(fnmatch.fnmatchcase(path.lower(),x.lower()) for x in grant["path_allow"])
+            and not any(fnmatch.fnmatchcase(path.lower(),x.lower()) for x in grant["path_deny"]))
+
+
+def _audit_file(grant, directory=None):
+    folder=private_path(directory or os.environ.get("EVIDENCE_TERMS_DIR") or
+                        Path(os.environ.get("EVIDENCE_STORE_DIR") or ROOT/".evidence-private")/"terms")
+    return folder/(grant["host"]+".json")
+
+
+def capture_terms_snapshot(host, body, *, directory=None, approved_path=None):
+    """Owner-provided original terms response; no automatic network or public write."""
+    grant=approved_publishers(approved_path)[host]
+    if not isinstance(body,bytes) or not 0<len(body)<=2_000_000:
+        raise EvidenceError("Invalid terms response")
+    text=" ".join(unescape(re.sub(r"<[^>]*>"," ",body.decode("utf-8"))).split())
+    if grant["clause"] not in text:
+        raise EvidenceError("Terms clause absent from snapshot")
+    target=_audit_file(grant,directory)
+    target.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
+    if target.parent.stat().st_mode & 0o077 or target.is_symlink():
+        raise EvidenceError("Unsafe audit path")
+    record={"host":host,"url":grant["permission_reference"],"clause":grant["clause"],
+            "captured_at_utc":datetime.now(timezone.utc).isoformat(),
+            "sha256":hashlib.sha256(body).hexdigest(),"body_hex":body.hex()}
+    fd,tmp=tempfile.mkstemp(prefix=".terms-",dir=target.parent)
+    try:
+        with os.fdopen(fd,"w",encoding="utf-8") as f:
+            json.dump(record,f)
+        os.replace(tmp,target)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+    return target
+
+
+def verify_terms_snapshot(grant,directory=None):
+    try:
+        target=_audit_file(grant,directory)
+        if target.is_symlink() or target.stat().st_mode & 0o077:
+            return False
+        data=json.loads(target.read_text(encoding="utf-8"))
+        body=bytes.fromhex(data["body_hex"])
+        text=" ".join(unescape(re.sub(r"<[^>]*>"," ",body.decode("utf-8"))).split())
+        return (data["host"]==grant["host"] and data["url"]==grant["permission_reference"]
+                and data["clause"]==grant["clause"] and grant["clause"] in text
+                and data["sha256"]==hashlib.sha256(body).hexdigest())
+    except (OSError,ValueError,KeyError,TypeError):
+        return False
 
 
 def check_rights(url, policy_path=None, approved_path=None):
@@ -144,14 +231,20 @@ def check_rights(url, policy_path=None, approved_path=None):
             blocked.update(_host(u.rstrip(".,;)")) for u in re.findall(r"https?://[^\s|]+", line))
     if _matches(host, blocked):
         raise AccessError("rights_blocked")
-    # Federal primary sources: only factual information, no redistribution of
-    # third-party works or general commercial HTML extraction.
-    for publisher, endpoint in (*source_catalog.DAILY_SOURCES, *source_catalog.REFERENCE_SOURCES):
-        if host == _host(endpoint) and host in FEDERAL_HOSTS:
-            return publisher
     grants = approved_publishers(approved_path)
-    if host in grants:
-        return grants[host]
+    grant=grants.get(host)
+    if grant:
+        if grant["owner_confirmation"]!="confirmed" or not _path_allowed(url,grant):
+            raise AccessError("rights_blocked")
+        if grant["access_mode"]=="api_only":
+            raise AccessError("unsupported_content")
+        if grant["access_mode"]=="edgar" and not os.environ.get("EVIDENCE_CONTACT_UA","").strip():
+            raise AccessError("rights_blocked")
+        return grant["publisher"]
+    # Existing federal catalog access remains; no new domain is inferred.
+    for publisher, endpoint in (*source_catalog.DAILY_SOURCES,*source_catalog.REFERENCE_SOURCES):
+        if host==_host(endpoint) and host in FEDERAL_HOSTS:
+            return publisher
     raise AccessError("rights_blocked")
 
 
@@ -162,7 +255,7 @@ class _NoRedirect(HTTPRedirectHandler):
 
 def _transport(url, timeout, limit):
     """One HTTP request; no redirects, retries, cookies or credentials."""
-    request = Request(url, headers={"User-Agent": AGENT + "/1.0",
+    request = Request(url, headers={"User-Agent": (os.environ.get("EVIDENCE_CONTACT_UA") if _host(url)=="sec.gov" else AGENT + "/1.0"),
                                     "Accept": "text/html,text/plain"})
     start = time.monotonic()
     try:
@@ -334,6 +427,8 @@ class EvidenceFetcher:
         self.timeout, self.cooldown = timeout, cooldown
         self.transport, self.policy_path = transport or _transport, policy_path
         self.approved_path = approved_path
+        self.live_transport = transport is None
+        self.cache = {}
         self.clock, self.sleeper = clock, sleeper
         self.next_at, self.denied = {}, {}
         self.lock = threading.RLock()
@@ -341,6 +436,11 @@ class EvidenceFetcher:
     def _request(self, url, limit, delay=0, robots=False):
         check_rights(url, self.policy_path, self.approved_path)
         host = _host(url)
+        grant=approved_publishers(self.approved_path).get(host)
+        if self.live_transport and grant and not verify_terms_snapshot(grant):
+            raise AccessError("rights_policy_unavailable")
+        if grant:
+            delay=max(delay,grant["min_interval_seconds"])
         if host in self.denied:
             raise AccessError("cooldown")
         wait = self.next_at.get(host, 0) - self.clock()
@@ -375,6 +475,9 @@ class EvidenceFetcher:
                   "publisher": None, "publication_date": None, "publication_date_verified": False,
                   "publication_date_basis": "not_verified", "fetched_at_utc": None,
                   "facts": [], "access_error": None, "evidence_status": "access_error"}
+        cached=self.cache.get((original_url,chosen)) if valid_original and _valid_url(chosen) else None
+        if cached is not None:
+            return copy.deepcopy(cached)
         try:
             if not valid_original or not _valid_url(chosen):
                 raise AccessError("invalid_url")
@@ -410,11 +513,23 @@ class EvidenceFetcher:
                 record["reviewed_source_url"] = chosen
                 (record["publication_date"], record["publication_date_verified"],
                  record["publication_date_basis"]) = _publication(page)
+                grant=approved_publishers(self.approved_path).get(host)
+                if grant and grant["access_mode"]=="explicit_cc" and not re.search(r"CC BY 4\.0|creativecommons\.org/licenses/by/4\.0",raw.decode("utf-8",errors="replace"),re.I):
+                    raise AccessError("rights_blocked")
                 record["facts"] = _extract(page, chosen)
+                if grant:
+                    budget=grant["max_words_per_page"]
+                    kept=[]
+                    for fact in record["facts"]:
+                        n=len(fact["text"].split())
+                        if n<=budget:
+                            kept.append(fact);budget-=n
+                    record["facts"]=kept
                 if not record["facts"]:
                     record["evidence_status"] = "no_facts"
                     raise AccessError("no_facts")
                 record["evidence_status"] = "available"
+                self.cache[(original_url,chosen)]=copy.deepcopy(record)
         except AccessError as exc:
             record["access_error"] = {"code": exc.code, "http_status": exc.status}
         except TimeoutError:
