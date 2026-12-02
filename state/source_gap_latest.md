@@ -1,61 +1,57 @@
 # EnergyBrew free-source reconciliation (editorial review only)
 
-Generated: 2026-12-01T07:02:39.935137+00:00
+Generated: 2026-12-02T08:05:22.174300+00:00
 **This is not proof of complete news coverage or publisher publication time.**
 
-Publisher-dated direct RSS links (24h): **61**
-GDELT index-first-seen distinct URLs (24h): **111**
+Publisher-dated direct RSS links (24h): **36**
+GDELT index-first-seen distinct URLs (24h): **59**
 GDELT original publisher dates verified: **0**
 Additional GDELT links suppressed as possible same-event copies in review: **0**
 
 ## Potential direct-feed gaps requiring verification
 
-1. [US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says](https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says) — Geopolitics | www.foxnews.com (GDELT index-only timestamp; unverified)
-2. [Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms](https://www.winnipegfreepress.com/world/2026/11/30/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms) — Geopolitics | www.winnipegfreepress.com (GDELT index-only timestamp; unverified)
-3. [US destroys Iranian mine-laying drone in Strait of Hormuz](https://www.clevelandjewishnews.com/news/world_news/us-destroys-iranian-mine-laying-drone-in-strait-of-hormuz/article_4efd6772-6150-57f0-ada2-c62254012d5e.html) — Geopolitics | www.clevelandjewishnews.com (GDELT index-only timestamp; unverified)
-4. [​Oil Prices Rise on Monday but Remain Set for 20% Monthly Fall as OPEC+ Delays 2027 Production Decisions Amid Global Supply Surplus Fears](https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears) — Oil & Energy | pragativadi.com (GDELT index-only timestamp; unverified)
-5. [Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848) — Power & Electricity | aa.com.tr (GDELT index-only timestamp; unverified)
-6. [Explosion Reported at Solar Power Plant in Central Occupied Palestine - World news - Tasnim News Agency   Cedar News](https://cedarnews.net/newstasks/1215142/explosion-reported-solar-power-plant-central-occupied) — Power & Electricity | cedarnews.net (GDELT index-only timestamp; unverified)
-7. [National Grid unveils £12bn investment plan to expand electricity network across Britain - London Business News   Londonlovesbusiness.com](https://londonlovesbusiness.com/national-grid-unveils-12bn-investment-plan-to-expand-electricity-network-across-britain) — Power & Electricity | londonlovesbusiness.com (GDELT index-only timestamp; unverified)
-8. [Iran boosts output from shared Paydar-e Gharb oil field by 1,350 bpd](https://www.trend.az/iran/4252354.html) — Oil & Energy | www.trend.az (GDELT index-only timestamp; unverified)
-9. [XRG, YPF, Eni take final investment decision on $51bn Argentina LNG project](https://tradearabia.com:443/News/490634/XRG-YPF-Eni-take-final-investment-decision-on-%2451bn-Argentina-LNG-project) — LNG | tradearabia.com (GDELT index-only timestamp; unverified)
-10. [Oil Prices Set for First Monthly Decline Since June](https://www.oedigital.com/news/544595-oil-prices-set-for-first-monthly-decline-since-june) — Oil & Energy | www.oedigital.com (GDELT index-only timestamp; unverified)
-11. [LNG market to remain tight in 2027 amid geopolitical uncertainty   Hellenic Shipping News Worldwide](https://www.hellenicshippingnews.com/lng-market-to-remain-tight-in-2027-amid-geopolitical-uncertainty) — LNG | www.hellenicshippingnews.com (GDELT index-only timestamp; unverified)
-12. [OGRA raises imported LNG prices for Nov](https://www.samaa.tv/2087361305-ogra-raises-imported-lng-prices-for-nov) — LNG | www.samaa.tv (GDELT index-only timestamp; unverified)
-13. [Italy's Eni signs $8 billion Libyan gas deal during Prime Minister Meloni's visit to Tripoli](https://www.digbycourier.ca/italys-eni-signs-8-billion-libyan-gas-deal-during-prime-minister-melonis-visit-to-tripoli) — Natural Gas | www.digbycourier.ca (GDELT index-only timestamp; unverified)
-14. [Alberta-to-B.C. pipeline project to increase flow has been completed](https://www.bnnbloomberg.ca/business/2026/11/27/project-to-increase-trans-mountain-pipeline-flows-starts-up-ahead-of-schedule) — Infrastructure & Investment | www.bnnbloomberg.ca (GDELT index-only timestamp; unverified)
-15. [Shane Gillis' ex says she 'abandoned' herself during their romance](https://www.dailymail.com/tvshowbiz/article-16334075/shane-gillis-ex-relationship-essay.html) — Natural Gas | www.dailymail.com (GDELT index-only timestamp; unverified)
-16. [UK approves Jackdaw gas field, with first gas expected this month](https://www.worldoil.com/news/2026/10/21/uk-approves-jackdaw-gas-field-with-first-gas-expected-this-month) — Natural Gas | www.worldoil.com (GDELT index-only timestamp; unverified)
+1. [WTI crude oil settles at $86.41, up 4.87%. Can buyers carry it to $89?](https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89) — Oil & Energy | investinglive.com (GDELT index-only timestamp; unverified)
+2. [Ammonnews : Oil prices extend gains on shipping attacks in Strait of Hormuz](http://en.ammonnews.net/article/97737) — Geopolitics | en.ammonnews.net (GDELT index-only timestamp; unverified)
+3. [Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report](https://nypost.com/2026/12/01/world-news/russian-cargo-ship-sunk-off-egypts-coast-in-suspected-drone-attack-weeks-before-ukraine-blitz-on-warship-off-libya-report) — Geopolitics | nypost.com (GDELT index-only timestamp; unverified)
+4. [Five killed and more than 20 injured in Russian aerial attack on Ukraine](https://www.peeblesshirenews.com/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine) — Geopolitics | www.peeblesshirenews.com (GDELT index-only timestamp; unverified)
+5. [How solar-powered air conditioner can cut electricity bill by $3800](https://www.townsvillebulletin.com.au/business/money/value-vault/how-solarpowered-airconditioner-can-cut-electricity-bill-by-3800/news-story/b0db87d83d45c6851bc790fc89b8d3a8&memtype=anonymous&mode=premium&nk=0fa1da99c64133d281114e16e6d6f50f-1796198520) — Power & Electricity | www.townsvillebulletin.com.au (GDELT index-only timestamp; unverified)
+6. [DOE Plans Expansion of Floating Solar Projects by 2027 to Boost Renewable Energy](https://tribune.net.ph/2026/12/01/doe-eyes-more-floating-solar-projects-in-2027) — Power & Electricity | tribune.net.ph (GDELT index-only timestamp; unverified)
+7. [Nigeria: Tinubu Performs Groundbreaking for Enugu State's 660mw Coal-Fired Power Plant](https://allafrica.com/stories/202612020079.html) — Power & Electricity | allafrica.com (GDELT index-only timestamp; unverified)
+8. [How soaring diesel prices have raised costs across the US oil patch](https://www.sidneyherald.com/news/national/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch) — Oil & Energy | www.sidneyherald.com (GDELT index-only timestamp; unverified)
+9. [Natural Gas Archives](https://ctnewsjunkie.com/category/utilities/gas) — Natural Gas | ctnewsjunkie.com (GDELT index-only timestamp; unverified)
+10. [Roundtable Forum:a Shift In Focus To Natural Gas From Oil - The Wall Street Transcript](https://www.twst.com/interview/roundtable-foruma-shift-in-focus-to-natural-gas-from-oil) — Natural Gas | www.twst.com (GDELT index-only timestamp; unverified)
+11. [Dries Lenaerts, Imane Boudadi, Sander Gillis en Joris Brys presenteren De Warmste Week in Mechelen   VRT](https://www.vrt.be/nl/over-ons/nieuws-over-vrt/dries-lenaerts-imane-boudadi-sander-gillis-en-joris-brys-presenteren-de-warmste-week-in-mechelen) — Natural Gas | www.vrt.be (GDELT index-only timestamp; unverified)
+12. [Antero Midstream: 3 Key Takeaways for Long-Term Investors   The Motley Fool](https://www.fool.com/earnings/takeaways/2026/12/01/antero-midstream-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001) — Oil & Energy | www.fool.com (GDELT index-only timestamp; unverified)
 
 ## Direct publisher-dated counts by beat
 
 | Beat | Direct RSS | GDELT index |
 |---|---:|---:|
-| Natural Gas | 3 | 4 |
-| LNG | 3 | 8 |
-| Power & Electricity | 30 | 43 |
-| Oil & Energy | 20 | 31 |
-| Infrastructure & Investment | 1 | 1 |
-| Geopolitics | 4 | 24 |
+| Natural Gas | 0 | 3 |
+| LNG | 7 | 0 |
+| Power & Electricity | 17 | 22 |
+| Oil & Energy | 11 | 14 |
+| Infrastructure & Investment | 0 | 0 |
+| Geopolitics | 1 | 20 |
 
 ## Feed liveness
 
 | Feed | Publisher links (24h) | Latest item age (h) | Consecutive failures | Activity |
 |---|---:|---:|---:|---|
-| Carbon Brief | 0 | 14.1 | 0 | recent_publisher_activity |
-| EIA Today in Energy | 0 | 17.0 | 0 | recent_publisher_activity |
-| Baird Maritime | 2 | 0.6 | 0 | recent_publisher_activity |
-| CleanTechnica | 2 | 1.9 | 0 | recent_publisher_activity |
-| Energy Connects | 2 | 7.0 | 0 | recent_publisher_activity |
-| Renewable Energy World | 2 | 9.5 | 0 | recent_publisher_activity |
-| Utility Dive News | 2 | 14.4 | 0 | recent_publisher_activity |
-| gCaptain Maritime | 2 | 9.6 | 0 | recent_publisher_activity |
-| Power Technology | 4 | 18.7 | 0 | recent_publisher_activity |
-| Offshore Technology | 5 | 16.9 | 0 | recent_publisher_activity |
-| World Nuclear News | 5 | 14.6 | 0 | recent_publisher_activity |
-| Oil & Gas 360 | 6 | 8.5 | 0 | recent_publisher_activity |
-| pv magazine Global | 11 | 0.2 | 0 | recent_publisher_activity |
-| OilPrice.com News | 17 | 1.0 | 0 | recent_publisher_activity |
+| Baird Maritime | 0 | 2.1 | 0 | recent_publisher_activity |
+| Carbon Brief | 0 | 18.9 | 0 | recent_publisher_activity |
+| Renewable Energy World | 0 | 34.5 | 0 | recent_publisher_activity |
+| CleanTechnica | 1 | 2.8 | 0 | recent_publisher_activity |
+| EIA Today in Energy | 1 | 18.1 | 0 | recent_publisher_activity |
+| Energy Connects | 1 | 4.7 | 0 | recent_publisher_activity |
+| Offshore Technology | 1 | 19.9 | 0 | recent_publisher_activity |
+| Power Technology | 2 | 0.4 | 0 | recent_publisher_activity |
+| Utility Dive News | 3 | 13.6 | 0 | recent_publisher_activity |
+| Oil & Gas 360 | 4 | 9.6 | 0 | recent_publisher_activity |
+| World Nuclear News | 4 | 16.5 | 0 | recent_publisher_activity |
+| gCaptain Maritime | 4 | 8.4 | 0 | recent_publisher_activity |
+| pv magazine Global | 6 | 0.1 | 0 | recent_publisher_activity |
+| OilPrice.com News | 9 | 0.1 | 0 | recent_publisher_activity |
 
 ## Interpretation
 
