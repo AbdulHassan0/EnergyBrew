@@ -4,7 +4,8 @@ import argparse, asyncio, copy, csv, json, os
 from pathlib import Path
 from datetime import datetime, timezone
 from reviewer import BEATS, CRITERIA, digest, review
-from evidence_fetch import EvidenceFetcher, private_path
+from evidence_fetch import EvidenceFetcher, private_path, _valid_url, SENSITIVE
+from zoneinfo import ZoneInfo
 from review_adapters import revise as default_revise, assemble, model_review, smtp_notice
 from newsletter import render_html, render_text, validate_approved, EditorialError
 
@@ -54,7 +55,7 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
         save(output/f"draft_v{round_no+1}.json",draft)
     action=decision(report,empty=not draft["stories"],behavior=behavior,force=force)
     warnings=[b for b,s in report.category_status.items() if s=="fetch_failure"]
-    draft["category_notes"]={b:("No material developments." if s=="quiet_day" else "Source coverage incomplete." ) for b,s in report.category_status.items() if s in ("quiet_day","fetch_failure")}
+    draft["category_notes"]={b:("No material developments." if s=="quiet_day" else "Source coverage incomplete." ) for b,s in report.category_status.items() if s in ("quiet_day","fetch_failure","omission")}
     save(output/"final.json",draft)
     save(output/"review.json",report.model_dump())
     with (output/"scores.csv").open("w",newline="",encoding="utf-8") as f:
@@ -62,7 +63,7 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
         for n in range(round_no+1):
             row=json.loads((output/f"review_v{n}.json").read_text())
             writer.writerow([draft["edition_date"],n,row["verdict"],*[row["scores"][k]["score"] for k in CRITERIA],*[row["category_status"][k] for k in BEATS]])
-    result={"decision":action,"mode":mode,"rounds":round_no,"sent":False,"fetch_warnings":warnings,"draft_sha256":digest(draft),"evidence_sha256":digest(frozen),"forced":force,"draft_model_calls":draft_calls,"reviewer_model_calls":reviewer_calls}
+    result={"decision":action,"mode":mode,"rounds":round_no,"sent":False,"fetch_warnings":warnings,"draft_sha256":digest(draft),"evidence_sha256":digest(frozen),"review_sha256":digest(report.model_dump()),"forced":force,"draft_model_calls":draft_calls,"reviewer_model_calls":reviewer_calls}
     save(output/"decision.json",result)
     if mode in ("preview","dry-run","from-json"):
         (output/"preview.html").write_text(render_html(draft,preview=True),encoding="utf-8")
@@ -77,10 +78,33 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
     save(output/"decision.json",result)
     return result
 
+def packet_from_desk(desk):
+    """Metadata-only input. No headline is a fact or a completed brief."""
+    stamp=desk.get("generated_utc")
+    cutoff=datetime.fromisoformat(stamp.replace("Z","+00:00"))
+    if cutoff.utcoffset() is None: raise ValueError("Missing aware desk cutoff")
+    records=[]; seen=set()
+    for s in desk.get("stories",[]):
+        if not isinstance(s,dict): continue
+        url=s.get("url"); beat=s.get("category")
+        if beat=="Natural Gas & LNG": beat="Natural Gas"
+        if beat not in BEATS or not _valid_url(url) or (url,beat) in seen: continue
+        title=s.get("title")
+        if not isinstance(title,str) or not title.strip() or SENSITIVE.search(title): continue
+        seen.add((url,beat))
+        records.append({"url":url,"category":beat,"title":title,
+            "origin":s.get("origin"),"observed_time_utc":s.get("observed_time_utc"),
+            "material":True,"event_group":s.get("event_group"),
+            "priority":s.get("priority",0),"category_fit":s.get("category_fit",0)})
+    return {"edition":{"edition_date":cutoff.astimezone(ZoneInfo("America/Chicago")).date().isoformat(),"stories":[]},
+            "evidence":{"as_of":stamp,"records":records,"fetch_status":{}}}
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("mode",choices=("full","preview","dry-run","from-json"))
-    p.add_argument("--input",type=Path,required=True,help="Private JSON with edition and evidence")
+    inputs=p.add_mutually_exclusive_group(required=True)
+    inputs.add_argument("--input",type=Path,help="Private JSON with edition and evidence")
+    inputs.add_argument("--desk",type=Path,help="Metadata-only research desk; preview mode only")
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--threshold",type=int,default=int(os.getenv("REVIEW_THRESHOLD","4")))
     p.add_argument("--max-rounds",type=int,default=int(os.getenv("REVIEW_MAX_ROUNDS","2")))
@@ -88,7 +112,10 @@ def main():
     p.add_argument("--force-publish",action="store_true")
     p.add_argument("--reviewer-model",default=os.getenv("REVIEWER_MODEL"))
     p.add_argument("--send-test",action="store_true",help="Full mode only; existing approved single-mailbox gate")
-    a=p.parse_args(); packet=json.loads(a.input.read_text(encoding="utf-8"))
+    a=p.parse_args()
+    if a.desk and (a.mode!="preview" or a.force_publish or a.send_test or a.reviewer_model):
+        p.error("Metadata desk requires unforced preview with no delivery or model review")
+    packet=packet_from_desk(json.loads(a.desk.read_text(encoding="utf-8"))) if a.desk else json.loads(a.input.read_text(encoding="utf-8"))
     if a.send_test and a.mode!="full": p.error("--send-test requires full mode")
     async def send(draft):
         from newsletter_delivery import deliver_test
