@@ -19,51 +19,28 @@
   const model = { stories: [], morning: [], view: "morning", category: "All", search: "", sort: "rank", savedOnly: false, shown: 9, saved: new Set(), read: new Set(), refreshing: false, snapshot_utc: null, reviewedMorning: null };
   // Only briefs emitted by the versioned static build may appear. The live
   // collector-state URL is metadata-only and must not become a second author.
-  const sourceReadBriefs = new Map();
   const BRIEF_STATUS = "source_reviewed_draft_not_approved";
+  let reviewedEdition = [];
+  let reviewedDate = null;
   function storeBuiltBriefs(data) {
-    if (!data || !Array.isArray(data.stories)) return;
-    sourceReadBriefs.clear();
-    for (const story of data.stories) {
-      if (!story || story.brief_status !== BRIEF_STATUS ||
-          story.evidence_url !== story.url ||
-          !["summary", "market_takeaway", "watch"].every((key) =>
-            typeof story[key] === "string" && story[key].length >= 25) ||
-          !["key_signal", "signal_kind", "market_lens", "time_horizon", "event_group"]
-            .every((key) => typeof story[key] === "string" && story[key].trim())) continue;
-      sourceReadBriefs.set(story.url, {
-        title: story.title,
-        observed: story.observed_time_utc,
-        summary: story.summary,
-        market_takeaway: story.market_takeaway,
-        watch: story.watch,
-        key_signal: story.key_signal,
-        signal_kind: story.signal_kind,
-        market_lens: story.market_lens,
-        time_horizon: story.time_horizon,
-        event_group: story.event_group,
-        source_review_date: story.source_review_date,
-        evidence_url: story.evidence_url,
-        reviewed_source_url: safeURL(story.reviewed_source_url) || story.url,
-        brief_status: BRIEF_STATUS
-      });
-    }
+    reviewedEdition = [];
+    reviewedDate = data.morning_review?.edition_date || null;
+    if (data.morning_review?.status !== "reviewed_preview" ||
+        !Array.isArray(data.reviewed_stories)) return;
+    const rows = data.reviewed_stories;
+    const urls = data.morning_review.selected_urls;
+    if (!Array.isArray(urls) || JSON.stringify(urls) !== JSON.stringify(rows.map(s => s.url))) return;
+    if (rows.some(s => s.brief_status !== BRIEF_STATUS || !safeURL(s.url) ||
+        !safeURL(s.reviewed_source_url) || !CATEGORIES.includes(s.category) ||
+        !["title","summary","market_takeaway","source_line"].every(k => typeof s[k] === "string" && s[k].trim()))) return;
+    reviewedEdition = rows.map(s => ({...s, id: safeURL(s.url)}));
   }
   function applyBuiltBrief(story) {
-    // Strip all untrusted editorial fields before applying an exact packaged match.
     const clean = { ...story };
-    for (const key of ["summary", "market_takeaway", "watch", "key_signal", "signal_kind",
-      "market_lens", "time_horizon", "event_group", "source_review_date", "evidence_url", "reviewed_source_url", "brief_status"]) {
-      delete clean[key];
-    }
-    const brief = sourceReadBriefs.get(story.url);
-    if (!brief || brief.title !== story.title ||
-        brief.observed !== story.observed_time_utc) return clean;
-    return { ...clean, summary: brief.summary, market_takeaway: brief.market_takeaway,
-      watch: brief.watch, key_signal: brief.key_signal, signal_kind: brief.signal_kind,
-      market_lens: brief.market_lens, time_horizon: brief.time_horizon,
-      event_group: brief.event_group, source_review_date: brief.source_review_date,
-      evidence_url: brief.evidence_url, reviewed_source_url: brief.reviewed_source_url, brief_status: brief.brief_status };
+    for (const key of ["summary","market_takeaway","watch","key_signal","signal_kind",
+      "market_lens","time_horizon","event_group","source_review_date","evidence_url",
+      "reviewed_source_url","brief_status","source_line","source_kind"]) delete clean[key];
+    return clean;
   }
 
   const $ = (id) => document.getElementById(id);
@@ -142,34 +119,14 @@
   function briefingBody(story, morning = false) {
     const block = make("div", "story-brief");
     if (story.brief_status === BRIEF_STATUS &&
-        story.evidence_url === story.url &&
+        safeURL(story.reviewed_source_url) &&
         typeof story.summary === "string" &&
-        typeof story.market_takeaway === "string" &&
-        typeof story.key_signal === "string") {
+        typeof story.market_takeaway === "string") {
       block.classList.add("is-source-read");
-      const context = make("p", "story-context");
-      context.append(make("span", "story-context-kind", story.signal_kind || "Reported"));
-      context.append(make("span", "", story.market_lens || ""));
-      context.append(make("span", "", story.time_horizon || ""));
-      // The desk snapshot has a real timestamp, but a six-day-old original
-      // article is background, not an overnight market development.
-      const ageHours = (Date.parse(model.snapshot_utc) - Date.parse(story.observed_time_utc)) / 3600000;
-      if (Number.isFinite(ageHours) && ageHours >= 72) {
-        const ageDays = Math.floor(ageHours / 24);
-        context.append(make("span", "story-context-age",
-          "Earlier context · " + ageDays + (ageDays === 1 ? " day" : " days") + " before snapshot"));
-      }
-      if (!morning) block.append(context);
       block.append(make("p", "story-summary", story.summary));
-      const figure = make("p", "story-key-signal");
-      figure.append(make("strong", "", "Key signal"), document.createTextNode(" " + story.key_signal));
-      if (!morning) block.append(figure);
       const takeaway = make("p", "story-market-take");
       takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
       block.append(takeaway);
-      const reviewed = story.source_review_date ? " · Reviewed " + story.source_review_date : "";
-      if (!morning) block.append(make("span", "story-brief-status",
-        "Source-read draft" + reviewed + " · Editorial review pending"));
     } else {
       block.classList.add("is-pending");
       block.append(make("p", "story-brief-pending",
@@ -193,7 +150,7 @@
   function storyActions(story) {
     const controls = make("div", "story-controls");
     const alternate = story.reviewed_source_url && story.reviewed_source_url !== story.url;
-    const source = link(alternate ? {...story, url:story.reviewed_source_url} : story, alternate ? "Reviewed source" : "Original source", "source-link");
+    const source = link(alternate ? {...story, url:story.reviewed_source_url} : story, alternate ? "Primary source" : "Original source", "source-link");
     source.append(icon("arrow"));
     controls.append(source, button(story, "read"), button(story, "save"));
     if (Array.isArray(story.needs_editor_review) && story.needs_editor_review.length) {
@@ -203,8 +160,8 @@
   }
   function meta(story) {
     const n = make("div", "article-meta");
-    n.append(make("span", "publisher-name", story.source || story.domain || "Original source"));
-    n.append(make("span", "", originDate(story)));
+    n.append(make("span", "publisher-name", story.source_line || story.source || story.domain || "Original source"));
+    n.append(make("span", "", story.source_date ? timeText(story.source_date) : originDate(story)));
     return n;
   }
   function featuredArticle(story) {
@@ -236,36 +193,9 @@
     article.append(body);
     return article;
   }
-  const MORNING_MAX_AGE_HOURS = 48;
-  function morningCut(stories) {
-    // Reader time and the saved scan must BOTH be respected. An old briefing
-    // cannot become "today's" news merely because its URL remains in a new
-    // research shortlist, or because the visitor keeps a tab open overnight.
-    const scanTime = Date.parse(model.snapshot_utc || "");
-    const asOf = Math.max(Date.now(), Number.isFinite(scanTime) ? scanTime : 0);
-    const selected = [];
-    const usedEvents = new Set();
-    const allowed = new Set(model.reviewedMorning || []);
-    // Reserve a geopolitical angle before commodity categories consume shared events.
-    const selectionOrder = ["Geopolitics", ...CATEGORIES.filter(c => c !== "Geopolitics")];
-    for (const category of selectionOrder) {
-      let count = 0;
-      for (const s of stories) {
-        if (count >= 3) break;
-        if (!allowed.has(s.url) || s.category !== category || s.brief_status !== BRIEF_STATUS ||
-            s.evidence_url !== s.url) continue;
-        const observed = Date.parse(s.observed_time_utc || "");
-        const ageHours = (asOf - observed) / 3600000;
-        if (!Number.isFinite(ageHours) || ageHours < 0 ||
-            ageHours > MORNING_MAX_AGE_HOURS) continue;
-        const eventKey = s.event_group || s.url;
-        if (usedEvents.has(eventKey)) continue;
-        usedEvents.add(eventKey);
-        selected.push(s);
-        count += 1;
-      }
-    }
-    return selected;
+  function morningCut() {
+    // Never rank, replace or prune a reviewed edition in the browser.
+    return reviewedEdition.slice();
   }
   function estimatedReadMinutes(stories) {
     // Estimate only from displayed source-read content; not a measured reader
@@ -470,7 +400,7 @@
   }
   function updateIssue(data) {
     const stamp = data.generated_utc || data.build_utc;
-    $("edition-date").textContent = "Snapshot · " + timeText(stamp, true);
+    $("edition-date").textContent = model.view === "morning" && reviewedDate ? "Reviewed preview · " + reviewedDate : "Snapshot · " + timeText(stamp, true);
     $("stat-selected").textContent = String(model.stories.length);
     $("stat-domains").textContent = String(Number(data.unique_domains_in_selection) || new Set(model.stories.map((s) => s.domain)).size);
     const hoursOld = (Date.now() - Date.parse(stamp || "")) / 3600000;
@@ -528,7 +458,7 @@
     ]));
   }
   function installFeed(data, isPackaged = false) {
-    if (!data || !Array.isArray(data.stories) || !data.stories.length)
+    if (!data || !Array.isArray(data.stories))
       throw new Error("No research leads in source");
     // A first-party static build is the sole trusted source of brief drafts.
     if (isPackaged) {
@@ -539,7 +469,6 @@
       CATEGORIES.includes(s.category) && safeURL(s.url)).map((s) => ({
         ...applyBuiltBrief(s), id: safeURL(s.url)
       }));
-    if (!model.stories.length) throw new Error("No recognized six-sector leads");
     model.snapshot_utc = data.generated_utc || null;
     model.morning = morningCut(model.stories);
     updateIssue(data);
