@@ -135,6 +135,12 @@ def grounding_errors(story, record):
             if isinstance(value,str) and numbers(value):
                 errors.append((field,"Unsupported numeric value or unit","No independently extracted facts"))
         return errors
+    try:
+        grant=approved_publishers().get(_host(packet["reviewed_source_url"]))
+        if grant and sum(len(story.get(k,"").split()) for k in COPY_FIELDS if isinstance(story.get(k),str))>grant["max_words_per_page"]:
+            errors.append(("facts","Source excerpt budget exceeded","Publisher maximum words per page"))
+    except AccessError:
+        errors.append(("facts","Source rights policy unavailable","Registry unavailable"))
     facts=usable_facts(packet)
     citations=story.get("fact_citations")
     if not isinstance(citations,dict) or set(citations)!=set(COPY_FIELDS):
