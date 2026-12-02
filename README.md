@@ -160,4 +160,4 @@ See [OPERATIONS.md](OPERATIONS.md) for incident response, sampling-gap diagnosti
 - Move high-volume state from Git commits to a durable database before scale.
 - Build editorially verified five-minute summaries, approved newsletter editions, archives, subscriber signup and email delivery. The website *preview* has already been deployed.
 
-**Current state: public-source RSS and discovery collection is working again, with conservative event deduplication and separate source provenance. Seven-day reliability and publication-grade coverage are not yet established. Engineering work is strictly limited to news collection and logic until the user approves a change.**
+**Current state: public-source RSS and discovery collection is working again, with conservative event deduplication and separate source provenance. Seven-day reliability and publication-grade coverage are not yet established. The owner has authorized gated evidence, Reviewer and preview integration through Gate 6. Gate 7 live validation remains locked; no subscriber sends, paid-service activation, guard removal, access bypass or public article-body storage.**
