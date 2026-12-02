@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 57b188e4f3731c74f0127dc5936413452af0066c
+News snapshot: 91095393c00e8086ad2b6b20519ac9f69c5cbcb5
 
 ## Natural Gas
 
@@ -18,7 +18,7 @@ News snapshot: 57b188e4f3731c74f0127dc5936413452af0066c
 
 ## Oil & Energy
 
-- [Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Kenya targets first commercial oil production by end of December](https://www.bairdmaritime.com/offshore/drilling-production/kenya-turkana-oil-production) — Baird Maritime; specialist_publisher_rss_timestamp
 - [OPEC+ divisions expose uncertainty over future oil supply](https://www.oilandgas360.com/opec-divisions-expose-uncertainty-over-future-oil-supply) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Permian midstream consolidation gains momentum with Targa acquisition](https://www.oilandgas360.com/permian-midstream-consolidation-gains-momentum-with-targa-acquisition) — Oil & Gas 360; specialist_publisher_rss_timestamp
@@ -29,6 +29,6 @@ News snapshot: 57b188e4f3731c74f0127dc5936413452af0066c
 
 ## Geopolitics
 
-- [Oil Prices Climb as Iran Intensifies Attacks on Tankers](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
