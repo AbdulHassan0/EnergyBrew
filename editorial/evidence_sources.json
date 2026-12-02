@@ -1,11 +1,275 @@
 {
-  "schema_version": 1,
-  "publishers": [],
-  "example_only": {
-    "host": "publisher.example",
-    "publisher": "Example publisher",
-    "permission_reference": "https://publisher.example/terms",
-    "approved_by_user": true
-  },
-  "instructions": "Only the user may add entries to publishers. Each entry needs the exact host, publisher, permission_reference (public HTTPS URL documenting authorized automated factual extraction), and approved_by_user=true. The example is never consulted as permission. Existing blocks, robots rules and access restrictions override approval."
+  "schema_version": 2,
+  "publishers": [
+    {
+      "host": "eia.gov",
+      "publisher": "EIA Today in Energy",
+      "permission_reference": "https://www.eia.gov/about/copyrights_reuse.php",
+      "clause": "U.S. government publications are in the public domain",
+      "licence_name": "US government public domain",
+      "attribution_required": "U.S. Energy Information Administration",
+      "path_allow": [
+        "/*"
+      ],
+      "path_deny": [
+        "/kids/*",
+        "/images/*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "energy.gov",
+      "publisher": "DOE Energy News",
+      "permission_reference": "https://www.energy.gov/web-policies",
+      "clause": "Government information at DOE websites is in the public domain",
+      "licence_name": "US government public domain",
+      "attribution_required": "U.S. Department of Energy",
+      "path_allow": [
+        "/*"
+      ],
+      "path_deny": [
+        "/sites/default/files/*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "ercot.com",
+      "publisher": "ERCOT",
+      "permission_reference": "https://www.ercot.com/help/terms",
+      "clause": "provided that the contents are not modified",
+      "licence_name": "ERCOT Website User Agreement",
+      "attribution_required": "ERCOT",
+      "path_allow": [
+        "/api/*"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "api_only"
+    },
+    {
+      "host": "commission.europa.eu",
+      "publisher": "European Commission",
+      "permission_reference": "https://commission.europa.eu/legal-notice_en",
+      "clause": "reuse is allowed, provided appropriate credit is given and changes are indicated",
+      "licence_name": "CC BY 4.0",
+      "attribution_required": "European Commission; changes: selected fact excerpts",
+      "path_allow": [
+        "/*"
+      ],
+      "path_deny": [
+        "/legal-notice*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "consilium.europa.eu",
+      "publisher": "Council of the European Union",
+      "permission_reference": "https://www.consilium.europa.eu/about-site/copyright/",
+      "clause": "Reproducing content from this website is authorised",
+      "licence_name": "Council conditional reuse notice",
+      "attribution_required": "Council of the European Union; changes: selected fact excerpts",
+      "path_allow": [
+        "/en/press/*"
+      ],
+      "path_deny": [
+        "/*/prado/*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "gov.uk",
+      "publisher": "GOV.UK",
+      "permission_reference": "https://www.gov.uk/help/terms-conditions",
+      "clause": "You can reproduce content published on GOV.UK under the OGL",
+      "licence_name": "Open Government Licence v3.0",
+      "attribution_required": "Contains public sector information licensed under the Open Government Licence v3.0",
+      "path_allow": [
+        "/government/news/*",
+        "/government/publications/*",
+        "/government/speeches/*",
+        "/government/statistics/*"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "iea.org",
+      "publisher": "IEA",
+      "permission_reference": "https://www.iea.org/terms",
+      "clause": "Creative Commons Attribution 4.0 International (CC BY 4.0) licence",
+      "licence_name": "CC BY 4.0",
+      "attribution_required": "IEA; changes: selected fact excerpts",
+      "path_allow": [
+        "/news/*",
+        "/commentaries/*",
+        "/articles/*",
+        "/reports/*"
+      ],
+      "path_deny": [
+        "/*oil-market-report*",
+        "/data-and-statistics/*",
+        "/*data-annex*",
+        "/*dataset*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "explicit_cc"
+    },
+    {
+      "host": "sec.gov",
+      "publisher": "SEC EDGAR",
+      "permission_reference": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+      "clause": "Please declare your user agent in request headers",
+      "licence_name": "SEC EDGAR public filings; fair access",
+      "attribution_required": "SEC EDGAR (issuer filing)",
+      "path_allow": [
+        "/Archives/edgar/data/*",
+        "/cgi-bin/browse-edgar"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 0.2,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "edgar"
+    },
+    {
+      "host": "federalregister.gov",
+      "publisher": "Federal Register notices",
+      "permission_reference": "https://www.archives.gov/federal-register/the-federal-register/about.html",
+      "clause": "everything that appears in the Federal Register may be reproduced without restriction",
+      "licence_name": "US government public domain",
+      "attribution_required": "Federal Register",
+      "path_allow": [
+        "/documents/*"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "weather.gov",
+      "publisher": "National Weather Service",
+      "permission_reference": "https://www.weather.gov/disclaimer",
+      "clause": "The information on National Weather Service (NWS) Web pages are in the public domain",
+      "licence_name": "US government public domain",
+      "attribution_required": "NOAA National Weather Service; selected excerpts",
+      "path_allow": [
+        "/*"
+      ],
+      "path_deny": [
+        "/images/*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "cftc.gov",
+      "publisher": "CFTC",
+      "permission_reference": "https://www.cftc.gov/WebPolicy/index.htm",
+      "clause": "Government information at the CFTC website is in the public domain",
+      "licence_name": "US government public domain",
+      "attribution_required": "Commodity Futures Trading Commission",
+      "path_allow": [
+        "/PressRoom/*",
+        "/MarketReports/*"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "oilprice.com",
+      "publisher": "OilPrice.com",
+      "permission_reference": "https://oilprice.com/llms.txt",
+      "clause": "Short excerpts for summaries are allowed. Full reproduction requires permission.",
+      "licence_name": "OilPrice short-excerpt policy",
+      "attribution_required": "OilPrice.com",
+      "path_allow": [
+        "/energy/*",
+        "/latest-energy-news/*",
+        "/Geopolitics/*",
+        "/Company-News/*",
+        "/Finance/*",
+        "/Alternative-Energy/*",
+        "/Interviews/*"
+      ],
+      "path_deny": [
+        "/terms-and-conditions*",
+        "/account/*",
+        "/login*",
+        "/admin*"
+      ],
+      "min_interval_seconds": 300,
+      "max_words_per_page": 100,
+      "tier": "B",
+      "owner_confirmation": "pending",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "world-nuclear-news.org",
+      "publisher": "World Nuclear News",
+      "permission_reference": "https://world-nuclear.org/general/permission-for-use-of-content",
+      "clause": "You may reproduce sections of up to 150 words from individual pages",
+      "licence_name": "WNA limited content licence (scope pending)",
+      "attribution_required": "World Nuclear Association",
+      "path_allow": [
+        "/articles/*"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 30,
+      "max_words_per_page": 150,
+      "tier": "B",
+      "owner_confirmation": "pending",
+      "approved_by_user": true,
+      "access_mode": "html"
+    }
+  ],
+  "instructions": "Tier B remains inactive until owner confirmation. Live registered-source access requires a private hash-verified terms snapshot. API-only modes do not fall back to HTML. Only owner-authorized hosts and paths; no third-party material. SEC permission also: https://www.sec.gov/about/webmaster-frequently-asked-questions. The Council's notice is conditional reuse, not a verified CC BY grant. WNA policy scope for WNN must be confirmed before activation."
 }
