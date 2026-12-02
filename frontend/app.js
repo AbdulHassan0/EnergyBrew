@@ -536,9 +536,46 @@
         "Live source unavailable; showing the saved snapshot.";
     }
   }
+  // The page itself slides; the stationary menu is revealed underneath.
+  const drawer = $("site-drawer");
+  const drawerToggle = $("drawer-toggle");
+  const pageSurface = $("page-surface");
+  const scrim = $("drawer-scrim");
+  let drawerTimer;
+  function setDrawer(open, restoreFocus = true) {
+    clearTimeout(drawerTimer);
+    if (open) {
+      scrim.hidden = false;
+      drawer.inert = false;
+      drawer.removeAttribute("aria-hidden");
+      document.body.classList.add("drawer-open");
+      drawerToggle.setAttribute("aria-expanded","true");
+      $("drawer-close").focus({preventScroll:true});
+      pageSurface.inert = true;
+    } else {
+      document.body.classList.remove("drawer-open");
+      pageSurface.inert = false;
+      drawerToggle.setAttribute("aria-expanded","false");
+      if (restoreFocus) drawerToggle.focus({preventScroll:true});
+      drawer.inert = true;
+      drawer.setAttribute("aria-hidden","true");
+      drawerTimer = setTimeout(() => { scrim.hidden = true; }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 460);
+    }
+  }
+  drawerToggle.addEventListener("click", () => setDrawer(true));
+  $("drawer-close").addEventListener("click", () => setDrawer(false));
+  scrim.addEventListener("click", () => setDrawer(false));
   document.addEventListener("click", (event) => {
     const mobileLink = event.target.closest(".mobile-menu a");
-    if (mobileLink) document.querySelector(".mobile-nav").open = false;
+    if (mobileLink) {
+      setDrawer(false);
+      if (mobileLink.hasAttribute("data-switch-about")) {
+        event.preventDefault();
+        setView("desk");
+        $("about").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+        return;
+      }
+    }
     const save = event.target.closest("[data-save]");
     if (save) {
       const id = save.dataset.save;
@@ -619,17 +656,14 @@
   $("retry").addEventListener("click", () => fetchFeed());
   $("refresh-feed").addEventListener("click", () => fetchFeed(true));
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      const menu = document.querySelector(".mobile-nav");
-      if (menu && menu.open) {
-        menu.open = false;
-        menu.querySelector("summary").focus();
-      }
+    if (!document.body.classList.contains("drawer-open")) return;
+    if (event.key === "Escape") { event.preventDefault(); setDrawer(false); }
+    if (event.key === "Tab") {
+      const items = [...drawer.querySelectorAll("button, a[href]")];
+      const first = items[0], last = items[items.length-1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }
-  });
-  document.addEventListener("pointerdown", (event) => {
-    const menu = document.querySelector(".mobile-nav");
-    if (menu && menu.open && !menu.contains(event.target)) menu.open = false;
   });
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) refreshMorningAge();
