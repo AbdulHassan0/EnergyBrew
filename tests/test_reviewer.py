@@ -71,7 +71,19 @@ class ReviewerTests(unittest.TestCase):
             p=Path(tmp)
             blocked=asyncio.run(run(d,e,p/"blocked",max_rounds=0))
             self.assertEqual(blocked["decision"],"block")
-            fixed=asyncio.run(run(d,e,p/"fixed"))
+            from test_evidence_fetch import Replay, ORIGINAL
+            replay=Replay()
+            packet=replay.fetcher().fetch(ORIGINAL)
+            r=e["records"][0];r.update(url=ORIGINAL,original_url=ORIGINAL,reviewed_source_url=ORIGINAL,
+                source_date=packet["publication_date"],publisher=packet["publisher"],**{
+                    k:v for k,v in packet.items() if k not in ("original_url","reviewed_source_url","publisher")})
+            s=d["stories"][0];s.update(source_url=ORIGINAL,reviewed_source_url=ORIGINAL,source_date=packet["publication_date"],publisher=packet["publisher"])
+            from unittest.mock import Mock
+            f,g=packet["facts"]
+            brief={"title":f["text"],"summary":f["text"],"why_it_matters":g["text"],
+                "fact_citations":{"title":[[f["id"]]],"summary":[[f["id"]]],"why_it_matters":[[g["id"]]]}}
+            fixed=asyncio.run(run(d,e,p/"fixed",fetcher=Replay().fetcher(),draft_client=Mock(return_value=brief),
+                draft_env={"DRAFT_MODEL":"stub-draft","REVIEWER_MODEL":"stub-review"}))
             self.assertEqual(fixed["decision"],"publish");self.assertEqual(fixed["rounds"],1);self.assertFalse(fixed["sent"])
             self.assertTrue((p/"fixed/review_v1.json").exists())
 
