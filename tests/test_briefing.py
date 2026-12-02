@@ -62,13 +62,12 @@ class BriefingTests(unittest.TestCase):
         out=build_data({"generated_utc":"2026-12-01T06:00:00+00:00","stories":[story]},
                        briefs=REGISTRY)
         b=out["stories"][0]
-        self.assertEqual(b["summary"],brief["summary"])
-        self.assertEqual(b["market_takeaway"],brief["market_takeaway"])
-        self.assertEqual(b["watch"],brief["watch"])
-        self.assertEqual(b["evidence_url"],story["url"])
-        self.assertEqual(b["brief_status"],STATUS)
+        self.assertNotIn("summary",b)
+        self.assertNotIn("market_takeaway",b)
+        self.assertNotIn("brief_status",b)
         self.assertEqual(b["editorial_status"],"research_only_not_approved")
-        self.assertEqual(out["source_grounded_brief_count"],1)
+        self.assertEqual(out["source_grounded_brief_count"],0)
+        self.assertEqual(out["reviewed_stories"],[])
 
     def test_duplicate_or_unsafe_evidence_rejected(self):
         raw=copy.deepcopy(REGISTRY)
@@ -117,21 +116,17 @@ class BriefingTests(unittest.TestCase):
 
     def test_read_mode_displays_market_context_and_deduplicates_events(self):
         js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")
-        self.assertIn('make("p", "story-context")',js)
-        self.assertIn('make("p", "story-key-signal")',js)
-        self.assertIn('"Related perspective: "',js)
-        self.assertIn('const usedEvents = new Set()',js)
-        self.assertIn('Earlier context · ',js)
-        self.assertIn('Date.parse(model.snapshot_utc)',js)
-        self.assertIn('usedEvents.has(eventKey)',js)
-        self.assertIn('item.event_group === story.event_group',js)
+        self.assertIn('return reviewedEdition.slice();',js)
+        self.assertIn('data.reviewed_stories',js)
+        self.assertIn('JSON.stringify(rows.map(s => s.url))',js)
+        self.assertNotIn('const usedEvents = new Set()',js)
 
     def test_no_automated_title_only_summary_generation(self):
         source=(ROOT/"briefing.py").read_text(encoding="utf-8")
         js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")
-        self.assertIn("sourceReadBriefs",js)
+        self.assertIn("reviewedEdition",js)
         self.assertIn("Market brief pending source review",js)
-        self.assertIn("Source-read draft",js)
+        self.assertIn("source_reviewed_draft_not_approved",js)
         self.assertIn("briefingBody(story)",js)
         self.assertIn("original source URL",source)
         self.assertNotIn("summary = story['title']",source)
