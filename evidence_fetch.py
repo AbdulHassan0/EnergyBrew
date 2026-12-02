@@ -36,7 +36,12 @@ MAX_FACTS = 4
 FEDERAL_HOSTS = {"eia.gov", "energy.gov", "nrc.gov", "federalregister.gov"}
 EXPLICIT_BLOCKS = {"rigzone.com", "ogj.com", "oilgasjournal.com",
                    "lngprime.com", "energy-storage.news", "powermag.com",
-                   "power-eng.com", "lngindustry.com"}
+                   "power-eng.com", "lngindustry.com", "argusmedia.com", "platts.com",
+                   "lloydslist.com", "carbonbrief.org", "criterionrsch.com", "criterionresearch.com",
+                   "utilitydive.com", "offshore-technology.com", "power-technology.com",
+                   "energyconnects.com", "oilandgas360.com", "bairdmaritime.com",
+                   "renewableenergyworld.com", "pv-magazine.com", "cleantechnica.com",
+                   "opec.org", "pjm.com", "insidelines.pjm.com", "caiso.com", "misoenergy.org"}
 SENSITIVE = re.compile(
     r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}|"
     r"\b(?:api[_ -]?key|access[_ -]?token|password|authorization|client[_ -]?secret)"
@@ -179,6 +184,7 @@ def capture_terms_snapshot(host, body, *, directory=None, approved_path=None):
     if grant["clause"] not in text:
         raise EvidenceError("Terms clause absent from snapshot")
     target=_audit_file(grant,directory)
+    private_path(target)
     target.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
     if target.parent.stat().st_mode & 0o077 or target.is_symlink():
         raise EvidenceError("Unsafe audit path")
@@ -237,6 +243,9 @@ def check_rights(url, policy_path=None, approved_path=None):
         if grant["owner_confirmation"]!="confirmed" or not _path_allowed(url,grant):
             raise AccessError("rights_blocked")
         if grant["access_mode"]=="api_only":
+            # No HTML fallback; API adapters require verified response schemas.
+            if host in {"agsi.gie.eu","alsi.gie.eu"} and not os.environ.get("GIE_API_KEY"):
+                raise AccessError("rights_blocked")
             raise AccessError("unsupported_content")
         if grant["access_mode"]=="edgar" and not os.environ.get("EVIDENCE_CONTACT_UA","").strip():
             raise AccessError("rights_blocked")
@@ -437,7 +446,7 @@ class EvidenceFetcher:
         check_rights(url, self.policy_path, self.approved_path)
         host = _host(url)
         grant=approved_publishers(self.approved_path).get(host)
-        if self.live_transport and grant and not verify_terms_snapshot(grant):
+        if self.live_transport and (not grant or not verify_terms_snapshot(grant)):
             raise AccessError("rights_policy_unavailable")
         if grant:
             delay=max(delay,grant["min_interval_seconds"])
@@ -475,9 +484,6 @@ class EvidenceFetcher:
                   "publisher": None, "publication_date": None, "publication_date_verified": False,
                   "publication_date_basis": "not_verified", "fetched_at_utc": None,
                   "facts": [], "access_error": None, "evidence_status": "access_error"}
-        cached=self.cache.get((original_url,chosen)) if valid_original and _valid_url(chosen) else None
-        if cached is not None:
-            return copy.deepcopy(cached)
         try:
             if not valid_original or not _valid_url(chosen):
                 raise AccessError("invalid_url")
@@ -486,6 +492,15 @@ class EvidenceFetcher:
                 raise AccessError("alternative_not_independent")
             record["publisher"] = check_rights(chosen, self.policy_path, self.approved_path)
             with self.lock:
+                host=_host(chosen)
+                grant=approved_publishers(self.approved_path).get(host)
+                if self.live_transport and (not grant or not verify_terms_snapshot(grant)):
+                    raise AccessError("rights_policy_unavailable")
+                if host in self.denied:
+                    raise AccessError("cooldown")
+                cached=self.cache.get((original_url,chosen))
+                if cached is not None:
+                    return copy.deepcopy(cached)
                 origin = urlsplit(chosen)
                 robots_url = "https://" + origin.netloc + "/robots.txt"
                 _, raw = self._request(robots_url, 256_000, robots=True)
@@ -507,6 +522,8 @@ class EvidenceFetcher:
                 page = _Page()
                 page.feed(raw.decode("utf-8", errors="replace"))
                 page.close()
+                if host=="sec.gov" and not re.search(r"\b(?:FORM\s+)?8-K\b",raw.decode("utf-8",errors="replace"),re.I):
+                    raise AccessError("rights_blocked")
                 if (page.paywall or re.search(r'"isAccessibleForFree"\s*:\s*(?:false|"false")', raw.decode("utf-8", errors="replace"), re.I)):
                     self.denied[host] = "paywall"
                     raise AccessError("paywall")
@@ -668,3 +685,13 @@ def save_evidence(record, *, directory=None, repo_root=ROOT):
         if os.path.exists(temp):
             os.unlink(temp)
     return target
+
+
+if __name__ == "__main__":
+    import argparse
+    parser=argparse.ArgumentParser(description="Import owner-captured terms pages into the private evidence audit")
+    parser.add_argument("--terms-host",required=True)
+    parser.add_argument("--terms-file",type=Path,required=True)
+    args=parser.parse_args()
+    capture_terms_snapshot(args.terms_host,args.terms_file.read_bytes())
+    print("Private terms snapshot recorded; verify the original response before use.")
