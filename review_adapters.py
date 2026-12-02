@@ -9,6 +9,7 @@ from urllib.request import Request, urlopen
 from reviewer import BEATS, digest, validate_report, source_evidence, grounding_errors, same_record_event
 from evidence_fetch import EvidenceFetcher, EvidenceError, AccessError, check_rights, source_credit, _host
 from event_dedup import entities, same_event
+from sector_taxonomy import secondary_themes
 from brief_writer import write_brief
 
 FIELDS=("title","summary","why_it_matters","fact_citations")
@@ -133,7 +134,7 @@ async def revise(target,prompt,draft,issues,evidence,*,fetcher=None,client=None,
             "omissions":[m for _,_,_,m in outcomes if m is not None]}
 
 def _event(s):
-    return {"url":s.get("source_url"),"event_group":s.get("event_group"),
+    return {"url":s.get("source_url"),"reviewed_source_url":s.get("reviewed_source_url"),"event_group":s.get("event_group"),
             "title":s.get("source_title") or s.get("title"),"observed_time_utc":s.get("observed_time_utc")}
 
 def _numeric(value):
@@ -148,11 +149,9 @@ def _fresh(s):
 
 def _fit(s):
     explicit=_numeric(s.get("category_fit"))
-    # OPEC output policy belongs to oil; geopolitical conflict/sanctions are
-    # separate events. This is routing only, not a factual assertion.
-    title=str(s.get("source_title") or s.get("title") or "").lower()
-    oil=bool(re.search(r"\bopec\b",title) and re.search(r"\b(output|production|quota|supply|cuts?)\b",title))
-    return (explicit, int(oil and s.get("section")=="Oil & Energy"))
+    # Use shared taxonomy, not an isolated OPEC keyword override.
+    title=s.get("source_title") or s.get("title") or ""
+    return (explicit,int(s.get("section") in secondary_themes(title,None)))
 
 def _rank(s):
     return (int(s.get("material") is True),_numeric(s.get("priority")),_fresh(s),
