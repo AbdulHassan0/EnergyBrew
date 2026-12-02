@@ -46,7 +46,7 @@ NUMBER = re.compile(
     r"MMbbl/d|kbbl/d|bbl/d|bpd|kbpd|mbpd|mtpa|MTPA|"
     r"GWh|MWh|kWh|TWh|GW|MW|kW|"
     r"million|billion|trillion|barrels|tonnes|tons|percent|%|"
-    r"USD|EUR|dollars|cents|psi|psig|miles|km|days|years|hours)?(?![\w.])", re.I)
+    r"USD|EUR|dollars|cents|psi|psig|miles|km|days|years|hours)?(?!\w|\.\d)", re.I)
 PAYWALL = re.compile(
     r"subscribe to (?:continue|read|access)|(?:sign|log) in to (?:continue|read|access)|"
     r"subscription required|premium subscribers only|this article is for subscribers|"
