@@ -4,6 +4,7 @@ import argparse, asyncio, copy, csv, json, os
 from pathlib import Path
 from datetime import datetime, timezone
 from reviewer import BEATS, CRITERIA, digest, review
+from evidence_fetch import EvidenceFetcher, private_path
 from review_adapters import revise as default_revise, assemble, model_review, smtp_notice
 from newsletter import render_html, render_text, validate_approved, EditorialError
 
@@ -15,17 +16,21 @@ def decision(report, *, empty, behavior, force=False):
     if empty and behavior!="send_quiet_edition": return behavior
     return "publish"
 
-async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=2,behavior="send_quiet_edition",force=False,revise=default_revise,editor=assemble,send=None,notify=None,model=None):
+async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=2,behavior="send_quiet_edition",force=False,revise=default_revise,editor=assemble,send=None,notify=None,model=None,fetcher=None,draft_client=None,draft_env=None,story_cap=8):
     if mode not in ("full","preview","dry-run","from-json"): raise ValueError("Invalid mode")
     if type(max_rounds) is not int or not 0<=max_rounds<=10: raise ValueError("Invalid revision cap")
-    output=Path(output); output.mkdir(parents=True,exist_ok=False,mode=0o700)
+    output=private_path(output); output.mkdir(parents=True,exist_ok=False,mode=0o700)
     draft=copy.deepcopy(edition); frozen=copy.deepcopy(evidence)
+    draft_calls=0; reviewer_calls=0
+    if fetcher is None and os.getenv("CI","").lower() not in ("true","1"):
+        fetcher=EvidenceFetcher()
     save(output/"evidence.json",frozen)
     save(output/"draft_v0.json",draft)
     for round_no in range(max_rounds+1):
         report=review(draft,frozen,threshold=threshold)
         if model:
             report=await asyncio.to_thread(model_review,draft,frozen,report,model)
+            reviewer_calls+=1
         save(output/f"review_v{round_no}.json",report.model_dump())
         if report.verdict=="approve" or round_no==max_rounds or revise is None: break
         targets={}
@@ -35,10 +40,17 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
         async def one(target,issues):
             prompt=Path(__file__).with_name("agents")/(target+".md")
             original=prompt.read_text(encoding="utf-8") if prompt.exists() else "Assemble source-reviewed sector drafts without inventing facts."
-            return target,await revise(target,original,copy.deepcopy(draft),issues,copy.deepcopy(frozen))
+            args=(target,original,copy.deepcopy(draft),issues,copy.deepcopy(frozen))
+            if revise is default_revise:
+                return target,await revise(*args,fetcher=fetcher,client=draft_client,env=draft_env)
+            return target,await revise(*args)
         changes=dict(await asyncio.gather(*(one(k,v) for k,v in targets.items())))
         if editor is None: raise ValueError("Revision requires editor reassembly callback")
-        draft=await editor(copy.deepcopy(draft),changes)
+        updates={(r['url'],r['category']):r for v in changes.values() for r in v.get('evidence_updates',[])}
+        frozen['records']=[updates.get((r.get('url'),r.get('category')),r) for r in frozen['records']]
+        draft_calls+=sum(v.get('model_calls',0) for v in changes.values())
+        save(output/f'evidence_v{round_no+1}.json',frozen)
+        draft=await editor(copy.deepcopy(draft),changes,cap=story_cap) if editor is assemble else await editor(copy.deepcopy(draft),changes)
         save(output/f"draft_v{round_no+1}.json",draft)
     action=decision(report,empty=not draft["stories"],behavior=behavior,force=force)
     warnings=[b for b,s in report.category_status.items() if s=="fetch_failure"]
@@ -50,7 +62,7 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
         for n in range(round_no+1):
             row=json.loads((output/f"review_v{n}.json").read_text())
             writer.writerow([draft["edition_date"],n,row["verdict"],*[row["scores"][k]["score"] for k in CRITERIA],*[row["category_status"][k] for k in BEATS]])
-    result={"decision":action,"mode":mode,"rounds":round_no,"sent":False,"fetch_warnings":warnings,"draft_sha256":digest(draft),"evidence_sha256":digest(frozen),"forced":force}
+    result={"decision":action,"mode":mode,"rounds":round_no,"sent":False,"fetch_warnings":warnings,"draft_sha256":digest(draft),"evidence_sha256":digest(frozen),"forced":force,"draft_model_calls":draft_calls,"reviewer_model_calls":reviewer_calls}
     save(output/"decision.json",result)
     if mode in ("preview","dry-run","from-json"):
         (output/"preview.html").write_text(render_html(draft,preview=True),encoding="utf-8")
