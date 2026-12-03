@@ -1,21 +1,21 @@
 {
-  "as_of_utc": "2026-12-02T08:06:37.249600+00:00",
+  "as_of_utc": "2026-12-03T04:20:37.514631+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
-  "remaining_blocker_count": 5,
+  "remaining_blocker_count": 8,
   "technical_checks": [
     {
       "id": "live_ingestion",
-      "pass": true,
+      "pass": false,
       "observed": {
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.03,
+        "age_hours": 20.26,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
-      "failure_reason": null
+      "failure_reason": "Source HTTP connectivity, parser success or freshness not proven."
     },
     {
       "id": "seven_day_operating_pilot",
@@ -135,26 +135,26 @@
     },
     {
       "id": "independent_index_blindspot_watch",
-      "pass": true,
+      "pass": false,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 8.37,
+        "age_hours": 28.6,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
-      "failure_reason": null
+      "failure_reason": "Cannot establish broad secondary energy-headline discovery beyond subscribed RSS."
     },
     {
       "id": "multi_source_research_shortlist",
-      "pass": true,
+      "pass": false,
       "observed": {
-        "selected": 14,
-        "unique_urls": 14,
+        "selected": 4,
+        "unique_urls": 4,
         "same_event_pairs": 0,
-        "largest_domain_share": 0.357
+        "largest_domain_share": 1.0
       },
       "required": "One event once, no more than 50% from one domain, publisher-dated only",
-      "failure_reason": null
+      "failure_reason": "Unproven source provenance, duplicate event, or dominant publisher in editorial research shortlist."
     },
     {
       "id": "real_headline_regression_tests",
