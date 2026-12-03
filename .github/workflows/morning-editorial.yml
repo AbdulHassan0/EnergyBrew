@@ -73,6 +73,14 @@ jobs:
         if: steps.window.outputs.run == 'yes'
         run: |
           python cutoff_desk.py --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --output latest-state/cutoff_desk.json --zone America/Chicago
+      - name: Preserve private authority and source review handoffs
+        if: steps.window.outputs.run == 'yes'
+        run: |
+          mkdir -p "$RUNNER_TEMP/energybrew-handoffs"
+          python morning_evidence.py --rss latest-state/articles.json --discovery latest-state/discovery.json --releases latest-state/press_releases.json --output "$RUNNER_TEMP/energybrew-handoffs/MORNING_SOURCE_EVIDENCE.json" --zone America/Chicago
+          if test -f latest-state/official_events_latest.json; then
+            python official_event_handoff.py --events latest-state/official_events_latest.json --output "$RUNNER_TEMP/energybrew-handoffs/OFFICIAL_AUTHORITY_REVIEW.json" --zone America/Chicago
+          fi
       - name: Run private Reviewer in preview mode only
         if: steps.window.outputs.run == 'yes'
         env:
