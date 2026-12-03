@@ -208,7 +208,7 @@ jobs:
           assert dom.count("data-jump-category=") == 6, "Sector quick navigation missing after browser render"
           assert 'id="sort-order"' in dom, "Research desk sort control missing"
           assert 'id="clear-filters"' in dom, "Research filter reset missing"
-          assert 'class="mobile-nav"' in dom, "Mobile navigation missing"
+          assert 'id="drawer-toggle"' in dom and 'id="site-drawer"' in dom, "Drawer navigation missing"
           for s in expected["reviewed_stories"]:
               assert s["title"] in dom, "Reviewed story missing from website"
               assert s["summary"] in dom, "Reviewed copy missing from website"
