@@ -122,7 +122,7 @@ class FrontendContractTests(unittest.TestCase):
         html = (root / "index.html").read_text(encoding="utf-8")
         js = (root / "app.js").read_text(encoding="utf-8")
         css = (root / "styles.css").read_text(encoding="utf-8")
-        for marker in ('class="mobile-nav"', 'class="mobile-menu"',
+        for marker in ('id="drawer-toggle"', 'id="site-drawer"', 'class="mobile-menu drawer-links"',
                        'id="sector-jumps"', 'id="sort-order"', 'id="clear-filters"',
                        'id="snapshot-warning"', 'id="progress-track"',
                        'role="status"', 'aria-live="polite"'):
@@ -147,7 +147,7 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn(".hero-layout{min-height:0}", css)
         self.assertIn(".mode-caption{display:none}", css)
         self.assertIn(".refresh-feed span{display:none}", css)
-        self.assertIn("menu.open = false", js)
+        self.assertIn("setDrawer(false)", js)
         self.assertIn("source-linked leads", html.lower())
         self.assertIn("UTC", html)
         self.assertIn("research_only_not_approved", js)
