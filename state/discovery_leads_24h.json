@@ -1,9 +1,9 @@
 [
   {
-    "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89",
-    "title": "WTI crude oil settles at $86.41, up 4.87%. Can buyers carry it to $89?",
-    "domain": "investinglive.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://www.thehindu.com/business/Economy/indias-russian-oil-imports-rose-again-in-october-coinciding-with-trump-pausing-100-tariff-plan/article71772555.ece",
+    "title": "India\u2019s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan",
+    "domain": "www.thehindu.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:16:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -13,22 +13,116 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 100,
-    "category": "Oil & Energy",
+    "relevance_score": 90,
+    "category": "Geopolitics",
     "relevance_evidence": [
-      "crude",
-      "crude oil",
-      "oil",
-      "wti"
+      "energy_market_hook:oil",
+      "geopolitical_event:tariff",
+      "world_context:russian"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.rferl.org/a/at-least-9-killed-in-russian-attacks-on-ukraine-kyiv-bridges-damaged/33902696.html",
-    "title": "At Least 9 Killed In Russian Attacks On Ukraine, Kyiv Bridges Damaged",
-    "domain": "www.rferl.org",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://sputnikglobe.com/20261202/russian-strikes-obliterate-ukraines-military-logistics-and-energy-infrastructure-1125179592.html",
+    "title": "Russian Strikes Obliterate Ukraine's Military Logistics and Energy Infrastructure",
+    "domain": "sputnikglobe.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 90,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_hook:energy",
+      "geopolitical_event:strikes",
+      "world_context:russian"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://pravdareport.com/news/business/175453-canada-100mt-lng-export-regulatory-strategy-2040",
+    "title": "Canada's Long-Term Regulatory Shift Targets 100 Million Tonnes of LNG Exports by 2040",
+    "domain": "pravdareport.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 87,
+    "category": "LNG",
+    "relevance_evidence": [
+      "lng",
+      "lng exports"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.presstv.co.uk/Detail/2026/12/02/782138/bushehr-nuclear-plant-sets-new-record-how-83bn-kwh-of-electricity-bolsters-irans-energy-security",
+    "title": "Bushehr nuclear plant sets new record: How 83bn kWh of electricity bolsters Iran\u2019s energy security",
+    "domain": "www.presstv.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 87,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "electricity",
+      "nuclear",
+      "nuclear plant"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "http://www.chinanationalnews.com/news/279481313/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections",
+    "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections",
+    "domain": "www.chinanationalnews.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:military",
+      "world_context:china/taiwan"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/02/german-embassy-and-ukrainian-opera-center-damaged-in-russian-attacks-on-kyiv",
+    "title": "German embassy and Ukrainian opera center damaged in Russian attacks on Kyiv",
+    "domain": "ktvz.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -46,13 +140,373 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.rferl.org/a/ukraine-strikes-russian-warship-off-libya-s-coast/33904036.html",
-    "title": "Ukraine Strikes Russian Warship, Cargo Vessel Off Libya's Coast",
-    "domain": "www.rferl.org",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "http://www.europesun.com/news/279481313/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections",
+    "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections",
+    "domain": "www.europesun.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:military",
+      "world_context:china/taiwan"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "http://en.ammonnews.net/article/97787",
+    "title": "Ammonnews : Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+    "domain": "en.ammonnews.net",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:drones",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.inverelltimes.com.au/story/9403007/must-not-win-pm-takes-aim-at-russia-over-ukraine-war",
+    "title": "'Must not win': PM takes aim at Russia over Ukraine war",
+    "domain": "www.inverelltimes.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "http://www.bignewsnetwork.com/news/279481313/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections",
+    "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections",
+    "domain": "www.bignewsnetwork.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:military",
+      "world_context:china/taiwan"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.juneesoutherncross.com.au/story/9403007/must-not-win-pm-takes-aim-at-russia-over-ukraine-war",
+    "title": "'Must not win': PM takes aim at Russia over Ukraine war",
+    "domain": "www.juneesoutherncross.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.lithgowmercury.com.au/story/9403007/must-not-win-pm-takes-aim-at-russia-over-ukraine-war",
+    "title": "'Must not win': PM takes aim at Russia over Ukraine war",
+    "domain": "www.lithgowmercury.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "http://www.iranherald.com/news/279481079/us-accuses-iran-of-fuelling-yemen-war-aden-government-demands-compensation-at-unsc",
+    "title": "US accuses Iran of fuelling Yemen war, Aden government demands compensation at UNSC",
+    "domain": "www.iranherald.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:16:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:iran/united states"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.bluemountainsgazette.com.au/story/9403007/must-not-win-pm-takes-aim-at-russia-over-ukraine-war",
+    "title": "'Must not win': PM takes aim at Russia over Ukraine war",
+    "domain": "www.bluemountainsgazette.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:16:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://kfyr.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | KFYR 550 AM / 99.7 FM",
+    "domain": "kfyr.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.bicesteradvertiser.net/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.bicesteradvertiser.net",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.thenorthernecho.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.thenorthernecho.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.dunmowbroadcast.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.dunmowbroadcast.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.thisisoxfordshire.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.thisisoxfordshire.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.guardian-series.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.guardian-series.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.wyff4.com/article/iranian-drone-killed-us-soldiers-kuwait-evaded-us-defenses/74588122",
+    "title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+    "domain": "www.wyff4.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:drone",
+      "world_context:iran/united states"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.the-star.co.ke/news/world/2026-12-02-asbestos-in-the-air-russian-strikes-spark-fears-of-hidden-health-crisis-in-ukraine",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "domain": "www.the-star.co.ke",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -70,13 +524,13 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://krmg.com/2026/12/01/russia-fires-drones-at-ukraine-as-zelenskyy-warns-of-a-possible-ballistic-missile-attack",
-    "title": "Russian aerial attack on Kyiv and other areas of Ukraine kills 5, wounds more than 20 others",
-    "domain": "krmg.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://khvhradio.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | News Radio 830 KHVH",
+    "domain": "khvhradio.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -90,17 +544,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:war",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.burnhamandhighbridgeweeklynews.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.ipswichstar.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.ipswichstar.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -114,17 +568,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:attacks",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.oxfordmail.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.oxfordmail.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.watfordobserver.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.watfordobserver.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -138,17 +592,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:attacks",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.warringtonguardian.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.warringtonguardian.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://talkradio1059.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | Talk Radio 105.9",
+    "domain": "talkradio1059.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -162,17 +616,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:war",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://mobile.naharnet.com/stories/en/324106-eisenkot-s-party-endorses-trump-s-call-for-israel-to-hold-off-iran-strike-until-govt-formed",
-    "title": "Eisenkot's party endorses Trump's call for Israel to hold off Iran strike until govt formed",
-    "domain": "mobile.naharnet.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://newsradio1049.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | NewsRadio 104.9 WBUV",
+    "domain": "newsradio1049.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -186,17 +640,113 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:strike",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.thewestmorlandgazette.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.thewestmorlandgazette.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.wtae.com/article/iranian-drone-killed-us-soldiers-kuwait-evaded-us-defenses/74588122",
+    "title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+    "domain": "www.wtae.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:drone",
+      "world_context:iran/united states"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://800wvhu.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | NewsRadio 800 WVHU",
+    "domain": "800wvhu.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.presstv.co.uk/Detail/2026/11/09/780303/what-irans-no-geographical-restrictions-doctrine-really-means-for-the-next-war-and-its-likely-target",
+    "title": "Inside Iran\u2019s expanding target bank: The US-Israeli infrastructure at risk in the event of wider war",
+    "domain": "www.presstv.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:war",
       "world_context:iran/israel"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.penarthtimes.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.penarthtimes.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.edp24.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.edp24.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -210,17 +760,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:attacks",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.wiltshiretimes.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.wiltshiretimes.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.witneygazette.co.uk/news/national/26782335.six-killed-russian-attacks-target-ukrainian-railways-buses-ports",
+    "title": "Six killed as Russian attacks target Ukrainian railways, buses and ports",
+    "domain": "www.witneygazette.co.uk",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -234,17 +784,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:attacks",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.leaderlive.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.leaderlive.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://newsradio1470.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading",
+    "title": "Rubio Warns Of Russia-Ukraine War Spreading | News Radio 1470",
+    "domain": "newsradio1470.iheart.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -258,17 +808,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
+      "geopolitical_event:war",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "http://www.bignewsnetwork.com/news/279476978/urgent-russia-strikes-ukraine-with-cruise-ballistic-missiles",
-    "title": "Urgent: Russia strikes Ukraine with cruise, ballistic missiles",
-    "domain": "www.bignewsnetwork.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.thesunchronicle.com/news/nation_world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people/article_9f636965-f695-5c09-92d2-046ac8c9597f.html",
+    "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+    "domain": "www.thesunchronicle.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -282,17 +832,17 @@
     "category": "Geopolitics",
     "relevance_evidence": [
       "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:strikes",
+      "geopolitical_event:attacks",
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.enfieldindependent.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.enfieldindependent.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.premiumtimesng.com/business/business-news/929808-activist-faults-fg-over-enugu-coal-fired-power-plant.html",
+    "title": "Activist faults FG over Enugu coal-fired power plant",
+    "domain": "www.premiumtimesng.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -302,165 +852,20 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
+    "relevance_score": 57,
+    "category": "Power & Electricity",
     "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
+      "coal",
+      "power plant"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.echo-news.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.echo-news.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.union-bulletin.com/news/world/russian-aerial-attack-on-kyiv-and-other-areas-of-ukraine-kills-5-wounds-more-than/article_d9131d44-ac1a-56f6-a2d2-3660c711dfe3.html",
-    "title": "Russian aerial attack on Kyiv and other areas of Ukraine kills 5, wounds more than 20 others",
-    "domain": "www.union-bulletin.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://nypost.com/2026/12/01/world-news/russian-cargo-ship-sunk-off-egypts-coast-in-suspected-drone-attack-weeks-before-ukraine-blitz-on-warship-off-libya-report",
-    "title": "Russian cargo ship sunk off Egypt\u2019s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
-    "domain": "nypost.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.readingchronicle.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.readingchronicle.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.westerntelegraph.co.uk/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.westerntelegraph.co.uk",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.peeblesshirenews.com/news/national/26776929.five-killed-20-injured-russian-aerial-attack-ukraine",
-    "title": "Five killed and more than 20 injured in Russian aerial attack on Ukraine",
-    "domain": "www.peeblesshirenews.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://peakoil.com/production/iesr-indonesias-oil-production-projected-to-run-out-by-2036-imports-could-reach-89",
-    "title": "IESR: Indonesia's Oil Production Projected to Run Out by 2036, Imports Could Reach 89% | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://cedarnews.net/newstasks/1226872/decision-rosebank-oil-field-likely-pushed-next",
+    "title": "Decision on Rosebank oil field likely to be pushed into next year | Cedar News",
+    "domain": "cedarnews.net",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -474,16 +879,16 @@
     "category": "Oil & Energy",
     "relevance_evidence": [
       "oil",
-      "oil production"
+      "oil field"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://tribune.net.ph/2026/12/01/doe-eyes-more-floating-solar-projects-in-2027",
-    "title": "DOE Plans Expansion of Floating Solar Projects by 2027 to Boost Renewable Energy",
-    "domain": "tribune.net.ph",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://blueprint.ng/dangote-refinery-signs-200-million-petroleum-supply-deal-with-dr-congo",
+    "title": "Dangote Refinery signs $200 million petroleum supply deal with DR Congo - Blueprint Newspapers Limited",
+    "domain": "blueprint.ng",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -494,42 +899,42 @@
       "gal_rolling_sample"
     ],
     "relevance_score": 57,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "renewable energy",
-      "solar"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.sidneyherald.com/news/national/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch",
-    "title": "How soaring diesel prices have raised costs across the US oil patch",
-    "domain": "www.sidneyherald.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 48,
     "category": "Oil & Energy",
     "relevance_evidence": [
-      "diesel",
-      "oil"
+      "petroleum",
+      "refinery"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://peakoil.com/consumption/govt-explores-us-lpg-imports-in-large-vessels-plans-to-exit-lng-spot-market-after-march",
-    "title": "Govt explores US LPG imports in large vessels, plans to exit LNG spot market after March | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://techcentral.co.za/mulilo-state-cap-grid-battery-storage-projects/289000",
+    "title": "Mulilo's grip on battery storage tenders prompts talk of cap",
+    "domain": "techcentral.co.za",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 54,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "battery",
+      "battery storage"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://pravdareport.com/news/business/175405-norway-gas-cuts-force-eu-lng-dependence",
+    "title": "Norway's unplanned pipeline gas outages force Europe to rely on costlier LNG",
+    "domain": "pravdareport.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -545,13 +950,13 @@
       "lng"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/01/149439-se-presento-argentina-lng-ypf-eni-y-xrg-firmaron-la-decision-final-de-inversion-por-us-51000-millones",
-    "title": "Se present\u00f3 Argentina LNG: YPF, Eni y XRG firmaron la decisi\u00f3n final de inversi\u00f3n por US$ 51.000 millones",
-    "domain": "www.neuquenalinstante.com.ar",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70295045-copenhagen-infrastructure-partners-p-s-copenhagen-infrastructure-partners-and-vattenfall-take-final-investment-decision-on-zeevonk-phase-i-008.htm",
+    "title": "Copenhagen Infrastructure Partners P/S: Copenhagen Infrastructure Partners and Vattenfall take final investment decision on Zeevonk Phase I",
+    "domain": "www.finanznachrichten.de",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -561,19 +966,19 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 45,
-    "category": "LNG",
+    "relevance_score": 36,
+    "category": "Infrastructure & Investment",
     "relevance_evidence": [
-      "lng"
+      "final investment decision"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.twst.com/interview/roundtable-foruma-shift-in-focus-to-natural-gas-from-oil",
-    "title": "Roundtable Forum:a Shift In Focus To Natural Gas From Oil - The Wall Street Transcript",
-    "domain": "www.twst.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "https://www.tnp.no/norway/economy/3024-aker-solutions-awarded-frame-agreement-with-exxonmobil",
+    "title": "Aker Solutions Awarded Frame Agreement with ExxonMobil - The Nordic Page",
+    "domain": "www.tnp.no",
+    "gdelt_first_seen_utc": "2026-12-02T16:46:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -583,41 +988,19 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 39,
-    "category": "Natural Gas",
+    "relevance_score": 33,
+    "category": "Oil & Energy",
     "relevance_evidence": [
-      "natural gas"
+      "exxonmobil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://ctnewsjunkie.com/category/utilities/gas",
-    "title": "Natural Gas Archives",
-    "domain": "ctnewsjunkie.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 39,
-    "category": "Natural Gas",
-    "relevance_evidence": [
-      "natural gas"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "http://www.tennesseedaily.com/news/279477732/tgi-amiron-establishes-kazakhstan-subsidiary-and-publishes-site-plan-for-its-aktau-ai-data-center-campus",
-    "title": "TGI AMIRON Establishes Kazakhstan Subsidiary and Publishes Site Plan for Its Aktau AI Data Center Campus",
-    "domain": "www.tennesseedaily.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://marketbusinessnews.com/ai-data-center-study-traces-how-a-missed-payment-can-spread-across-companies/457880",
+    "title": "AI data center study traces how a missed payment can spread across companies",
+    "domain": "marketbusinessnews.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -633,13 +1016,13 @@
       "data center"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://saharareporters.com/2026/12/01/dangote-refinery-announces-n205trillion-interim-dividend-after-nigerian-exchange-listing",
-    "title": "Dangote Refinery Announces N2.05trillion Interim Dividend After Nigerian Exchange Listing",
-    "domain": "saharareporters.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "http://www.laosnews.net/news/279480842/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos",
+    "title": "J&V Energy Completes 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS",
+    "domain": "www.laosnews.net",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -650,18 +1033,106 @@
       "gal_rolling_sample"
     ],
     "relevance_score": 30,
-    "category": "Oil & Energy",
+    "category": "Infrastructure & Investment",
     "relevance_evidence": [
-      "refinery"
+      "solar project"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.arabtimesonline.com/news/kuwait-reviews-renewable-energy-projects-with-china",
-    "title": "Kuwait reviews renewable energy projects with China",
-    "domain": "www.arabtimesonline.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "https://www.digitimes.com/news/a20261203VL230/qualcomm-data-center-demand-revenue-chips.html",
+    "title": "Qualcomm faces supply limits in US$5 billion data center push",
+    "domain": "www.digitimes.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "data center"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.prnewswire.com/news-releases/mes-offers-single-contract-global-sourcing-with-us-inventory-management-for-data-center-power-and-cooling-oems-302955440.html",
+    "title": "MES Offers Single-Contract Global Sourcing With U.S. Inventory Management for Data Center Power and Cooling OEMs",
+    "domain": "www.prnewswire.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "data center"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "http://en.ammonnews.net/article/97790",
+    "title": "Ammonnews : Google to invest $17 billion in new Georgia data center campus",
+    "domain": "en.ammonnews.net",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "data center"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.weser-kurier.de/landkreis-verden/gemeinde-oyten/blackout-simulation-rathaus-in-oyten-nach-26-minuten-wieder-am-strom-doc88q5amr6s2a8fi25dzb",
+    "title": "Blackout-Simulation: Rathaus in Oyten nach 26 Minuten wieder am Strom",
+    "domain": "www.weser-kurier.de",
+    "gdelt_first_seen_utc": "2026-12-03T11:16:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "blackout"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.oceanfm.ie/news/sligo-award-winner-discusses-renewable-energy-journey-1576239",
+    "title": "Sligo award winner discusses renewable energy journey | OceanFM",
+    "domain": "www.oceanfm.ie",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -677,189 +1148,13 @@
       "renewable energy"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.fool.com/earnings/takeaways/2026/12/01/antero-midstream-3-key-takeaways-for-long-term-investors?source=iedfolrf0000001",
-    "title": "Antero Midstream: 3 Key Takeaways for Long-Term Investors | The Motley Fool",
-    "domain": "www.fool.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "midstream"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
-  },
-  {
-    "url": "http://www.thegazette.com/news/local/records-google-paid-42m-for-palo-area-data-center-land/article_d5041109-c4b2-4d8c-925f-6a4d09bc9115.html",
-    "title": "Records: Google paid $42M+ for Palo-area data center land",
-    "domain": "www.thegazette.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
-  },
-  {
-    "url": "https://www.vrt.be/nl/over-ons/nieuws-over-vrt/dries-lenaerts-imane-boudadi-sander-gillis-en-joris-brys-presenteren-de-warmste-week-in-mechelen",
-    "title": "Dries Lenaerts, Imane Boudadi, Sander Gillis en Joris Brys presenteren De Warmste Week in Mechelen | VRT",
-    "domain": "www.vrt.be",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Natural Gas",
-    "relevance_evidence": [
-      "gillis"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.greenme.it/casa-e-giardino/bioedilizia-e-bioarchitettura/in-svezia-il-primo-data-center-di-legno-va-a-rinnovabili-e-scalda-la-comunita",
-    "title": "In Svezia il primo data center di legno: va a rinnovabili e scalda la comunit\u00e0",
-    "domain": "www.greenme.it",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.ilpost.it/podcasts/ci-vuole-una-scienza/quanto-consumano-i-data-center-davvero?homepagePosition=18.1&referrerPost=3746645",
-    "title": "Quanto consumano i data center, davvero - Il Post",
-    "domain": "www.ilpost.it",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.ajc.com/news/2026/01/data-surge-an-ajc-series-about-the-development-boom",
-    "title": "Data Surge: An AJC series about the data center development boom",
-    "domain": "www.ajc.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.rigzone.com/news/wire/iraq_seeks_oil_majors_output_boost-01-dec-2026-185210-article",
-    "title": "Iraq Seeks Oil Majors' Output Boost",
-    "domain": "www.rigzone.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
-  },
-  {
-    "url": "https://peakoil.com/production/russias-2026-oil-output-the-gap-between-nominal-reserves-and-deliverable-supply",
-    "title": "Russia's 2026 Oil Output: The Gap Between Nominal Reserves and Deliverable Supply | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
-  },
-  {
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70277605-spacex-geht-wohl-leer-aus-siemens-energy-meldet-milliardenauftrag-aus-saudi-arabien-bodenstaendigere-aussichten-bei-rheinmetall-und-micron-bleibt-opt-665.htm",
-    "title": "SpaceX geht wohl leer aus, Siemens Energy meldet Milliardenauftrag aus Saudi-Arabien, bodenst\u00e4ndigere Aussichten bei Rheinmetall und Micron bleibt optimistisch",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70287877-amundi-global-data-center-ucits-etf-acc-net-asset-value-s-015.htm",
+    "title": "Amundi Global Data Center UCITS ETF Acc: Net Asset Value(s)",
     "domain": "www.finanznachrichten.de",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -869,19 +1164,63 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 27,
+    "relevance_score": 30,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "siemens energy"
+      "data center"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.antena3.ro/externe/rusia-vrea-un-armistitiu-localizat-cu-ucraina-pentru-reparatii-la-centrala-nucleara-de-la-zaporojie-813339.html",
-    "title": "Rusia vrea un armisti\u0163iu localizat cu Ucraina pentru repara\u0163ii la centrala nuclear\u0103 de la Zaporojie",
-    "domain": "www.antena3.ro",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://www.theramenrater.com/2026/12/02/5718-sun-noodle-miso-ramen-united-states",
+    "title": "#5718: Sun Noodle Miso Ramen - United States - THE RAMEN RATER",
+    "domain": "www.theramenrater.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "miso"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.defensenews.com/veterans/2026/12/02/veterans-call-for-protecting-public-lands-amid-data-center-push",
+    "title": "Veterans call for protecting public lands amid data center push",
+    "domain": "www.defensenews.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:46:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 30,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "data center"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.dailystar.co.uk/news/us-news/donald-trump-triggers-nuclear-fears-37940082",
+    "title": "Trump triggers nuclear fears as telling move implies 'he's completely bonkers'",
+    "domain": "www.dailystar.co.uk",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -897,13 +1236,13 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/01/149442-chile-propone-contratos-a-35-anos-para-exportar-el-gas-de-vaca-muerta-hacia-el-pacifico",
-    "title": "Chile propone contratos a 35 a\u00f1os para exportar el gas de Vaca Muerta hacia el Pac\u00edfico",
-    "domain": "www.neuquenalinstante.com.ar",
-    "gdelt_first_seen_utc": "2026-12-01T21:02:00+00:00",
+    "url": "https://pravdareport.com/news/world/175445-kz-china-industrial-deal",
+    "title": "From oil to composites: How a $1.37 billion deal is rewiring Kazakhstan's industrial map",
+    "domain": "pravdareport.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -916,16 +1255,126 @@
     "relevance_score": 27,
     "category": "Oil & Energy",
     "relevance_evidence": [
-      "vaca muerta"
+      "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.cantechletter.com/newswires/fusion-fuel-cycles-inc-general-atomics-and-canadian-nuclear-laboratories-launch-the-international-tritium-academy-offering-hands-on-training-for-the-global-tritium-talent-that-fusion-energy-will-d",
-    "title": "Fusion Fuel Cycles Inc., General Atomics, and Canadian Nuclear Laboratories launch the International Tritium Academy, offering hands-on training for the global tritium talent that fusion energy will depend on",
-    "domain": "www.cantechletter.com",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "https://www.lithgowmercury.com.au/story/9402718/massive-coal-mine-extension-labelled-climate-bomb",
+    "title": "Massive coal mine extension labelled 'climate bomb'",
+    "domain": "www.lithgowmercury.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "coal"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.juneesoutherncross.com.au/story/9402718/massive-coal-mine-extension-labelled-climate-bomb",
+    "title": "Massive coal mine extension labelled 'climate bomb'",
+    "domain": "www.juneesoutherncross.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "coal"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://pravdareport.com/news/world/175439-hunter-valley-coal-mine-extension",
+    "title": "Federal government grants twenty-year licence for Hunter Valley coal mine expansion",
+    "domain": "pravdareport.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "coal"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html",
+    "title": "Canadian Solar Reports Third Quarter 2026 Results",
+    "domain": "www.prnewswire.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "solar"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.bluemountainsgazette.com.au/story/9402718/massive-coal-mine-extension-labelled-climate-bomb",
+    "title": "Massive coal mine extension labelled 'climate bomb'",
+    "domain": "www.bluemountainsgazette.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "coal"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.armscontrolwonk.com/collections/ukraine-nuclear",
+    "title": "Nuclear shadows over Ukraine",
+    "domain": "www.armscontrolwonk.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -941,13 +1390,13 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://now.uiowa.edu/news/2026/12/ui-professor-novelist-tom-lin-talks-about-nuclear-secrets-whale-books-and-his",
-    "title": "UI professor, novelist Tom Lin talks about nuclear secrets, whale books, and his grandfather\u2019s tall tales",
-    "domain": "now.uiowa.edu",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "https://www.weirtondailytimes.com/news/local-news/2026/12/jefferson-county-coal-plants-planned-2028-closure-could-be-reversed",
+    "title": "Jefferson County coal plant\u2019s planned 2028 closure could be reversed",
+    "domain": "www.weirtondailytimes.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -960,16 +1409,38 @@
     "relevance_score": 27,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "nuclear"
+      "coal"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.tnp.no/norway/economy/2240-fifth-best-year-of-oil-funds-history",
-    "title": "Fifth Best Year of Oil Fund\u2019s History - The Nordic Page",
+    "url": "http://www.iranherald.com/news/279481319/oil-tanker-explodes-and-catches-fire-east-of-strait-of-hormuz-after-hitting-naval-mine-irgc-navy",
+    "title": "Oil tanker explodes and catches fire east of Strait of Hormuz after hitting naval mine: IRGC Navy",
+    "domain": "www.iranherald.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.tnp.no/norway/economy/4150-norways-oil-fund-tops-5-trillion-kroner-in-market-value",
+    "title": "Norway\u2019s Oil Fund Tops 5 Trillion Kroner in Market Value - The Nordic Page",
     "domain": "www.tnp.no",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -985,79 +1456,13 @@
       "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.samaa.tv/2087361329-petroleum-jelly-can-help-protect-skin-from-winter-dryness-and-itching",
-    "title": "Petroleum jelly can help protect skin from winter dryness and itching",
-    "domain": "www.samaa.tv",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "petroleum"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/01/iraq-arrests-former-industry-minister-over-alleged-oil-smuggling",
-    "title": "Iraq arrests former industry minister over alleged oil smuggling | The National",
-    "domain": "www.thenationalnews.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://blueprint.ng/eyesan-reveals-pathways-to-3mmbopd-urges-investors-to-explore-opportunities",
-    "title": "Nigeria Targets 3 Million Barrels of Oil Per Day by 2030",
-    "domain": "blueprint.ng",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
-  },
-  {
-    "url": "https://news.day.az/economy/1878479.html",
-    "title": "\u041f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0435\u043b\u044c Siemens Energy \u0440\u0430\u0441\u0441\u043a\u0430\u0437\u0430\u043b\u0430 \u043e \u0440\u043e\u043b\u0438 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0418\u0418 \u0432 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u0438 \u0431\u0438\u0437\u043d\u0435\u0441\u0430",
-    "domain": "news.day.az",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.inverelltimes.com.au/story/9402718/massive-coal-mine-extension-labelled-climate-bomb",
+    "title": "Massive coal mine extension labelled 'climate bomb'",
+    "domain": "www.inverelltimes.com.au",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -1070,16 +1475,82 @@
     "relevance_score": 27,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "siemens energy"
+      "coal"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://www.latribunadetoledo.es/noticia/zddaa612b-b3e7-48fe-b3b530b581d92d1f/202612/la-promesa-y-reto-de-evitar-el-cierre-nuclear",
-    "title": "La promesa y reto de evitar el cierre nuclear",
-    "domain": "www.latribunadetoledo.es",
-    "gdelt_first_seen_utc": "2026-12-01T11:02:00+00:00",
+    "url": "https://www.digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html",
+    "title": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
+    "domain": "www.digitimes.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "gas turbine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2631545/photo-gallery-harav-shmuel-eliezer-stern-distributes-chanukah-oil-to-mentors-of-children-from-divorced-homes.html",
+    "title": "PHOTO GALLERY: HaRav Shmuel Eliezer Stern Distributes Chanukah Oil To Mentors Of Children From Divorced Homes",
+    "domain": "www.theyeshivaworld.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://financiarul.ro/agricultura/rosiile-de-solar-din-matca-sunt-oferite-in-decembrie-la-45-de-lei-ladita-de-6-kg",
+    "title": "Ro\u0219iile de solar din Matca sunt oferite \u00een decembrie la 45 de lei l\u0103di\u021ba de 6 kg",
+    "domain": "financiarul.ro",
+    "gdelt_first_seen_utc": "2026-12-03T11:17:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "solar"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
+  },
+  {
+    "url": "https://www.prnewswire.com/news-releases/free-online-nuclear-primer-course-opens-the-door-to-nuclear-careers-for-students-and-working-professionals-302955762.html",
+    "title": "Free Online \"Nuclear Primer\" Course Opens the Door to Nuclear Careers for Students and Working Professionals",
+    "domain": "www.prnewswire.com",
+    "gdelt_first_seen_utc": "2026-12-03T11:16:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -1095,13 +1566,101 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-03T11:29:01.633858+00:00"
   },
   {
-    "url": "https://mashable.com/science/nasa-sr-1-freedom-nuclear-electric-mission",
-    "title": "NASA firms up design for nuclear spacecraft bound for Mars in 2028",
-    "domain": "mashable.com",
-    "gdelt_first_seen_utc": "2026-12-01T11:01:00+00:00",
+    "url": "https://www.legallyindia.com/litigation/advaita-wins-coal-block-bidding-stay-for-adhunik-group-20150812-6429",
+    "title": "Advaita wins coal block bidding stay for Adhunik group",
+    "domain": "www.legallyindia.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "coal"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.euronews.com/2026/12/02/kenya-joins-oil-producing-nations-as-commercial-output-begins",
+    "title": "Kenya joins oil-producing nations as commercial output begins",
+    "domain": "www.euronews.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.sandiegouniontribune.com/2026/12/02/oil-iran-strait-of-hormuz",
+    "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation",
+    "domain": "www.sandiegouniontribune.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.ocregister.com/2026/12/02/oil-iran-strait-of-hormuz",
+    "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation",
+    "domain": "www.ocregister.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.nola.com/news/business/nuclear-campus-louisiana/article_3f0b6956-bbcd-5bc6-a891-b8e5fa6dbb2a.html",
+    "title": "Louisiana misses chance to host nuclear campus amid some local opposition",
+    "domain": "www.nola.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -1117,13 +1676,13 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T11:07:51.055255+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   },
   {
-    "url": "https://www.financeasia.com:443/article/kkr-invests-in-gentari-renewables-india/508749",
-    "title": "KKR invests in Gentari Renewables India | FinanceAsia",
-    "domain": "www.financeasia.com:443",
-    "gdelt_first_seen_utc": "2026-12-01T21:01:00+00:00",
+    "url": "https://www.readingeagle.com/2026/12/02/oil-iran-strait-of-hormuz",
+    "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation",
+    "domain": "www.readingeagle.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -1133,12 +1692,122 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 24,
-    "category": "Power & Electricity",
+    "relevance_score": 27,
+    "category": "Oil & Energy",
     "relevance_evidence": [
-      "renewables"
+      "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-01T21:14:01.486616+00:00"
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.orlandosentinel.com/2026/12/02/oil-iran-strait-of-hormuz",
+    "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation",
+    "domain": "www.orlandosentinel.com",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.stiripesurse.ro/groupama-lanseaza-prima-solutie-de-asigurare-pentru-prosumatorii-persoane-fizice-care-acopera-pierderea-financiara-cauzata-de-deficitul-de-energie-solara-despagubire-automata-fara-dosar-de-dauna-si-documente-justificative_3941569",
+    "title": "Groupama lanseaz\u0103 prima solu\u0163ie de asigurare pentru prosumatorii persoane fizice, care acoper\u0103 pierderea financiar\u0103 cauzat\u0103 de deficitul de energie solar\u0103. Desp\u0103gubire automat\u0103, f\u0103r\u0103 dosar de daun\u0103 \u015fi documente justificative",
+    "domain": "www.stiripesurse.ro",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "solar"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.deraktionaer.de/aktien/kurse/canadiansolar-ca1366351098.html",
+    "title": "Canadian Solar Aktie | A0LCUY | CA1366351098",
+    "domain": "www.deraktionaer.de",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "solar"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.dailybusiness.ro/actualitate/comisia-europeana-schimba-regulile-securitatii-energetice-flexibilitate-la-stocurile-de-gaze-si-planuri-pentru-primele-centrale-de-fuziune-nucleara-557220",
+    "title": "Comisia European\u0103 schimb\u0103 regulile securit\u0103\u021bii energetice: Flexibilitate la stocurile de gaze \u0219i planuri pentru primele centrale de fuziune nuclear\u0103 - DailyBusiness.ro",
+    "domain": "www.dailybusiness.ro",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "nuclear"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
+  },
+  {
+    "url": "https://www.elheraldo.com.ec/10-de-uso-de-energia-solar",
+    "title": "10% de uso de energ\u00eda solar - El Heraldo",
+    "domain": "www.elheraldo.com.ec",
+    "gdelt_first_seen_utc": "2026-12-02T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "solar"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2026-12-02T16:50:44.895393+00:00"
   }
 ]
