@@ -15,6 +15,8 @@ from gate7_terms import TermsFetcher, TermsError, MAX_TERMS_BYTES, http_read
 from gate7_status import (REPO, REF, REMOTE, STATUS_PATH, build_status_commit,
                           git_call, publish_status, run_metadata, validate_status, verify_request)
 from live_evidence_preview import coverage, import_terms
+from primary_feeds import FEEDS
+from gate7_smoke import SMOKE_PAGES
 from reviewer import BEATS
 from test_evidence_fetch import Replay, ORIGINAL
 
@@ -85,7 +87,10 @@ class PermissionPageTests(unittest.TestCase):
             self.assertEqual(outcomes[host]["status"],"blocked")
             self.assertEqual(outcomes[host]["reason"],reason)
             self.assertFalse((self.audit/(host+".json")).exists())
-        self.assertNotIn("oilprice.com",outcomes)
+        for host in ("oilprice.com","world-nuclear-news.org","gcaptain.com"):
+            self.assertEqual(outcomes[host]["status"],"verified")
+            self.assertEqual(outcomes[host]["source"],"runtime")
+            self.assertTrue(verified[host])
 
     def test_redirects_stay_in_registered_family_and_respect_robots(self):
         grant=self.grants["eia.gov"]
@@ -169,6 +174,9 @@ class StatusTests(unittest.TestCase):
                                           terms,{},outcomes))
         self.assertEqual(replay.calls,[])
         data.update(terms_capture=outcomes,terms_requests=len(hosts),**run_metadata(ENV))
+        # Publication requires every live feed/smoke slot, even when blocked.
+        data["primary_feeds"]={k:dict(status="blocked",reason="rights_policy_unavailable",leads=0,requests=0) for k in FEEDS}
+        data["smoke"]={k:dict(status="blocked",reason="rights_policy_unavailable",facts=0,units_preserved=None,requests=0) for k in SMOKE_PAGES}
         return validate_status(data)
 
     def test_blocked_terms_never_fetch_evidence_and_no_delivery_reachable(self):
