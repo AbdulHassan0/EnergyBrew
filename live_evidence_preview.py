@@ -2,9 +2,12 @@
 import argparse
 import asyncio
 import base64
+import gzip
+import io
 from collections import Counter
 import json
 import os
+import zlib
 from pathlib import Path
 from evidence_fetch import (EvidenceFetcher, AccessError, ERROR_CODES, approved_publishers,
                             check_rights, capture_terms_snapshot, verify_terms_snapshot, private_path, _host)
@@ -19,19 +22,72 @@ def require_manual(env):
     if any(env.get(k) for k in ("DRAFT_MODEL","REVIEWER_MODEL","OPENAI_API_KEY")):
         raise RuntimeError("Model access is forbidden in coverage preview")
 
+TERMS_BUNDLE_KEYS = ("EVIDENCE_TERMS_BUNDLE",) + tuple(
+    f"EVIDENCE_TERMS_BUNDLE_{n}" for n in range(2, 13)
+)
+MAX_TERMS_BYTES = 2_000_000
+
+
+def _unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate host in terms bundle")
+        result[key] = value
+    return result
+
+
+def _merge_terms_bundles(env):
+    """Validate all chunks before capture; no host may be supplied twice."""
+    merged = {}
+    for key in TERMS_BUNDLE_KEYS:
+        raw = env.get(key)
+        if not raw:
+            continue
+        try:
+            chunk = json.loads(raw, object_pairs_hook=_unique_object)
+        except (ValueError, TypeError):
+            # Do not leak any secret text, host names or parser context.
+            raise ValueError("Invalid or duplicate-key terms bundle") from None
+        if not isinstance(chunk, dict):
+            raise ValueError("Invalid terms bundle")
+        if merged.keys() & chunk.keys():
+            raise ValueError("Duplicate host across terms bundles")
+        merged.update(chunk)
+    return merged
+
+
+def _decode_terms_snapshot(value):
+    """Decode original bytes with a hard output limit, never truncate."""
+    if not isinstance(value, str):
+        raise ValueError("Invalid terms snapshot")
+    compressed = value.startswith("gz:")
+    raw = base64.b64decode(value[3:] if compressed else value, validate=True)
+    if compressed:
+        # read(limit+1) bounds decompressed output even for highly compressible
+        # input. Reading to EOF for accepted payloads validates gzip integrity.
+        with gzip.GzipFile(fileobj=io.BytesIO(raw), mode="rb") as stream:
+            body = stream.read(MAX_TERMS_BYTES + 1)
+    else:
+        body = raw
+    if not 0 < len(body) <= MAX_TERMS_BYTES:
+        raise ValueError("Invalid terms snapshot size")
+    return body
+
+
 def import_terms(env):
-    grants=approved_publishers()
-    try:
-        bundle=json.loads(env.get("EVIDENCE_TERMS_BUNDLE") or "{}")
-    except ValueError:
-        bundle={}
-    if not isinstance(bundle,dict): bundle={}
+    grants = approved_publishers()
+    bundle = _merge_terms_bundles(env)
     for host in grants.keys() & bundle.keys():
         try:
-            capture_terms_snapshot(host,base64.b64decode(bundle[host],validate=True))
-        except (ValueError,TypeError,OSError,AccessError):
+            body = _decode_terms_snapshot(bundle[host])
+            capture_terms_snapshot(host, body)
+        except (ValueError, TypeError, OSError, EOFError, zlib.error, AccessError):
+            # Bad individual snapshots remain unavailable; no raw payload logs.
             continue
-    return {h:verify_terms_snapshot(g) for h,g in grants.items() if g["owner_confirmation"]=="confirmed"}
+    return {h: verify_terms_snapshot(g) for h, g in grants.items()
+            if g["owner_confirmation"] == "confirmed"}
+
 
 def primary_records(payload):
     records=[]
