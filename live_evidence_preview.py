@@ -108,13 +108,16 @@ async def coverage(desk,official,fetcher,private_output,terms,env):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--desk",type=Path,required=True); p.add_argument("--official",type=Path,required=True)
+    p.add_argument("--articles",type=Path,required=True)
     p.add_argument("--private-output",type=Path,required=True); p.add_argument("--status",type=Path,required=True)
     a=p.parse_args()
     require_manual(os.environ)
     status=private_path(a.status); output=private_path(a.private_output)
     if status==output or output in status.parents: raise RuntimeError("Status must be separate from private output")
     terms=import_terms(os.environ)
-    data=asyncio.run(coverage(json.loads(a.desk.read_text()),json.loads(a.official.read_text()),
+    official=json.loads(a.official.read_text())
+    official["articles"]+=json.loads(a.articles.read_text()).get("articles",[])
+    data=asyncio.run(coverage(json.loads(a.desk.read_text()),official,
                              EvidenceFetcher(),output,terms,os.environ))
     status.write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
     print("Coverage status created; private evidence excluded.")
