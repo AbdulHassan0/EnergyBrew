@@ -26,6 +26,16 @@ class LivePreviewTests(unittest.TestCase):
             with self.assertRaises(RuntimeError): require_manual(env)
         self.assertTrue(live_fetch_allowed(MANUAL))
         require_manual(MANUAL)
+        push = dict(MANUAL, GITHUB_EVENT_NAME="push", GITHUB_REF="refs/heads/main",
+                    ENERGYBREW_GATE7_REQUEST_VALIDATED="1")
+        self.assertTrue(live_fetch_allowed(push))
+        require_manual(push)
+        for env in (dict(push, GITHUB_REF="refs/heads/collector-state"),
+                    dict(push, ENERGYBREW_GATE7_REQUEST_VALIDATED="0"),
+                    dict(push, GITHUB_EVENT_NAME="schedule"),
+                    dict(push, GITHUB_WORKFLOW_REF="other")):
+            self.assertFalse(live_fetch_allowed(env))
+            with self.assertRaises(RuntimeError): require_manual(env)
 
     def test_models_forbidden_even_with_manual_opt_in(self):
         for key in ("DRAFT_MODEL","REVIEWER_MODEL","OPENAI_API_KEY"):
@@ -35,7 +45,9 @@ class LivePreviewTests(unittest.TestCase):
         f=Replay().fetcher()
         for name in ("ercot","agsi","alsi","edgar"):
             row=probe(name,f,{})
-            self.assertEqual(row["status"],"omission")
+            self.assertEqual(row["status"],"unavailable")
+            self.assertEqual(row["reason"],"missing_contact" if name=="edgar" else "missing_credentials")
+            self.assertEqual(row["rows"],0)
             self.assertEqual(row["requests"],0)
         self.assertEqual(f.request_counts,{})
 
@@ -76,15 +88,33 @@ class LivePreviewTests(unittest.TestCase):
 
     def test_workflow_has_only_manual_trigger_and_status_artifact(self):
         yml=(Path(__file__).resolve().parents[1]/".github/workflows/live-evidence-preview.yml").read_text()
-        self.assertIn("on:\n  workflow_dispatch:",yml)
-        self.assertIn("contents: read",yml)
-        self.assertIn("persist-credentials: false",yml)
+        trigger=yml.split("\non:\n",1)[1].split("\npermissions:",1)[0]
+        self.assertEqual(trigger, '  workflow_dispatch:\n  push:\n    branches: [main]\n    paths: ["ops/gate7-run-request.txt"]')
+        self.assertIn("permissions:\n  contents: read\n",yml)
+        preview,publish=yml.split("\n  publish:\n",1)
+        self.assertIn("python gate7_status.py validate-request",preview)
+        self.assertIn("ENERGYBREW_GATE7_REQUEST_VALIDATED=1",preview)
+        self.assertNotIn("contents: write",preview)
+        self.assertIn("needs: preview",publish)
+        self.assertIn("permissions:\n      contents: write",publish)
+        self.assertEqual(yml.count("contents: write"),1)
+        self.assertEqual(yml.count("if: github.ref == 'refs/heads/main'"),2)
+        self.assertEqual(yml.count("persist-credentials: false"),2)
+        for job in (preview,publish):
+            for key in ("DRAFT_MODEL","REVIEWER_MODEL","OPENAI_API_KEY"):
+                self.assertIn("      "+key+": ''",job)
         for n in range(1, 13):
             key = "EVIDENCE_TERMS_BUNDLE" + (f"_{n}" if n > 1 else "")
-            self.assertIn("      " + key + ": ${{ secrets." + key + " }}", yml)
-        self.assertIn("path: ${{ runner.temp }}/energybrew-status.json",yml)
-        for forbidden in ("git push","newsletter_delivery","--send-test","schedule:","contents: write"):
+            self.assertIn("      " + key + ": ${{ secrets." + key + " }}", preview)
+            self.assertNotIn(key,publish)
+        self.assertIn("path: ${{ runner.temp }}/energybrew-status.json",preview)
+        self.assertIn("python gate7_status.py publish --status",publish)
+        self.assertNotIn("GATE7_PUSH_TOKEN",preview)
+        self.assertIn("GATE7_PUSH_TOKEN: ${{ github.token }}",publish)
+        for forbidden in ("git push","newsletter_delivery","--send-test","schedule:",
+                          "pull_request:","workflow_run:","repository_dispatch:"):
             self.assertNotIn(forbidden,yml)
+
 
 
 class TermsBundleTests(unittest.TestCase):
