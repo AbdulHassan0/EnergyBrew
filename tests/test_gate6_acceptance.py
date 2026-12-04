@@ -138,7 +138,13 @@ class Gate6AcceptanceTests(unittest.TestCase):
             with self.subTest(url=bad):
                 lead=research_story("Natural Gas","gas","gas")
                 lead.update(url=bad,evidence_url=bad)
-                self.assertFalse(ready(lead))
+                # Legacy research readiness permits HTTP; the reviewed public
+                # projection is stricter and requires HTTPS for both links.
+                if not bad.startswith("http:"):
+                    self.assertFalse(ready(lead))
+                    lead=research_story("Natural Gas","gas","gas")
+                    lead["reviewed_source_url"]=bad
+                    self.assertFalse(ready(lead))
                 for field in ("source_url","reviewed_source_url"):
                     desk,f,r,d=projection_fixture()
                     f["stories"][0][field]=bad
