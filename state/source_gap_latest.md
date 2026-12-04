@@ -1,62 +1,61 @@
 # EnergyBrew free-source reconciliation (editorial review only)
 
-Generated: 2026-12-04T08:57:41.945308+00:00
+Generated: 2026-12-04T19:13:46.907990+00:00
 **This is not proof of complete news coverage or publisher publication time.**
 
-Publisher-dated direct RSS links (24h): **55**
+Publisher-dated direct RSS links (24h): **57**
 GDELT index-first-seen distinct URLs (24h): **149**
 GDELT original publisher dates verified: **0**
-Additional GDELT links suppressed as possible same-event copies in review: **12**
+Additional GDELT links suppressed as possible same-event copies in review: **17**
 
 ## Potential direct-feed gaps requiring verification
 
-1. [India’s Russian oil imports rose again in October, coinciding with Trump pausing 100% tariff plan](https://www.thehindu.com/business/Economy/indias-russian-oil-imports-rose-again-in-october-coinciding-with-trump-pausing-100-tariff-plan/article71772555.ece) — Geopolitics | www.thehindu.com (GDELT index-only timestamp; unverified)
-2. [Iran Threatens to Attack AI Data Centers as Fighting Escalates Around Strait of Hormuz](https://www.democracynow.org/2026/12/3/headlines/iran_threatens_to_attack_ai_data_centers_as_fighting_escalates_around_strait_of_hormuz) — Geopolitics | www.democracynow.org (GDELT index-only timestamp; unverified)
-3. [India Condemns Shipping Attacks at UNSC – Chennaionline](https://www.chennaionline.com/news/india-condemns-shipping-attacks-at-unsc) — Geopolitics | www.chennaionline.com (GDELT index-only timestamp; unverified)
-4. [Canada's Long-Term Regulatory Shift Targets 100 Million Tonnes of LNG Exports by 2040](https://pravdareport.com/news/business/175453-canada-100mt-lng-export-regulatory-strategy-2040) — LNG | pravdareport.com (GDELT index-only timestamp; unverified)
-5. [UK’s first ‘super battery’ renewable energy storage projects given go-ahead](https://www.lancashiretelegraph.co.uk/news/national/26788148.uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead) — Power & Electricity | www.lancashiretelegraph.co.uk (GDELT index-only timestamp; unverified)
-6. [Activist faults FG over Enugu coal-fired power plant](https://www.premiumtimesng.com/business/business-news/929808-activist-faults-fg-over-enugu-coal-fired-power-plant.html) — Power & Electricity | www.premiumtimesng.com (GDELT index-only timestamp; unverified)
-7. [In Pics: Kenya launches 1st commercial oil production](http://www.sierraleonetimes.com/news/279482005/in-pics-kenya-launches-1st-commercial-oil-production) — Oil & Energy | www.sierraleonetimes.com (GDELT index-only timestamp; unverified)
-8. [Natural Gas Sources Drive More Than 80% of Methane Emissions in Tokyo Study](https://www.azocleantech.com/news.aspx?newsID=36916) — Natural Gas | www.azocleantech.com (GDELT index-only timestamp; unverified)
+1. [India Condemns Shipping Attacks at UNSC – Chennaionline](https://www.chennaionline.com/news/india-condemns-shipping-attacks-at-unsc) — Geopolitics | www.chennaionline.com (GDELT index-only timestamp; unverified)
+2. [At UNSC, India says paid 'heavy price' as 20 seafarers killed; calls for halt to shipping attacks](https://www.thehindubusinessline.com/news/world/at-unsc-india-says-paid-heavy-price-as-20-seafarers-killed-calls-for-halt-to-shipping-attacks/article71775752.ece) — Geopolitics | www.thehindubusinessline.com (GDELT index-only timestamp; unverified)
+3. [Oil is still flowing out of the Middle East despite the Iran war. The workarounds aren't sustainable](https://peakoil.com/production/oil-is-still-flowing-out-of-the-middle-east-despite-the-iran-war-the-workarounds-arent-sustainable) — Geopolitics | peakoil.com (GDELT index-only timestamp; unverified)
+4. [Omani student develops ultrasonic technology to improve crude oil processing](https://timesofoman.com/article/179822-omani-student-develops-ultrasonic-technology-to-improve-crude-oil-processing) — Oil & Energy | timesofoman.com (GDELT index-only timestamp; unverified)
+5. [Petronas buying 30% stake in Equinor’s Bay du Nord offshore oil project](https://www.bnnbloomberg.ca/business/company-news/2026/12/04/petronas-buying-30-stake-in-equinors-bay-du-nord-offshore-oil-project) — Oil & Energy | www.bnnbloomberg.ca (GDELT index-only timestamp; unverified)
+6. [UK’s first ‘super battery’ renewable energy storage projects given go-ahead](https://www.lancashiretelegraph.co.uk/news/national/26788148.uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead) — Power & Electricity | www.lancashiretelegraph.co.uk (GDELT index-only timestamp; unverified)
+7. [Canadian Solar Expands US Solar Cell Capacity to 6.3 GW, Targets 14 GWh Battery Storage Shipments in 2027 - GreentechLead](https://greentechlead.com/solar/canadian-solar-expands-us-solar-cell-capacity-to-6-3-gw-targets-14-gwh-battery-storage-shipments-in-2027-56938) — Power & Electricity | greentechlead.com (GDELT index-only timestamp; unverified)
+8. [Supply worries lift oil prices - Shafaqna English   International Shia News & Fatwas](https://en.shafaqna.com/496364/supply-worries-lift-oil-prices) — Oil & Energy | en.shafaqna.com (GDELT index-only timestamp; unverified)
 9. [Celtic Interconnector can now start 'delivering benefits' to national power grid](https://www.echolive.ie/corknews/arid-41945967.html) — Power & Electricity | www.echolive.ie (GDELT index-only timestamp; unverified)
-10. [Petronas confirms oil discovery at Kiskadee-1 well offshore Suriname](https://www.trend.az/world/other/4253796.html) — Oil & Energy | www.trend.az (GDELT index-only timestamp; unverified)
-11. [Oil Production Increases in Norway - The Nordic Page](https://www.tnp.no/norway/economy/4171-oil-production-increases-in-norway) — Oil & Energy | www.tnp.no (GDELT index-only timestamp; unverified)
-12. [Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers](https://www.gdnonline.com:443/Details/1414795/QatarEnergy-LNG-fleet-expansion-advances-with-naming-of-two-new-carriers) — LNG | www.gdnonline.com (GDELT index-only timestamp; unverified)
-13. [Kitchener residents will see increases in their water and natural gas bills in 2027](https://www.therecord.com/news/waterloo-region/water-natural-gas-rates-on-the-rise-for-kitchener-residents/article_daa2135b-a561-5593-bf83-eb2e2c3feac0.html) — Natural Gas | www.therecord.com (GDELT index-only timestamp; unverified)
-14. [Copenhagen Infrastructure Partners P/S: Copenhagen Infrastructure Partners and Vattenfall take final investment decision on Zeevonk Phase I](https://www.finanznachrichten.de/nachrichten-2026-12/70295045-copenhagen-infrastructure-partners-p-s-copenhagen-infrastructure-partners-and-vattenfall-take-final-investment-decision-on-zeevonk-phase-i-008.htm) — Infrastructure & Investment | www.finanznachrichten.de (GDELT index-only timestamp; unverified)
-15. [J&V Energy Completes 3.77MW Rooftop Solar Project in Indonesia with TotalEnergies ENEOS](http://www.laosnews.net/news/279480842/jv-energy-completes-377mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos) — Infrastructure & Investment | www.laosnews.net (GDELT index-only timestamp; unverified)
-16. [7 North Lakeland Roads To Be Closed Monday For Gas Pipeline Testing — Lakeland   Daily Ridge](https://dailyridge.com/2022/02/18/7-north-lakeland-rd-to-be-closed-monday-for-gas-pipeline-testing) — Natural Gas | dailyridge.com (GDELT index-only timestamp; unverified)
-17. [Zahid touts Pahang solar project as 'game changer', sees bluer skies ahead for BN   Malaysiakini](https://www.malaysiakini.com/news/890462-zahid-touts-pahang-solar-project-as-game-changer-sees-bluer-skies-ahead-for-bn) — Infrastructure & Investment | www.malaysiakini.com (GDELT index-only timestamp; unverified)
+10. [Qatar Business: QatarEnergy LNG fleet expansion advances with naming of two new carriers](https://www.gdnonline.com:443/Details/1414795/QatarEnergy-LNG-fleet-expansion-advances-with-naming-of-two-new-carriers) — LNG | www.gdnonline.com (GDELT index-only timestamp; unverified)
+11. [HD Hyundai Wins Orders for Three LNG Carriers, Gas Carrier Orders Top 2.2 Trillion KRW in a Month](https://www.shippingtribune.com/news/shipping/HD+Hyundai+Wins+Orders+for+Three+LNG+Carriers,+Gas+Carrier+Orders+Top+2.2+Trillion+KRW+in+a+Month) — LNG | www.shippingtribune.com (GDELT index-only timestamp; unverified)
+12. [Russian LNG exporters pivot to Asian markets following looming European Union import bans](https://pravdareport.com/news/business/175716-russian-lng-logistics-pivot) — LNG | pravdareport.com (GDELT index-only timestamp; unverified)
+13. [New Mexico AG challenges federal commission’s review of proposed Project Jupiter gas pipeline - New Mexico Political Report](http://nmpoliticalreport.com/2026/10/06/source) — Natural Gas | nmpoliticalreport.com (GDELT index-only timestamp; unverified)
+14. [Slovenia-Hungary gas pipeline plan - Shafaqna English   International Shia News & Fatwas](https://en.shafaqna.com/496619/slovenia-hungary-gas-pipeline-plan) — Natural Gas | en.shafaqna.com (GDELT index-only timestamp; unverified)
+15. [Texas Oil Regulator Warns of AI-Fueled Cyber Threats to Energy Infrastructure – NaturalNews.com](https://www.naturalnews.com/2026-12-04-texas-oil-regulator-warns-ai-fueled-cyber-threats.html) — Infrastructure & Investment | www.naturalnews.com (GDELT index-only timestamp; unverified)
+16. [Smart Switchgear Market to Reach USD 34.96 Billion by 2035   Medium-Voltage Smart Switchgear Accounts for 41.5% of Global Market Share as Demand for Intelligent Power Distribution Expands](https://www.openpr.com/news/4707380/smart-switchgear-market-to-reach-usd-34-96-billion-by-2035) — Infrastructure & Investment | www.openpr.com (GDELT index-only timestamp; unverified)
 
 ## Direct publisher-dated counts by beat
 
 | Beat | Direct RSS | GDELT index |
 |---|---:|---:|
-| Natural Gas | 3 | 5 |
-| LNG | 1 | 2 |
-| Power & Electricity | 31 | 78 |
-| Oil & Energy | 17 | 26 |
-| Infrastructure & Investment | 0 | 4 |
-| Geopolitics | 3 | 34 |
+| Natural Gas | 2 | 2 |
+| LNG | 1 | 6 |
+| Power & Electricity | 36 | 89 |
+| Oil & Energy | 15 | 25 |
+| Infrastructure & Investment | 1 | 2 |
+| Geopolitics | 2 | 25 |
 
 ## Feed liveness
 
 | Feed | Publisher links (24h) | Latest item age (h) | Consecutive failures | Activity |
 |---|---:|---:|---:|---|
-| Carbon Brief | 0 | 67.8 | 0 | recent_publisher_activity |
-| Offshore Technology | 0 | 20.5 | 0 | recent_publisher_activity |
-| EIA Today in Energy | 1 | 19.0 | 0 | recent_publisher_activity |
-| Energy Connects | 2 | 3.0 | 0 | recent_publisher_activity |
-| Renewable Energy World | 2 | 13.4 | 0 | recent_publisher_activity |
-| Power Technology | 3 | 0.7 | 0 | recent_publisher_activity |
-| World Nuclear News | 3 | 17.3 | 0 | recent_publisher_activity |
-| gCaptain Maritime | 3 | 12.6 | 0 | recent_publisher_activity |
-| Oil & Gas 360 | 4 | 10.2 | 0 | recent_publisher_activity |
-| Utility Dive News | 4 | 15.0 | 0 | recent_publisher_activity |
-| CleanTechnica | 5 | 4.2 | 0 | recent_publisher_activity |
-| Baird Maritime | 9 | 0.1 | 0 | recent_publisher_activity |
-| pv magazine Global | 9 | 0.1 | 0 | recent_publisher_activity |
-| OilPrice.com News | 10 | 1.2 | 0 | recent_publisher_activity |
+| Carbon Brief | 0 | 4.0 | 0 | recent_publisher_activity |
+| EIA Today in Energy | 0 | 29.2 | 0 | recent_publisher_activity |
+| Offshore Technology | 1 | 9.9 | 0 | recent_publisher_activity |
+| Utility Dive News | 1 | 5.7 | 0 | recent_publisher_activity |
+| gCaptain Maritime | 1 | 1.9 | 0 | recent_publisher_activity |
+| Renewable Energy World | 2 | 2.5 | 0 | recent_publisher_activity |
+| Baird Maritime | 3 | 1.6 | 0 | recent_publisher_activity |
+| Oil & Gas 360 | 3 | 0.6 | 0 | recent_publisher_activity |
+| Power Technology | 3 | 7.2 | 0 | recent_publisher_activity |
+| World Nuclear News | 3 | 2.2 | 0 | recent_publisher_activity |
+| Energy Connects | 4 | 0.7 | 0 | recent_publisher_activity |
+| CleanTechnica | 6 | 3.3 | 0 | recent_publisher_activity |
+| pv magazine Global | 13 | 5.5 | 0 | recent_publisher_activity |
+| OilPrice.com News | 17 | 0.7 | 0 | recent_publisher_activity |
 
 ## Interpretation
 
