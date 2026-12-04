@@ -1,8 +1,14 @@
-name: Live evidence coverage (manual, no models, no delivery)
+name: Live evidence coverage (no models, no delivery)
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ops/gate7-run-request.txt"]
 permissions:
   contents: read
+concurrency:
+  group: energybrew-gate7-status
+  cancel-in-progress: false
 jobs:
   preview:
     if: github.ref == 'refs/heads/main'
@@ -34,10 +40,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements-reviewer.txt
+      - name: Validate exact Gate 7 request
+        run: |
+          python gate7_status.py validate-request
+          echo 'ENERGYBREW_GATE7_REQUEST_VALIDATED=1' >> "$GITHUB_ENV"
       - name: Read public collector snapshot without writing repository state
         run: |
           git fetch --no-tags origin collector-state
@@ -57,3 +68,31 @@ jobs:
       - name: Remove private evidence and terms
         if: always()
         run: rm -rf "$RUNNER_TEMP/energybrew-private-review" "$RUNNER_TEMP/energybrew-terms"
+
+  publish:
+    needs: preview
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DRAFT_MODEL: ''
+      REVIEWER_MODEL: ''
+      OPENAI_API_KEY: ''
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-reviewer.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-coverage-status
+          path: ${{ runner.temp }}/gate7-public
+      - name: Publish validated single-file status branch
+        env:
+          GATE7_PUSH_TOKEN: ${{ github.token }}
+        run: python gate7_status.py publish --status "$RUNNER_TEMP/gate7-public/energybrew-status.json"
