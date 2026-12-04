@@ -11,6 +11,8 @@ from evidence_fetch import SENSITIVE, ERROR_CODES, approved_publishers
 from gate7_terms import TERMS_ERRORS
 from reviewer import BEATS, CRITERIA
 from evidence_integrations import ENDPOINTS
+from primary_feeds import FEEDS
+from gate7_smoke import SMOKE_PAGES
 
 REPO = "AbdulHassan0/EnergyBrew"
 REMOTE = "https://github.com/" + REPO + ".git"
@@ -61,7 +63,7 @@ def validate_status(data):
         "unique_primary_documents","unique_urls_with_facts","approved_primary_share",
         "story_requests","integrations","total_requests","reviewer_scores",
         "category_status","reviewer_verdict","decision","sent","draft_model_calls",
-        "reviewer_model_calls","run_url","head_sha"})
+        "reviewer_model_calls","run_url","head_sha","primary_feeds","primary_leads_by_category","primary_feed_requests","commercial","smoke"})
     require(not SENSITIVE.search(json.dumps(data, ensure_ascii=False, allow_nan=False)))
     require(type(data["schema_version"]) is int and data["schema_version"] == 1)
     require(data["sent"] is False)
@@ -111,8 +113,33 @@ def validate_status(data):
         if row["status"]=="unavailable":
             require(row["reason"] in ("missing_credentials","missing_contact")
                     and row["rows"]==row["requests"]==0)
-    require(data["total_requests"] == sum(data["story_requests"].values()) +
-            sum(r["requests"] for r in data["integrations"].values()))
+    count(data["primary_feed_requests"])
+    counts(data["primary_leads_by_category"], BEATS)
+    exact(data["commercial"], BEATS)
+    for row in data["commercial"].values():
+        counts(row, {"attempted","with_facts"})
+        require(row["with_facts"]<=row["attempted"])
+    exact(data["primary_feeds"], FEEDS if data["primary_feeds"] else ())
+    for row in data["primary_feeds"].values():
+        exact(row, {"status","reason","leads","requests"})
+        count(row["leads"]); count(row["requests"])
+        require(row["status"] in {"blocked","worked","no_facts","access_error"})
+        require(row["reason"] in INTEGRATION_REASONS)
+    require(data["primary_feed_requests"]==sum(r["requests"] for r in data["primary_feeds"].values()))
+    require(sum(data["primary_leads_by_category"].values())==sum(r["leads"] for r in data["primary_feeds"].values()))
+    exact(data["smoke"], SMOKE_PAGES if data["smoke"] else ())
+    for row in data["smoke"].values():
+        exact(row, {"status","reason","facts","units_preserved","requests"})
+        count(row["facts"]); count(row["requests"])
+        require(row["status"] in {"blocked","available","no_facts","access_error"})
+        require(row["reason"] in INTEGRATION_REASONS | {"unknown_error"})
+        if row["status"]=="available":
+            require(row["facts"]>0 and type(row["units_preserved"]) is bool and row["reason"] is None)
+        else:
+            require(row["facts"]==0 and row["units_preserved"] is None)
+    require(data["total_requests"] == data["primary_feed_requests"] + sum(data["story_requests"].values()) +
+            sum(r["requests"] for r in data["integrations"].values()) +
+            sum(r["requests"] for r in data["smoke"].values()))
     counts(data["reviewer_scores"], CRITERIA)
     require(all(1 <= n <= 5 for n in data["reviewer_scores"].values()))
     exact(data["category_status"], BEATS)
@@ -165,6 +192,8 @@ def build_status_commit(directory, data):
 
 def publish_status(data, env):
     validate_status(data)
+    exact(data['primary_feeds'],FEEDS)
+    exact(data['smoke'],SMOKE_PAGES)
     require(all(data[k]==v for k,v in run_metadata(env).items()))
     require(env.get("GITHUB_REF")=="refs/heads/main")
     require(env.get("GITHUB_WORKFLOW_REF")==REPO+"/.github/workflows/live-evidence-preview.yml@refs/heads/main")
