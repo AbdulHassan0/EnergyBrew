@@ -48,17 +48,17 @@ def probe(name,fetcher,env=None):
         if name=="ercot":
             key=env.get("ERCOT_SUBSCRIPTION_KEY"); token=env.get("ERCOT_ID_TOKEN")
             if not key or not token:
-                result["reason"]="missing_credentials"; return result
+                result["status"]="unavailable"; result["reason"]="missing_credentials"; return result
             headers.update({"Ocp-Apim-Subscription-Key":key,"Authorization":"Bearer "+token})
         elif name in ("agsi","alsi"):
             key=env.get("GIE_API_KEY")
             if not key:
-                result["reason"]="missing_credentials"; return result
+                result["status"]="unavailable"; result["reason"]="missing_credentials"; return result
             headers["x-key"]=key
         elif name=="edgar":
             ua=env.get("EVIDENCE_CONTACT_UA","")
             if not re.search(r"[^\s@]+@[^\s@]+\.[^\s@]+",ua) or "\n" in ua or "\r" in ua:
-                result["reason"]="missing_contact"; return result
+                result["status"]="unavailable"; result["reason"]="missing_contact"; return result
             headers={"Accept":"application/atom+xml","User-Agent":ua}
         else:
             headers={"Accept":"text/html"}
