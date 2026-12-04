@@ -118,8 +118,10 @@ def approved_publishers(path=None):
         extra = {"clause","licence_name","attribution_required","path_allow","path_deny",
                  "min_interval_seconds","max_words_per_page","tier","owner_confirmation","access_mode"}
         for entry in data["publishers"]:
-            if not isinstance(entry,dict) or set(entry) != (base if version==1 else base|extra):
+            if not isinstance(entry,dict) or set(entry) - {"owner_note"} != (base if version==1 else base|extra):
                 raise ValueError("Invalid grant schema")
+            if "owner_note" in entry and entry["owner_note"] != "owner decision 2026-12-03; written confirmation from publisher pending":
+                raise ValueError("Invalid owner note")
             host=entry["host"]; publisher=entry["publisher"]
             if (not isinstance(host,str) or not re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}",host)
                 or host.startswith("www.") or ".." in host or host in result
@@ -446,7 +448,10 @@ class EvidenceFetcher:
 
     def _request(self, url, limit, delay=0, robots=False, *, api=False, request_url=None, extra_headers=None):
         check_rights(url, self.policy_path, self.approved_path, api=api)
-        if request_url is not None and (url != "https://www.sec.gov/cgi-bin/browse-edgar" or request_url != url+"?action=getcurrent&type=8-K&count=100&output=atom"):
+        if request_url is not None and (url,request_url) not in {
+            ("https://www.sec.gov/cgi-bin/browse-edgar","https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=100&output=atom"),
+            ("https://www.federalregister.gov/api/v1/documents.rss","https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=energy-department"),
+        }:
             raise AccessError("invalid_url")
         host = _host(url)
         grant=approved_publishers(self.approved_path).get(host)
@@ -547,6 +552,8 @@ class EvidenceFetcher:
                     kept=[]
                     for fact in record["facts"]:
                         n=len(fact["text"].split())
+                        if host=="gcaptain.com" and (len(kept)>=2 or n>25 or len(fact["text"])>160):
+                            continue
                         if n<=budget:
                             kept.append(fact);budget-=n
                     record["facts"]=kept
