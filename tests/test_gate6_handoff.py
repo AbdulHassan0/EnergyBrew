@@ -33,6 +33,10 @@ class Gate6HandoffTests(unittest.TestCase):
         self.assertEqual([s["title"] for s in out["reviewed_stories"]],[s["title"] for s in f["stories"]])
         self.assertEqual([s["summary"] for s in out["reviewed_stories"]],[s["summary"] for s in f["stories"]])
         self.assertEqual([s["market_takeaway"] for s in out["reviewed_stories"]],[s["why_it_matters"] for s in f["stories"]])
+        self.assertEqual([s["url"] for s in out["reviewed_stories"]],[s["source_url"] for s in f["stories"]])
+        self.assertEqual([s["reviewed_source_url"] for s in out["reviewed_stories"]],[s["reviewed_source_url"] for s in f["stories"]])
+        self.assertEqual([s["category"] for s in out["reviewed_stories"]],[s["section"] for s in f["stories"]])
+        self.assertEqual(out["morning_review"]["coverage"],r["category_status"])
         self.assertFalse(out["morning_review"]["publication_approved"])
     def test_untrusted_desk_copy_ignored(self):
         desk,f,r,d=fixture()
