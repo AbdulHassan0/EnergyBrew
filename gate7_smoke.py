@@ -2,7 +2,7 @@
 from evidence_fetch import ERROR_CODES, _host, _numbers, validate_record, EvidenceError
 
 SMOKE_PAGES = {
-    "eia_report": "https://www.eia.gov/outlooks/steo/report/natgas.php",
+    "eia_report": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/wpsr_2026_12_02.php",
     "eia_today": "https://www.eia.gov/todayinenergy/detail.php?id=67944",
     "federal_register_notice": "https://www.federalregister.gov/documents/2025/06/02/2025-09881/lake-charles-lng-export-company-llc-application-for-an-amendment-to-extend-the-commencement-of",
 }
