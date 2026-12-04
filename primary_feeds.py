@@ -99,6 +99,24 @@ def report_release_date(raw, kind):
     found.discard(None)
     return next(iter(found)) if len(found)==1 else None
 
+def report_url_kind(url):
+    for kind,(fixed,_,_) in REPORTS.items():
+        if url==fixed: return kind
+    if _host(url)=="eia.gov" and re.fullmatch(r"/petroleum/supply/weekly/archive/\d{4}/\d{4}_\d{2}_\d{2}/wpsr_\d{4}_\d{2}_\d{2}\.php",urlsplit(url).path):
+        return "wpsr"
+    return None
+
+def report_archive_links(raw,base,cutoff):
+    p=Page(); p.feed(raw.decode("utf-8")); p.close()
+    found={}
+    for href,label in p.links:
+        url=urljoin(base,href)
+        if not _valid_url(url) or report_url_kind(url)!="wpsr" or url==base: continue
+        d=as_date(label)
+        if d and 0<(cutoff.astimezone(NY).date()-d).days<=7:
+            found[url]=d
+    return sorted(found.items(),key=lambda pair:(pair[1],pair[0]),reverse=True)[:2]
+
 def rss_rows(raw):
     if re.search(br"<!\s*(?:DOCTYPE|ENTITY)",raw,re.I): raise ValueError("unsafe XML")
     root=ET.fromstring(raw)
@@ -109,7 +127,7 @@ def rss_rows(raw):
         title=fields.get("title"); link=fields.get("link")
         if title is None or link is None: continue
         url=link.get("href") or link.text or ""
-        stamp=next((fields[x].text for x in ("pubDate","published","updated","date") if x in fields),None)
+        stamp=next((fields[x].text for x in ("pubDate","published","date") if x in fields),None)
         if not stamp: continue
         yield title.text or "",url.strip(),timestamp(stamp)
 
@@ -163,6 +181,15 @@ def collect_primary(fetcher,terms,as_of):
             if mode=="report":
                 d=report_release_date(raw,name)
                 candidates=[(REPORTS[name][1],url,datetime.combine(d,datetime.min.time(),NY))] if d else []
+                if name=="wpsr":
+                    for archive,declared in report_archive_links(raw,url,cutoff):
+                        try: actual=report_release_date(read_metadata(fetcher,archive),name)
+                        except (AccessError,ValueError,UnicodeError): continue
+                        if actual==declared:
+                            candidates.append((REPORTS[name][1],archive,datetime.combine(actual,datetime.min.time(),NY)))
+                    if len(candidates)>1:
+                        # Prefer immutable dated archive for a duplicate release date.
+                        candidates=list({c[2].date():c for c in candidates}.values())
             elif mode=="rss": candidates=list(rss_rows(raw))
             else: candidates=list(index_rows(raw,url))
             for title,link,stamp in candidates:
@@ -214,7 +241,7 @@ def trade_report_type(title):
 def report_matches(record,other):
     kind=trade_report_type(record.get("title",""))
     if not kind or other.get("origin")!="primary_release" or other.get("report_type")!=kind: return False
-    if other.get("url")!=REPORTS[kind][0] or record.get("publisher_time_verified") is not True: return False
+    if report_url_kind(other.get("url") or "")!=kind or record.get("publisher_time_verified") is not True: return False
     stamp=timestamp(record.get("observed_time_utc",""))
     if stamp is None: return False
     return other.get("publication_date")==stamp.astimezone(NY).date().isoformat()
