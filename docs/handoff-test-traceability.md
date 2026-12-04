@@ -35,6 +35,15 @@ The original 30 numbered acceptance scenarios are not present in the supplied ha
 | 29 | Gate 5: integration | Not mapped to a specific test | Numbered scenario not supplied; coverage unconfirmed |
 | 30 | Gate 6: private data exclusion | test_public_projection_excludes_private_data | Candidate mapping; CI pending |
 
+## Verified test definitions by scope (not original scenario numbering)
+
+| Scope | Existing test definitions |
+|---|---|
+| Grounding | `test_reviewer.py`: `test_wrong_number_and_unit`, `test_scope_and_duplicate`, `test_handoff_independent_facts_not_reviewed_copy`, `test_handoff_date_and_publisher_mismatch`, `test_handoff_stale_and_unverified_dates`, `test_handoff_qualitative_claim_reversal`, `test_handoff_missing_fact_ids`, `test_handoff_each_sentence_and_cited_fact_only`, `test_handoff_headline_only_cannot_ground_numbers`, `test_handoff_model_cannot_clear_blockers_or_coverage` |
+| Revision and allocation | `test_review_adapters.py`: `test_end_to_end_omission_repaired`, `test_end_to_end_unavailable_preserves_issue`, `test_normal_run_model_attempts_zero`, `test_concurrent_independent_categories_and_no_unrelated_fetch`, `test_no_model_output_omits`, `test_opec_distinct_backfill`, `test_opec_without_backfill_honest_omission`, `test_same_event_without_explicit_group`, `test_cap_scarce_and_material_first`, `test_approval_reset_and_provenance` |
+
+Source inspection confirms these definitions exist, not that every numbered requirement matches. The completed baseline CI passed 725 tests; new commits require a separate completed CI log. Live acceptance remains blocked until deployed rendered content is compared with the reviewed final edition.
+
 ## Allocation rules
 
 | Rule in assemble and its helpers | Generalizable? |
