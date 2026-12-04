@@ -174,7 +174,8 @@
       "licence_name": "US government public domain",
       "attribution_required": "Federal Register",
       "path_allow": [
-        "/documents/*"
+        "/documents/*",
+        "/api/v1/documents.rss"
       ],
       "path_deny": [],
       "min_interval_seconds": 5,
@@ -248,9 +249,10 @@
       "min_interval_seconds": 300,
       "max_words_per_page": 100,
       "tier": "B",
-      "owner_confirmation": "pending",
+      "owner_confirmation": "confirmed",
       "approved_by_user": true,
-      "access_mode": "html"
+      "access_mode": "html",
+      "owner_note": "owner decision 2026-12-03; written confirmation from publisher pending"
     },
     {
       "host": "world-nuclear-news.org",
@@ -266,9 +268,10 @@
       "min_interval_seconds": 30,
       "max_words_per_page": 150,
       "tier": "B",
-      "owner_confirmation": "pending",
+      "owner_confirmation": "confirmed",
       "approved_by_user": true,
-      "access_mode": "html"
+      "access_mode": "html",
+      "owner_note": "owner decision 2026-12-03; written confirmation from publisher pending"
     },
     {
       "host": "agsi.gie.eu",
@@ -365,13 +368,15 @@
     {
       "host": "nhc.noaa.gov",
       "publisher": "NOAA National Hurricane Center",
-      "permission_reference": "https://www.nhc.noaa.gov/disclaimer.shtml",
-      "clause": "in the public domain, unless specifically annotated otherwise",
+      "permission_reference": "https://www.nhc.noaa.gov/mobile/disclaimer.html",
+      "clause": "in the public domain, unless specifically annotated otherwise, and may be used freely",
       "licence_name": "US government public information; agency-authored text only",
       "attribution_required": "NOAA National Hurricane Center",
       "path_allow": [
         "/text/*",
-        "/archive/*"
+        "/archive/*",
+        "/index-at.xml",
+        "/xml/OFFNT3.xml"
       ],
       "path_deny": [
         "/images/*",
@@ -395,7 +400,8 @@
       "licence_name": "US government public information; agency-authored text only",
       "attribution_required": "Bureau of Safety and Environmental Enforcement",
       "path_allow": [
-        "/newsroom/*"
+        "/newsroom/*",
+        "/newsroom/news-items"
       ],
       "path_deny": [
         "/images/*",
@@ -419,7 +425,8 @@
       "licence_name": "US government public information; agency-authored text only",
       "attribution_required": "Bureau of Ocean Energy Management",
       "path_allow": [
-        "/newsroom/*"
+        "/newsroom/*",
+        "/newsroom/news-items"
       ],
       "path_deny": [
         "/images/*",
@@ -455,9 +462,10 @@
       "min_interval_seconds": 300,
       "max_words_per_page": 100,
       "tier": "B",
-      "owner_confirmation": "pending",
+      "owner_confirmation": "confirmed",
       "approved_by_user": true,
-      "access_mode": "html"
+      "access_mode": "html",
+      "owner_note": "owner decision 2026-12-03; written confirmation from publisher pending"
     },
     {
       "host": "api.ercot.com",
