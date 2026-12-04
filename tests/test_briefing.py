@@ -125,7 +125,56 @@ class BriefingTests(unittest.TestCase):
         source=(ROOT/"briefing.py").read_text(encoding="utf-8")
         js=(ROOT/"frontend"/"app.js").read_text(encoding="utf-8")
         self.assertIn("reviewedEdition",js)
-        self.assertIn("Market brief pending source review",js)
+        import re
+        labels = re.search(r'const COVERAGE_LABELS = \{(.*?)\n  \};', js, re.S)
+        self.assertIsNotNone(labels)
+        self.assertEqual(dict(re.findall(r'^\s*(\w+): "([^"]+)"', labels.group(1), re.M)), {
+            "populated": "Reviewed research preview",
+            "quiet_day": "quiet_day — No eligible development in this reviewed edition.",
+            "omission": "omission — No reviewed brief available for this edition.",
+            "fetch_failure": "fetch_failure — Source evidence could not be retrieved.",
+            "awaiting_review": "Research preview, awaiting review.",
+        })
+        for obsolete in ("No source-read market briefing yet",
+                         "Market brief pending source review",
+                         "Open the original report for details.",
+                         "story-brief-pending", 'block.classList.add("is-pending")'):
+            self.assertNotIn(obsolete, js)
+        brief = js.split("function briefingBody(", 1)[1].split("function relatedAngle(", 1)[0]
+        self.assertIn('if (story.brief_status === BRIEF_STATUS &&', brief)
+        self.assertIn('safeURL(story.reviewed_source_url)', brief)
+        self.assertIn('typeof story.summary === "string"', brief)
+        self.assertIn('typeof story.market_takeaway === "string"', brief)
+        self.assertRegex(brief, r'return block;\s*\}\s*return null;')
+        self.assertIn('if (brief) article.append(brief)', js)
+        self.assertIn('if (brief) body.append(brief)', js)
+        for name, end in (("featuredArticle", "storyArticle"), ("storyArticle", "morningCut")):
+            renderer = js.split("function " + name + "(", 1)[1].split("function " + end + "(", 1)[0]
+            self.assertIn('h.append(link(story, story.title, "article-link"))', renderer)
+            self.assertIn('storyActions(story)', renderer)
+        link = js.split("function link(", 1)[1].split("function button(", 1)[0]
+        self.assertIn('a.href = safeURL(story.url) || "#"', link)
+        self.assertIn('a.target = "_blank"', link)
+        self.assertIn('a.rel = "noopener noreferrer"', link)
+        actions = js.split("function storyActions(", 1)[1].split("function meta(", 1)[0]
+        self.assertIn('story.reviewed_source_url && story.reviewed_source_url !== story.url', actions)
+        self.assertIn('link(alternate ? {...story, url:story.reviewed_source_url} : story, alternate ? "Primary source" : "Original source", "source-link")', actions)
+        self.assertIn('controls.append(source,', actions)
+        clean = js.split("function applyBuiltBrief(", 1)[1].split("const $", 1)[0]
+        for field in ("summary", "market_takeaway", "reviewed_source_url", "brief_status"):
+            self.assertIn('"' + field + '"', clean)
+        self.assertIn("delete clean[key]", clean)
+        desk = {"generated_utc": "2026-12-01T06:00:00+00:00", "stories": [{
+            "title": "Unreviewed fixture headline", "url": "https://example.org/original",
+            "category": "Natural Gas", "origin": "official_rss",
+            "summary": "Untrusted copy", "market_takeaway": "Untrusted takeaway",
+            "reviewed_source_url": "https://example.org/untrusted",
+        }]}
+        result = build_data(desk)
+        self.assertEqual(result["reviewed_stories"], [])
+        self.assertEqual(result["stories"][0]["url"], desk["stories"][0]["url"])
+        for field in ("summary", "market_takeaway", "reviewed_source_url", "brief_status"):
+            self.assertNotIn(field, result["stories"][0])
         self.assertIn("source_reviewed_draft_not_approved",js)
         self.assertIn("briefingBody(story)",js)
         self.assertIn("original source URL",source)
