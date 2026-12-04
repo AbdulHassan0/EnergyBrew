@@ -10,8 +10,9 @@ import os
 import zlib
 from pathlib import Path
 from evidence_fetch import (EvidenceFetcher, AccessError, ERROR_CODES, approved_publishers,
-                            check_rights, capture_terms_snapshot, verify_terms_snapshot, private_path, _host)
+                            check_rights, capture_terms_snapshot, verify_terms_snapshot, private_path, _host, EvidenceError)
 from evidence_integrations import ENDPOINTS, probe
+from gate7_terms import TermsFetcher, TermsError
 from review_adapters import PRIMARY_DOMAINS, resolve_primary
 from review_pipeline import live_fetch_allowed, packet_from_desk, run
 from reviewer import BEATS, CRITERIA
@@ -75,18 +76,49 @@ def _decode_terms_snapshot(value):
     return body
 
 
-def import_terms(env):
+def import_terms(env, runtime_fetcher=None, outcomes=None):
     grants = approved_publishers()
     bundle = _merge_terms_bundles(env)
-    for host in grants.keys() & bundle.keys():
-        try:
-            body = _decode_terms_snapshot(bundle[host])
-            capture_terms_snapshot(host, body)
-        except (ValueError, TypeError, OSError, EOFError, zlib.error, AccessError):
-            # Bad individual snapshots remain unavailable; no raw payload logs.
+    verified = {}
+    for host, grant in grants.items():
+        if grant["owner_confirmation"] != "confirmed":
             continue
-    return {h: verify_terms_snapshot(g) for h, g in grants.items()
-            if g["owner_confirmation"] == "confirmed"}
+        before = runtime_fetcher.requests if runtime_fetcher else 0
+        source = "override" if host in bundle else "runtime" if runtime_fetcher else "none"
+        reason = "not_attempted"
+        ok = False
+        try:
+            if host in bundle:
+                try:
+                    body = _decode_terms_snapshot(bundle[host])
+                except (ValueError, TypeError, OSError, EOFError, zlib.error):
+                    raise TermsError("invalid_override") from None
+            elif runtime_fetcher:
+                body = runtime_fetcher.fetch(grant)
+            else:
+                continue
+            try:
+                capture_terms_snapshot(host, body)
+            except UnicodeError:
+                raise TermsError("invalid_encoding") from None
+            except EvidenceError as exc:
+                raise TermsError("missing_clause" if str(exc) == "Terms clause absent from snapshot"
+                                 else "snapshot_invalid") from None
+            except OSError:
+                raise TermsError("snapshot_write_failed") from None
+            ok = verify_terms_snapshot(grant)
+            reason = "verified" if ok else "snapshot_verification_failed"
+        except TermsError as exc:
+            reason = exc.reason
+        except (ValueError, TypeError, OSError, AccessError):
+            reason = "snapshot_invalid"
+        finally:
+            verified[host] = ok
+            if outcomes is not None:
+                outcomes[host] = {"status": "verified" if ok else "blocked",
+                                  "reason": reason, "source": source,
+                                  "requests": (runtime_fetcher.requests - before) if runtime_fetcher else 0}
+    return verified
 
 
 def primary_records(payload):
@@ -98,7 +130,7 @@ def primary_records(payload):
         records.append(dict(row,origin="official_event",observed_time_utc=row.get("observed_time_utc") or row.get("published_utc")))
     return records
 
-async def coverage(desk,official,fetcher,private_output,terms,env):
+async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes=None):
     packet=packet_from_desk(desk)
     evidence=packet["evidence"]
     records=evidence["records"]
@@ -127,6 +159,10 @@ async def coverage(desk,official,fetcher,private_output,terms,env):
             stats["omission_reasons"]["no_approved_primary_match"]+=1
             continue
         matches.add(url); documents.add(chosen); stats["approved_primary"]+=1
+        if terms_outcomes is not None and not terms.get(_host(chosen), False):
+            domains[_host(chosen)]["access_error"]+=1
+            stats["omission_reasons"]["rights_policy_unavailable"]+=1
+            continue
         e=fetcher.fetch(url,alternative_url=None if chosen==url else chosen)
         r.update(e)
         code=(e.get("access_error") or {}).get("code")
@@ -170,11 +206,17 @@ def main():
     require_manual(os.environ)
     status=private_path(a.status); output=private_path(a.private_output)
     if status==output or output in status.parents: raise RuntimeError("Status must be separate from private output")
-    terms=import_terms(os.environ)
+    terms_outcomes={}
+    terms=import_terms(os.environ, runtime_fetcher=TermsFetcher(), outcomes=terms_outcomes)
     official=json.loads(a.official.read_text())
     official["articles"]+=json.loads(a.articles.read_text()).get("articles",[])
     data=asyncio.run(coverage(json.loads(a.desk.read_text()),official,
-                             EvidenceFetcher(),output,terms,os.environ))
+                             EvidenceFetcher(),output,terms,os.environ,terms_outcomes))
+    data["terms_capture"]=terms_outcomes
+    data["terms_requests"]=sum(x["requests"] for x in terms_outcomes.values())
+    from gate7_status import validate_status, run_metadata
+    data.update(run_metadata(os.environ))
+    validate_status(data)
     status.write_text(json.dumps(data,indent=2)+"\n",encoding="utf-8")
     print("Coverage status created; private evidence excluded.")
 
