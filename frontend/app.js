@@ -143,12 +143,9 @@
       const takeaway = make("p", "story-market-take");
       takeaway.append(make("strong", "", "Market takeaway"), document.createTextNode(" " + story.market_takeaway));
       block.append(takeaway);
-    } else {
-      block.classList.add("is-pending");
-      block.append(make("p", "story-brief-pending",
-        "Market brief pending source review. Open the original report for details."));
+      return block;
     }
-    return block;
+    return null;
   }
   function relatedAngle(story) {
     if (!story.event_group) return null;
@@ -185,7 +182,9 @@
     article.append(make("div", "story-tag", (LABELS[story.category] || "ENERGY") + " · FIRST SIP"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    article.append(h, briefingBody(story));
+    article.append(h);
+    const brief = briefingBody(story);
+    if (brief) article.append(brief);
     const related = relatedAngle(story);
     if (related) article.append(related);
     article.append(meta(story), storyActions(story));
@@ -198,7 +197,9 @@
     if (!morning) body.append(make("div", "story-tag", LABELS[story.category] || "ENERGY"));
     const h = make("h3");
     h.append(link(story, story.title, "article-link"));
-    body.append(h, briefingBody(story, morning));
+    body.append(h);
+    const brief = briefingBody(story, morning);
+    if (brief) body.append(brief);
     const related = relatedAngle(story);
     if (related && !morning) body.append(related);
     if (morning) {
