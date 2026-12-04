@@ -12,7 +12,9 @@ from pathlib import Path
 from evidence_fetch import (EvidenceFetcher, AccessError, ERROR_CODES, approved_publishers,
                             check_rights, capture_terms_snapshot, verify_terms_snapshot, private_path, _host, EvidenceError)
 from evidence_integrations import ENDPOINTS, probe
-from gate7_terms import TermsFetcher, TermsError
+from gate7_terms import TermsFetcher, TermsError, family
+from primary_feeds import collect_primary, FEEDS, REPORTS
+from gate7_smoke import smoke, SMOKE_PAGES
 from review_adapters import PRIMARY_DOMAINS, resolve_primary
 from review_pipeline import live_fetch_allowed, packet_from_desk, run
 from reviewer import BEATS, CRITERIA
@@ -130,11 +132,20 @@ def primary_records(payload):
         records.append(dict(row,origin="official_event",observed_time_utc=row.get("observed_time_utc") or row.get("published_utc")))
     return records
 
-async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes=None):
+async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes=None, *, live_primary=False):
     packet=packet_from_desk(desk)
     evidence=packet["evidence"]
     records=evidence["records"]
     pool=records+primary_records(official)
+    primary_leads=[]; feed_results={}
+    if live_primary:
+        primary_leads,feed_results=collect_primary(fetcher,terms,evidence['as_of'])
+        pool+=primary_leads
+    evidence['primary_feed_records']=primary_leads
+    feed_requests=dict(fetcher.request_counts)
+    primary_by_category={b:sum(r['category']==b for r in primary_leads) for b in BEATS}
+    commercial={b:{'attempted':0,'with_facts':0} for b in BEATS}
+    commercial_attempted_hosts=set()
     grants=approved_publishers(fetcher.approved_path)
     categories={b:{"collected":0,"eligible":0,"approved_primary":0,"facts":0,"omission_reasons":Counter()} for b in BEATS}
     domains={h:{"worked":0,"robots_denied":0,"access_error":0,"no_facts":0} for h,g in grants.items() if g["owner_confirmation"]=="confirmed"}
@@ -149,14 +160,30 @@ async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes
         stats=categories[r["category"]]; stats["eligible"]+=1
         chosen=None
         try:
-            if _host(url) in PRIMARY_DOMAINS and r.get("origin") in ("official_rss","regulatory_notice","official_event","edgar_8k"):
+            if _host(url) in PRIMARY_DOMAINS and r.get("origin") in ("official_rss","regulatory_notice","official_event","edgar_8k","primary_release"):
                 check_rights(url,fetcher.policy_path,fetcher.approved_path); chosen=url
         except AccessError:
             pass
         if chosen is None:
-            chosen=resolve_primary(r,pool,approved_path=fetcher.approved_path)
+            chosen=resolve_primary(r,pool,approved_path=fetcher.approved_path,verified_terms=terms if live_primary else None)
         if not chosen or _host(chosen) not in domains:
             stats["omission_reasons"]["no_approved_primary_match"]+=1
+            host=_host(url)
+            # Approved trade publishers are original-source evidence only, not
+            # primary matches. Bound expensive five-minute hosts to one lead.
+            if live_primary and host in {"oilprice.com","world-nuclear-news.org","gcaptain.com"} and terms.get(host) and host not in commercial_attempted_hosts:
+                try: check_rights(url,fetcher.policy_path,fetcher.approved_path)
+                except AccessError: continue
+                commercial_attempted_hosts.add(host)
+                commercial[r["category"]]["attempted"]+=1
+                e=fetcher.fetch(url); r.update(e)
+                if e.get("evidence_status")=="available" and e.get("facts"):
+                    commercial[r["category"]]["with_facts"]+=1
+                    domains[host]["worked"]+=1
+                    r["source_date"]=e.get("publication_date")
+                else:
+                    code=(e.get("access_error") or {}).get("code")
+                    domains[host]["robots_denied" if code=="robots_denied" else "no_facts" if code=="no_facts" else "access_error"]+=1
             continue
         matches.add(url); documents.add(chosen); stats["approved_primary"]+=1
         if terms_outcomes is not None and not terms.get(_host(chosen), False):
@@ -164,6 +191,12 @@ async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes
             stats["omission_reasons"]["rights_policy_unavailable"]+=1
             continue
         e=fetcher.fetch(url,alternative_url=None if chosen==url else chosen)
+        # Rolling report facts must still refer to the release matched by date.
+        matched=next((item for item in primary_leads if item["url"]==chosen and item.get("report_type")),None)
+        if matched and e.get("evidence_status")=="available" and (not e.get("publication_date_verified") or e.get("publication_date")!=matched["publication_date"]):
+            domains[_host(chosen)]["access_error"]+=1
+            stats["omission_reasons"]["rights_policy_unavailable"]+=1
+            continue
         r.update(e)
         code=(e.get("access_error") or {}).get("code")
         if e.get("evidence_status")=="available" and e.get("facts"):
@@ -183,7 +216,8 @@ async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes
     result=await run(packet["edition"],evidence,private_output,mode="preview",max_rounds=0,
                      behavior="skip",force=False,model=None,send=None,notify=None,fetcher=fetcher,draft_env={})
     report=json.loads((private_output/"review_v0.json").read_text())
-    story_requests=dict(fetcher.request_counts)
+    story_requests={h:n-feed_requests.get(h,0) for h,n in fetcher.request_counts.items() if n>feed_requests.get(h,0)}
+    smoke_results=smoke(fetcher,terms) if live_primary else {}
     integrations={name:probe(name,fetcher,env) for name in ENDPOINTS}
     return {"schema_version":1,"categories":categories,"domains":domains,
             "terms_verified":{h:bool(terms.get(h)) for h in domains},
@@ -191,6 +225,8 @@ async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes
             "unique_primary_documents":len(documents),"unique_urls_with_facts":len(factual),
             "approved_primary_share":len(matches)/len(unique) if unique else None,
             "story_requests":story_requests,"integrations":integrations,
+            "primary_feeds":feed_results,"primary_leads_by_category":primary_by_category,
+            "primary_feed_requests":sum(feed_requests.values()),"commercial":commercial,"smoke":smoke_results,
             "total_requests":sum(fetcher.request_counts.values()),
             "reviewer_scores":{k:report["scores"][k]["score"] for k in CRITERIA},
             "category_status":{b:report["category_status"][b] for b in BEATS},
@@ -207,11 +243,19 @@ def main():
     status=private_path(a.status); output=private_path(a.private_output)
     if status==output or output in status.parents: raise RuntimeError("Status must be separate from private output")
     terms_outcomes={}
-    terms=import_terms(os.environ, runtime_fetcher=TermsFetcher(), outcomes=terms_outcomes)
+    runtime=TermsFetcher()
+    terms=import_terms(os.environ, runtime_fetcher=runtime, outcomes=terms_outcomes)
     official=json.loads(a.official.read_text())
     official["articles"]+=json.loads(a.articles.read_text()).get("articles",[])
+    fetcher=EvidenceFetcher(max_wait=300)
+    # Honor the same interval across the terms/evidence boundary for same-family hosts.
+    for host,grant in approved_publishers().items():
+        try: root=family(grant["permission_reference"])
+        except TermsError: continue
+        if root in runtime.next_at and (host==root or host.endswith("."+root)):
+            fetcher.next_at[host]=runtime.next_at[root]
     data=asyncio.run(coverage(json.loads(a.desk.read_text()),official,
-                             EvidenceFetcher(),output,terms,os.environ,terms_outcomes))
+                             fetcher,output,terms,os.environ,terms_outcomes,live_primary=True))
     data["terms_capture"]=terms_outcomes
     data["terms_requests"]=sum(x["requests"] for x in terms_outcomes.values())
     from gate7_status import validate_status, run_metadata
