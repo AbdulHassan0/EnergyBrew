@@ -9,6 +9,16 @@ from zoneinfo import ZoneInfo
 from review_adapters import revise as default_revise, assemble, model_review, smtp_notice
 from newsletter import render_html, render_text, validate_approved, EditorialError
 
+def live_fetch_allowed(env=None):
+    """Only the owner-dispatched evidence preview may opt in inside CI."""
+    env=os.environ if env is None else env
+    if env.get("CI","").lower() not in ("true","1"):
+        return True
+    return (env.get("ENERGYBREW_ALLOW_LIVE")=="1"
+            and env.get("GITHUB_EVENT_NAME")=="workflow_dispatch"
+            and env.get("GITHUB_WORKFLOW_REF")==
+                "AbdulHassan0/EnergyBrew/.github/workflows/live-evidence-preview.yml@refs/heads/main")
+
 def save(path,obj):
     path.write_text(json.dumps(obj,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 def decision(report, *, empty, behavior, force=False):
@@ -23,7 +33,7 @@ async def run(edition,evidence,output,*,mode="from-json",threshold=4,max_rounds=
     output=private_path(output); output.mkdir(parents=True,exist_ok=False,mode=0o700)
     draft=copy.deepcopy(edition); frozen=copy.deepcopy(evidence)
     draft_calls=0; reviewer_calls=0
-    if fetcher is None and os.getenv("CI","").lower() not in ("true","1"):
+    if fetcher is None and live_fetch_allowed():
         fetcher=EvidenceFetcher()
     save(output/"evidence.json",frozen)
     save(output/"draft_v0.json",draft)
