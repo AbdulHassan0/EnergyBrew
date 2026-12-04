@@ -458,6 +458,24 @@
       "owner_confirmation": "pending",
       "approved_by_user": true,
       "access_mode": "html"
+    },
+    {
+      "host": "api.ercot.com",
+      "publisher": "ERCOT Data Access Portal",
+      "permission_reference": "https://www.ercot.com/help/terms/data-portal",
+      "clause": "You will only access (or attempt to access) the ERCOT API",
+      "licence_name": "ERCOT Data Access Portal terms",
+      "attribution_required": "ERCOT",
+      "path_allow": [
+        "/api/public-reports/np3-233-cd/hourly_res_outage_cap"
+      ],
+      "path_deny": [],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "api_only"
     }
   ],
   "instructions": "Tier B remains inactive until owner confirmation. Live registered-source access requires a private hash-verified terms snapshot. API-only modes do not fall back to HTML. Only owner-authorized hosts and paths; no third-party material. SEC permission also: https://www.sec.gov/about/webmaster-frequently-asked-questions. The Council's notice is conditional reuse, not a verified CC BY grant. WNA policy scope for WNN must be confirmed before activation."
