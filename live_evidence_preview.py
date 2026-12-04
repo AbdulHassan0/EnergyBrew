@@ -161,7 +161,8 @@ async def coverage(desk,official,fetcher,private_output,terms,env,terms_outcomes
         chosen=None
         try:
             if _host(url) in PRIMARY_DOMAINS and r.get("origin") in ("official_rss","regulatory_notice","official_event","edgar_8k","primary_release"):
-                check_rights(url,fetcher.policy_path,fetcher.approved_path); chosen=url
+                check_rights(url,fetcher.policy_path,fetcher.approved_path)
+                if not live_primary or terms.get(_host(url)): chosen=url
         except AccessError:
             pass
         if chosen is None:
