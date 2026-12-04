@@ -10,12 +10,15 @@ from review_adapters import revise as default_revise, assemble, model_review, sm
 from newsletter import render_html, render_text, validate_approved, EditorialError
 
 def live_fetch_allowed(env=None):
-    """Only the owner-dispatched evidence preview may opt in inside CI."""
+    """Only the restricted Gate 7 workflow may opt in inside CI."""
     env=os.environ if env is None else env
     if env.get("CI","").lower() not in ("true","1"):
         return True
     return (env.get("ENERGYBREW_ALLOW_LIVE")=="1"
-            and env.get("GITHUB_EVENT_NAME")=="workflow_dispatch"
+            and (env.get("GITHUB_EVENT_NAME")=="workflow_dispatch"
+                 or (env.get("GITHUB_EVENT_NAME")=="push"
+                     and env.get("GITHUB_REF")=="refs/heads/main"
+                     and env.get("ENERGYBREW_GATE7_REQUEST_VALIDATED")=="1"))
             and env.get("GITHUB_WORKFLOW_REF")==
                 "AbdulHassan0/EnergyBrew/.github/workflows/live-evidence-preview.yml@refs/heads/main")
 
