@@ -44,7 +44,7 @@ def candidate(record, previous=None, brief=None):
         out["verification_notes"]=""
     return out
 
-PRIMARY_DOMAINS=frozenset({"sec.gov","energy.gov","ferc.gov","federalregister.gov","eia.gov"})
+PRIMARY_DOMAINS=frozenset({"sec.gov","energy.gov","ferc.gov","federalregister.gov","eia.gov","nrc.gov","phmsa.dot.gov","nhc.noaa.gov","bsee.gov","boem.gov","ofac.treasury.gov"})
 
 def resolve_primary(record, records, *, approved_path=None):
     """Return one unambiguous official document from saved feed records only.
