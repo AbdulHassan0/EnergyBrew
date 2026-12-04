@@ -11,6 +11,7 @@ from evidence_fetch import EvidenceFetcher, EvidenceError, AccessError, check_ri
 from event_dedup import entities, same_event
 from sector_taxonomy import secondary_themes
 from brief_writer import write_brief
+from primary_feeds import report_matches, trade_report_type, timestamp, NY
 
 FIELDS=("title","summary","why_it_matters","fact_citations")
 APPROVAL_FIELDS=("original_source_checked","publisher_date_checked","facts_checked","summary_rights_checked")
@@ -44,9 +45,9 @@ def candidate(record, previous=None, brief=None):
         out["verification_notes"]=""
     return out
 
-PRIMARY_DOMAINS=frozenset({"sec.gov","energy.gov","ferc.gov","federalregister.gov","eia.gov","nrc.gov","phmsa.dot.gov","nhc.noaa.gov","bsee.gov","boem.gov","ofac.treasury.gov"})
+PRIMARY_DOMAINS=frozenset({"sec.gov","energy.gov","ferc.gov","federalregister.gov","eia.gov","nrc.gov","phmsa.dot.gov","nhc.noaa.gov","weather.gov","bsee.gov","boem.gov","ofac.treasury.gov"})
 
-def resolve_primary(record, records, *, approved_path=None):
+def resolve_primary(record, records, *, approved_path=None, verified_terms=None):
     """Return one unambiguous official document from saved feed records only.
     Shared entity and same_event are both necessary; no keyword-only matching,
     web search, or arbitrary same-domain substitutes. No network here.
@@ -54,7 +55,8 @@ def resolve_primary(record, records, *, approved_path=None):
     original=record.get("url")
     title=record.get("title") or ""
     named=entities(title)
-    if not named or not isinstance(original,str):
+    report_type=trade_report_type(title)
+    if not isinstance(original,str) or (not named and not report_type):
         return None
     matches={}
     for other in records:
@@ -62,16 +64,23 @@ def resolve_primary(record, records, *, approved_path=None):
         url=other.get("url")
         if not isinstance(url,str) or url==original: continue
         host=_host(url)
-        if host not in PRIMARY_DOMAINS: continue
+        if host not in PRIMARY_DOMAINS or (verified_terms is not None and not verified_terms.get(host)): continue
         # Feed metadata must actually identify a primary document, not a
         # discovery headline pointing at the domain's home page.
-        if other.get("origin") not in ("official_rss","regulatory_notice","official_event","edgar_8k"):
+        if other.get("origin") not in ("official_rss","regulatory_notice","official_event","edgar_8k","primary_release"):
             continue
         if host=="sec.gov" and (other.get("form")!="8-K" or other.get("energy_sector") is not True
                 or not set(other.get("items") or ()) & {"1.01","2.01","2.03","8.01"}):
             continue
-        if not (named & entities(other.get("title") or "")) or not same_event(record,other):
-            continue
+        if report_type:
+            if not report_matches(record,other): continue
+        else:
+            if other.get("report_type"): continue
+            if not (named & entities(other.get("title") or "")) or not same_event(record,other): continue
+            if other.get("origin")=="primary_release":
+                stamp=timestamp(record.get("observed_time_utc",""))
+                if record.get("publisher_time_verified") is not True or not stamp or other.get("publication_date")!=stamp.astimezone(NY).date().isoformat():
+                    continue
         try:
             check_rights(url,approved_path=approved_path)
         except AccessError:
@@ -107,10 +116,13 @@ async def revise(target,prompt,draft,issues,evidence,*,fetcher=None,client=None,
         if fetcher is None:
             return None,None,0,{"url":r["url"],"reason":"fetch_unavailable"}
         alternative=None
+        if _host(r["url"]) in {"oilprice.com","world-nuclear-news.org","gcaptain.com"}:
+            alternative=resolve_primary(r,[*evidence["records"],*evidence.get("primary_feed_records",[])],
+                                        approved_path=getattr(fetcher,"approved_path",None))
         try:
             check_rights(r["url"],approved_path=getattr(fetcher,"approved_path",None))
         except AccessError:
-            alternative=resolve_primary(r,[*evidence["records"],*evidence.get("primary_feed_records",[])],
+            alternative=alternative or resolve_primary(r,[*evidence["records"],*evidence.get("primary_feed_records",[])],
                                         approved_path=getattr(fetcher,"approved_path",None))
             if alternative is None:
                 return None,None,0,{"url":r["url"],"reason":"no_approved_primary_match"}
