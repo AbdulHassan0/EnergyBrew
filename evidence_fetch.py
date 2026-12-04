@@ -550,13 +550,13 @@ class EvidenceFetcher:
                     raise AccessError("rights_blocked")
                 # Rolling official reports must retain their current explicit release date.
                 if host=="eia.gov" and not record["publication_date_verified"]:
-                    from primary_feeds import REPORTS, report_release_date
-                    for kind,(report_url,_,_) in REPORTS.items():
-                        if chosen==report_url:
-                            try: published=report_release_date(raw,kind)
-                            except (ValueError,UnicodeError): published=None
-                            if published and published<=datetime.now(timezone.utc).date():
-                                record.update(publication_date=published.isoformat(),publication_date_verified=True,publication_date_basis="publisher_metadata")
+                    from primary_feeds import report_url_kind, report_release_date
+                    kind=report_url_kind(chosen)
+                    if kind:
+                        try: published=report_release_date(raw,kind)
+                        except (ValueError,UnicodeError): published=None
+                        if published and published<=datetime.now(timezone.utc).date():
+                            record.update(publication_date=published.isoformat(),publication_date_verified=True,publication_date_basis="publisher_metadata")
                 record["facts"] = _extract(page, chosen)
                 if grant:
                     budget=grant["max_words_per_page"]
