@@ -1,4 +1,4 @@
-"""Owner-dispatched evidence coverage; never drafts, publishes or sends."""
+"""Authorized evidence coverage; never drafts, publishes newsletter copy or sends."""
 import argparse
 import asyncio
 import base64
@@ -19,7 +19,7 @@ from reviewer import BEATS, CRITERIA
 
 def require_manual(env):
     if env.get("CI","").lower() not in ("true","1") or not live_fetch_allowed(env):
-        raise RuntimeError("Only the authorized manual workflow may run live coverage")
+        raise RuntimeError("Only the authorized Gate 7 workflow may run live coverage")
     if any(env.get(k) for k in ("DRAFT_MODEL","REVIEWER_MODEL","OPENAI_API_KEY")):
         raise RuntimeError("Model access is forbidden in coverage preview")
 
