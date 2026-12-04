@@ -107,6 +107,7 @@ def packet_from_desk(desk):
         seen.add((url,beat))
         records.append({"url":url,"category":beat,"title":title,
             "origin":s.get("origin"),"observed_time_utc":s.get("observed_time_utc"),
+            "publisher_time_verified":s.get("publisher_time_verified") is True,
             "material":True,"event_group":s.get("event_group"),
             "priority":s.get("priority",0),"category_fit":s.get("category_fit",0)})
     return {"edition":{"edition_date":cutoff.astimezone(ZoneInfo("America/Chicago")).date().isoformat(),"stories":[]},
