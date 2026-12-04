@@ -93,6 +93,9 @@ class LivePreviewTests(unittest.TestCase):
         self.assertIn("permissions:\n  contents: read\n",yml)
         preview,publish=yml.split("\n  publish:\n",1)
         self.assertIn("python gate7_status.py validate-request",preview)
+        # runner.temp is available in step env, not job-level env.
+        self.assertNotIn("runner.temp",preview.split("    steps:",1)[0])
+        self.assertIn("        env:\n          EVIDENCE_TERMS_DIR: ${{ runner.temp }}/energybrew-terms",preview)
         self.assertIn("ENERGYBREW_GATE7_REQUEST_VALIDATED=1",preview)
         self.assertNotIn("contents: write",preview)
         self.assertIn("needs: preview",publish)
