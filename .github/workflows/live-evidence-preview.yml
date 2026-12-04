@@ -1,0 +1,47 @@
+name: Live evidence coverage (manual, no models, no delivery)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ENERGYBREW_ALLOW_LIVE: '1'
+      DRAFT_MODEL: ''
+      REVIEWER_MODEL: ''
+      OPENAI_API_KEY: ''
+      GIE_API_KEY: ${{ secrets.GIE_API_KEY }}
+      ERCOT_SUBSCRIPTION_KEY: ${{ secrets.ERCOT_SUBSCRIPTION_KEY }}
+      ERCOT_ID_TOKEN: ${{ secrets.ERCOT_ID_TOKEN }}
+      EVIDENCE_CONTACT_UA: ${{ secrets.EVIDENCE_CONTACT_UA }}
+      EVIDENCE_TERMS_BUNDLE: ${{ secrets.EVIDENCE_TERMS_BUNDLE }}
+      EVIDENCE_TERMS_DIR: ${{ runner.temp }}/energybrew-terms
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-reviewer.txt
+      - name: Read public collector snapshot without writing repository state
+        run: |
+          git fetch --no-tags origin collector-state
+          git show FETCH_HEAD:state/desk_latest.json > "$RUNNER_TEMP/energybrew-desk.json"
+          git show FETCH_HEAD:state/official_event_articles.json > "$RUNNER_TEMP/energybrew-official.json"
+      - name: Evidence coverage without drafting or delivery
+        run: |
+          umask 077
+          python live_evidence_preview.py --desk "$RUNNER_TEMP/energybrew-desk.json" --official "$RUNNER_TEMP/energybrew-official.json" --private-output "$RUNNER_TEMP/energybrew-private-review" --status "$RUNNER_TEMP/energybrew-status.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-coverage-status
+          path: ${{ runner.temp }}/energybrew-status.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Remove private evidence and terms
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/energybrew-private-review" "$RUNNER_TEMP/energybrew-terms"
