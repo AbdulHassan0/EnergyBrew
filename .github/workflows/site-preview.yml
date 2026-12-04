@@ -201,10 +201,34 @@ jobs:
             python - <<'PY'
           from html import unescape
           from pathlib import Path
-          import json
-          dom=unescape(Path('/tmp/energybrew-rendered.html').read_text(encoding='utf-8'))
+          import json, re
+          raw=Path('/tmp/energybrew-rendered.html').read_text(encoding='utf-8')
+          dom=unescape(raw)
           expected=json.loads(Path('dist/data/feed.json').read_text(encoding='utf-8'))
           assert dom.count('class="morning-sector"') == 6, "Browser did not render six morning categories"
+          sections=re.findall(r'<section\b[^>]*class="morning-sector"[^>]*>.*?</section>',raw,re.S)
+          labels={
+              "populated":"Reviewed research preview",
+              "quiet_day":"quiet_day — No eligible development in this reviewed edition.",
+              "omission":"omission — No reviewed brief available for this edition.",
+              "fetch_failure":"fetch_failure — Source evidence could not be retrieved.",
+              "awaiting_review":"Research preview, awaiting review.",
+          }
+          for category, coverage in expected["morning_review"]["coverage"].items():
+              matches=[section for section in sections if f'data-sector="{category}"' in unescape(section)]
+              assert len(matches)==1, f"Missing or duplicated morning section: {category}"
+              section=unescape(matches[0])
+              selected=[s for s in expected["reviewed_stories"] if s["category"]==category]
+              status=("populated" if selected else coverage if
+                      expected["morning_review"]["status"]!="not_reviewed" and coverage in
+                      ("quiet_day","omission","fetch_failure") else "awaiting_review")
+              assert f'data-review-status="{status}"' in section, f"Incorrect status for {category}"
+              assert f'class="sector-gap">{labels[status]}</p>' in section, f"Status text missing for {category}"
+              assert section.count('class="story-item is-morning"')==len(selected), f"Unreviewed or missing story in {category}"
+              for story in selected:
+                  assert story["title"] in section and story["summary"] in section, f"Reviewed copy missing for {category}"
+                  assert f'href="{story["reviewed_source_url"]}"' in section, f"Reviewed source missing for {category}"
+              print(f"Rendered category: {category}; status={status}; reviewed={len(selected)}")
           assert dom.count("data-jump-category=") == 6, "Sector quick navigation missing after browser render"
           assert 'id="sort-order"' in dom, "Research desk sort control missing"
           assert 'id="clear-filters"' in dom, "Research filter reset missing"
@@ -218,6 +242,15 @@ jobs:
           print("PASS: actual browser rendered six research sections and source-backed headlines")
           PY
           fi
+
+      - name: Retain public rendered DOM for diagnosis
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: energybrew-public-rendered-dom
+          path: /tmp/energybrew-rendered.html
+          retention-days: 7
+          if-no-files-found: warn
 
       - name: Capture actual desktop and mobile EnergyBrew rendering
         shell: bash
