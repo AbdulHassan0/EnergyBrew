@@ -557,6 +557,26 @@ class EvidenceFetcher:
                         except (ValueError,UnicodeError): published=None
                         if published and published<=datetime.now(timezone.utc).date():
                             record.update(publication_date=published.isoformat(),publication_date_verified=True,publication_date_basis="publisher_metadata")
+                # The dated WPSR HTML archive links a first-party plaintext
+                # summary. Accept only that published link in the same archive
+                # directory; never construct or follow a signed download URL.
+                if host=="eia.gov" and "/petroleum/supply/weekly/archive/" in chosen:
+                    from primary_feeds import Page, report_url_kind
+                    from urllib.parse import urljoin
+                    listing=Page(); listing.feed(raw.decode("utf-8"))
+                    expected=chosen.rsplit("/",1)[0]+"/download/summary.txt"
+                    summary=next((urljoin(chosen,href) for href,label in listing.links
+                                  if urljoin(chosen,href)==expected),None)
+                    if report_url_kind(chosen)=="wpsr" and summary and record["publication_date_verified"]:
+                        allowed_summary,summary_delay=_robots(robots_text,summary)
+                        if not allowed_summary: raise AccessError("robots_denied")
+                        self.next_at[host]=max(self.next_at.get(host,0),self.clock()+summary_delay)
+                        h,body=self._request(summary,MAX_BYTES,summary_delay)
+                        if "text/plain" not in _header(h,"Content-Type").lower():
+                            raise AccessError("unsupported_content")
+                        text=body.decode("utf-8")
+                        if PAYWALL.search(text): raise AccessError("paywall")
+                        page.paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",text) if p.strip()]
                 record["facts"] = _extract(page, chosen)
                 if grant:
                     budget=grant["max_words_per_page"]
@@ -577,6 +597,8 @@ class EvidenceFetcher:
             record["access_error"] = {"code": exc.code, "http_status": exc.status}
         except TimeoutError:
             record["access_error"] = {"code": "timeout", "http_status": None}
+        except UnicodeError:
+            record["access_error"] = {"code": "unsupported_content", "http_status": None}
         return record
 
 
