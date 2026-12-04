@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "Natural Gas": {
+      "collected": 1,
+      "eligible": 1,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 1,
+        "excluded_invalid_or_duplicate": 0
+      }
+    },
+    "LNG": {
+      "collected": 8,
+      "eligible": 8,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 8,
+        "excluded_invalid_or_duplicate": 0
+      }
+    },
+    "Power & Electricity": {
+      "collected": 6,
+      "eligible": 5,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 5,
+        "excluded_invalid_or_duplicate": 1
+      }
+    },
+    "Oil & Energy": {
+      "collected": 8,
+      "eligible": 8,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 8,
+        "excluded_invalid_or_duplicate": 0
+      }
+    },
+    "Infrastructure & Investment": {
+      "collected": 1,
+      "eligible": 1,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 1,
+        "excluded_invalid_or_duplicate": 0
+      }
+    },
+    "Geopolitics": {
+      "collected": 8,
+      "eligible": 7,
+      "approved_primary": 0,
+      "facts": 0,
+      "omission_reasons": {
+        "no_approved_primary_match": 7,
+        "excluded_invalid_or_duplicate": 1
+      }
+    }
+  },
+  "domains": {
+    "eia.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "energy.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "ercot.com": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "commission.europa.eu": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "consilium.europa.eu": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "gov.uk": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "iea.org": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "sec.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "federalregister.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "weather.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "cftc.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "oilprice.com": {
+      "worked": 1,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "world-nuclear-news.org": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "agsi.gie.eu": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "alsi.gie.eu": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "nrc.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "phmsa.dot.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "nhc.noaa.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "bsee.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "boem.gov": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "gcaptain.com": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    },
+    "api.ercot.com": {
+      "worked": 0,
+      "robots_denied": 0,
+      "access_error": 0,
+      "no_facts": 0
+    }
+  },
+  "terms_verified": {
+    "eia.gov": true,
+    "energy.gov": true,
+    "ercot.com": true,
+    "commission.europa.eu": true,
+    "consilium.europa.eu": false,
+    "gov.uk": true,
+    "iea.org": false,
+    "sec.gov": false,
+    "federalregister.gov": true,
+    "weather.gov": true,
+    "cftc.gov": true,
+    "oilprice.com": true,
+    "world-nuclear-news.org": true,
+    "agsi.gie.eu": true,
+    "alsi.gie.eu": true,
+    "nrc.gov": false,
+    "phmsa.dot.gov": false,
+    "nhc.noaa.gov": false,
+    "bsee.gov": true,
+    "boem.gov": true,
+    "gcaptain.com": false,
+    "api.ercot.com": true
+  },
+  "unique_eligible_urls": 30,
+  "unique_urls_with_primary": 0,
+  "unique_primary_documents": 0,
+  "unique_urls_with_facts": 0,
+  "approved_primary_share": 0.0,
+  "story_requests": {
+    "oilprice.com": 2
+  },
+  "integrations": {
+    "ercot": {
+      "status": "unavailable",
+      "reason": "missing_credentials",
+      "rows": 0,
+      "requests": 0
+    },
+    "agsi": {
+      "status": "unavailable",
+      "reason": "missing_credentials",
+      "rows": 0,
+      "requests": 0
+    },
+    "alsi": {
+      "status": "unavailable",
+      "reason": "missing_credentials",
+      "rows": 0,
+      "requests": 0
+    },
+    "edgar": {
+      "status": "unavailable",
+      "reason": "missing_contact",
+      "rows": 0,
+      "requests": 0
+    },
+    "ofac": {
+      "status": "omission",
+      "reason": "unapproved_host",
+      "rows": 0,
+      "requests": 0
+    }
+  },
+  "primary_feeds": {
+    "eia_whats_new": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "eia_today": {
+      "status": "access_error",
+      "reason": "robots_denied",
+      "leads": 0,
+      "requests": 1
+    },
+    "doe_news": {
+      "status": "worked",
+      "reason": null,
+      "leads": 2,
+      "requests": 2
+    },
+    "doe_hydrocarbons": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "federal_register_doe": {
+      "status": "worked",
+      "reason": null,
+      "leads": 7,
+      "requests": 2
+    },
+    "weather": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "nhc": {
+      "status": "blocked",
+      "reason": "rights_policy_unavailable",
+      "leads": 0,
+      "requests": 0
+    },
+    "bsee": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "boem": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "wngsr": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    },
+    "wpsr": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 3
+    },
+    "steo": {
+      "status": "no_facts",
+      "reason": "no_facts",
+      "leads": 0,
+      "requests": 2
+    }
+  },
+  "primary_leads_by_category": {
+    "Natural Gas": 3,
+    "LNG": 1,
+    "Power & Electricity": 5,
+    "Oil & Energy": 0,
+    "Infrastructure & Investment": 0,
+    "Geopolitics": 0
+  },
+  "primary_feed_requests": 22,
+  "commercial": {
+    "Natural Gas": {
+      "attempted": 0,
+      "with_facts": 0
+    },
+    "LNG": {
+      "attempted": 0,
+      "with_facts": 0
+    },
+    "Power & Electricity": {
+      "attempted": 0,
+      "with_facts": 0
+    },
+    "Oil & Energy": {
+      "attempted": 1,
+      "with_facts": 1
+    },
+    "Infrastructure & Investment": {
+      "attempted": 0,
+      "with_facts": 0
+    },
+    "Geopolitics": {
+      "attempted": 0,
+      "with_facts": 0
+    }
+  },
+  "smoke": {
+    "eia_report": {
+      "status": "access_error",
+      "reason": "robots_denied",
+      "facts": 0,
+      "units_preserved": null,
+      "requests": 1
+    },
+    "eia_today": {
+      "status": "available",
+      "reason": null,
+      "facts": 4,
+      "units_preserved": true,
+      "requests": 2
+    },
+    "federal_register_notice": {
+      "status": "access_error",
+      "reason": "redirect",
+      "facts": 0,
+      "units_preserved": null,
+      "requests": 2
+    }
+  },
+  "total_requests": 29,
+  "reviewer_scores": {
+    "information": 5,
+    "accuracy": 5,
+    "six_category_compliance": 5,
+    "impactfulness": 5,
+    "breadth": 3
+  },
+  "category_status": {
+    "Natural Gas": "omission",
+    "LNG": "omission",
+    "Power & Electricity": "omission",
+    "Oil & Energy": "omission",
+    "Infrastructure & Investment": "omission",
+    "Geopolitics": "omission"
+  },
+  "reviewer_verdict": "revise",
+  "decision": "skip",
+  "sent": false,
+  "draft_model_calls": 0,
+  "reviewer_model_calls": 0,
+  "terms_capture": {
+    "eia.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "energy.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "ercot.com": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "commission.europa.eu": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "consilium.europa.eu": {
+      "status": "blocked",
+      "reason": "http_403",
+      "source": "runtime",
+      "requests": 2
+    },
+    "gov.uk": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "iea.org": {
+      "status": "blocked",
+      "reason": "http_403",
+      "source": "runtime",
+      "requests": 2
+    },
+    "sec.gov": {
+      "status": "blocked",
+      "reason": "http_403",
+      "source": "runtime",
+      "requests": 2
+    },
+    "federalregister.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "weather.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "cftc.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "oilprice.com": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "world-nuclear-news.org": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "agsi.gie.eu": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "alsi.gie.eu": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "nrc.gov": {
+      "status": "blocked",
+      "reason": "http_403",
+      "source": "runtime",
+      "requests": 2
+    },
+    "phmsa.dot.gov": {
+      "status": "blocked",
+      "reason": "http_403",
+      "source": "runtime",
+      "requests": 2
+    },
+    "nhc.noaa.gov": {
+      "status": "blocked",
+      "reason": "missing_clause",
+      "source": "runtime",
+      "requests": 2
+    },
+    "bsee.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "boem.gov": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 2
+    },
+    "gcaptain.com": {
+      "status": "blocked",
+      "reason": "paywall",
+      "source": "runtime",
+      "requests": 2
+    },
+    "api.ercot.com": {
+      "status": "verified",
+      "reason": "verified",
+      "source": "runtime",
+      "requests": 1
+    }
+  },
+  "terms_requests": 43,
+  "run_url": "https://github.com/AbdulHassan0/EnergyBrew/actions/runs/47248375709",
+  "head_sha": "e9f729b784bd0f664948589825aab9c5bcf25970"
+}
