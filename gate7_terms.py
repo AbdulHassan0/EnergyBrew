@@ -54,6 +54,8 @@ def http_read(url, limit, timeout=10):
                                     "Accept-Encoding": "identity"})
     try:
         with build_opener(_NoRedirect()).open(request, timeout=timeout) as response:
+            if response.status != 200:
+                raise TermsError("incomplete_response")
             if response.headers.get("Content-Encoding", "identity").lower() != "identity":
                 raise TermsError("unsupported_content")
             length = response.headers.get("Content-Length")
@@ -134,7 +136,7 @@ class TermsFetcher:
                     status, location, body = self.request(target, 256000, root, interval)
                     if status == 200:
                         text = body.decode("utf-8-sig")
-                        if re.search(r"<(?:html|!doctype)\\b", text, re.I):
+                        if re.search(r"<(?:html|!doctype)\b", text, re.I):
                             raise TermsError("robots_unavailable")
                         self.robots[origin] = text
                         break
