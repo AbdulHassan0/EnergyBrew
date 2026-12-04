@@ -50,9 +50,9 @@ SENSITIVE = re.compile(
 NUMBER = re.compile(
     r"(?<![\w.])(?P<value>[$€£]?[+-]?\d[\d,]*(?:\.\d+)?)"
     r"(?P<gap>[ \t]*)(?P<unit>million metric tons|million tonnes|million barrels per day|"
-    r"billion cubic feet per day|million cubic feet per day|"
+    r"billion cubic feet per day|million cubic feet per day|million barrels|billion barrels|"
     r"MMBtu/d|MMBtu|MMcf/d|Bcf/d|MMcf|Bcf|Mcf/d|Mcf|Tcf|"
-    r"MMbbl/d|kbbl/d|bbl/d|bpd|kbpd|mbpd|mtpa|MTPA|"
+    r"MMbbl/d|kbbl/d|bbl/d|b/d|bpd|kbpd|mbpd|mtpa|MTPA|"
     r"GWh|MWh|kWh|TWh|GW|MW|kW|"
     r"million|billion|trillion|barrels|tonnes|tons|percent|%|"
     r"USD|EUR|dollars|cents|psi|psig|miles|km|days|years|hours)?(?!\w|\.\d)", re.I)
@@ -577,6 +577,9 @@ class EvidenceFetcher:
                         text=body.decode("utf-8")
                         if PAYWALL.search(text): raise AccessError("paywall")
                         page.paragraphs=[" ".join(p.split()) for p in re.split(r"\n\s*\n",text) if p.strip()]
+                        # Inventory releases prioritize inventory paragraphs, not
+                        # refinery throughput or import statistics preceding them.
+                        page.paragraphs.sort(key=lambda paragraph: not bool(re.search(r"\b(?:crude oil|gasoline|distillate|petroleum)\s+inventor",paragraph,re.I)))
                 record["facts"] = _extract(page, chosen)
                 if grant:
                     budget=grant["max_words_per_page"]
