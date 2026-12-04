@@ -4,11 +4,12 @@ This is a read-only evidence audit, not a newsletter send, a publish action, or 
 
 ## 1. Configure repository Actions secrets
 
-Open Settings > Secrets and variables > Actions > New repository secret. The exact five secrets read by live-evidence-preview.yml are:
+Open Settings > Secrets and variables > Actions > New repository secret. The workflow reads up to 16 repository secrets (12 terms bundle slots plus four contact/API credentials):
 
 | Secret | Required? | Value / missing behavior |
 |---|---|---|
-| EVIDENCE_TERMS_BUNDLE | Required for actual registered-host evidence requests; optional for a status-only run | JSON object mapping exact registry host to base64 of original, lawfully captured UTF-8 permission-page response bytes. Missing/invalid snapshots disable affected hosts. |
+| EVIDENCE_TERMS_BUNDLE | Required together with any additional slots for actual registered-host evidence requests; optional for a status-only run | First JSON object mapping exact registry host to a base64 snapshot or gz: followed by base64 of gzip-compressed original response bytes. Missing/invalid snapshots disable affected hosts. |
+| EVIDENCE_TERMS_BUNDLE_2 through EVIDENCE_TERMS_BUNDLE_12 | Optional additional chunks | Same JSON format. Each host must occur in exactly one slot. |
 | EVIDENCE_CONTACT_UA | Optional; required for SEC EDGAR | Declared organization/application user-agent with real monitored contact email. Missing contact yields omission; no EDGAR request. |
 | GIE_API_KEY | Optional; required for GIE AGSI and ALSI | Your permitted GIE key. Missing key yields omission with missing_credentials and zero requests. |
 | ERCOT_SUBSCRIPTION_KEY | Optional | ERCOT Data Access Portal subscription key. Both ERCOT credentials must be present. |
@@ -20,25 +21,15 @@ Do not commit these values, paste them into chat, attach them to an issue, or st
 
 Consult editorial/evidence_sources.json for each exact host, permission_reference, clause, permitted paths and confirmation status. Confirm that the original permission page actually permits the intended use, and save the original UTF-8 response bytes privately outside the repository. Do not use a screenshot, copied clause alone, truncated page, made-up terms or a login/paywall workaround. A Tier B pending source remains inactive even if its page is supplied.
 
-For a subset of confirmed hosts, place the original bytes in a private directory as HOST.html files, for example eia.gov.html. Generate the JSON locally (Python 3, replace the example directory):
+Run `make_terms_bundle.py` (owner-supplied, owner-side helper; not included in this repository), then paste the contents of each `terms_bundle_N.json` into secret N via the repository's Actions secret settings:
 
-```python
-import base64
-import json
-from pathlib import Path
+- `terms_bundle_1.json` → `EVIDENCE_TERMS_BUNDLE`
+- `terms_bundle_2.json` → `EVIDENCE_TERMS_BUNDLE_2`
+- Continue the same mapping through `terms_bundle_12.json` → `EVIDENCE_TERMS_BUNDLE_12`.
 
-folder = Path.home() / "energybrew-private-terms"
-bundle = {
-    p.stem: base64.b64encode(p.read_bytes()).decode("ascii")
-    for p in folder.glob("*.html")
-}
-encoded = json.dumps(bundle, separators=(",", ":"))
-if not bundle or len(encoded.encode("utf-8")) > 48 * 1024:
-    raise SystemExit("Empty bundle or over GitHub's 48 KiB per-secret limit; use a smaller host subset.")
-(folder / "terms-bundle.json").write_text(encoded, encoding="utf-8")
-```
+Leave unused slots empty (remove stale secrets from earlier bundles). Each JSON file must fit GitHub's 48 KiB limit and contain complete host entries, not slices of a page. For each host the value is either legacy base64 of the original UTF-8 response bytes, or `gz:` followed by base64 of gzip-compressed original bytes. Each original response is limited to 2,000,000 bytes after decompression. The workflow merges all supplied slots before capture; duplicate hosts (even identical copies) or malformed JSON reject the bundle, while invalid individual snapshots, including bad gzip, oversize output or missing permission clauses, remain unavailable.
 
-Paste the contents of that private JSON into EVIDENCE_TERMS_BUNDLE via repository secret settings (do not print it). Base64 is encoding, not encryption. The import checks the registry's literal clause against the full decoded original bytes, records a SHA-256 digest and captures the timestamp in a private runner directory. Live access verifies the snapshot again. A hash confirms integrity, not legal permission. Do not edit the source response to make the check pass. If one full source page alone exceeds the secret limit, this transport cannot accept it; omit it and report the limitation rather than truncating. Use multiple separately documented owner runs if subsets are necessary; do not add their coverage percentages together.
+Base64 is encoding, not encryption. The importer decompresses before the existing literal-clause check and SHA-256 calculation, so the recorded hash covers the complete original response bytes, not compressed bytes. Live access verifies the private snapshot again. A hash confirms integrity, not legal permission. Never edit or truncate a page to make it fit or pass the clause check. If a complete host entry cannot fit one slot even after compression, omit it and report that transport limitation; this format does not split one host across slots. If more than 12 slots are needed, run separately documented subsets and do not sum their coverage percentages.
 
 ## 3. Dispatch
 
