@@ -31,11 +31,12 @@ jobs:
         run: |
           git fetch --no-tags origin collector-state
           git show FETCH_HEAD:state/desk_latest.json > "$RUNNER_TEMP/energybrew-desk.json"
+          git show FETCH_HEAD:state/articles.json > "$RUNNER_TEMP/energybrew-articles.json"
           git show FETCH_HEAD:state/official_event_articles.json > "$RUNNER_TEMP/energybrew-official.json"
       - name: Evidence coverage without drafting or delivery
         run: |
           umask 077
-          python live_evidence_preview.py --desk "$RUNNER_TEMP/energybrew-desk.json" --official "$RUNNER_TEMP/energybrew-official.json" --private-output "$RUNNER_TEMP/energybrew-private-review" --status "$RUNNER_TEMP/energybrew-status.json"
+          python live_evidence_preview.py --desk "$RUNNER_TEMP/energybrew-desk.json" --official "$RUNNER_TEMP/energybrew-official.json" --articles "$RUNNER_TEMP/energybrew-articles.json" --private-output "$RUNNER_TEMP/energybrew-private-review" --status "$RUNNER_TEMP/energybrew-status.json"
       - uses: actions/upload-artifact@v4
         with:
           name: evidence-coverage-status
