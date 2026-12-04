@@ -1,5 +1,6 @@
 """Runtime permission-page snapshots only; never an article access exception."""
 import re
+import os
 import time
 from http.client import HTTPException
 from urllib.error import HTTPError, URLError
@@ -13,7 +14,7 @@ MAX_TERMS_BYTES = 2_000_000
 # archives.gov is the registry's explicit authority for federalregister.gov.
 FAMILIES = frozenset(("eia.gov","energy.gov","ercot.com","europa.eu","www.gov.uk",
     "iea.org","sec.gov","archives.gov","weather.gov","cftc.gov","gie.eu",
-    "nrc.gov","dot.gov","noaa.gov","bsee.gov","boem.gov"))
+    "nrc.gov","dot.gov","noaa.gov","bsee.gov","boem.gov","oilprice.com","world-nuclear.org","gcaptain.com"))
 TERMS_ERRORS = frozenset(("invalid_permission_url","off_domain_redirect","redirect_limit",
     "missing_page","http_401","http_403","http_429","http_error","timeout",
     "network_error","response_too_large","unsupported_content","incomplete_response",
@@ -47,9 +48,9 @@ def check_redirect(url, location, root):
     return target
 
 
-def http_read(url, limit, timeout=10):
+def http_read(url, limit, timeout=10, *, user_agent=None):
     """No redirects, auth, cookies, retries or compressed response bodies."""
-    request = Request(url, headers={"User-Agent": AGENT + "/1.0",
+    request = Request(url, headers={"User-Agent": user_agent or AGENT + "/1.0",
                                     "Accept": "text/html,text/plain",
                                     "Accept-Encoding": "identity"})
     try:
@@ -101,24 +102,43 @@ def http_read(url, limit, timeout=10):
 
 
 class TermsFetcher:
-    def __init__(self, transport=http_read, clock=time.monotonic, sleeper=time.sleep):
+    def __init__(self, transport=http_read, clock=time.monotonic, sleeper=time.sleep, contact=None):
         self.transport, self.clock, self.sleeper = transport, clock, sleeper
         self.next_at = {}
         self.robots = {}
         self.requests = 0
         self.stopped = {}
+        self.retried = set()
+        self.descriptive = set()
+        raw = (os.environ.get("EVIDENCE_CONTACT_UA", "") if contact is None else contact)
+        self.contact = raw.strip() if isinstance(raw,str) and len(raw)<=300 and not any(ord(c)<32 or ord(c)>126 for c in raw) else ""
+        self.user_agent = AGENT + "/1.0 (permission-page audit" + ("; " + self.contact if self.contact else "") + ")"
 
     def request(self, url, limit, root, interval):
         if root in self.stopped:
             raise TermsError(self.stopped[root])
         wait = self.next_at.get(root, 0) - self.clock()
-        if wait > 30:
+        if wait > 300:
             raise TermsError("robots_unavailable")
         if wait > 0:
             self.sleeper(wait)
-        self.requests += 1
         try:
-            return self.transport(url, limit)
+            self.requests += 1
+            try:
+                if root in self.descriptive:
+                    return self.transport(url,limit,user_agent=self.user_agent)
+                return self.transport(url,limit)
+            except TermsError as exc:
+                # Exactly one transparent identification retry per family.
+                # No browser spoofing, proxies, alternate paths or repeated retries.
+                if exc.reason!="http_403" or root in self.retried:
+                    raise
+                self.retried.add(root)
+                self.descriptive.add(root)
+                if interval>300: raise
+                self.sleeper(interval)
+                self.requests += 1
+                return self.transport(url,limit,user_agent=self.user_agent)
         except TermsError as exc:
             if exc.reason in ("http_401","http_403","http_429"):
                 self.stopped[root] = exc.reason
