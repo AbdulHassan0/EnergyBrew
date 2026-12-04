@@ -183,7 +183,38 @@ class FrontendContractTests(unittest.TestCase):
         self.assertIn('new Set(stories.map((s) => s.category)).size', js)
         self.assertIn('s.brief_status !== BRIEF_STATUS', js)
         self.assertIn('!safeURL(s.reviewed_source_url)', js)
-        self.assertIn('No source-read market briefing yet', js)
+        # Six categories share the five explicit review states; no synthetic sixth state.
+        import re
+        labels = re.search(r'const LABELS = \{(.*?)\n  \};', js, re.S).group(1)
+        self.assertEqual(re.findall(r'^\s*"([^"]+)":', labels, re.M),
+                         ["Natural Gas", "LNG", "Power & Electricity", "Oil & Energy",
+                          "Infrastructure & Investment", "Geopolitics"])
+        coverage = re.search(r'const COVERAGE_LABELS = \{(.*?)\n  \};', js, re.S).group(1)
+        self.assertEqual(dict(re.findall(r'^\s*(\w+): "([^"]+)"', coverage, re.M)), {
+            "populated": "Reviewed research preview",
+            "quiet_day": "quiet_day — No eligible development in this reviewed edition.",
+            "omission": "omission — No reviewed brief available for this edition.",
+            "fetch_failure": "fetch_failure — Source evidence could not be retrieved.",
+            "awaiting_review": "Research preview, awaiting review.",
+        })
+        self.assertIn('const CATEGORIES = Object.keys(LABELS)', js)
+        self.assertIn('if (!morning && !stories.length)', js)
+        self.assertIn('section.dataset.reviewStatus = status', js)
+        self.assertIn('section.append(make("p", "sector-gap", COVERAGE_LABELS[status]))', js)
+        self.assertIn('const status = reviewedCoverage[category]', js)
+        self.assertIn('reviewedCoverage = data.morning_review?.status', js)
+        self.assertIn('data.morning_review?.coverage', js)
+        self.assertIn('if (story.brief_status === BRIEF_STATUS &&', js)
+        self.assertIn('typeof story.summary === "string"', js)
+        self.assertIn('typeof story.market_takeaway === "string"', js)
+        self.assertIn('delete clean[key]', js)
+        body = js.split("function briefingBody(", 1)[1].split("function relatedAngle(", 1)[0]
+        self.assertIn("return null;", body)
+        self.assertIn("if (brief) article.append(brief)", js)
+        self.assertIn("if (brief) body.append(brief)", js)
+        for obsolete in ("No source-read market briefing yet", "Market brief pending source review",
+                         "story-brief-pending", 'block.classList.add("is-pending")'):
+            self.assertNotIn(obsolete, js)
         self.assertNotIn('const usedEvents = new Set()', js)
         self.assertIn('data.morning_review?.status', js)
         self.assertIn('JSON.stringify(rows.map(s => s.url))', js)
