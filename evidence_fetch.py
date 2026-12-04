@@ -433,10 +433,12 @@ def _publication(page):
 
 class EvidenceFetcher:
     def __init__(self, *, timeout=10, cooldown=2, transport=None, policy_path=None, approved_path=None,
-                 clock=time.monotonic, sleeper=time.sleep):
+                 clock=time.monotonic, sleeper=time.sleep, max_wait=None):
         if not 0 < timeout <= 30 or not 0 < cooldown <= 30:
             raise ValueError("timeout and cooldown must be positive and bounded")
         self.timeout, self.cooldown = timeout, cooldown
+        self.max_wait = timeout if max_wait is None else max_wait
+        if not 0 < self.max_wait <= 300: raise ValueError("invalid wait budget")
         self.transport, self.policy_path = transport or _transport, policy_path
         self.approved_path = approved_path
         self.live_transport = transport is None
@@ -462,7 +464,7 @@ class EvidenceFetcher:
         if host in self.denied:
             raise AccessError("cooldown")
         wait = self.next_at.get(host, 0) - self.clock()
-        if wait > self.timeout:
+        if wait > self.max_wait:
             raise AccessError("cooldown")
         if wait > 0:
             self.sleeper(wait)
@@ -546,6 +548,15 @@ class EvidenceFetcher:
                 grant=approved_publishers(self.approved_path).get(host)
                 if grant and grant["access_mode"]=="explicit_cc" and not re.search(r"CC BY 4\.0|creativecommons\.org/licenses/by/4\.0",raw.decode("utf-8",errors="replace"),re.I):
                     raise AccessError("rights_blocked")
+                # Rolling official reports must retain their current explicit release date.
+                if host=="eia.gov" and not record["publication_date_verified"]:
+                    from primary_feeds import REPORTS, report_release_date
+                    for kind,(report_url,_,_) in REPORTS.items():
+                        if chosen==report_url:
+                            try: published=report_release_date(raw,kind)
+                            except (ValueError,UnicodeError): published=None
+                            if published and published<=datetime.now(timezone.utc).date():
+                                record.update(publication_date=published.isoformat(),publication_date_verified=True,publication_date_basis="publisher_metadata")
                 record["facts"] = _extract(page, chosen)
                 if grant:
                     budget=grant["max_words_per_page"]
