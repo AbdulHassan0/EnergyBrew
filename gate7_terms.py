@@ -104,11 +104,11 @@ class TermsFetcher:
         self.next_at = {}
         self.robots = {}
         self.requests = 0
-        self.stopped = set()
+        self.stopped = {}
 
     def request(self, url, limit, root, interval):
         if root in self.stopped:
-            raise TermsError("http_429")
+            raise TermsError(self.stopped[root])
         wait = self.next_at.get(root, 0) - self.clock()
         if wait > 30:
             raise TermsError("robots_unavailable")
@@ -119,7 +119,7 @@ class TermsFetcher:
             return self.transport(url, limit)
         except TermsError as exc:
             if exc.reason in ("http_401","http_403","http_429"):
-                self.stopped.add(root)
+                self.stopped[root] = exc.reason
             raise
         finally:
             self.next_at[root] = self.clock() + interval
