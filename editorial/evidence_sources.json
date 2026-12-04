@@ -311,6 +311,153 @@
       "owner_confirmation": "confirmed",
       "approved_by_user": true,
       "access_mode": "api_only"
+    },
+    {
+      "host": "nrc.gov",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "permission_reference": "https://www.nrc.gov/site-help/disclaimer",
+      "clause": "not subject to copyright",
+      "licence_name": "US government public information; agency-authored text only",
+      "attribution_required": "U.S. Nuclear Regulatory Commission",
+      "path_allow": [
+        "/reading-rm/doc-collections/news/*",
+        "/reading-rm/doc-collections/event-status/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "phmsa.dot.gov",
+      "publisher": "Pipeline and Hazardous Materials Safety Administration",
+      "permission_reference": "https://www.phmsa.dot.gov/about-phmsa/privacy-policy",
+      "clause": "considered public information and may be distributed or copied",
+      "licence_name": "US government public information; agency-authored text only",
+      "attribution_required": "Pipeline and Hazardous Materials Safety Administration",
+      "path_allow": [
+        "/news/*",
+        "/regulatory-compliance/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "nhc.noaa.gov",
+      "publisher": "NOAA National Hurricane Center",
+      "permission_reference": "https://www.nhc.noaa.gov/disclaimer.shtml",
+      "clause": "in the public domain, unless specifically annotated otherwise",
+      "licence_name": "US government public information; agency-authored text only",
+      "attribution_required": "NOAA National Hurricane Center",
+      "path_allow": [
+        "/text/*",
+        "/archive/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "bsee.gov",
+      "publisher": "Bureau of Safety and Environmental Enforcement",
+      "permission_reference": "https://www.bsee.gov/bsee.gov/privacy-disclaimer",
+      "clause": "considered public information and may be distributed or copied",
+      "licence_name": "US government public information; agency-authored text only",
+      "attribution_required": "Bureau of Safety and Environmental Enforcement",
+      "path_allow": [
+        "/newsroom/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "boem.gov",
+      "publisher": "Bureau of Ocean Energy Management",
+      "permission_reference": "https://www.boem.gov/about-boem/disclaimer-liability-and-endorsement",
+      "clause": "considered public information and may be distributed or copied",
+      "licence_name": "US government public information; agency-authored text only",
+      "attribution_required": "Bureau of Ocean Energy Management",
+      "path_allow": [
+        "/newsroom/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 5,
+      "max_words_per_page": 150,
+      "tier": "A",
+      "owner_confirmation": "confirmed",
+      "approved_by_user": true,
+      "access_mode": "html"
+    },
+    {
+      "host": "gcaptain.com",
+      "publisher": "gCaptain",
+      "permission_reference": "https://gcaptain.com/llms.txt",
+      "clause": "Full article text available to crawlers.",
+      "licence_name": "Crawler guidance; commercial reuse not confirmed",
+      "attribution_required": "gCaptain",
+      "path_allow": [
+        "/*"
+      ],
+      "path_deny": [
+        "/images/*",
+        "/sites/default/files/*",
+        "/privacy*",
+        "/account/*",
+        "/login*"
+      ],
+      "min_interval_seconds": 300,
+      "max_words_per_page": 100,
+      "tier": "B",
+      "owner_confirmation": "pending",
+      "approved_by_user": true,
+      "access_mode": "html"
     }
   ],
   "instructions": "Tier B remains inactive until owner confirmation. Live registered-source access requires a private hash-verified terms snapshot. API-only modes do not fall back to HTML. Only owner-authorized hosts and paths; no third-party material. SEC permission also: https://www.sec.gov/about/webmaster-frequently-asked-questions. The Council's notice is conditional reuse, not a verified CC BY grant. WNA policy scope for WNN must be confirmed before activation."
