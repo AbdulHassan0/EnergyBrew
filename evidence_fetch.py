@@ -216,7 +216,7 @@ def verify_terms_snapshot(grant,directory=None):
         return False
 
 
-def check_rights(url, policy_path=None, approved_path=None):
+def check_rights(url, policy_path=None, approved_path=None, *, api=False):
     """Return catalog publisher or raise; inspect both rights inventories each time."""
     if not _valid_url(url):
         raise AccessError("invalid_url")
@@ -246,7 +246,8 @@ def check_rights(url, policy_path=None, approved_path=None):
             # No HTML fallback; API adapters require verified response schemas.
             if host in {"agsi.gie.eu","alsi.gie.eu"} and not os.environ.get("GIE_API_KEY"):
                 raise AccessError("rights_blocked")
-            raise AccessError("unsupported_content")
+            if not api:
+                raise AccessError("unsupported_content")
         if grant["access_mode"]=="edgar" and not os.environ.get("EVIDENCE_CONTACT_UA","").strip():
             raise AccessError("rights_blocked")
         return grant["publisher"]
@@ -262,10 +263,10 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def _transport(url, timeout, limit):
+def _transport(url, timeout, limit, *, extra_headers=None):
     """One HTTP request; no redirects, retries, cookies or credentials."""
     request = Request(url, headers={"User-Agent": (os.environ.get("EVIDENCE_CONTACT_UA") if _host(url)=="sec.gov" else AGENT + "/1.0"),
-                                    "Accept": "text/html,text/plain"})
+                                    "Accept": "text/html,text/plain", **(extra_headers or {})})
     start = time.monotonic()
     try:
         with build_opener(_NoRedirect()).open(request, timeout=timeout) as response:
@@ -438,12 +439,15 @@ class EvidenceFetcher:
         self.approved_path = approved_path
         self.live_transport = transport is None
         self.cache = {}
+        self.request_counts = {}
         self.clock, self.sleeper = clock, sleeper
         self.next_at, self.denied = {}, {}
         self.lock = threading.RLock()
 
-    def _request(self, url, limit, delay=0, robots=False):
-        check_rights(url, self.policy_path, self.approved_path)
+    def _request(self, url, limit, delay=0, robots=False, *, api=False, request_url=None, extra_headers=None):
+        check_rights(url, self.policy_path, self.approved_path, api=api)
+        if request_url is not None and (url != "https://www.sec.gov/cgi-bin/browse-edgar" or request_url != url+"?action=getcurrent&type=8-K&count=100&output=atom"):
+            raise AccessError("invalid_url")
         host = _host(url)
         grant=approved_publishers(self.approved_path).get(host)
         if self.live_transport and (not grant or not verify_terms_snapshot(grant)):
@@ -458,7 +462,11 @@ class EvidenceFetcher:
         if wait > 0:
             self.sleeper(wait)
         try:
-            status, headers, body = self.transport(url, self.timeout, limit)
+            self.request_counts[host] = self.request_counts.get(host, 0) + 1
+            if extra_headers:
+                status, headers, body = self.transport(request_url or url, self.timeout, limit, extra_headers=extra_headers)
+            else:
+                status, headers, body = self.transport(request_url or url, self.timeout, limit)
         finally:
             self.next_at[host] = self.clock() + max(self.cooldown, delay)
         if status in (401, 403, 429):
