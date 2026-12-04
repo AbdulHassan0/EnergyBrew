@@ -114,7 +114,7 @@ def validate_status(data):
     require(data["total_requests"] == sum(data["story_requests"].values()) +
             sum(r["requests"] for r in data["integrations"].values()))
     counts(data["reviewer_scores"], CRITERIA)
-    require(all(0 <= n <= 5 for n in data["reviewer_scores"].values()))
+    require(all(1 <= n <= 5 for n in data["reviewer_scores"].values()))
     exact(data["category_status"], BEATS)
     require(all(s in CATEGORIES for s in data["category_status"].values()))
     require(data["reviewer_verdict"] in ("approve","revise"))
