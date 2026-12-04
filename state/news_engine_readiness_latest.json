@@ -1,8 +1,8 @@
 {
-  "as_of_utc": "2026-12-04T19:27:27.801040+00:00",
+  "as_of_utc": "2026-12-04T19:42:58.321577+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
-  "remaining_blocker_count": 6,
+  "remaining_blocker_count": 5,
   "technical_checks": [
     {
       "id": "live_ingestion",
@@ -11,7 +11,7 @@
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.23,
+        "age_hours": 0.49,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
@@ -135,14 +135,14 @@
     },
     {
       "id": "independent_index_blindspot_watch",
-      "pass": false,
+      "pass": true,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 13.58,
+        "age_hours": 0.02,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
-      "failure_reason": "Cannot establish broad secondary energy-headline discovery beyond subscribed RSS."
+      "failure_reason": null
     },
     {
       "id": "multi_source_research_shortlist",

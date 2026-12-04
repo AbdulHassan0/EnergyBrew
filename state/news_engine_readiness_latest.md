@@ -1,11 +1,11 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-04T19:27:27.801040+00:00
+UTC evidence time: 2026-12-04T19:42:58.321577+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.23, "scan_state": "healthy"} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.49, "scan_state": "healthy"} |
 | seven day operating pilot | **BLOCKED** | {"good_runs": 6, "distinct_days": 5, "before_0630_CT_days": 0} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | PASS | {"qualified_links": 2, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "publisher_div |
@@ -15,7 +15,7 @@ UTC evidence time: 2026-12-04T19:27:27.801040+00:00
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
 | sector geopolitics | **BLOCKED** | {"qualified_links": 2, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "single_publis |
 | coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-04T19:13:33.306320+00:00", "coverage_utc": "2026-12-04T19:13:33.306320+00:00"} |
-| independent index blindspot watch | **BLOCKED** | {"sector_queries_connected": 6, "age_hours": 13.58, "index_only": true} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.02, "index_only": true} |
 | multi source research shortlist | PASS | {"selected": 15, "unique_urls": 15, "same_event_pairs": 0, "largest_domain_share": 0.267} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
@@ -25,7 +25,6 @@ UTC evidence time: 2026-12-04T19:27:27.801040+00:00
 - sector_lng: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
 - sector_infrastructure_and_investment: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
 - sector_geopolitics: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
-- independent_index_blindspot_watch: Cannot establish broad secondary energy-headline discovery beyond subscribed RSS.
 
 **Always require independent verification of facts, publisher rights review, editorial approval and explicit user authorization to change scope.**
 Google index links cannot fill publisher-diversity requirements.
