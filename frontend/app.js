@@ -22,8 +22,24 @@
   const BRIEF_STATUS = "source_reviewed_draft_not_approved";
   let reviewedEdition = [];
   let reviewedDate = null;
+  let reviewedCoverage = {};
+  const COVERAGE_LABELS = {
+    populated: "Reviewed research preview",
+    quiet_day: "quiet_day — No eligible development in this reviewed edition.",
+    omission: "omission — No reviewed brief available for this edition.",
+    fetch_failure: "fetch_failure — Source evidence could not be retrieved.",
+    awaiting_review: "Research preview, awaiting review."
+  };
+  function sectorStatus(category, stories) {
+    if (stories.length) return "populated";
+    const status = reviewedCoverage[category];
+    return ["quiet_day", "omission", "fetch_failure"].includes(status)
+      ? status : "awaiting_review";
+  }
   function storeBuiltBriefs(data) {
     reviewedEdition = [];
+    reviewedCoverage = data.morning_review?.status === "not_reviewed"
+      ? {} : (data.morning_review?.coverage || {});
     reviewedDate = data.morning_review?.edition_date || null;
     if (data.morning_review?.status !== "reviewed_preview" ||
         !Array.isArray(data.reviewed_stories)) return;
@@ -284,7 +300,7 @@
       : "Showing " + stories.length + " of " + model.stories.length + " research leads";
     $("featured").replaceChildren();
     $("stories-list").replaceChildren();
-    if (!stories.length) {
+    if (!morning && !stories.length) {
       const empty = make("div", "feed-state empty-state");
       empty.append(make("h3", "", model.stories.length ? "No matches in this view." : "No research leads available."));
       empty.append(make("p", "", model.stories.length ? "Try another sector or clear your search and saved filters." : "Check the next hosted collector scan."));
@@ -313,16 +329,10 @@
           sectorStories.length + (sectorStories.length === 1 ? " headline" : " headlines") +
           (totalInDesk > sectorStories.length ? " · " + totalInDesk + " in research" : "")));
         section.append(heading);
-        if (!sectorStories.length) {
-          const recent = model.stories.filter(s => s.category === category &&
-            Number.isFinite(Date.parse(s.observed_time_utc)) &&
-            Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) >= 0 &&
-            Math.max(Date.now(), Date.parse(model.snapshot_utc) || 0) - Date.parse(s.observed_time_utc) <= MORNING_MAX_AGE_HOURS * 3600000);
-          section.append(make("p", "sector-gap", recent.length
-            ? "No separate reviewed brief in this edition. Recent research is available in the desk."
-            : "No source-read market briefing yet. No recent eligible source-linked updates in this snapshot."));
-
-        } else {
+        const status = sectorStatus(category, sectorStories);
+        section.dataset.reviewStatus = status;
+        section.append(make("p", "sector-gap", COVERAGE_LABELS[status]));
+        if (sectorStories.length) {
           for (const story of sectorStories) {
             index++;
             section.append(storyArticle(story, index, true));
