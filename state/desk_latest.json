@@ -1,29 +1,29 @@
 {
-  "generated_utc": "2026-12-05T13:28:49.809870+00:00",
+  "generated_utc": "2026-12-05T22:43:57.464136+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1222,
+  "unique_relevant_urls_7d": 1237,
   "selected_research_links": 32,
   "unique_domains_in_selection": 18,
   "queue_counts": {
-    "specialist_publisher_24h": 24,
-    "older_official_context": 218,
-    "discovery_unverified": 850,
-    "company_release_unverified": 127,
+    "older_official_context": 236,
+    "discovery_unverified": 862,
+    "specialist_publisher_24h": 7,
+    "company_release_unverified": 129,
     "official_data_product_notification": 3
   },
   "selected_category_counts": {
     "Natural Gas": 1,
-    "LNG": 6,
-    "Power & Electricity": 8,
+    "LNG": 7,
+    "Power & Electricity": 7,
     "Oil & Energy": 8,
     "Infrastructure & Investment": 1,
     "Geopolitics": 8
   },
   "selected_topic_coverage_counts": {
     "Natural Gas": 1,
-    "LNG": 6,
-    "Power & Electricity": 8,
-    "Oil & Energy": 10,
+    "LNG": 7,
+    "Power & Electricity": 7,
+    "Oil & Energy": 9,
     "Infrastructure & Investment": 1,
     "Geopolitics": 8
   },
@@ -80,8 +80,8 @@
       }
     },
     {
-      "title": "Indian-flagged oil tanker attacked in UAE, all 33 Indians safe",
-      "url": "https://www.rediff.com/news/report/indian-flagged-oil-tanker-attacked-in-uae-all-33-indians-safe/20261205.htm",
+      "title": "Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment | The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-917188",
       "category": "Geopolitics",
       "source_time_basis": "gdelt_gal_rss_provider_time_unverified",
       "market_intelligence": {
@@ -90,14 +90,15 @@
         "source_facts_verified": false,
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [
-          "transport_and_logistics"
+        "event_stage": "operational_recovery_report",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "US",
+          "Iran"
         ],
-        "geographies_mentioned": [],
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
+        "research_question": "Which asset resumed, at what operating level, and when was service restored?",
         "editorial_triage": "priority_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
@@ -258,33 +259,21 @@
     }
   ],
   "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 24,
+  "publisher_timestamped_specialist_24h": 7,
   "system_operator_primary_24h": 0,
   "likely_same_event_links_suppressed": 0,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 299,
+  "held_from_main_storylist_count": 295,
   "held_from_main_reason_counts": {
-    "energy_market_exposure_inferred": 180,
     "reference_source_no_daily_news": 4,
-    "translation_and_source_review": 97,
-    "low_commercial_impact": 18,
+    "energy_market_exposure_inferred": 174,
+    "translation_and_source_review": 101,
+    "low_commercial_impact": 16,
     "scheduled_statistical_product_notification_not_news": 3,
     "speculative_geopolitical_headline": 5
   },
   "held_research_review_links": [
-    {
-      "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-      "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
-      "source": "OilPrice.com News",
-      "category": "Geopolitics",
-      "origin": "official_rss",
-      "observed_time_utc": "2026-12-04T15:00:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
     {
       "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
       "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
@@ -298,12 +287,36 @@
       "editorial_status": "held_out_of_main_research_shortlist"
     },
     {
+      "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
+      "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+      "source": "OilPrice.com News",
+      "category": "Geopolitics",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-12-04T15:00:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
       "title": "ðŸŽ¥U.S. forces destroy Iranian sea drone in the Strait of Hormuz",
       "url": "https://hayspost.com/posts/78995a69-86c5-4f66-ba11-7a2561e77af2",
       "source": "GDELT GAL RSS",
       "category": "Geopolitics",
       "origin": "global_discovery",
       "observed_time_utc": "2026-11-30T12:31:00+00:00",
+      "hold_reasons": [
+        "translation_and_source_review"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Coal mine to close near Bełchatów but may become sight of nuclear energy",
+      "url": "https://wbj.pl/business/coal-mine-to-close-near-belchatow-but-may-become-sight-of-nuclear-energy-1034511",
+      "source": "GDELT GAL RSS",
+      "category": "Power & Electricity",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-05T13:47:00+00:00",
       "hold_reasons": [
         "translation_and_source_review"
       ],
@@ -330,6 +343,30 @@
       "observed_time_utc": "2026-11-30T08:47:00+00:00",
       "hold_reasons": [
         "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "More than 600,000 Russian troops killed in Ukraine war, Mi6 chief says in rare speech",
+      "url": "https://cyprusnews.eu/cnn-kosmos/more-than-600000-russian-troops-killed-in-ukraine-war-mi6-chief-says-in-rare-speech",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-05T13:46:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "US F-16 Pilot in Good Condition After Fighter Downed Near Iran, US Military Says",
+      "url": "https://www.chronicle.lu/category/international/65075-us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-05T13:46:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
     },
@@ -524,46 +561,10 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-      "url": "https://www.journalgazette.net/news/world/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/article_3c10e3c9-124d-50f8-a93c-a808db9cd26f.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-04T16:02:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "US soldiers’ accounts contradict Army’s finding that it made ‘every effort’ to deter Iranian strike",
-      "url": "https://www.akronnewsreporter.com/2026/12/03/iran-us-port-shuaiba-attack-takeaways",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-04T16:02:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russia Summons British, French Ambassadors Over Disputed Ukraine War Transcript",
-      "url": "https://www.theepochtimes.com/world/russia-summons-british-french-ambassadors-over-disputed-ukraine-war-transcript-6132863",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-04T16:01:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-05T13:28:49.809870+00:00",
+    "generated_utc": "2026-12-05T22:43:57.464136+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
@@ -580,30 +581,6 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-04T18:14:05+00:00",
-        "priority_score": 87,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
-        "domain": "oilprice.com",
-        "category": "Geopolitics",
-        "source": "OilPrice.com News",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T12:30:00+00:00",
         "priority_score": 84,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -617,94 +594,18 @@
         "related_reports": []
       },
       {
-        "title": "National Grid secures $1.55bn to strengthen UK electricity network",
-        "headline_word_count": 10,
+        "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+        "headline_word_count": 9,
         "headline_needs_condensing": false,
-        "url": "https://www.power-technology.com/news/national-grid-uk-electricity-network",
-        "domain": "www.power-technology.com",
-        "category": "Power & Electricity",
-        "source": "Power Technology",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T08:17:56+00:00",
-        "priority_score": 78,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
-        "headline_word_count": 10,
-        "headline_needs_condensing": false,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
         "domain": "oilprice.com",
         "category": "Oil & Energy",
         "source": "OilPrice.com News",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T12:30:00+00:00",
-        "priority_score": 58,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
-        "headline_word_count": 12,
-        "headline_needs_condensing": false,
-        "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant",
-        "domain": "www.pv-magazine.com",
-        "category": "Power & Electricity",
-        "source": "pv magazine Global",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T12:34:47+00:00",
-        "priority_score": 58,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Oil prices slide as oversupply concerns overshadow geopolitical risks",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/oil-prices-slide-as-oversupply-concerns-overshadow-geopolitical-risks",
-        "domain": "www.oilandgas360.com",
-        "category": "Oil & Energy",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T16:30:56+00:00",
-        "priority_score": 57,
+        "observed_time_utc": "2026-12-04T16:44:00+00:00",
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -717,66 +618,18 @@
         "related_reports": []
       },
       {
-        "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
+        "title": "Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop",
         "headline_word_count": 10,
         "headline_needs_condensing": false,
-        "url": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren",
-        "domain": "cleantechnica.com",
-        "category": "Power & Electricity",
-        "source": "CleanTechnica",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T15:39:11+00:00",
-        "priority_score": 51,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
-        "domain": "gcaptain.com",
-        "category": "LNG",
-        "source": "gCaptain Maritime",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T20:46:33+00:00",
-        "priority_score": 45,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.energyconnects.com/news/gas-lng/2026/december/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
+        "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
         "domain": "www.energyconnects.com",
-        "category": "Power & Electricity",
+        "category": "LNG",
         "source": "Energy Connects",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-04T07:38:12+00:00",
-        "priority_score": 45,
+        "observed_time_utc": "2026-12-05T14:28:56+00:00",
+        "priority_score": 48,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -789,32 +642,33 @@
         "related_reports": []
       }
     ],
-    "primary_count": 9,
+    "primary_count": 3,
     "primary_beats": {
       "Natural Gas": 0,
       "LNG": 1,
-      "Power & Electricity": 4,
-      "Oil & Energy": 2,
+      "Power & Electricity": 0,
+      "Oil & Energy": 1,
       "Infrastructure & Investment": 0,
-      "Geopolitics": 2
+      "Geopolitics": 1
     },
     "primary_missing_beats": [
       "Natural Gas",
+      "Power & Electricity",
       "Infrastructure & Investment"
     ],
     "discovery_index_only_review": [
       {
-        "title": "US F-16 pilot rescued after ejecting near Strait of Hormuz as Iran war continues | BreakingNews",
-        "headline_word_count": 15,
+        "title": "Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment | The Jerusalem Post",
+        "headline_word_count": 16,
         "headline_needs_condensing": false,
-        "url": "https://www.breakingnews.ie/world/us-f-16-pilot-rescued-after-ejecting-near-strait-of-hormuz-as-iran-war-continues-1961457.html",
-        "domain": "www.breakingnews.ie",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-917188",
+        "domain": "www.jpost.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-05T08:46:00+00:00",
+        "observed_time_utc": "2026-12-05T22:31:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -828,17 +682,17 @@
         "related_reports": []
       },
       {
-        "title": "Tanker catches fire off UAE after attack: maritime agencies",
-        "headline_word_count": 9,
+        "title": "US military investigating F-16 downing near Hormuz as Trump says pilot is in ‘good shape’",
+        "headline_word_count": 15,
         "headline_needs_condensing": false,
-        "url": "https://www.ecr.co.za/news/news/oil-tanker-attacked-and-catches-fire-in-gulf-of-oman",
-        "domain": "www.ecr.co.za",
+        "url": "https://www.kten.com/news/politics/us-military-investigating-f-16-downing-near-hormuz-as-trump-says-pilot-is-in-good/article_4c49092f-b9ee-53c0-8456-e233b12d6bf4.html",
+        "domain": "www.kten.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-05T08:46:00+00:00",
+        "observed_time_utc": "2026-12-05T17:31:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -863,30 +717,6 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-04T23:17:00+00:00",
-        "priority_score": 84,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Omani student develops ultrasonic technology to improve crude oil processing",
-        "headline_word_count": 10,
-        "headline_needs_condensing": false,
-        "url": "https://timesofoman.com/article/179822-omani-student-develops-ultrasonic-technology-to-improve-crude-oil-processing",
-        "domain": "timesofoman.com",
-        "category": "Oil & Energy",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-04T18:17:00+00:00",
         "priority_score": 81,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -911,7 +741,31 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-05T13:16:00+00:00",
-        "priority_score": 81,
+        "priority_score": 78,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers",
+        "headline_word_count": 15,
+        "headline_needs_condensing": false,
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
+        "domain": "timesofindia.indiatimes.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-05T22:31:00+00:00",
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -935,7 +789,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-05T13:16:00+00:00",
-        "priority_score": 57,
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -961,7 +815,7 @@
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
         "observed_time_utc": "2026-12-05T03:48:59+00:00",
-        "priority_score": 78,
+        "priority_score": 72,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -977,10 +831,10 @@
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 882,
-      "editorial_risk_flags": 33,
-      "not_eligible_for_primary_or_review": 22,
-      "below_materiality_threshold": 222
+      "older_than_focus_window": 1015,
+      "not_eligible_for_primary_or_review": 8,
+      "below_materiality_threshold": 149,
+      "editorial_risk_flags": 22
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1010,57 +864,6 @@
     }
   ],
   "stories": [
-    {
-      "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-      "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists",
-      "domain": "gcaptain.com",
-      "first_collector_observed_utc": "2026-12-05T03:41:17.466590+00:00",
-      "local_collection_time_known": true,
-      "source": "gCaptain Maritime",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:hormuz",
-        "geopolitical_event:drone",
-        "world_context:iranian"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "US",
-          "Iran"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-04T18:14:05+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 145
-    },
     {
       "title": "U.S. crude oil inventories increase by 3.3 million barrels",
       "url": "https://www.oilandgas360.com/crude-inventories-11-27",
@@ -1328,6 +1131,57 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 130
+    },
+    {
+      "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+      "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists",
+      "domain": "gcaptain.com",
+      "first_collector_observed_utc": "2026-12-05T03:41:17.466590+00:00",
+      "local_collection_time_known": true,
+      "source": "gCaptain Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:hormuz",
+        "geopolitical_event:drone",
+        "world_context:iranian"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "US",
+          "Iran"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-04T18:14:05+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 120
     },
     {
       "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
@@ -1791,53 +1645,6 @@
       "rank": 117
     },
     {
-      "title": "Oil prices slide as oversupply concerns overshadow geopolitical risks",
-      "url": "https://www.oilandgas360.com/oil-prices-slide-as-oversupply-concerns-overshadow-geopolitical-risks",
-      "domain": "www.oilandgas360.com",
-      "first_collector_observed_utc": "2026-12-04T19:13:33.306320+00:00",
-      "local_collection_time_known": true,
-      "source": "Oil & Gas 360",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 60,
-      "relevance_evidence": [
-        "oil",
-        "oil prices"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-04T16:30:56+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 115
-    },
-    {
       "title": "National Grid secures $1.55bn to strengthen UK electricity network",
       "url": "https://www.power-technology.com/news/national-grid-uk-electricity-network",
       "domain": "www.power-technology.com",
@@ -2102,23 +1909,23 @@
       "rank": 111
     },
     {
-      "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
-      "url": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren",
-      "domain": "cleantechnica.com",
-      "first_collector_observed_utc": "2026-12-04T19:13:33.306320+00:00",
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "domain": "www.eia.gov",
+      "first_collector_observed_utc": "2026-12-02T08:04:46.210293+00:00",
       "local_collection_time_known": true,
-      "source": "CleanTechnica",
-      "source_class": "specialist_publisher",
+      "source": "EIA Today in Energy",
+      "source_class": "official_agency",
       "aggregator_publisher_hint_unverified": null,
       "source_role": "publisher_news_or_official_notice",
-      "category": "Power & Electricity",
+      "category": "Oil & Energy",
       "coverage_themes": [
-        "Power & Electricity"
+        "Oil & Energy"
       ],
-      "relevance_score": 54,
+      "relevance_score": 57,
       "relevance_evidence": [
-        "solar",
-        "solar power"
+        "oil",
+        "refinery"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2128,7 +1935,7 @@
         "impact_direction": "not_assessed",
         "event_stage": "not_classified",
         "market_channels_mentioned": [
-          "power"
+          "crude_oil"
         ],
         "geographies_mentioned": [],
         "quantities_quoted_from_headline": [],
@@ -2138,23 +1945,23 @@
         "editorial_status": "research_questions_only_not_publishable"
       },
       "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-04T15:39:11+00:00",
+      "time_basis": "publisher_feed_publication_time",
+      "observed_time_utc": "2026-12-01T14:00:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 109
+      "queue": "older_official_context",
+      "rank": 107
     },
     {
-      "title": "US F-16 Crashes Near Strait of Hormuz, Pentagon Suspects Iranian Surface-to-Air Missile",
-      "url": "https://www.kyivpost.com/post/92139",
-      "domain": "www.kyivpost.com",
-      "first_collector_observed_utc": "2026-12-05T13:28:48.286404+00:00",
+      "title": "Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment | The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-917188",
+      "domain": "www.jpost.com",
+      "first_collector_observed_utc": "2026-12-05T22:43:55.887755+00:00",
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
@@ -2166,9 +1973,9 @@
       ],
       "relevance_score": 90,
       "relevance_evidence": [
-        "energy_market_hook:strait of hormuz",
-        "geopolitical_event:missile",
-        "world_context:iranian"
+        "energy_market_hook:hormuz",
+        "geopolitical_event:war",
+        "world_context:iran"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2176,24 +1983,21 @@
         "source_facts_verified": false,
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "transport_and_logistics"
-        ],
+        "event_stage": "operational_recovery_report",
+        "market_channels_mentioned": [],
         "geographies_mentioned": [
           "US",
-          "Iran",
-          "Strait of Hormuz"
+          "Iran"
         ],
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
+        "research_question": "Which asset resumed, at what operating level, and when was service restored?",
+        "editorial_triage": "priority_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-05T13:16:00+00:00",
+      "observed_time_utc": "2026-12-05T22:31:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": true,
@@ -2205,10 +2009,10 @@
       "rank": 102
     },
     {
-      "title": "Indian-flagged oil tanker attacked in UAE, all 33 Indians safe",
-      "url": "https://www.rediff.com/news/report/indian-flagged-oil-tanker-attacked-in-uae-all-33-indians-safe/20261205.htm",
-      "domain": "www.rediff.com",
-      "first_collector_observed_utc": "2026-12-05T13:28:48.286404+00:00",
+      "title": "US military investigating F-16 downing near Hormuz as Trump says pilot is in ‘good shape’",
+      "url": "https://www.kten.com/news/politics/us-military-investigating-f-16-downing-near-hormuz-as-trump-says-pilot-is-in-good/article_4c49092f-b9ee-53c0-8456-e233b12d6bf4.html",
+      "domain": "www.kten.com",
+      "first_collector_observed_utc": "2026-12-05T17:46:42.304271+00:00",
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
@@ -2216,14 +2020,13 @@
       "source_role": "publisher_or_research_news_link",
       "category": "Geopolitics",
       "coverage_themes": [
-        "Geopolitics",
-        "Oil & Energy"
+        "Geopolitics"
       ],
       "relevance_score": 90,
       "relevance_evidence": [
-        "energy_market_hook:oil",
-        "geopolitical_event:attacked",
-        "world_context:uae"
+        "energy_market_hook:hormuz",
+        "geopolitical_event:military",
+        "world_context:us"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2231,20 +2034,20 @@
         "source_facts_verified": false,
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [
-          "transport_and_logistics"
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "US"
         ],
-        "geographies_mentioned": [],
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-05T13:16:00+00:00",
+      "observed_time_utc": "2026-12-05T17:31:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": true,
@@ -2303,6 +2106,54 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 102
+    },
+    {
+      "title": "Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop",
+      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
+      "domain": "www.energyconnects.com",
+      "first_collector_observed_utc": "2026-12-05T22:43:35.353010+00:00",
+      "local_collection_time_known": true,
+      "source": "Energy Connects",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 45,
+      "relevance_evidence": [
+        "lng"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "proposal_or_intent",
+        "market_channels_mentioned": [
+          "lng"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Is this a proposal, binding commitment, or funded project? Verify decision and timing.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-05T14:28:56+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 100
     },
     {
       "title": "Energy Vault Delivers Full Capacity 200MW Operation Ahead of Schedule while Achieving its First R2 Grid Interconnection Milestone in Australia for ACEN’s New England Battery Energy Storage System in New South Wales",

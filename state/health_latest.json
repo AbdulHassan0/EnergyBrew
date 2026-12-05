@@ -1,34 +1,37 @@
 {
-  "audit_utc": "2026-12-05T13:28:58.876617+00:00",
-  "status": "degraded",
+  "audit_utc": "2026-12-05T22:44:09.758819+00:00",
+  "status": "critical",
   "official_feeds_connected": 14,
   "official_feeds_checked": 14,
   "rss_scan_state": "healthy",
   "rss_connection_ratio": 1.0,
-  "official_rss_last_run_utc": "2026-12-05T13:28:38.452745+00:00",
-  "timestamped_editorial_leads_24h": 24,
+  "official_rss_last_run_utc": "2026-12-05T22:43:35.353010+00:00",
+  "timestamped_editorial_leads_24h": 7,
   "official_agency_editorial_leads_24h": 0,
-  "specialist_publisher_editorial_leads_24h": 24,
+  "specialist_publisher_editorial_leads_24h": 7,
   "system_operator_primary_editorial_leads_24h": 0,
   "editorial_target_24h": 12,
   "observed_beat_counts_24h": {
     "Natural Gas": 0,
     "LNG": 1,
-    "Power & Electricity": 13,
-    "Oil & Energy": 8,
+    "Power & Electricity": 5,
+    "Oil & Energy": 1,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 2
+    "Geopolitics": 0
   },
   "unobserved_beats": [
     "Natural Gas",
-    "Infrastructure & Investment"
+    "Infrastructure & Investment",
+    "Geopolitics"
   ],
-  "event_driven_beats_with_no_observed_stories": [],
-  "geopolitical_energy_leads_24h": 2,
-  "research_first_seen_links_24h": 204,
-  "research_high_signal_links_24h": 204,
+  "event_driven_beats_with_no_observed_stories": [
+    "Geopolitics"
+  ],
+  "geopolitical_energy_leads_24h": 0,
+  "research_first_seen_links_24h": 141,
+  "research_high_signal_links_24h": 141,
   "research_publisher_dates_verified": 0,
-  "company_announcement_links_24h": 10,
+  "company_announcement_links_24h": 8,
   "company_announcement_feed_status": "ok",
   "ferc_news_status": "not_run",
   "ferc_news_last_run_utc": null,
@@ -38,19 +41,22 @@
   "rolling_gal_status": "ok",
   "rolling_gal_recent_healthy": true,
   "rolling_gal_sampling_gap": true,
-  "rolling_gal_24h_coverage_upper_bound_pct": 9.38,
-  "rolling_gal_24h_unobserved_minutes_at_least": 1305.0,
+  "rolling_gal_24h_coverage_upper_bound_pct": 10.42,
+  "rolling_gal_24h_unobserved_minutes_at_least": 1290.0,
   "rolling_gal_24h_longest_unobserved_minutes": 254.9,
   "rolling_gal_24h_continuity_adequate": false,
-  "compound_news_discovery_blind_spot": false,
-  "discovery_latest_status": "provider_cooldown",
-  "discovery_latest_run_utc": "2026-12-05T13:28:40.702464+00:00",
-  "critical": [],
+  "compound_news_discovery_blind_spot": true,
+  "discovery_latest_status": "degraded",
+  "discovery_latest_run_utc": "2026-12-05T22:43:37.468552+00:00",
+  "critical": [
+    "Critical news coverage blind spot: publisher-timestamped leads below target, GDELT DOC discovery degraded, and rolling GAL 24h sampling under 50% (or not measurable)"
+  ],
   "warnings": [
+    "Only 7 editorial leads within 24h; target 12",
     "No observed high-signal stories in: Natural Gas, Infrastructure & Investment",
     "GDELT DOC query API is degraded or rate limited; recent GAL poll does not establish continuous coverage",
     "A missed rolling GAL sample interval was observed",
-    "Rolling GAL 24h sampling continuity weak: at most 9.38% of windows potentially sampled; at least 1305.0 minutes unobserved"
+    "Rolling GAL 24h sampling continuity weak: at most 10.42% of windows potentially sampled; at least 1290.0 minutes unobserved"
   ],
   "limitations": [
     "No result proves zero market stories or comprehensive industry coverage.",
