@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 7731ae83044176d175688bfd6a79cf247518ea02
+News snapshot: 90bb1e30d0be6fc1b67e2ace27a9ae4a4e7836ed
 
 ## Natural Gas
 
@@ -23,12 +23,11 @@ News snapshot: 7731ae83044176d175688bfd6a79cf247518ea02
 
 - [Oil Markets Torn Between Tanker Attacks and Record U.S. Production](https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027](https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Persian Gulf crude exports fall to 13 million bpd in November](https://www.bairdmaritime.com/shipping/tankers/persian-gulf-crude-exports-november) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Oil prices slide as oversupply concerns overshadow geopolitical risks](https://www.oilandgas360.com/oil-prices-slide-as-oversupply-concerns-overshadow-geopolitical-risks) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
-- [European Energy’s 1.1GW solar project backed under CIS initiative](https://www.power-technology.com/news/european-energys-1-1gw-solar-backed-cis-initiative) — Power Technology; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## Geopolitics
 
