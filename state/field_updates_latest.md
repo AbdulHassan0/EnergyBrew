@@ -1,11 +1,11 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 90bb1e30d0be6fc1b67e2ace27a9ae4a4e7836ed
+News snapshot: bdb67947d53ed33247c2a1a40821ade611b8ef0a
 
 ## Natural Gas
 
-- [Shell takes FID on Teja-Pepulut and Temu-Inai gas fields in Malaysia](https://www.offshore-technology.com/news/shell-fid-teja-pepulut-temu-inai-gas-malaysia) — Offshore Technology; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## LNG
 
