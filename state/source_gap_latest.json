@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-04T19:13:46.907990+00:00",
+  "generated_utc": "2026-12-05T03:41:40.386203+00:00",
   "status": "source_gap_triage_not_a_verified_recall_score",
-  "publisher_dated_direct_rss_links_24h": 57,
+  "publisher_dated_direct_rss_links_24h": 50,
   "publisher_dated_direct_source_classes_24h": {
-    "specialist_publisher": 57
+    "specialist_publisher": 50
   },
-  "gdelt_observed_unique_urls_24h": 149,
+  "gdelt_observed_unique_urls_24h": 198,
   "gdelt_publisher_date_verified": 0,
   "cross_origin_classifications": {
-    "discovery_only_needs_source_verification": 145,
+    "discovery_only_needs_source_verification": 194,
     "possible_same_event_as_direct_publisher_link": 2,
     "exact_direct_publisher_link": 2
   },
   "direct_publisher_category_counts_24h": {
     "Natural Gas": 2,
-    "LNG": 1,
-    "Power & Electricity": 36,
-    "Oil & Energy": 15,
+    "LNG": 2,
+    "Power & Electricity": 30,
+    "Oil & Energy": 12,
     "Infrastructure & Investment": 1,
-    "Geopolitics": 2
+    "Geopolitics": 3
   },
   "indexed_candidate_category_counts_24h": {
     "Natural Gas": 2,
-    "LNG": 6,
-    "Power & Electricity": 89,
-    "Oil & Energy": 25,
+    "LNG": 8,
+    "Power & Electricity": 112,
+    "Oil & Energy": 31,
     "Infrastructure & Investment": 2,
-    "Geopolitics": 25
+    "Geopolitics": 43
   },
   "high_priority_discovery_only_leads_for_review": [
     {
@@ -74,6 +74,17 @@
       "requires_original_publisher_verification": true
     },
     {
+      "title": "Oil falls after US employment declines, crude inventories build",
+      "url": "https://www.asiaone.com/money/oil-falls-after-us-employment-declines-crude-inventories-build",
+      "domain": "www.asiaone.com",
+      "category": "Oil & Energy",
+      "gdelt_first_seen_utc": "2026-12-04T23:17:00+00:00",
+      "relevance_score": 90,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
       "title": "Petronas buying 30% stake in Equinor’s Bay du Nord offshore oil project",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/petronas-buying-30-stake-in-equinors-bay-du-nord-offshore-oil-project",
       "domain": "www.bnnbloomberg.ca",
@@ -102,17 +113,6 @@
       "category": "Power & Electricity",
       "gdelt_first_seen_utc": "2026-12-04T09:46:00+00:00",
       "relevance_score": 81,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Supply worries lift oil prices - Shafaqna English | International Shia News & Fatwas",
-      "url": "https://en.shafaqna.com/496364/supply-worries-lift-oil-prices",
-      "domain": "en.shafaqna.com",
-      "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-04T09:46:00+00:00",
-      "relevance_score": 60,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -211,9 +211,9 @@
     {
       "source": "Carbon Brief",
       "feed_url": "https://www.carbonbrief.org/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-04T15:13:18+00:00",
-      "hours_since_newest_publisher_item": 4.0,
+      "hours_since_newest_publisher_item": 12.5,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -221,9 +221,9 @@
     {
       "source": "EIA Today in Energy",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-03T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 29.2,
+      "hours_since_newest_publisher_item": 37.7,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -231,29 +231,9 @@
     {
       "source": "Offshore Technology",
       "feed_url": "https://www.offshore-technology.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-04T09:19:39+00:00",
-      "hours_since_newest_publisher_item": 9.9,
-      "timestamped_article_links_24h": 1,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "Utility Dive News",
-      "feed_url": "https://www.utilitydive.com/feeds/news/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T13:32:04+00:00",
-      "hours_since_newest_publisher_item": 5.7,
-      "timestamped_article_links_24h": 1,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "gCaptain Maritime",
-      "feed_url": "https://gcaptain.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T17:17:53+00:00",
-      "hours_since_newest_publisher_item": 1.9,
+      "hours_since_newest_publisher_item": 18.4,
       "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -261,9 +241,29 @@
     {
       "source": "Renewable Energy World",
       "feed_url": "https://www.renewableenergyworld.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-04T16:45:13+00:00",
-      "hours_since_newest_publisher_item": 2.5,
+      "hours_since_newest_publisher_item": 10.9,
+      "timestamped_article_links_24h": 1,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Utility Dive News",
+      "feed_url": "https://www.utilitydive.com/feeds/news/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T13:32:04+00:00",
+      "hours_since_newest_publisher_item": 14.2,
+      "timestamped_article_links_24h": 1,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "CleanTechnica",
+      "feed_url": "https://cleantechnica.com/feed/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-05T02:19:32+00:00",
+      "hours_since_newest_publisher_item": 1.4,
       "timestamped_article_links_24h": 2,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -271,19 +271,19 @@
     {
       "source": "Baird Maritime",
       "feed_url": "https://www.bairdmaritime.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T17:37:39+00:00",
-      "hours_since_newest_publisher_item": 1.6,
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": null,
+      "hours_since_newest_publisher_item": null,
       "timestamped_article_links_24h": 3,
       "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
+      "activity": "publisher_item_date_unknown"
     },
     {
-      "source": "Oil & Gas 360",
-      "feed_url": "https://www.oilandgas360.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T18:35:01+00:00",
-      "hours_since_newest_publisher_item": 0.6,
+      "source": "Energy Connects",
+      "feed_url": "https://www.energyconnects.com/feed/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T18:33:05+00:00",
+      "hours_since_newest_publisher_item": 9.1,
       "timestamped_article_links_24h": 3,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -291,9 +291,9 @@
     {
       "source": "Power Technology",
       "feed_url": "https://www.power-technology.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-04T11:59:34+00:00",
-      "hours_since_newest_publisher_item": 7.2,
+      "hours_since_newest_publisher_item": 15.7,
       "timestamped_article_links_24h": 3,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -301,50 +301,50 @@
     {
       "source": "World Nuclear News",
       "feed_url": "https://world-nuclear-news.org/rss",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
       "newest_feed_published_utc": "2026-12-04T17:04:17+00:00",
-      "hours_since_newest_publisher_item": 2.2,
+      "hours_since_newest_publisher_item": 10.6,
       "timestamped_article_links_24h": 3,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
-      "source": "Energy Connects",
-      "feed_url": "https://www.energyconnects.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T18:33:05+00:00",
-      "hours_since_newest_publisher_item": 0.7,
+      "source": "gCaptain Maritime",
+      "feed_url": "https://gcaptain.com/feed/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T20:46:33+00:00",
+      "hours_since_newest_publisher_item": 6.9,
+      "timestamped_article_links_24h": 3,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Oil & Gas 360",
+      "feed_url": "https://www.oilandgas360.com/feed/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T22:30:59+00:00",
+      "hours_since_newest_publisher_item": 5.2,
       "timestamped_article_links_24h": 4,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "CleanTechnica",
-      "feed_url": "https://cleantechnica.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T15:52:52+00:00",
-      "hours_since_newest_publisher_item": 3.3,
-      "timestamped_article_links_24h": 6,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "pv magazine Global",
-      "feed_url": "https://www.pv-magazine.com/feed/",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T13:45:00+00:00",
-      "hours_since_newest_publisher_item": 5.5,
-      "timestamped_article_links_24h": 13,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "OilPrice.com News",
       "feed_url": "https://oilprice.com/rss.xml",
-      "last_success_utc": "2026-12-04T19:13:33.306320+00:00",
-      "newest_feed_published_utc": "2026-12-04T18:32:00+00:00",
-      "hours_since_newest_publisher_item": 0.7,
-      "timestamped_article_links_24h": 17,
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T23:00:00+00:00",
+      "hours_since_newest_publisher_item": 4.7,
+      "timestamped_article_links_24h": 13,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "pv magazine Global",
+      "feed_url": "https://www.pv-magazine.com/feed/",
+      "last_success_utc": "2026-12-05T03:41:17.466590+00:00",
+      "newest_feed_published_utc": "2026-12-04T13:45:00+00:00",
+      "hours_since_newest_publisher_item": 13.9,
+      "timestamped_article_links_24h": 13,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     }
