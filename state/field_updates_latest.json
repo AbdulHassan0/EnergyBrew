@@ -1,28 +1,48 @@
 {
-  "generated_utc": "2026-12-06T14:20:57.061422+00:00",
-  "snapshot_sha": "f737f2b9f0f37fb5e7e03749fa8eba9db33ce2db",
+  "generated_utc": "2026-12-06T22:50:35.654409+00:00",
+  "snapshot_sha": "3404f393233c9519f7db68ed3321efba37395a84",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
   "edition_candidate_cap": 18,
   "edition_research_candidates": [
     {
-      "title": "Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop",
-      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
+      "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
       "category": "LNG",
       "original_primary_sector": "LNG",
-      "source": "Energy Connects",
+      "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
-      "domain": "www.energyconnects.com",
-      "observed_time_utc": "2026-12-05T14:28:56+00:00",
-      "first_collector_observed_utc": "2026-12-05T22:43:35.353010+00:00",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-06T22:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-06T22:49:23.305299+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 50,
+      "priority_score": 59,
       "sector_signals": [],
       "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+      "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-06T16:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-06T22:49:23.305299+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 101,
+      "sector_signals": [],
+      "agent": "geopolitics",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
@@ -31,20 +51,20 @@
     "Natural Gas": [],
     "LNG": [
       {
-        "title": "Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop",
-        "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
+        "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+        "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
         "category": "LNG",
         "original_primary_sector": "LNG",
-        "source": "Energy Connects",
+        "source": "OilPrice.com News",
         "source_class": "specialist_publisher",
         "aggregator_publisher_hint_unverified": null,
         "origin": "official_rss",
-        "domain": "www.energyconnects.com",
-        "observed_time_utc": "2026-12-05T14:28:56+00:00",
-        "first_collector_observed_utc": "2026-12-05T22:43:35.353010+00:00",
+        "domain": "oilprice.com",
+        "observed_time_utc": "2026-12-06T22:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-06T22:49:23.305299+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 50,
+        "priority_score": 59,
         "sector_signals": [],
         "agent": "lng",
         "source_facts_verified": false,
@@ -54,7 +74,28 @@
     "Power & Electricity": [],
     "Oil & Energy": [],
     "Infrastructure & Investment": [],
-    "Geopolitics": []
+    "Geopolitics": [
+      {
+        "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+        "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+        "category": "Geopolitics",
+        "original_primary_sector": "Geopolitics",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "oilprice.com",
+        "observed_time_utc": "2026-12-06T16:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-06T22:49:23.305299+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 101,
+        "sector_signals": [],
+        "agent": "geopolitics",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      }
+    ]
   },
   "per_category_counts": {
     "Natural Gas": 0,
@@ -62,12 +103,12 @@
     "Power & Electricity": 0,
     "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 0
+    "Geopolitics": 1
   },
   "agent_activity": {
     "Natural Gas": {
       "publisher_dated": 0,
-      "discovery_review": 5,
+      "discovery_review": 4,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -78,7 +119,7 @@
     },
     "LNG": {
       "publisher_dated": 1,
-      "discovery_review": 5,
+      "discovery_review": 4,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -108,7 +149,7 @@
     },
     "Infrastructure & Investment": {
       "publisher_dated": 0,
-      "discovery_review": 4,
+      "discovery_review": 1,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -118,15 +159,12 @@
       ]
     },
     "Geopolitics": {
-      "publisher_dated": 0,
+      "publisher_dated": 1,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": [
-        "no_qualifying_publisher_dated_story",
-        "direct_source_coverage_incomplete"
-      ]
+      "gaps": []
     }
   },
   "summary_count": 0,
@@ -134,14 +172,13 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "www.energyconnects.com": 1
+    "oilprice.com": 2
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
     "Power & Electricity",
     "Oil & Energy",
-    "Infrastructure & Investment",
-    "Geopolitics"
+    "Infrastructure & Investment"
   ]
 }
