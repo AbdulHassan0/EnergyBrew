@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T13:40:56.796268+00:00",
+  "generated_utc": "2026-12-06T22:49:23.305299+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,10 +41,10 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-06T00:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-06T22:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 10,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Utility Dive News": {
@@ -60,9 +60,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T16:45:13+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Offshore Technology": {
@@ -88,44 +88,44 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-05T10:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 9,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Carbon Brief": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T15:13:18+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-06T03:00:02+00:00",
+      "newest_publisher_item_utc": "2026-12-06T22:39:45+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 16,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 18,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T22:30:59+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 4,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "World Nuclear News": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T17:04:17+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 4,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Energy Connects": {
@@ -133,17 +133,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-06T00:13:07+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 5,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-05T21:20:00+00:00",
+      "newest_publisher_item_utc": "2026-12-06T16:47:48+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Baird Maritime": {
@@ -189,61 +189,10 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "agency_only_no_independent_journalism",
+      "status": "single_publisher_dependency",
       "publisher_dated_leads_24h": 1,
       "observed_source_count": 1,
       "observed_sources": [
-        "Energy Connects"
-      ],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
-      "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
-      "distinct_domains": [
-        "www.energyconnects.com"
-      ],
-      "configured_daily_source_targets": [
-        "OilPrice.com News",
-        "Offshore Technology",
-        "Oil & Gas 360",
-        "Energy Connects",
-        "gCaptain Maritime",
-        "Baird Maritime"
-      ],
-      "missing_target_sources": [
-        "Baird Maritime",
-        "Offshore Technology",
-        "Oil & Gas 360",
-        "OilPrice.com News",
-        "gCaptain Maritime"
-      ],
-      "candidate_links": [
-        {
-          "title": "Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop",
-          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-05T14:28:56+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-05T22:43:35.353010+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        }
-      ],
-      "coverage_proven": false
-    },
-    "Power & Electricity": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 2,
-      "observed_source_count": 2,
-      "observed_sources": [
-        "Energy Connects",
         "OilPrice.com News"
       ],
       "independent_editorial_publisher_count": 1,
@@ -256,14 +205,55 @@
       ],
       "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
-        "oilprice.com",
-        "www.energyconnects.com"
+        "oilprice.com"
       ],
+      "configured_daily_source_targets": [
+        "OilPrice.com News",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "Energy Connects",
+        "gCaptain Maritime",
+        "Baird Maritime"
+      ],
+      "missing_target_sources": [
+        "Baird Maritime",
+        "Energy Connects",
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "gCaptain Maritime"
+      ],
+      "candidate_links": [
+        {
+          "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-06T22:00:00+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-06T22:49:23.305299+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
+      "coverage_proven": false
+    },
+    "Power & Electricity": {
+      "status": "no_recent_qualified_direct_story",
+      "publisher_dated_leads_24h": 0,
+      "observed_source_count": 0,
+      "observed_sources": [],
+      "independent_editorial_publisher_count": 0,
+      "independent_editorial_publishers": [],
+      "independent_editorial_domain_count": 0,
+      "independent_editorial_domains": [],
+      "distinct_editorial_events_24h": 0,
+      "likely_republished_editorial_links_24h": 0,
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
+      "distinct_domains": [],
       "configured_daily_source_targets": [
         "Utility Dive News",
         "Renewable Energy World",
@@ -278,36 +268,15 @@
       "missing_target_sources": [
         "Carbon Brief",
         "CleanTechnica",
+        "Energy Connects",
+        "OilPrice.com News",
         "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
         "World Nuclear News",
         "pv magazine Global"
       ],
-      "candidate_links": [
-        {
-          "title": "Data Center Opponents Won’t Be Thwarted by New US Permitting Law",
-          "url": "https://www.energyconnects.com/news/utilities/2026/december/data-center-opponents-won-t-be-thwarted-by-new-us-permitting-law",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-05T16:31:24+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-06T13:40:56.796268+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-          "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-05T16:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-05T22:43:35.353010+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        }
-      ],
+      "candidate_links": [],
       "coverage_proven": false
     },
     "Oil & Energy": {
@@ -404,19 +373,27 @@
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_domain_count": 1,
+      "independent_editorial_domains": [
+        "oilprice.com"
+      ],
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
@@ -432,24 +409,35 @@
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+          "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-06T16:00:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-06T22:49:23.305299+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     }
   },
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
-    "LNG": "agency_only_no_independent_journalism",
-    "Power & Electricity": "single_publisher_dependency",
+    "LNG": "single_publisher_dependency",
+    "Power & Electricity": "no_recent_qualified_direct_story",
     "Oil & Energy": "agency_only_no_independent_journalism",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
-    "Geopolitics": "no_recent_qualified_direct_story"
+    "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 277,
-    "outside_pubdate_window": 240,
+    "not_eligible_timestamped_editorial": 281,
+    "outside_pubdate_window": 241,
     "not_daily_source": 12
   },
   "independently_verified_source_facts": 0,

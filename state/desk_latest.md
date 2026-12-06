@@ -2,25 +2,28 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-06T13:41:42.235147+00:00
-Distinct relevant URLs in retained data: **1263**
+Generated (UTC): 2026-12-06T22:50:07.837162+00:00
+Distinct relevant URLs in retained data: **1245**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **4**
+Specialist-publisher timestamped links within 24h: **3**
 Grid-operator original timestamped links within 24h: **0**
-Likely duplicate links suppressed in the selection: **0**
+Likely duplicate links suppressed in the selection: **2**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **0** / 18 maximum.
+Publisher-dated priority leads: **2** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **0**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
 
-No primary publisher-dated focus leads qualified; do not fill with stale or unverified headlines.
+1. **[How the Iran War Is Permanently Reshaping Global Energy Markets](https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
+   - Research lead only; original facts and two-sentence summary still require review.
+2. **[Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG](https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html)** — LNG | OilPrice.com News | specialist_publisher_rss_timestamp
+   - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
 
@@ -48,9 +51,9 @@ The research questions identify facts to check in the original source.
 
 1. [US-Iran war: How has Qatar lost ‘billions and billions’ due to Strait of Hormuz disruption? Minister Al Kaabi explains / Today News](https://www.livemint.com/news/world/usiran-war-how-has-qatar-lost-billions-and-billions-due-to-strait-of-hormuz-disruption-minister-al-kaabi-explains-11796519915211.html) — Geopolitics | INDEX TIME ONLY
 2. [IRGC Claims ‘Intelligence Superiority’ in Seizure of $1.5 Million U.S. Navy Drone in Strait of Hormuz - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/irgc-claims-intelligence-superiority-in-seizure-of-1-5-million-u-s-navy-drone-in-strait-of-hormuz) — Geopolitics | INDEX TIME ONLY
-3. [Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key - BusinessToday](https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06) — Oil & Energy | INDEX TIME ONLY
-4. [Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Bodmin)](https://engineering-jobs.theiet.org/apply/70846/fitter-advanced-apprentice-national-grid-electricity-distribution-bodmin-?TrackID=20773) — Power & Electricity | INDEX TIME ONLY
-5. [Indonesia seeks to expand Saudi investment beyond oil and gas](https://en.antaranews.com/news/447503/indonesia-seeks-to-expand-saudi-investment-beyond-oil-and-gas) — Oil & Energy | INDEX TIME ONLY
+3. [What will drive stock markets this week: US Fed rate, FII flows and crude oil](https://www.rediff.com/business/report/us-fed-rate-decision-fii-flows-and-crude-oil-to-drive-stock-markets-this-week/20261206.htm) — Oil & Energy | INDEX TIME ONLY
+4. [Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key - BusinessToday](https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-sensex-nifty-extend-gains-fed-policy-budget-expectations-and-crude-oil-hold-the-key-571467-2026-12-06) — Oil & Energy | INDEX TIME ONLY
+5. [Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Bodmin)](https://engineering-jobs.theiet.org/apply/70846/fitter-advanced-apprentice-national-grid-electricity-distribution-bodmin-?TrackID=20773) — Power & Electricity | INDEX TIME ONLY
 6. [Oman starts construction of $2.6bn gas-fired power projects](https://tradearabia.com:443/News/490853/Oman-starts-construction-of-$2.6bn-gas-fired-power-projects) — Natural Gas | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **0**.
@@ -64,9 +67,9 @@ Date-only regulatory leads held for separate review: **0**.
 
 ## Held from the main shortlist (review watch only)
 
-**295** source-linked leads withheld from the public research shortlist.
+**284** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=164, low_commercial_impact=17, reference_source_no_daily_news=4, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=5, translation_and_source_review=110
+Hold reasons: energy_market_exposure_inferred=154, low_commercial_impact=15, reference_source_no_daily_news=4, scheduled_statistical_product_notification_not_news=3, speculative_geopolitical_headline=6, translation_and_source_review=111
 
 - [NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant](https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf) — Power & Electricity | reference_source_no_daily_news
 - [NATO Divided Over Shooting Down Russian Missiles Over Ukraine](https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html) — Geopolitics | energy_market_exposure_inferred
@@ -75,50 +78,50 @@ Hold reasons: energy_market_exposure_inferred=164, low_commercial_impact=17, ref
 - [Coal mine to close near Bełchatów but may become sight of nuclear energy](https://wbj.pl/business/coal-mine-to-close-near-belchatow-but-may-become-sight-of-nuclear-energy-1034511) — Power & Electricity | translation_and_source_review
 - [Analisi Tecnica: Brent Crude Oil del 3/12/2026](https://www.teleborsa.it/News/2026/12/04/analisi-tecnica-brent-crude-oil-del-3-12-2026-61_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 27/11/2026](https://www.teleborsa.it/News/2026/11/30/analisi-tecnica-brent-crude-oil-del-27-11-2026-81_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
-- [Ammonnews : Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says](http://en.ammonnews.net/article/97862) — Geopolitics | energy_market_exposure_inferred
-- [Muscovites Shrug as Russia Marks One Year of Ukraine War](https://www.digbycourier.ca/muscovites-shrug-as-russia-marks-one-year-of-ukraine-war) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine finds a weak spot in Russia’s military presence in Africa](https://kesq.com/news/national-world/cnn-world/2026/12/05/ukraine-finds-a-weak-spot-in-russias-military-presence-in-africa) — Geopolitics | energy_market_exposure_inferred
-- [CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran](https://www.union-bulletin.com/news/national/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_95ccf562-e7a9-5708-a98f-0968078687c9.html) — Geopolitics | energy_market_exposure_inferred
-- [CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran](http://www.cecildaily.com/ap/nation/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_884ce61b-9033-57d2-8ce3-d3340fa68af5.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia unlikely to end Ukraine war until spring, CIA](https://www.standard.net.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia) — Geopolitics | energy_market_exposure_inferred
-- [Democrats will use majority to end ‘Trump’s illegal war in Iran’: US senator](https://www.presstv.co.uk/Detail/2026/12/06/782439/us-senator-says-democrats-will-use-majority-to-end-trumps-illegal-war-in-iran) — Geopolitics | energy_market_exposure_inferred
-- [CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran](http://www.bozemandailychronicle.com/wire/news/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_d9498c9e-e313-5dda-81a5-a7cc4d8189eb.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia unlikely to end Ukraine war until spring, CIA](https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia) — Geopolitics | energy_market_exposure_inferred
-- [More than 600,000 Russian troops killed in Ukraine war, Mi6 chief says in rare speech](https://cyprusnews.eu/cnn-kosmos/more-than-600000-russian-troops-killed-in-ukraine-war-mi6-chief-says-in-rare-speech) — Geopolitics | energy_market_exposure_inferred
-- [US F-16 Pilot in Good Condition After Fighter Downed Near Iran, US Military Says](https://www.chronicle.lu/category/international/65075-us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says) — Geopolitics | energy_market_exposure_inferred
-- [Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on](https://www.union-bulletin.com/news/world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_00f80407-9365-5880-82b9-7dea309f7a5b.html) — Geopolitics | energy_market_exposure_inferred
-- [Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on](https://www.wellandtribune.ca/news/world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_fcbda5aa-8226-55e5-9398-f02ef5f4c69b.html) — Geopolitics | energy_market_exposure_inferred
-- [US F-16 pilot in good condition after fighter downed near Iran, US military says - The Korea Times](https://www.koreatimes.co.kr/world/20261205/us-f-16-pilot-in-good-condition-after-fighter-downed-near-iran-us-military-says) — Geopolitics | energy_market_exposure_inferred
-- [Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on](http://www.reflector.com/news/national/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_3beb3ce4-1692-5ece-bda8-79d77ad71092.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia kills four in ‘massive’ attack on Ukraine, says Zelensky](https://www.freemalaysiatoday.com/category/world/2026/12/05/russia-kills-four-in-massive-attack-on-ukraine-zelenksy) — Geopolitics | energy_market_exposure_inferred
-- [Caricature: Iran modernizes American's captured Drone RQ170 - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/caricature-iran-modernizes-americans-captured-drone-rq170) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - Daily Sitka Sentinel](http://www.sitkasentinel.com/stories/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis,191280) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.publicradiotulsa.org/npr-national-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.wuwf.org/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.wrvo.org/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.wfae.org/world/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.kmuw.org/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [Iran admits the U.S. blockade is 'more hostile, more vicious and more ugly' than war, while both sides wait to see who will run out of money first / Fortune](https://fortune.com/2026/12/06/iran-economy-us-blockade-oil-revenue-pentagon-budget-war-funds-congress) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.delawarepublic.org/npr-headlines/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.kenw.org/npr-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.wuft.org/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [Fresh US amphibious group arrives in CENTCOM region amid Iran war](https://thefrontierpost.com/fresh-us-amphibious-group-arrives-in-centcom-region-amid-iran-war) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://wysu.org/npr-national-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://knpr.org/npr/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.wemu.org/npr-national-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://www.kpbs.org/news/international/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis](https://news.prairiepublic.org/news-from-npr/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
+- [A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis](https://www.clickondetroit.com/news/world/2026/12/06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
-1. **[U.S. crude oil inventories increase by 3.3 million barrels](https://www.oilandgas360.com/crude-inventories-11-27)** — Oil & Energy | official_rss | score 100
+1. **[How the Iran War Is Permanently Reshaping Global Energy Markets](https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html)** — Geopolitics | official_rss | score 90
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-06T16:00:00+00:00). Editorial status: **unapproved**.
+2. **[U.S. crude oil inventories increase by 3.3 million barrels](https://www.oilandgas360.com/crude-inventories-11-27)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-02T16:30:59+00:00). Editorial status: **unapproved**.
-2. **[US Crude Oil Inventories Dip As Product Inventories Increase](https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Dip-As-Product-Inventories-Increase.html)** — Oil & Energy | official_rss | score 100
+3. **[US Crude Oil Inventories Dip As Product Inventories Increase](https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Dip-As-Product-Inventories-Increase.html)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T21:52:50+00:00). Editorial status: **unapproved**.
-3. **[Cheniere approves FID for phase 1 of Sabine Pass LNG expansion](https://www.offshore-technology.com/news/cheniere-fid-phase-1-sabine-pass-lng-expansion)** — LNG | official_rss | score 100
+4. **[Cheniere approves FID for phase 1 of Sabine Pass LNG expansion](https://www.offshore-technology.com/news/cheniere-fid-phase-1-sabine-pass-lng-expansion)** — LNG | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T09:28:52+00:00). Editorial status: **unapproved**.
-4. **[Cheniere Greenlights Major Sabine Pass LNG Export Expansion](https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion)** — LNG | official_rss | score 100
+5. **[Cheniere Greenlights Major Sabine Pass LNG Export Expansion](https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion)** — LNG | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T19:23:09+00:00). Editorial status: **unapproved**.
-5. **[Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html)** — Oil & Energy | official_rss | score 100
+6. **[Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-11-30T12:30:00+00:00). Editorial status: **unapproved**.
-6. **[U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists](https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists)** — Geopolitics | official_rss | score 90
+7. **[U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists](https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-04T18:14:05+00:00). Editorial status: **unapproved**.
-7. **[Oil Markets Torn Between Tanker Attacks and Record U.S. Production](https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html)** — Geopolitics | official_rss | score 90
+8. **[Oil Markets Torn Between Tanker Attacks and Record U.S. Production](https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-04T12:30:00+00:00). Editorial status: **unapproved**.
-8. **[ExxonMobil evaluates Venezuelan oil project with Russian ownership ties](https://www.oilandgas360.com/exxonmobil-evaluates-venezuelan-oil-project-with-russian-ownership-ties)** — Oil & Energy | official_rss | score 90
+9. **[ExxonMobil evaluates Venezuelan oil project with Russian ownership ties](https://www.oilandgas360.com/exxonmobil-evaluates-venezuelan-oil-project-with-russian-ownership-ties)** — Oil & Energy | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-03T18:30:14+00:00). Editorial status: **unapproved**.
-9. **[UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding](https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding)** — Geopolitics | official_rss | score 90
+10. **[UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding](https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-03T17:25:15+00:00). Editorial status: **unapproved**.
-10. **[IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz](https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz)** — Geopolitics | official_rss | score 90
+11. **[IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz](https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-03T15:36:15+00:00). Editorial status: **unapproved**.
-11. **[OPINION / Middle East energy giants accelerate overseas push as Iran war drags on](https://www.bairdmaritime.com/shipping/tankers/opinion-middle-east-energy-giants-accelerate-overseas-push-as-iran-war-drags-on)** — Geopolitics | official_rss | score 90
+12. **[OPINION / Middle East energy giants accelerate overseas push as Iran war drags on](https://www.bairdmaritime.com/shipping/tankers/opinion-middle-east-energy-giants-accelerate-overseas-push-as-iran-war-drags-on)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-03T10:50:06+00:00). Editorial status: **unapproved**.
-12. **[ExxonMobil Unleashes Its Next Wave of Oil Production Growth](https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html)** — Oil & Energy | official_rss | score 90
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-02T20:00:00+00:00). Editorial status: **unapproved**.
 13. **[EU strikes deal on new TEN-E energy infrastructure rules](https://www.power-technology.com/news/eu-strikes-deal-new-ten-e-energy-rules)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-02T11:32:52+00:00). Editorial status: **unapproved**.
 14. **[US DOE grants 15.45% increase in Corpus Christi LNG exports](https://www.offshore-technology.com/news/doe-grants-increase-corpus-christi-lng-exports)** — LNG | official_rss | score 87
@@ -137,26 +140,27 @@ Hold reasons: energy_market_exposure_inferred=164, low_commercial_impact=17, ref
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-01T00:00:00+00:00). Editorial status: **unapproved**.
 21. **[Hawaii imports fuel to supplement its lone oil refinery](https://www.eia.gov/todayinenergy/detail.php?id=68545)** — Oil & Energy | official_rss | score 57
    - Timestamp basis: publisher_feed_publication_time (2026-12-01T14:00:00+00:00). Editorial status: **unapproved**.
-22. **[IRGC Claims ‘Intelligence Superiority’ in Seizure of $1.5 Million U.S. Navy Drone in Strait of Hormuz - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/irgc-claims-intelligence-superiority-in-seizure-of-1-5-million-u-s-navy-drone-in-strait-of-hormuz)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-06T13:16:00+00:00). Editorial status: **unapproved**.
-23. **[Trump says US 'waiting' on Iran, claims blockade cost Tehran more than $30 billion in oil revenue](https://peakoil.com/publicpolicy/trump-says-us-waiting-on-iran-claims-blockade-cost-tehran-more-than-30-billion-in-oil-revenue)** — Geopolitics | global_discovery | score 90
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-06T04:01:00+00:00). Editorial status: **unapproved**.
+22. **[F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says](https://www.kmvt.com/us-news/military/f-16-crashed-near-strait-of-hormuz-due-to-incorrect-targeting-by-friendly-aircraft-military-says)** — Geopolitics | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-06T22:47:00+00:00). Editorial status: **unapproved**.
+   - 2 likely same-event publisher links preserved for review (not independent corroboration).
+23. **[What will drive stock markets this week: US Fed rate, FII flows and crude oil](https://www.rediff.com/business/report/us-fed-rate-decision-fii-flows-and-crude-oil-to-drive-stock-markets-this-week/20261206.htm)** — Oil & Energy | global_discovery | score 90
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-06T19:16:00+00:00). Editorial status: **unapproved**.
 24. **[Natural Gas Prices Are So High That Even Sellers Are Worried](https://www.energyconnects.com/news/gas-lng/2026/december/natural-gas-prices-are-so-high-that-even-sellers-are-worried)** — Natural Gas | official_rss | score 72
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-03T14:03:55+00:00). Editorial status: **unapproved**.
-25. **[Blackstone-Backed LNG Firm in Talks With Canada on Credit Backstop](https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop)** — LNG | official_rss | score 45
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-05T14:28:56+00:00). Editorial status: **unapproved**.
-26. **[Energy Vault Delivers Full Capacity 200MW Operation Ahead of Schedule while Achieving its First R2 Grid Interconnection Milestone in Australia for ACEN’s New England Battery Energy Storage System in New South Wales](https://finance.yahoo.com/energy/articles/energy-vault-delivers-full-capacity-182000957.html)** — Power & Electricity | company_announcement | score 100
+25. **[Energy Vault Delivers Full Capacity 200MW Operation Ahead of Schedule while Achieving its First R2 Grid Interconnection Milestone in Australia for ACEN’s New England Battery Energy Storage System in New South Wales](https://finance.yahoo.com/energy/articles/energy-vault-delivers-full-capacity-182000957.html)** — Power & Electricity | company_announcement | score 100
    - Timestamp basis: third_party_release_feed_date_unverified (2026-12-03T18:20:00+00:00). Editorial status: **unapproved**.
-27. **[Battery Energy Storage System Market to Reach USD 102.69 Billion by 2035 as Renewable Integration, Data Center Power Demand and New Megafactories Accelerate Grid Storage](https://www.globenewswire.com/news-release/2026/12/01/3413254/0/en/battery-energy-storage-system-market-to-reach-usd-102-69-billion-by-2035-as-renewable-integration-data-center-power-demand-and-new-megafactories-accelerate-grid-storage.html)** — Power & Electricity | company_announcement | score 100
+26. **[Battery Energy Storage System Market to Reach USD 102.69 Billion by 2035 as Renewable Integration, Data Center Power Demand and New Megafactories Accelerate Grid Storage](https://www.globenewswire.com/news-release/2026/12/01/3413254/0/en/battery-energy-storage-system-market-to-reach-usd-102-69-billion-by-2035-as-renewable-integration-data-center-power-demand-and-new-megafactories-accelerate-grid-storage.html)** — Power & Electricity | company_announcement | score 100
    - Timestamp basis: third_party_release_feed_date_unverified (2026-12-01T16:00:00+00:00). Editorial status: **unapproved**.
-28. **[Canada's Long-Term Regulatory Shift Targets 100 Million Tonnes of LNG Exports by 2040](https://pravdareport.com/news/business/175453-canada-100mt-lng-export-regulatory-strategy-2040)** — LNG | global_discovery | score 87
+27. **[Canada's Long-Term Regulatory Shift Targets 100 Million Tonnes of LNG Exports by 2040](https://pravdareport.com/news/business/175453-canada-100mt-lng-export-regulatory-strategy-2040)** — LNG | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-03T11:17:00+00:00). Editorial status: **unapproved**.
-29. **[Bushehr nuclear plant sets new record: How 83bn kWh of electricity bolsters Iran’s energy security](https://www.presstv.co.uk/Detail/2026/12/02/782138/bushehr-nuclear-plant-sets-new-record-how-83bn-kwh-of-electricity-bolsters-irans-energy-security)** — Power & Electricity | global_discovery | score 87
+28. **[Bushehr nuclear plant sets new record: How 83bn kWh of electricity bolsters Iran’s energy security](https://www.presstv.co.uk/Detail/2026/12/02/782138/bushehr-nuclear-plant-sets-new-record-how-83bn-kwh-of-electricity-bolsters-irans-energy-security)** — Power & Electricity | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-02T16:47:00+00:00). Editorial status: **unapproved**.
-30. **[Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848)** — Power & Electricity | global_discovery | score 87
+29. **[Data center boom strains Paris region’s power grid, raises pollution concerns: Report](https://aa.com.tr/en/europe/data-center-boom-strains-paris-region-s-power-grid-raises-pollution-concerns-report/4142848)** — Power & Electricity | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-11-30T15:32:00+00:00). Editorial status: **unapproved**.
-31. **[Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Bodmin)](https://engineering-jobs.theiet.org/apply/70846/fitter-advanced-apprentice-national-grid-electricity-distribution-bodmin-?TrackID=20773)** — Power & Electricity | global_discovery | score 84
+30. **[Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Bodmin)](https://engineering-jobs.theiet.org/apply/70846/fitter-advanced-apprentice-national-grid-electricity-distribution-bodmin-?TrackID=20773)** — Power & Electricity | global_discovery | score 84
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-06T02:31:00+00:00). Editorial status: **unapproved**.
+31. **[UK’s first ‘super battery’ renewable energy storage projects given go-ahead / LBC](https://www.lbc.co.uk/article/324773eb6ae746eaad07bbcc53eccb96-5HjdnzY_2)** — Power & Electricity | global_discovery | score 84
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-04T09:46:00+00:00). Editorial status: **unapproved**.
 32. **[European Energy’s 1.1GW solar project backed under CIS initiative](https://www.power-technology.com/news/european-energys-1-1gw-solar-backed-cis-initiative)** — Infrastructure & Investment | official_rss | score 30
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-04T11:59:34+00:00). Editorial status: **unapproved**.
 

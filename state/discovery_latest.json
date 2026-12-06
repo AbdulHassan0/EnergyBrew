@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-06T13:40:58.489224+00:00",
+  "run_utc": "2026-12-06T22:49:25.368771+00:00",
   "provider": "GDELT DOC 2.0",
   "status": "degraded",
   "topics_configured": 15,
@@ -13,17 +13,17 @@
   },
   "queries_attempted_by_sector": {
     "Natural Gas": 0,
-    "LNG": 0,
-    "Power & Electricity": 1,
-    "Oil & Energy": 1,
-    "Infrastructure & Investment": 0,
+    "LNG": 1,
+    "Power & Electricity": 0,
+    "Oil & Energy": 0,
+    "Infrastructure & Investment": 1,
     "Geopolitics": 0
   },
   "queries_succeeded_by_sector": {
     "Natural Gas": 0,
-    "LNG": 0,
+    "LNG": 1,
     "Power & Electricity": 0,
-    "Oil & Energy": 1,
+    "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
     "Geopolitics": 0
   },
@@ -31,15 +31,15 @@
   "topics_succeeded": 1,
   "topics_pending_or_unsearched": 13,
   "new_discovered_urls": 1,
-  "leads_in_last_24h_first_seen": 95,
-  "leads_in_7d_state": 939,
-  "provider_cooldown_until_utc": "2026-12-06T15:10:58.489224+00:00",
+  "leads_in_last_24h_first_seen": 120,
+  "leads_in_7d_state": 897,
+  "provider_cooldown_until_utc": "2026-12-07T00:19:25.368771+00:00",
   "provider_throttle_streak": 1,
   "topic_attempts": [
     {
-      "topic": "oil_refining",
-      "sector": "Oil & Energy",
-      "attempted_utc": "2026-12-06T13:40:58.489224+00:00",
+      "topic": "lng_exports",
+      "sector": "LNG",
+      "attempted_utc": "2026-12-06T22:49:25.368771+00:00",
       "status": "success",
       "raw_results": 1,
       "new_urls": 1,
@@ -53,9 +53,9 @@
       "http_status": 200
     },
     {
-      "topic": "renewables_nuclear",
-      "sector": "Power & Electricity",
-      "attempted_utc": "2026-12-06T13:40:58.489224+00:00",
+      "topic": "energy_policy",
+      "sector": "Infrastructure & Investment",
+      "attempted_utc": "2026-12-06T22:49:25.368771+00:00",
       "status": "rate_limited",
       "raw_results": 0,
       "new_urls": 0,
