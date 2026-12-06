@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T22:43:35.353010+00:00",
+  "generated_utc": "2026-12-06T13:40:56.796268+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,19 +41,19 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-05T22:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-06T00:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 7,
+      "eligible_editorial_feed_entries_48h": 6,
       "error": null
     },
     "Utility Dive News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-04T13:32:04+00:00",
+      "newest_publisher_item_utc": "2026-12-06T11:10:41+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 1,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Renewable Energy World": {
@@ -69,18 +69,18 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T09:19:39+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 3,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Power Technology": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T11:59:34+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 4,
-      "eligible_editorial_feed_entries_48h": 3,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "pv magazine Global": {
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-05T14:49:40+00:00",
+      "newest_publisher_item_utc": "2026-12-06T03:00:02+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 23,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 16,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Oil & Gas 360": {
@@ -124,17 +124,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-04T17:04:17+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-05T14:28:56+00:00",
+      "newest_publisher_item_utc": "2026-12-06T00:13:07+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 11,
-      "eligible_editorial_feed_entries_48h": 7,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "gCaptain Maritime": {
@@ -239,30 +239,30 @@
       "coverage_proven": false
     },
     "Power & Electricity": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 5,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 2,
       "observed_source_count": 2,
       "observed_sources": [
-        "OilPrice.com News",
-        "pv magazine Global"
+        "Energy Connects",
+        "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "OilPrice.com News",
-        "pv magazine Global"
+        "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 2,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "oilprice.com",
-        "pv-magazine.com"
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 5,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
       "distinct_domains": [
         "oilprice.com",
-        "www.pv-magazine.com"
+        "www.energyconnects.com"
       ],
       "configured_daily_source_targets": [
         "Utility Dive News",
@@ -278,13 +278,24 @@
       "missing_target_sources": [
         "Carbon Brief",
         "CleanTechnica",
-        "Energy Connects",
         "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
-        "World Nuclear News"
+        "World Nuclear News",
+        "pv magazine Global"
       ],
       "candidate_links": [
+        {
+          "title": "Data Center Opponents Won’t Be Thwarted by New US Permitting Law",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/data-center-opponents-won-t-be-thwarted-by-new-us-permitting-law",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-05T16:31:24+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-06T13:40:56.796268+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
           "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
@@ -295,75 +306,29 @@
           "original_collector_observation_utc": "2026-12-05T22:43:35.353010+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "‘We can prevent a solar Chernobyl’",
-          "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-05T09:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-05T13:28:38.452745+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
-          "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-05T08:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-05T13:28:38.452745+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Emerging solar markets are being built from the rooftop down",
-          "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-05T07:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-05T13:28:38.452745+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "New platform to predict prices and optimize BESS systems",
-          "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-05T06:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-05T13:28:38.452745+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "single_publisher_dependency",
+      "status": "agency_only_no_independent_journalism",
       "publisher_dated_leads_24h": 1,
       "observed_source_count": 1,
       "observed_sources": [
-        "pv magazine Global"
+        "Energy Connects"
       ],
-      "independent_editorial_publisher_count": 1,
-      "independent_editorial_publishers": [
-        "pv magazine Global"
-      ],
-      "independent_editorial_domain_count": 1,
-      "independent_editorial_domains": [
-        "pv-magazine.com"
-      ],
-      "distinct_editorial_events_24h": 1,
+      "independent_editorial_publisher_count": 0,
+      "independent_editorial_publishers": [],
+      "independent_editorial_domain_count": 0,
+      "independent_editorial_domains": [],
+      "distinct_editorial_events_24h": 0,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
       "distinct_domains": [
-        "www.pv-magazine.com"
+        "www.energyconnects.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -377,7 +342,6 @@
       "missing_target_sources": [
         "Baird Maritime",
         "EIA Today in Energy",
-        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
@@ -385,13 +349,13 @@
       ],
       "candidate_links": [
         {
-          "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
-          "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-05T08:30:00+00:00",
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "url": "https://www.energyconnects.com/news/oil/2026/december/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-06T00:13:07+00:00",
           "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-05T13:28:38.452745+00:00",
+          "original_collector_observation_utc": "2026-12-06T13:40:56.796268+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -478,13 +442,14 @@
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
     "LNG": "agency_only_no_independent_journalism",
-    "Oil & Energy": "single_publisher_dependency",
+    "Power & Electricity": "single_publisher_dependency",
+    "Oil & Energy": "agency_only_no_independent_journalism",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
     "Geopolitics": "no_recent_qualified_direct_story"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 274,
-    "outside_pubdate_window": 235,
+    "not_eligible_timestamped_editorial": 277,
+    "outside_pubdate_window": 240,
     "not_daily_source": 12
   },
   "independently_verified_source_facts": 0,
