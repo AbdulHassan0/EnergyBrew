@@ -1,6 +1,6 @@
 # EnergyBrew — targeted missing-source research
 
-2026-12-06T23:17:06.313823+00:00 UTC
+2026-12-07T16:54:08.869301+00:00 UTC
 Names below are **unverified Google publisher hints**, not licensed direct feeds.
 Google headlines already matching original direct RSS events are removed from opportunity counts.
 Nothing here fills a direct publisher coverage gap by itself.
@@ -10,102 +10,119 @@ Nothing here fills a direct publisher coverage gap by itself.
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
 | EnergyNow.com | 3 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
-| Anadolu Ajansı | 2 | not_assessed |
-| Simply Wall St | 2 | not_assessed |
-| Wisevoter | 2 | not_assessed |
+| Egypt Oil & Gas | 2 | not_assessed |
+| Natural Gas Intelligence | 2 | Live hosted probe: 10 fresh RSS links/24h. NGI site restricts automated extraction/redistribution of content a |
+| Offshore Energy | 2 | not_assessed |
 | Yahoo Finance | 2 | not_assessed |
-| Arise News | 1 | not_assessed |
-| Barron's | 1 | not_assessed |
-| Cyprus Mail | 1 | not_assessed |
-| Egypt Oil & Gas | 1 | not_assessed |
-| ET Government | 1 | not_assessed |
+| Alabama Reflector | 1 | not_assessed |
+| Anadolu Ajansı | 1 | not_assessed |
+| Apa.az | 1 | not_assessed |
+| Bloomberg | 1 | not_assessed |
+| CentralAlbertaOnline.com | 1 | not_assessed |
+| Data Center Dynamics | 1 | Hosted RSS probe: 20 recent URLs / 24h (Dec 1, 2026), but DCD website terms forbid commercial copying/distribu |
+| energynews.pro | 1 | not_assessed |
 | Fakti.bg | 1 | not_assessed |
-| GeoSphere Austria | 1 | not_assessed |
-| Hindusthan Samachar English | 1 | not_assessed |
-| HotAir | 1 | not_assessed |
-| JNS | 1 | not_assessed |
+| grafa.com | 1 | not_assessed |
+| Inspenet | 1 | not_assessed |
 
 ## LNG
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow.com | 4 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
-| Upstream Online | 2 | not_assessed |
-| Bonik Barta | 1 | not_assessed |
-| Egypt Oil & Gas | 1 | not_assessed |
-| EXPRO Consulting | 1 | not_assessed |
-| Forbes | 1 | not_assessed |
-| Informat.ro | 1 | not_assessed |
-| Livemint | 1 | not_assessed |
-| Ships Monthly | 1 | not_assessed |
-| The Edge Singapore | 1 | not_assessed |
-| Wisevoter | 1 | not_assessed |
+| Data Portuaria | 2 | not_assessed |
+| Vietnam.vn | 2 | not_assessed |
+| ChemAnalyst | 1 | not_assessed |
+| Dosya Haber | 1 | not_assessed |
+| Energies Media | 1 | not_assessed |
+| EnergyNow | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
+| Kalkine | 1 | not_assessed |
+| Kalkine Media | 1 | not_assessed |
+| LNG Industry | 1 | not_assessed |
+| Marine Insight | 1 | not_assessed |
+| Marine News Magazine | 1 | not_assessed |
+| Mereja | 1 | not_assessed |
+| Middle East Monitor | 1 | not_assessed |
+| Modern Diplomacy | 1 | not_assessed |
+| NewzTodays | 1 | not_assessed |
 
 ## Power & Electricity
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| oEnergetice.cz | 4 | not_assessed |
-| Eurasia Review | 2 | not_assessed |
-| DD India | 1 | not_assessed |
-| EADaily | 1 | not_assessed |
-| Facebook | 1 | not_assessed |
-| Global Times | 1 | not_assessed |
-| Iran News Update | 1 | not_assessed |
-| KLSE Screener | 1 | not_assessed |
-| Kyiv Post | 1 | not_assessed |
-| Manila Bulletin | 1 | not_assessed |
-| New Era | 1 | not_assessed |
-| NST Online | 1 | not_assessed |
-| SuaraGarut.ID | 1 | not_assessed |
-| The Business Standard | 1 | not_assessed |
-| The New Voice of Ukraine | 1 | not_assessed |
+| energynews.pro | 3 | not_assessed |
+| TaiyangNews | 2 | not_assessed |
+| Theinvestor | 2 | not_assessed |
+| Vietnam.vn | 2 | not_assessed |
+| Ahram Online | 1 | not_assessed |
+| Anadolu Ajansı | 1 | not_assessed |
+| Balkan Green Energy News | 1 | not_assessed |
+| Borneo Bulletin | 1 | not_assessed |
+| Brussels Signal | 1 | not_assessed |
+| BurgasMedia | 1 | not_assessed |
+| Business & Financial Times | 1 | not_assessed |
+| Business Outreach Magazine | 1 | not_assessed |
+| CBC | 1 | not_assessed |
+| DredgeWire | 1 | not_assessed |
+| Economist.kg | 1 | not_assessed |
 
 ## Oil & Energy
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnviroNews Nigeria | 4 | not_assessed |
+| Investors King | 3 | not_assessed |
 | EnergyNow.com | 2 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
+| Legit.ng | 2 | not_assessed |
+| Anadolu Ajansı | 1 | not_assessed |
 | Arabian Business | 1 | not_assessed |
 | Billionaires.Africa | 1 | not_assessed |
+| Bloomberg.com | 1 | not_assessed |
 | Blueprint Newspapers | 1 | not_assessed |
-| Businessamlive | 1 | not_assessed |
-| Channels Television | 1 | not_assessed |
-| ET EnergyWorld | 1 | not_assessed |
-| Free Press Journal | 1 | not_assessed |
-| GhanaWeb | 1 | not_assessed |
-| Gistmania | 1 | not_assessed |
-| HapaKenya - | 1 | not_assessed |
-| Hellenic Shipping News | 1 | not_assessed |
-| Kanyi Daily News | 1 | not_assessed |
-| Legit.ng | 1 | not_assessed |
+| Business Daily | 1 | not_assessed |
+| Business News Nigeria | 1 | not_assessed |
+| Business Upturn | 1 | not_assessed |
+| Businessfront | 1 | not_assessed |
+| Dabafinance | 1 | not_assessed |
+| Daily Excelsior | 1 | not_assessed |
+| Daily Nation | 1 | not_assessed |
 
 ## Infrastructure & Investment
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| The Economic Times | 2 | not_assessed |
-| Cyprus Mail | 1 | not_assessed |
-| Digg | 1 | not_assessed |
-| EnergyNow.com | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
-| EXPRO Consulting | 1 | not_assessed |
-| IndexBox | 1 | not_assessed |
-| Theinvestor | 1 | not_assessed |
-| Traders Union | 1 | not_assessed |
+| Business Standard | 2 | not_assessed |
+| EnergyNow.com | 2 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
+| AD HOC NEWS | 1 | not_assessed |
+| Business Upturn | 1 | not_assessed |
+| Construction Review | 1 | not_assessed |
+| Fiji Sun | 1 | not_assessed |
+| Free Press Journal | 1 | not_assessed |
+| Honolulu Civil Beat | 1 | not_assessed |
+| Indian Infrastructure Magazine | 1 | not_assessed |
+| Mercomindia.com | 1 | not_assessed |
+| Mexico Business News | 1 | not_assessed |
+| News From The States | 1 | not_assessed |
+| Quantum Commodity Intelligence | 1 | not_assessed |
+| Rediff MoneyWiz | 1 | not_assessed |
+| Sahi | 1 | not_assessed |
 
 ## Geopolitics
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| Big Issue | 1 | not_assessed |
-| DD News | 1 | not_assessed |
-| Egypt Today | 1 | not_assessed |
-| EnergyNow.com | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
-| Nation Thailand | 1 | not_assessed |
-| orfonline.org | 1 | not_assessed |
-| The Daily Scrum News | 1 | not_assessed |
-| Trending Now Sustainable Construction | 1 | not_assessed |
-| www.tokenpost.com | 1 | not_assessed |
+| Anas Alhajji / Substack | 1 | not_assessed |
+| ANDAMAN SHEEKHA | 1 | not_assessed |
+| Daily News | 1 | not_assessed |
+| Egypt Independent | 1 | not_assessed |
+| IndexBox | 1 | not_assessed |
+| Informat.ro | 1 | not_assessed |
+| KLSE Screener | 1 | not_assessed |
+| Nairametrics | 1 | not_assessed |
+| NewzTodays | 1 | not_assessed |
+| Qazinform | 1 | not_assessed |
+| Sada Elbalad English | 1 | not_assessed |
+| South China Morning Post | 1 | not_assessed |
+| Sustainability Magazine | 1 | not_assessed |
+| tanahair.net | 1 | not_assessed |
+| The Nation Newspaper | 1 | not_assessed |
 
 Hard rule: source RSS link, original event date and commercial use must be independently validated.
