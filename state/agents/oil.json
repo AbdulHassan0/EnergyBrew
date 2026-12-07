@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "8abedeafb5f99cc02d4059528ac920acbb3288a0",
-  "generated_utc": "2026-12-07T15:42:29.617883+00:00",
+  "snapshot_sha": "48127359c17d505010b73357c5c03c93a29e4c28",
+  "generated_utc": "2026-12-07T16:17:35.090670+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -36,7 +36,7 @@
       "first_collector_observed_utc": "2026-12-07T15:41:08.098197+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 104,
+      "priority_score": 101,
       "sector_signals": [],
       "agent": "oil",
       "source_facts_verified": false,
@@ -96,7 +96,7 @@
       "first_collector_observed_utc": "2026-12-07T15:41:08.098197+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 62,
+      "priority_score": 59,
       "sector_signals": [],
       "agent": "oil",
       "source_facts_verified": false,
@@ -170,29 +170,6 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "EGA's Al Taweelah alumina refinery resumes full production",
-      "url": "https://www.tag911.ae/news/local-news/egas-al-taweelah-alumina-refinery-resumes-full-production-after-march-shutdown",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.tag911.ae",
-      "observed_time_utc": "2026-12-07T10:16:00+00:00",
-      "first_collector_observed_utc": "2026-12-07T10:29:35.250395+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 55,
-      "sector_signals": [
-        "supply_change",
-        "sector_priority_2"
-      ],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
       "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs | Hellenic Shipping News Worldwide",
       "url": "https://www.hellenicshippingnews.com/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs",
       "category": "Oil & Energy",
@@ -211,6 +188,29 @@
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "EGA's Al Taweelah alumina refinery resumes full production",
+      "url": "https://www.tag911.ae/news/local-news/egas-al-taweelah-alumina-refinery-resumes-full-production-after-march-shutdown",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Oil & Energy",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.tag911.ae",
+      "observed_time_utc": "2026-12-07T10:16:00+00:00",
+      "first_collector_observed_utc": "2026-12-07T10:29:35.250395+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 52,
+      "sector_signals": [
+        "supply_change",
+        "sector_priority_2"
+      ],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -220,55 +220,55 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-07T15:30:00+00:00",
-      "publication_age_hours": 0.2,
+      "publication_age_hours": 0.8,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-07T14:00:00+00:00",
-      "publication_age_hours": 1.7,
+      "publication_age_hours": 2.3,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-07T12:11:39+00:00",
-      "publication_age_hours": 3.5,
+      "publication_age_hours": 4.1,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-04T22:30:59+00:00",
-      "publication_age_hours": 65.2,
+      "publication_age_hours": 65.8,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-07T06:33:13+00:00",
-      "publication_age_hours": 9.2,
+      "publication_age_hours": 9.7,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-07T11:04:42+00:00",
-      "publication_age_hours": 4.6,
+      "publication_age_hours": 5.2,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
       "last_success_utc": "2026-12-07T15:41:08.098197+00:00",
@@ -371,7 +371,7 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-06T13:40:58.489224+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 26.0,
+      "hours_since_success": 26.6,
       "state": "old_query_success"
     }
   },
@@ -379,9 +379,9 @@
   "sector_leads_examined": 502,
   "excluded_reason_counts": {
     "below_materiality_threshold": 49,
-    "outside_research_window": 421,
+    "outside_research_window": 422,
     "editorial_review_required": 8,
-    "insufficient_origin_evidence": 11
+    "insufficient_origin_evidence": 12
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],
