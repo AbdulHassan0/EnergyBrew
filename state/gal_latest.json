@@ -1,30 +1,30 @@
 {
-  "run_utc": "2026-12-07T10:29:26.248604+00:00",
+  "run_utc": "2026-12-07T12:10:35.005216+00:00",
   "provider": "GDELT GAL RSS",
   "minutes_since_previous_sample": null,
   "potential_sampling_gap": false,
   "coverage": "rolling_15min_sample_only_not_full_day",
   "status": "ok",
-  "raw_feed_items": 6273,
-  "high_signal_items": 32,
-  "new_unique_links": 32,
+  "raw_feed_items": 5760,
+  "high_signal_items": 28,
+  "new_unique_links": 28,
   "rejected": {
     "missing_link": 0,
     "missing_index_time": 0,
     "stale_index_time": 0,
-    "off_topic": 6207,
-    "non_article": 34
+    "off_topic": 5694,
+    "non_article": 38
   },
   "historical_noise_removed": 0,
   "historical_rescored": 0,
-  "feed_newest_index_utc": "2026-12-07T10:17:00+00:00",
-  "feed_index_lag_minutes": 12.4,
-  "feed_entry_count": 6273,
-  "feed_timestamped_entries": 6273,
-  "feed_payload_sha256": "0f5c81b4baf3cdcd",
+  "feed_newest_index_utc": "2026-12-07T12:02:00+00:00",
+  "feed_index_lag_minutes": 8.6,
+  "feed_entry_count": 5760,
+  "feed_timestamped_entries": 5760,
+  "feed_payload_sha256": "fe5cee796ad666fe",
   "upstream_stale": false,
   "identical_payload_to_previous_success": false,
   "http_status": 200,
-  "completed_utc": "2026-12-07T10:29:35.250395+00:00",
-  "combined_research_leads_24h": 32
+  "completed_utc": "2026-12-07T12:10:44.223092+00:00",
+  "combined_research_leads_24h": 28
 }
