@@ -1,17 +1,17 @@
 # EnergyBrew — six-sector Google News discovery (research only)
 
 Feed connections: 6/6; source_research_only
-Discovered research URLs new to state: 146
+Discovered research URLs new to state: 257
 **No verified original publication time, independent corroboration, licensed article text or approved newsletter stories.**
 
 | Sector | Index links seen in 24h | Title-signaled leads | Publisher hints |
 |---|---:|---:|---:|
-| Natural Gas | 89 | 81 | 65 |
-| LNG | 49 | 38 | 41 |
-| Power & Electricity | 70 | 57 | 59 |
-| Oil & Energy | 55 | 47 | 43 |
-| Infrastructure & Investment | 35 | 31 | 30 |
-| Geopolitics | 70 | 20 | 63 |
+| Natural Gas | 68 | 64 | 50 |
+| LNG | 53 | 51 | 39 |
+| Power & Electricity | 59 | 45 | 51 |
+| Oil & Energy | 45 | 31 | 37 |
+| Infrastructure & Investment | 34 | 26 | 29 |
+| Geopolitics | 47 | 18 | 42 |
 
 Provider 429/403 pauses all remaining queries; no retries or bypass.
 These links are *research discovery*, NOT a second independent newsroom.
