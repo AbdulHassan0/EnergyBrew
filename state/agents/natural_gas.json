@@ -16,11 +16,34 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "5d77b6c44162f38f7de49c03c039de547214f198",
-  "generated_utc": "2026-12-08T22:21:11.120144+00:00",
+  "snapshot_sha": "3269f59dcf228cc59118ea292a6311477fac5a9d",
+  "generated_utc": "2026-12-09T06:50:04.757483+00:00",
   "status": "independent_metadata_research_only_unapproved",
-  "publisher_dated_candidates": [],
-  "publisher_dated_count": 0,
+  "publisher_dated_candidates": [
+    {
+      "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
+      "url": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
+      "category": "Natural Gas",
+      "original_primary_sector": "LNG",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-08T23:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-09T06:49:06.293478+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 64,
+      "sector_signals": [
+        "commodity_price"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    }
+  ],
+  "publisher_dated_count": 1,
   "index_only_review": [
     {
       "title": "EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027",
@@ -36,7 +59,7 @@
       "first_collector_observed_utc": "2026-12-08T22:20:35.606792+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 116,
+      "priority_score": 113,
       "sector_signals": [
         "commodity_price",
         "sector_priority_2"
@@ -59,7 +82,7 @@
       "first_collector_observed_utc": "2026-12-08T22:20:35.606792+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 108,
+      "priority_score": 102,
       "sector_signals": [
         "commodity_price"
       ],
@@ -81,7 +104,7 @@
       "first_collector_observed_utc": "2026-12-08T22:20:35.606792+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 86,
+      "priority_score": 83,
       "sector_signals": [
         "material_capacity",
         "commodity_price"
@@ -104,7 +127,7 @@
       "first_collector_observed_utc": "2026-12-08T22:20:35.606792+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 84,
+      "priority_score": 78,
       "sector_signals": [],
       "agent": "natural_gas",
       "source_facts_verified": false,
@@ -124,7 +147,7 @@
       "first_collector_observed_utc": "2026-12-08T22:20:35.606792+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 81,
+      "priority_score": 75,
       "sector_signals": [],
       "agent": "natural_gas",
       "source_facts_verified": false,
@@ -132,48 +155,71 @@
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
-  "issuer_claims_review": [],
+  "issuer_claims_review": [
+    {
+      "title": "Renewable Natural Gas Market 2034: Growth Trends, Opportunities, and Future Outlook",
+      "url": "https://www.prnewsreleaser.com/news/500276",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "Press Release Feed",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "company_announcement",
+      "domain": "www.prnewsreleaser.com",
+      "observed_time_utc": "2026-12-09T06:01:04+00:00",
+      "first_collector_observed_utc": "2026-12-09T06:49:34.705423+00:00",
+      "time_basis": "third_party_release_feed_date_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 47,
+      "sector_signals": [
+        "commodity_price"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    }
+  ],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-08T21:00:00+00:00",
-      "publication_age_hours": 1.4,
-      "last_success_utc": "2026-12-08T21:58:18.831846+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-09T06:00:00+00:00",
+      "publication_age_hours": 0.8,
+      "last_success_utc": "2026-12-09T06:49:06.293478+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-08T14:00:00+00:00",
-      "publication_age_hours": 8.4,
-      "last_success_utc": "2026-12-08T21:58:18.831846+00:00",
+      "publication_age_hours": 16.8,
+      "last_success_utc": "2026-12-09T06:49:06.293478+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-08T11:04:16+00:00",
-      "publication_age_hours": 11.3,
-      "last_success_utc": "2026-12-08T21:58:18.831846+00:00",
+      "publication_age_hours": 19.8,
+      "last_success_utc": "2026-12-09T06:49:06.293478+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-08T21:30:50+00:00",
-      "publication_age_hours": 0.8,
-      "last_success_utc": "2026-12-08T21:58:18.831846+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-08T22:30:43+00:00",
+      "publication_age_hours": 8.3,
+      "last_success_utc": "2026-12-09T06:49:06.293478+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-08T14:17:41+00:00",
-      "publication_age_hours": 8.1,
-      "last_success_utc": "2026-12-08T21:58:18.831846+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-09T03:07:31+00:00",
+      "publication_age_hours": 3.7,
+      "last_success_utc": "2026-12-09T06:49:06.293478+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -288,13 +334,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2026-12-07T15:41:10.387302+00:00",
       "last_success_utc": "2026-12-01T07:01:46.393806+00:00",
-      "hours_since_success": 183.3,
+      "hours_since_success": 191.8,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-11-30T15:42:38.985293+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 198.6,
+      "hours_since_success": 207.1,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -304,18 +350,15 @@
       "state": "attempted_no_success"
     }
   },
-  "global_discovery_cooldown_until_utc": "2026-12-09T03:58:20.846639+00:00",
-  "sector_leads_examined": 259,
+  "global_discovery_cooldown_until_utc": "2026-12-09T18:49:08.538897+00:00",
+  "sector_leads_examined": 261,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 57,
-    "outside_research_window": 166,
-    "insufficient_origin_evidence": 12
+    "outside_research_window": 197,
+    "below_materiality_threshold": 39,
+    "insufficient_origin_evidence": 4
   },
   "potential_same_event_duplicates": 0,
-  "gaps": [
-    "no_qualifying_publisher_dated_story",
-    "direct_source_coverage_incomplete"
-  ],
+  "gaps": [],
   "model_used": false,
   "summaries_written": 0,
   "source_text_available": false,
