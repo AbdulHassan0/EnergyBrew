@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 3269f59dcf228cc59118ea292a6311477fac5a9d
+News snapshot: 1abaed8c29b3523f496dcbd72282a8c077ee5494
 
 ## Natural Gas
 
@@ -17,7 +17,7 @@ News snapshot: 3269f59dcf228cc59118ea292a6311477fac5a9d
 ## Power & Electricity
 
 - [Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants](https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage](https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage) — pv magazine Global; specialist_publisher_rss_timestamp
+- [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Work begins for Russian Far East's first large nuclear power plant](https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant) — World Nuclear News; specialist_publisher_rss_timestamp
 - [Sierra Club Reacts to TECO’s Plans to Retire Coal at Big Bend Power Plant](https://cleantechnica.com/2026/12/08/sierra-club-reacts-to-tecos-plans-to-retire-coal-at-big-bend-power-plant) — CleanTechnica; specialist_publisher_rss_timestamp
 
@@ -36,7 +36,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 - [U.S. Sanctions Oil Smuggling Network With Russian Ties](https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery](https://gcaptain.com/261812-2) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Libya’s Oil Revival Threatened by Spillover From the Ukraine War](https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [US hits Iran-linked oil shipping network with fresh sanctions](https://www.bairdmaritime.com/security/incidents/piracy/us-hits-iran-linked-oil-shipping-network-with-fresh-sanctions) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas](https://www.energyconnects.com/news/gas-lng/2026/december/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas) — Energy Connects; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
