@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-09T06:51:05.138483+00:00",
+  "as_of_utc": "2026-12-09T07:09:59.148083+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
   "remaining_blocker_count": 4,
@@ -11,7 +11,7 @@
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.03,
+        "age_hours": 0.35,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
@@ -138,7 +138,7 @@
       "pass": true,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 8.51,
+        "age_hours": 8.82,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
@@ -151,7 +151,7 @@
         "selected": 17,
         "unique_urls": 17,
         "same_event_pairs": 0,
-        "largest_domain_share": 0.294
+        "largest_domain_share": 0.235
       },
       "required": "One event once, no more than 50% from one domain, publisher-dated only",
       "failure_reason": null
