@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-08T21:58:20.846639+00:00",
+  "run_utc": "2026-12-09T06:49:08.538897+00:00",
   "provider": "GDELT DOC 2.0",
   "status": "degraded",
   "topics_configured": 15,
@@ -13,9 +13,9 @@
   },
   "queries_attempted_by_sector": {
     "Natural Gas": 0,
-    "LNG": 0,
+    "LNG": 1,
     "Power & Electricity": 0,
-    "Oil & Energy": 1,
+    "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
     "Geopolitics": 0
   },
@@ -31,22 +31,22 @@
   "topics_succeeded": 0,
   "topics_pending_or_unsearched": 14,
   "new_discovered_urls": 0,
-  "leads_in_last_24h_first_seen": 114,
-  "leads_in_7d_state": 915,
-  "provider_cooldown_until_utc": "2026-12-09T03:58:20.846639+00:00",
-  "provider_throttle_streak": 3,
+  "leads_in_last_24h_first_seen": 154,
+  "leads_in_7d_state": 1007,
+  "provider_cooldown_until_utc": "2026-12-09T18:49:08.538897+00:00",
+  "provider_throttle_streak": 4,
   "topic_attempts": [
     {
-      "topic": "us_upstream",
-      "sector": "Oil & Energy",
-      "attempted_utc": "2026-12-08T21:58:20.846639+00:00",
+      "topic": "lng_global",
+      "sector": "LNG",
+      "attempted_utc": "2026-12-09T06:49:08.538897+00:00",
       "status": "rate_limited",
       "raw_results": 0,
       "new_urls": 0,
       "http_status": 429,
       "error": "HTTP 429",
-      "backoff_seconds": 21600,
-      "throttle_streak": 3
+      "backoff_seconds": 43200,
+      "throttle_streak": 4
     }
   ],
   "notice": "Discovery index timestamps are NOT original article publication dates. All leads need publisher verification before newsletter use."
