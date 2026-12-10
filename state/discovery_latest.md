@@ -1,15 +1,15 @@
 # EnergyBrew — broad discovery leads
 
-Run UTC: 2026-12-10T00:58:10.914820+00:00
+Run UTC: 2026-12-10T19:51:56.557235+00:00
 GDELT status: **degraded**
-Consecutive provider throttle episodes: **5**
-Provider retry after: **2026-12-10T12:58:10.914820+00:00**
+Consecutive provider throttle episodes: **6**
+Provider retry after: **2026-12-11T07:51:56.557235+00:00**
 Topics attempted/succeeded: **1/0**
 New URL leads: **0**
-Links first seen by GDELT in past 24h: **82**
+Links first seen by GDELT in past 24h: **105**
 
 These are NOT publisher-verified publication dates or approved newsletter stories.
 
 | Sector | Topic | Result | Raw | New | Error |
 |---|---|---|---:|---:|---|
-| Infrastructure & Investment | gas_pipelines | rate_limited | 0 | 0 | HTTP 429 |
+| Natural Gas | us_natural_gas | rate_limited | 0 | 0 | HTTP 429 |
