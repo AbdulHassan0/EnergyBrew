@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: b77b8d4fc35ce76a9021ff40b1f4668a6ba32554
+News snapshot: 6a555bb70036ad61a791db8cb56fabb3b8f4da21
 
 ## Natural Gas
 
@@ -9,34 +9,32 @@ News snapshot: b77b8d4fc35ce76a9021ff40b1f4668a6ba32554
 
 ## LNG
 
-- [Marubeni signs 15-year LNG supply deal for Papua LNG Project](https://www.offshore-technology.com/news/marubeni-papua-lng-project-deal) — Offshore Technology; specialist_publisher_rss_timestamp
+- [Yamal LNG Delivers 200th Cargo to EU as Import Ban Approaches](https://gcaptain.com/yamal-lng-delivers-200th-cargo-to-eu-as-import-ban-approaches) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's](https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Qatari LNG Tanker Attack Threatens Recovery in Exports](https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Papua LNG Signs Marubeni to 15-Year Supply Deal](https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC](https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Nakilat says LNG carrier damaged by unidentified object in Arabian Gulf](https://www.bairdmaritime.com/security/incidents/umm-slal-lng-carrier-struck) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-- [Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants](https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Chile to combine solar, batteries, green hydrogen for data center backup](https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Work begins for Russian Far East's first large nuclear power plant](https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant) — World Nuclear News; specialist_publisher_rss_timestamp
-- [Sierra Club Reacts to TECO’s Plans to Retire Coal at Big Bend Power Plant](https://cleantechnica.com/2026/12/08/sierra-club-reacts-to-tecos-plans-to-retire-coal-at-big-bend-power-plant) — CleanTechnica; specialist_publisher_rss_timestamp
+- [Battery Storage Is Repurposing a Third of UK Coal Power Plants](https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [I Squared-Backed Firm Gets $2.9 Billion for Power Plant Serving Google’s Data Center Needs](https://www.energyconnects.com/news/gas-lng/2026/december/i-squared-backed-firm-gets-29-billion-for-power-plant-serving-google-s-data-center-needs) — Energy Connects; specialist_publisher_rss_timestamp
+- [Germany expects renewables to supply 59% of electricity in 2026](https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2) — pv magazine Global; specialist_publisher_rss_timestamp
+- [Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing](https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
-- [Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions](https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Oil prices remain under pressure as demand concerns mount](https://www.oilandgas360.com/oil-prices-remain-under-pressure-as-demand-concerns-mount) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [India Lifts Curbs on Chinese Tankers For Gulf Oil Imports](https://gcaptain.com/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [SLB expands Venezuelan operations with Chevron drilling contracts](https://www.oilandgas360.com/slb-expands-venezuelan-operations-with-chevron-drilling-contracts) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [U.S. crude oil inventories increase by 2.4 million barrels](https://www.oilandgas360.com/crude-inventories-12-4) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [Oil prices decline as U.S. crude inventories exceed expectations](https://www.oilandgas360.com/oil-prices-decline-as-u-s-crude-inventories-exceed-expectations) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [U.S. Oil Inventories Climb Again](https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [U.S. Turns to Oil Traders to Keep Middle East Crude Flowing](https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [Peru unveils $11.1 billion power and grid investment pipeline](https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Geopolitics
 
-- [U.S. Sanctions Oil Smuggling Network With Russian Ties](https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery](https://gcaptain.com/261812-2) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [US hits Iran-linked oil shipping network with fresh sanctions](https://www.bairdmaritime.com/security/incidents/piracy/us-hits-iran-linked-oil-shipping-network-with-fresh-sanctions) — Baird Maritime; specialist_publisher_rss_timestamp
-- [Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas](https://www.energyconnects.com/news/gas-lng/2026/december/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas) — Energy Connects; specialist_publisher_rss_timestamp
+- [Iran’s Sanctions-Busting Oil Trader is Off Death Row and Back in Business in London](https://gcaptain.com/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection](https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
