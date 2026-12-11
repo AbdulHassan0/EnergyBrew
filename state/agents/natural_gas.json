@@ -16,8 +16,8 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "d0d9f4fd26d6d3873148122d78b83c738faa6489",
-  "generated_utc": "2026-12-11T11:47:38.591589+00:00",
+  "snapshot_sha": "fb1471518a34af8ed2b135bfe2e2ee1fded65f01",
+  "generated_utc": "2026-12-11T12:00:13.494840+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -34,7 +34,7 @@
       "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 48,
+      "priority_score": 45,
       "sector_signals": [
         "sector_priority_3"
       ],
@@ -92,6 +92,29 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "Natural gas prices set to ease in 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHF0emFwZGlMWVlxWVBiSnM3V19wR01mWDl6OFU0dDdVX1F5dng3aDlfaFItTUdMNFdmUWFxOFFzSW9HVmVqX3JXQlg1aHVkTnNQUDhQZjFVM0dxZkFQcWJLV0stMG5LdDNSWUotbWY5TmpNWGFNNmh3ZDZwSy15OXM0QktpOGZZWnI3U0xFNjVoNkRiZzkwQTFfQWlYcTFlek05RzN1WQ?oc=5",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "ING Think",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-11T10:08:24+00:00",
+      "first_collector_observed_utc": "2026-12-11T11:59:44.273261+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 87,
+      "sector_signals": [
+        "commodity_price",
+        "sector_priority_2"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "LNG terminal maintenance in Maheshkhali to cut gas supply Friday",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HWUFneFp2ckZhLU9nTzRON2ZSZzJTZHdOZ2tLWkJ2YVM0TEgxU1NLSkhqQUZIYVhGTGxlVzAyRkxkVUo5QlpnUENjN1o4U0V4RktYR1M3Y3FIME9TNVBONkhRTEY?oc=5",
       "category": "Natural Gas",
@@ -132,28 +155,6 @@
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Natural Gas Storage Capacity: Affordability Answer To Demand Spikes",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUMxREtLUTliOHJMdmJJOGJBN2NvVXI3aVdySGxvc0JBWnlSSUVlTW9XSG5zXzJMdGdFd1V4TnY5VjJ1Zk5lREhOYVRLOUh5MlZaVUhFdVpjN1B6dmxVVVdwVENjWS1tVXR2S0tWUVRoa3dFWmxlakdYSExGMW5sNnV1bmlfSTBoSDJpTHZJTlpmbl9EUEJQMGQ4RTdtbFpDVUotSkl4Q2lacnNjcmVHQVdldldWNHlO?oc=5",
-      "category": "Natural Gas",
-      "original_primary_sector": "Natural Gas",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Forbes",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-10T15:30:50+00:00",
-      "first_collector_observed_utc": "2026-12-10T20:47:39.059513+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 73,
-      "sector_signals": [
-        "sector_priority_2"
-      ],
-      "agent": "natural_gas",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -163,41 +164,41 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.4,
       "newest_feed_published_utc": "2026-12-11T11:30:00+00:00",
-      "publication_age_hours": 0.3,
+      "publication_age_hours": 0.5,
       "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.4,
       "newest_feed_published_utc": "2026-12-09T14:00:00+00:00",
-      "publication_age_hours": 45.8,
+      "publication_age_hours": 46.0,
       "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.4,
       "newest_feed_published_utc": "2026-12-11T07:15:59+00:00",
-      "publication_age_hours": 4.5,
+      "publication_age_hours": 4.7,
       "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.4,
       "newest_feed_published_utc": "2026-12-10T18:55:42+00:00",
-      "publication_age_hours": 16.9,
+      "publication_age_hours": 17.1,
       "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.4,
       "newest_feed_published_utc": "2026-12-11T08:25:50+00:00",
-      "publication_age_hours": 3.4,
+      "publication_age_hours": 3.6,
       "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -313,13 +314,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2026-12-10T19:51:56.557235+00:00",
       "last_success_utc": "2026-12-01T07:01:46.393806+00:00",
-      "hours_since_success": 244.8,
+      "hours_since_success": 245.0,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-12-10T00:58:10.914820+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 260.1,
+      "hours_since_success": 260.3,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -330,10 +331,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-11T23:37:08.363348+00:00",
-  "sector_leads_examined": 296,
+  "sector_leads_examined": 302,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 41,
-    "outside_research_window": 236,
+    "below_materiality_threshold": 76,
+    "outside_research_window": 198,
     "insufficient_origin_evidence": 2
   },
   "potential_same_event_duplicates": 0,
