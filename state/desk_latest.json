@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-10T19:52:24.724478+00:00",
+  "generated_utc": "2026-12-11T11:37:33.686880+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1366,
+  "unique_relevant_urls_7d": 1371,
   "selected_research_links": 32,
-  "unique_domains_in_selection": 16,
+  "unique_domains_in_selection": 17,
   "queue_counts": {
-    "specialist_publisher_24h": 40,
-    "older_official_context": 213,
-    "discovery_unverified": 976,
-    "company_release_unverified": 137
+    "specialist_publisher_24h": 43,
+    "older_official_context": 198,
+    "discovery_unverified": 999,
+    "company_release_unverified": 131
   },
   "selected_category_counts": {
     "Natural Gas": 1,
@@ -20,58 +20,14 @@
   },
   "selected_topic_coverage_counts": {
     "Natural Gas": 1,
-    "LNG": 6,
-    "Power & Electricity": 9,
+    "LNG": 7,
+    "Power & Electricity": 8,
     "Oil & Energy": 9,
     "Infrastructure & Investment": 2,
     "Geopolitics": 8
   },
   "missing_categories": [],
   "intelligence_review_queue": [
-    {
-      "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
-      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
-      "category": "Geopolitics",
-      "source_time_basis": "specialist_publisher_rss_timestamp",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
-    },
-    {
-      "title": "Gulf oil exports adapt to shipping attacks, Goldman Sachs says",
-      "url": "https://www.oilandgas360.com/gulf-oil-exports-adapt-to-shipping-attacks-goldman-sachs-says",
-      "category": "Oil & Energy",
-      "source_time_basis": "specialist_publisher_rss_timestamp",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [
-          "transport_and_logistics"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
-    },
     {
       "title": "Crude oil prices edge higher on reports of continued attacks on vessels, energy infra",
       "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-edge-higher-on-reports-of-continued-attacks-on-vessels-energy-infra/article71794145.ece",
@@ -226,9 +182,9 @@
       }
     },
     {
-      "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
-      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
-      "category": "LNG",
+      "title": "Data Center Boom Could Triple Texas Electricity Demand by 2032",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Data-Center-Boom-Could-Triple-Texas-Electricity-Demand-by-2032.html",
+      "category": "Power & Electricity",
       "source_time_basis": "specialist_publisher_rss_timestamp",
       "market_intelligence": {
         "schema_version": 1,
@@ -238,33 +194,72 @@
         "impact_direction": "not_assessed",
         "event_stage": "risk_or_possibility",
         "market_channels_mentioned": [
-          "lng"
+          "power"
         ],
         "geographies_mentioned": [
-          "US"
+          "Texas"
         ],
         "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
+        "years_mentioned": [
+          "2032"
+        ],
         "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      }
+    },
+    {
+      "title": "India to diversify crude oil imports in 2027 as demand set to rise: S&P Global",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms",
+      "category": "Oil & Energy",
+      "source_time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "reported_data_change",
+        "market_channels_mentioned": [
+          "crude_oil"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [
+          "2027"
+        ],
+        "research_question": "What data release, period, baseline, units and revisions support the change?",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
     }
   ],
   "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 40,
+  "publisher_timestamped_specialist_24h": 43,
   "system_operator_primary_24h": 0,
-  "likely_same_event_links_suppressed": 0,
+  "likely_same_event_links_suppressed": 2,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 260,
+  "held_from_main_storylist_count": 253,
   "held_from_main_reason_counts": {
-    "energy_market_exposure_inferred": 100,
-    "translation_and_source_review": 141,
-    "low_commercial_impact": 21,
-    "speculative_geopolitical_headline": 4
+    "speculative_geopolitical_headline": 5,
+    "energy_market_exposure_inferred": 101,
+    "translation_and_source_review": 135,
+    "low_commercial_impact": 18
   },
   "held_research_review_links": [
+    {
+      "title": "API’s Sommers warns U.S. diesel export ban could worsen fuel shortage",
+      "url": "https://www.worldoil.com/news/2026/9/24/api-s-sommers-warns-u-s-diesel-export-ban-could-worsen-fuel-shortage",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T03:31:00+00:00",
+      "hold_reasons": [
+        "speculative_geopolitical_headline"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
     {
       "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
       "url": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
@@ -314,18 +309,6 @@
       "editorial_status": "held_out_of_main_research_shortlist"
     },
     {
-      "title": "Analisi Tecnica: Brent Crude Oil del 3/12/2026",
-      "url": "https://www.teleborsa.it/News/2026/12/04/analisi-tecnica-brent-crude-oil-del-3-12-2026-61_TLB-AUTO.html",
-      "source": "GDELT GAL RSS",
-      "category": "Oil & Energy",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-04T08:46:00+00:00",
-      "hold_reasons": [
-        "low_commercial_impact"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
       "title": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build | Peak Oil News and Message Boards",
       "url": "https://peakoil.com/production/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build",
       "source": "GDELT GAL RSS",
@@ -334,6 +317,90 @@
       "observed_time_utc": "2026-12-08T23:32:00+00:00",
       "hold_reasons": [
         "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian strikes kill six in Ukraine, hit a Kyiv bridge",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-11-russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian strikes kill four in Ukraine - International | Daily Mirror",
+      "url": "https://www.dailymirror.lk/breaking-news/Russian-strikes-kill-four-in-Ukraine/108-357055",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Israel's new government under Eisenkot, and its positions on the Iran war, Gaza and military service",
+      "url": "https://www.hindustantimes.com/ht-explainers/israel-new-government-explained-eisenkot-stand-on-iran-war-gaza-conflict-benjamin-netanyahu-ousted-israel-electios-israel-pm-gadi-eisenkot-explained-101796959317116.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T04:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "US House passes 4th Iran war powers resolution in 213-208 vote",
+      "url": "https://news.webindia123.com/news/Articles/World/20261211/4531174.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T04:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran war clash sinks $1.15 trillion US defence bill as rare House revolt stalls Pentagon agenda",
+      "url": "https://www.hindustantimes.com/world-news/us-news/iran-war-clash-sinks-1-15-trillion-us-defence-bill-as-rare-house-revolt-stalls-pentagon-agenda-101796951864070.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T03:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Will Iran Squeeze The Gulf States To Break The US Blockade? - OpEd - Eurasia Review",
+      "url": "https://www.eurasiareview.com/11122026-will-iran-squeeze-the-gulf-states-to-break-the-us-blockade-oped",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-11T03:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
     },
@@ -468,94 +535,10 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "14 US Navy personnel die by suicide as Iran war fuels mental health crisis",
-      "url": "https://article.wn.com/view/2026/12/09/14_US_Navy_personnel_die_by_suicide_as_Iran_war_fuels_mental",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-09T06:46:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T22:01:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "At least 14 US Navy members died by suicide since outbreak of Iran war",
-      "url": "https://www.dailymail.com/news/article-16354097/Navy-members-suicide-Iran-war.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T21:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Dow Jones futures rise as US insists on Israeli restraint after Iran drone, missile strike",
-      "url": "https://www.digbycourier.ca/dow-jones-futures-rise-as-us-insists-on-israeli-restraint-after-iran-drone-missile-strike",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T12:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "A Netanyahu Minister Said Opposition Leader Rushed to Form Govt to Thwart Israel-U.S. Strike on Iran. Washington Denied It.",
-      "url": "https://www.ibtimes.com/us-officials-reject-joint-israeli-american-strike-iran-3810622",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T12:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "A major US military operation against Iran? Vice President JD Vance makes a significant statement.",
-      "url": "https://dailythepatriot.com/a-major-us-military-operation-against-iran-vice-president-jd-vance-makes-a-significant-statement",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T12:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Benjamin Netanyahu attempts to 'manufacture war' with Iran, US officials say | The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917482",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-08T10:46:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-10T19:52:24.724478+00:00",
+    "generated_utc": "2026-12-11T11:37:33.686880+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
@@ -572,7 +555,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T17:12:36+00:00",
-        "priority_score": 114,
+        "priority_score": 105,
         "explicit_market_signals": [
           "supply_change"
         ],
@@ -598,34 +581,8 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T15:30:00+00:00",
-        "priority_score": 106,
+        "priority_score": 97,
         "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "U.S. crude oil inventories increase by 2.4 million barrels",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/crude-inventories-12-4",
-        "domain": "www.oilandgas360.com",
-        "category": "Oil & Energy",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-09T17:11:20+00:00",
-        "priority_score": 104,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -648,7 +605,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T16:15:00+00:00",
-        "priority_score": 97,
+        "priority_score": 88,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -674,7 +631,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T17:11:50+00:00",
-        "priority_score": 96,
+        "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -687,68 +644,20 @@
         "related_reports": []
       },
       {
-        "title": "Oil prices decline as U.S. crude inventories exceed expectations",
-        "headline_word_count": 10,
+        "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+        "headline_word_count": 14,
         "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/oil-prices-decline-as-u-s-crude-inventories-exceed-expectations",
-        "domain": "www.oilandgas360.com",
-        "category": "Oil & Energy",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-09T18:00:39+00:00",
-        "priority_score": 94,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
-        "headline_word_count": 13,
-        "headline_needs_condensing": false,
-        "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection",
+        "url": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink",
         "domain": "gcaptain.com",
-        "category": "Geopolitics",
+        "category": "Oil & Energy",
         "source": "gCaptain Maritime",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-09T16:05:05+00:00",
-        "priority_score": 84,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027",
-        "domain": "www.pv-magazine.com",
-        "category": "Power & Electricity",
-        "source": "pv magazine Global",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-10T09:15:00+00:00",
-        "priority_score": 67,
+        "observed_time_utc": "2026-12-10T19:29:04+00:00",
+        "priority_score": 75,
         "explicit_market_signals": [
-          "material_capacity"
+          "supply_change"
         ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -772,10 +681,34 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T15:48:00+00:00",
-        "priority_score": 61,
+        "priority_score": 52,
         "explicit_market_signals": [
           "material_capacity"
         ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+        "domain": "www.energyconnects.com",
+        "category": "LNG",
+        "source": "Energy Connects",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-11T08:25:50+00:00",
+        "priority_score": 51,
+        "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -798,8 +731,34 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-10T12:19:25+00:00",
-        "priority_score": 57,
+        "priority_score": 51,
         "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Uruguay’s UTE raises $30 million for 30 MW solar project",
+        "headline_word_count": 11,
+        "headline_needs_condensing": false,
+        "url": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project",
+        "domain": "www.pv-magazine.com",
+        "category": "Infrastructure & Investment",
+        "source": "pv magazine Global",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-11T08:00:00+00:00",
+        "priority_score": 46,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -811,20 +770,91 @@
         "related_reports": []
       }
     ],
-    "primary_count": 10,
+    "primary_count": 9,
     "primary_beats": {
       "Natural Gas": 0,
-      "LNG": 1,
-      "Power & Electricity": 3,
-      "Oil & Energy": 3,
-      "Infrastructure & Investment": 0,
-      "Geopolitics": 3
+      "LNG": 2,
+      "Power & Electricity": 2,
+      "Oil & Energy": 2,
+      "Infrastructure & Investment": 1,
+      "Geopolitics": 2
     },
     "primary_missing_beats": [
-      "Natural Gas",
-      "Infrastructure & Investment"
+      "Natural Gas"
     ],
     "discovery_index_only_review": [
+      {
+        "title": "Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times",
+        "headline_word_count": 16,
+        "headline_needs_condensing": false,
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms",
+        "domain": "economictimes.indiatimes.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-11T11:32:00+00:00",
+        "priority_score": 100,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "India to diversify crude oil imports in 2027 as demand set to rise: S&P Global",
+        "headline_word_count": 16,
+        "headline_needs_condensing": false,
+        "url": "https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms",
+        "domain": "timesofindia.indiatimes.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-11T11:32:00+00:00",
+        "priority_score": 100,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Renewable energy news: Coal India, NLC India Renewables, Battery Storage Capacity in India - GreentechLead",
+        "headline_word_count": 14,
+        "headline_needs_condensing": false,
+        "url": "https://greentechlead.com/energy-news/renewable-energy-news-coal-india-nlc-india-renewables-battery-storage-capacity-in-india-57042",
+        "domain": "greentechlead.com",
+        "category": "Power & Electricity",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-11T03:31:00+00:00",
+        "priority_score": 97,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
       {
         "title": "US blockade prevents Iran from exporting oil by sea, cuts over USD 35 billion in revenue: CENTCOM chief",
         "headline_word_count": 18,
@@ -837,7 +867,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-10T19:47:00+00:00",
-        "priority_score": 100,
+        "priority_score": 94,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -863,41 +893,17 @@
         ]
       },
       {
-        "title": "Brent Crude Oil Last Day Financ | Piyasa | Haberport",
-        "headline_word_count": 8,
+        "title": "Four Killed in Kyiv Car Blast, Russian Strikes Hit Ukraine Power Grid",
+        "headline_word_count": 12,
         "headline_needs_condensing": false,
-        "url": "http://www.haberport.com/piyasa/BRENT",
-        "domain": "www.haberport.com",
-        "category": "Oil & Energy",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-09T21:47:00+00:00",
-        "priority_score": 91,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Crude Oil Slips As Investors Weigh Hormuz Attacks Against U.S. Protection Claims",
-        "headline_word_count": 13,
-        "headline_needs_condensing": false,
-        "url": "https://www.rttnews.com/3722345/crude-oil-slips-as-investors-weigh-hormuz-attacks-against-u-s-protection-claims.aspx",
-        "domain": "www.rttnews.com",
+        "url": "https://english.aawsat.com/world/5351558-four-killed-kyiv-car-blast-russian-strikes-hit-ukraine-power-grid",
+        "domain": "english.aawsat.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-10T19:46:00+00:00",
+        "observed_time_utc": "2026-12-11T11:32:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -911,66 +917,18 @@
         "related_reports": []
       },
       {
-        "title": "Port of Milford Haven welcomes first cargo from Golden Pass LNG",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.lngindustry.com/regasification/10122026/port-of-milford-haven-welcomes-first-cargo-from-golden-pass-lng",
-        "domain": "www.lngindustry.com",
-        "category": "LNG",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-10T11:02:00+00:00",
-        "priority_score": 78,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Eco Wave Power, Partners Plan Next Test of Autonomous Renewable Energy Trading",
-        "headline_word_count": 12,
-        "headline_needs_condensing": false,
-        "url": "https://www.marinetechnologynews.com/news/power-partners-autonomous-renewable-667870",
-        "domain": "www.marinetechnologynews.com",
+        "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
+        "headline_word_count": 35,
+        "headline_needs_condensing": true,
+        "url": "https://www.northernnews.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it",
+        "domain": "www.northernnews.ca",
         "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-10T19:47:00+00:00",
-        "priority_score": 60,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Norway PM Solberg is More Worried about Security than Falling Oil Prices - The Nordic Page",
-        "headline_word_count": 15,
-        "headline_needs_condensing": false,
-        "url": "https://www.tnp.no/norway/politics/4791-norway-pm-solberg-is-more-worried-about-security-than-falling-oil-prices",
-        "domain": "www.tnp.no",
-        "category": "Oil & Energy",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-10T11:02:00+00:00",
-        "priority_score": 57,
+        "observed_time_utc": "2026-12-11T11:32:00+00:00",
+        "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -985,18 +943,18 @@
     ],
     "issuer_claims_review": [
       {
-        "title": "CK Holdings Group Seeks Approval to Acquire Gill Ranch Natural Gas Storage Facility to Provide Long-Term Stability",
-        "headline_word_count": 17,
+        "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
+        "headline_word_count": 35,
         "headline_needs_condensing": true,
-        "url": "https://finance.yahoo.com/energy/articles/ck-holdings-group-seeks-approval-220600900.html",
+        "url": "https://finance.yahoo.com/energy/articles/dewa-sets-global-record-lowest-085700921.html",
         "domain": "finance.yahoo.com",
-        "category": "Natural Gas",
+        "category": "Power & Electricity",
         "source": "Press Release Feed",
         "source_class": "unclassified",
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
-        "observed_time_utc": "2026-12-09T22:06:00+00:00",
-        "priority_score": 66,
+        "observed_time_utc": "2026-12-11T08:57:00+00:00",
+        "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -1020,7 +978,7 @@
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
         "observed_time_utc": "2026-12-10T12:07:42+00:00",
-        "priority_score": 52,
+        "priority_score": 46,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -1038,10 +996,10 @@
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 1126,
-      "below_materiality_threshold": 165,
-      "editorial_risk_flags": 14,
-      "not_eligible_for_primary_or_review": 1
+      "older_than_focus_window": 1082,
+      "not_eligible_for_primary_or_review": 6,
+      "below_materiality_threshold": 211,
+      "editorial_risk_flags": 9
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1104,6 +1062,62 @@
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
       "rank": 155
+    },
+    {
+      "title": "Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
+      "local_collection_time_known": true,
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics",
+        "LNG"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:lng",
+        "geopolitical_event:import ban",
+        "world_context:russia"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "lng",
+          "policy_and_regulation"
+        ],
+        "geographies_mentioned": [
+          "Europe",
+          "China",
+          "Russia"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-11T08:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 145
     },
     {
       "title": "Despite Iran war disruption, Japan doubles down on Middle East crude",
@@ -1254,56 +1268,6 @@
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
       "observed_time_utc": "2026-12-10T16:15:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 136
-    },
-    {
-      "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
-      "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-12-10T00:58:08.909960+00:00",
-      "local_collection_time_known": true,
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "battery",
-        "battery storage",
-        "coal"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "storage_inventory"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-09T20:00:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -1735,71 +1699,23 @@
       "rank": 120
     },
     {
-      "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
-      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
-      "domain": "www.energyconnects.com",
-      "first_collector_observed_utc": "2026-12-08T21:58:18.831846+00:00",
-      "local_collection_time_known": true,
-      "source": "Energy Connects",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:oil",
-        "geopolitical_event:attacks",
-        "world_context:hormuz"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-08T14:17:41+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 120
-    },
-    {
-      "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
-      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+      "title": "Data Center Boom Could Triple Texas Electricity Demand by 2032",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Data-Center-Boom-Could-Triple-Texas-Electricity-Demand-by-2032.html",
       "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-12-09T06:49:06.293478+00:00",
+      "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
       "local_collection_time_known": true,
       "source": "OilPrice.com News",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
+      "category": "Power & Electricity",
       "coverage_themes": [
-        "LNG"
+        "Power & Electricity"
       ],
-      "relevance_score": 87,
+      "relevance_score": 63,
       "relevance_evidence": [
-        "lng",
-        "lng exports"
+        "data center",
+        "electricity"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -1809,29 +1725,31 @@
         "impact_direction": "not_assessed",
         "event_stage": "risk_or_possibility",
         "market_channels_mentioned": [
-          "lng"
+          "power"
         ],
         "geographies_mentioned": [
-          "US"
+          "Texas"
         ],
         "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
+        "years_mentioned": [
+          "2032"
+        ],
         "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-09T01:00:00+00:00",
+      "observed_time_utc": "2026-12-11T09:15:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 117
+      "queue": "specialist_publisher_24h",
+      "rank": 118
     },
     {
       "title": "Petronas to acquire 30% stake in Equinor’s Bay du Nord oil project",
@@ -1884,24 +1802,25 @@
       "rank": 117
     },
     {
-      "title": "National Grid secures $1.55bn to strengthen UK electricity network",
-      "url": "https://www.power-technology.com/news/national-grid-uk-electricity-network",
-      "domain": "www.power-technology.com",
-      "first_collector_observed_utc": "2026-12-04T08:57:12.678538+00:00",
+      "title": "India to diversify crude oil imports in 2027 as demand set to rise: S&P Global",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
       "local_collection_time_known": true,
-      "source": "Power Technology",
-      "source_class": "specialist_publisher",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Power & Electricity",
+      "source_role": "publisher_or_research_news_link",
+      "category": "Oil & Energy",
       "coverage_themes": [
-        "Power & Electricity"
+        "Oil & Energy"
       ],
-      "relevance_score": 84,
+      "relevance_score": 100,
       "relevance_evidence": [
-        "electricity",
-        "grid",
-        "national grid"
+        "crude",
+        "crude oil",
+        "oil",
+        "oil imports"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -1909,31 +1828,135 @@
         "source_facts_verified": false,
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
-        "event_stage": "commercial_agreement",
+        "event_stage": "reported_data_change",
         "market_channels_mentioned": [
-          "power"
+          "crude_oil"
         ],
         "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [
-          "$1.55bn"
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [
+          "2027"
         ],
-        "years_mentioned": [],
-        "research_question": "Are volumes, counterparties, start dates and binding contract terms confirmed?",
+        "research_question": "What data release, period, baseline, units and revisions support the change?",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-04T08:17:56+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 114
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
+      "title": "Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms",
+      "domain": "economictimes.indiatimes.com",
+      "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "brent",
+        "crude",
+        "oil",
+        "oil prices"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "market_price_claim",
+        "market_channels_mentioned": [
+          "crude_oil"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Which benchmark, delivery period and independently sourced price observations apply?",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
+      "title": "Renewable energy news: Coal India, NLC India Renewables, Battery Storage Capacity in India - GreentechLead",
+      "url": "https://greentechlead.com/energy-news/renewable-energy-news-coal-india-nlc-india-renewables-battery-storage-capacity-in-india-57042",
+      "domain": "greentechlead.com",
+      "first_collector_observed_utc": "2026-12-11T03:42:03.979315+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "battery",
+        "battery storage",
+        "coal",
+        "renewable energy",
+        "renewables"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "storage_inventory",
+          "investment_and_capacity"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-11T03:31:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
     },
     {
       "title": "Brent Crude Oil Last Day Financ | Piyasa | Haberport",
@@ -1978,61 +2001,12 @@
       "observed_time_utc": "2026-12-09T21:47:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "discovery_unverified",
-      "rank": 112
-    },
-    {
-      "title": "Gulf oil exports adapt to shipping attacks, Goldman Sachs says",
-      "url": "https://www.oilandgas360.com/gulf-oil-exports-adapt-to-shipping-attacks-goldman-sachs-says",
-      "domain": "www.oilandgas360.com",
-      "first_collector_observed_utc": "2026-12-10T00:58:08.909960+00:00",
-      "local_collection_time_known": true,
-      "source": "Oil & Gas 360",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 57,
-      "relevance_evidence": [
-        "oil",
-        "oil exports"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [
-          "transport_and_logistics"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-09T21:30:18+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
       "rank": 112
     },
     {
@@ -2077,57 +2051,6 @@
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "observed_time_utc": "2026-12-09T06:46:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 112
-    },
-    {
-      "title": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
-      "url": "https://www.newindianexpress.com/business/2026/Dec/08/sensex-nifty-rise-for-third-straight-day-on-firm-asian-market-cues-lower-crude-oil-prices",
-      "domain": "www.newindianexpress.com",
-      "first_collector_observed_utc": "2026-12-08T05:10:10.813309+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_or_research_news_link",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 100,
-      "relevance_evidence": [
-        "crude",
-        "crude oil",
-        "oil",
-        "oil prices"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "crude_oil"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-08T05:01:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": false,
@@ -2241,6 +2164,57 @@
       "rank": 111
     },
     {
+      "title": "Finnish solar park starts building 30 MW/60 MWh battery",
+      "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery",
+      "domain": "www.pv-magazine.com",
+      "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
+      "local_collection_time_known": true,
+      "source": "pv magazine Global",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 54,
+      "relevance_evidence": [
+        "battery",
+        "solar"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "power"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [
+          "30 MW"
+        ],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-11T09:30:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 109
+    },
+    {
       "title": "Site survey work '99% completed' for Kazakhstan's nuclear plant",
       "url": "https://www.world-nuclear-news.org/articles/site-survey-work-99-completed-for-kazakhstans-nuclear-plant",
       "domain": "www.world-nuclear-news.org",
@@ -2290,23 +2264,24 @@
       "rank": 109
     },
     {
-      "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
-      "url": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027",
-      "domain": "www.pv-magazine.com",
-      "first_collector_observed_utc": "2026-12-10T19:51:33.627819+00:00",
+      "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
+      "url": "https://www.simcoereformer.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it",
+      "domain": "www.simcoereformer.ca",
+      "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
       "local_collection_time_known": true,
-      "source": "pv magazine Global",
-      "source_class": "specialist_publisher",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
+      "source_role": "publisher_or_research_news_link",
       "category": "Power & Electricity",
       "coverage_themes": [
         "Power & Electricity"
       ],
-      "relevance_score": 54,
+      "relevance_score": 90,
       "relevance_evidence": [
-        "battery",
-        "battery storage"
+        "bess",
+        "electricity",
+        "solar"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2314,26 +2289,84 @@
         "source_facts_verified": false,
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
-        "event_stage": "proposal_or_intent",
+        "event_stage": "not_classified",
         "market_channels_mentioned": [
-          "power",
-          "storage_inventory",
-          "investment_and_capacity"
+          "power"
         ],
         "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [
-          "100 MW"
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-11T11:32:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 102,
+      "related_reports": [
+        {
+          "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
+          "url": "https://www.thesudburystar.com/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it",
+          "source": "GDELT GAL RSS",
+          "origin": "global_discovery",
+          "note": "Potential same-event source link; not independently corroborated"
+        },
+        {
+          "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
+          "url": "https://www.northernnews.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it",
+          "source": "GDELT GAL RSS",
+          "origin": "global_discovery",
+          "note": "Potential same-event source link; not independently corroborated"
+        }
+      ]
+    },
+    {
+      "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
+      "url": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+      "domain": "www.energyconnects.com",
+      "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
+      "local_collection_time_known": true,
+      "source": "Energy Connects",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 45,
+      "relevance_evidence": [
+        "lng"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "lng"
         ],
-        "years_mentioned": [
-          "2027"
-        ],
-        "research_question": "Is this a proposal, binding commitment, or funded project? Verify decision and timing.",
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-10T09:15:00+00:00",
+      "observed_time_utc": "2026-12-11T08:25:50+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -2342,7 +2375,7 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
-      "rank": 109
+      "rank": 100
     },
     {
       "title": "PM in tour of multi-million LNG terminal’s construction",
@@ -2397,10 +2430,10 @@
       "rank": 99
     },
     {
-      "title": "Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Worcester)",
-      "url": "https://engineering-jobs.theiet.org/apply/70873/fitter-advanced-apprentice-national-grid-electricity-distribution-worcester-?TrackID=20773",
-      "domain": "engineering-jobs.theiet.org",
-      "first_collector_observed_utc": "2026-12-07T12:10:44.223092+00:00",
+      "title": "Renewable energy news: FP Lux European Battery Storage, GameChange Energy, Beebop - GreentechLead",
+      "url": "https://greentechlead.com/energy-news/renewable-energy-news-fp-lux-european-battery-storage-gamechange-energy-beebop-57044",
+      "domain": "greentechlead.com",
+      "first_collector_observed_utc": "2026-12-11T03:42:03.979315+00:00",
       "local_collection_time_known": true,
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
@@ -2412,9 +2445,9 @@
       ],
       "relevance_score": 84,
       "relevance_evidence": [
-        "electricity",
-        "grid",
-        "national grid"
+        "battery",
+        "battery storage",
+        "renewable energy"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2424,7 +2457,7 @@
         "impact_direction": "not_assessed",
         "event_stage": "not_classified",
         "market_channels_mentioned": [
-          "power"
+          "storage_inventory"
         ],
         "geographies_mentioned": [],
         "quantities_quoted_from_headline": [],
@@ -2435,60 +2468,10 @@
       },
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-07T12:01:00+00:00",
+      "observed_time_utc": "2026-12-11T03:31:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 96
-    },
-    {
-      "title": "Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Bodmin)",
-      "url": "https://engineering-jobs.theiet.org/apply/70846/fitter-advanced-apprentice-national-grid-electricity-distribution-bodmin-?TrackID=20773",
-      "domain": "engineering-jobs.theiet.org",
-      "first_collector_observed_utc": "2026-12-06T02:47:54.052749+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_or_research_news_link",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 84,
-      "relevance_evidence": [
-        "electricity",
-        "grid",
-        "national grid"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "power"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-06T02:31:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -2537,7 +2520,7 @@
       "observed_time_utc": "2026-12-10T11:02:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -2645,10 +2628,10 @@
       "rank": 91
     },
     {
-      "title": "Peru unveils $11.1 billion power and grid investment pipeline",
-      "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
+      "title": "Uruguay’s UTE raises $30 million for 30 MW solar project",
+      "url": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project",
       "domain": "www.pv-magazine.com",
-      "first_collector_observed_utc": "2026-12-10T00:58:08.909960+00:00",
+      "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
       "local_collection_time_known": true,
       "source": "pv magazine Global",
       "source_class": "specialist_publisher",
@@ -2656,12 +2639,11 @@
       "source_role": "publisher_news_or_official_notice",
       "category": "Infrastructure & Investment",
       "coverage_themes": [
-        "Infrastructure & Investment",
-        "Power & Electricity"
+        "Infrastructure & Investment"
       ],
       "relevance_score": 30,
       "relevance_evidence": [
-        "grid investment"
+        "solar project"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2671,12 +2653,12 @@
         "impact_direction": "not_assessed",
         "event_stage": "not_classified",
         "market_channels_mentioned": [
-          "transport_and_logistics",
-          "investment_and_capacity"
+          "power"
         ],
         "geographies_mentioned": [],
         "quantities_quoted_from_headline": [
-          "$11.1 billion"
+          "$30 million",
+          "30 MW"
         ],
         "years_mentioned": [],
         "research_question": "Read the original source before choosing an event, market variable or implication.",
@@ -2685,16 +2667,16 @@
       },
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-09T12:27:16+00:00",
+      "observed_time_utc": "2026-12-11T08:00:00+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
+      "within_24h_on_own_time_basis": true,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 60
+      "queue": "specialist_publisher_24h",
+      "rank": 85
     }
   ],
   "definitions": {
