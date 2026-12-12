@@ -20,28 +20,26 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "fb1471518a34af8ed2b135bfe2e2ee1fded65f01",
-  "generated_utc": "2026-12-11T12:00:13.494840+00:00",
+  "snapshot_sha": "1119edeaa4e2d2a17757985539eff52cdce4d1e8",
+  "generated_utc": "2026-12-12T08:16:56.456516+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
-      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
-      "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027",
+      "title": "EU reforms electricity grid tariffs and connection rules",
+      "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
       "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
+      "original_primary_sector": "Geopolitics",
       "source": "pv magazine Global",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
       "domain": "www.pv-magazine.com",
-      "observed_time_utc": "2026-12-10T16:15:00+00:00",
-      "first_collector_observed_utc": "2026-12-10T19:51:33.627819+00:00",
+      "observed_time_utc": "2026-12-11T12:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 96,
-      "sector_signals": [
-        "material_capacity"
-      ],
+      "priority_score": 95,
+      "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -60,14 +58,21 @@
       "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 91,
+      "priority_score": 82,
       "sector_signals": [
         "sector_priority_2",
         "sector_priority_3"
       ],
       "agent": "power",
       "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "Data center boom could triple Texas electricity demand",
+          "url": "https://www.oilandgas360.com/data-center-boom-could-triple-texas-electricity-demand",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
     },
     {
       "title": "Finnish solar park starts building 30 MW/60 MWh battery",
@@ -83,7 +88,7 @@
       "first_collector_observed_utc": "2026-12-11T11:37:06.844140+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 78,
+      "priority_score": 69,
       "sector_signals": [
         "material_capacity"
       ],
@@ -92,8 +97,48 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Site survey work '99% completed' for Kazakhstan's nuclear plant",
-      "url": "https://www.world-nuclear-news.org/articles/site-survey-work-99-completed-for-kazakhstans-nuclear-plant",
+      "title": "European Energy completes $195m financing for Danish solar and BESS cluster",
+      "url": "https://www.power-technology.com/news/european-energy-financing-danish-solar-bess",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Power Technology",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "www.power-technology.com",
+      "observed_time_utc": "2026-12-11T10:13:14+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 62,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "China Solar Chiefs Propose Energy Storage as Engine for Growth",
+      "url": "https://www.energyconnects.com/news/renewables/2026/december/china-solar-chiefs-propose-energy-storage-as-engine-for-growth",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Energy Connects",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "www.energyconnects.com",
+      "observed_time_utc": "2026-12-11T02:37:34+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 56,
+      "sector_signals": [],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Westinghouse, Hyundai E&C sign Kozloduy contract extension",
+      "url": "https://www.world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
       "source": "World Nuclear News",
@@ -101,11 +146,33 @@
       "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
       "domain": "www.world-nuclear-news.org",
-      "observed_time_utc": "2026-12-10T12:19:25+00:00",
-      "first_collector_observed_utc": "2026-12-10T19:51:33.627819+00:00",
+      "observed_time_utc": "2026-12-11T13:01:48+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 66,
+      "priority_score": 47,
+      "sector_signals": [
+        "commercial_contract"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Can this battery tech compete with gas for data center power? — This Week in Cleantech",
+      "url": "https://www.renewableenergyworld.com/energy-storage/battery/can-this-battery-tech-compete-with-gas-for-data-center-power-this-week-in-cleantech",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Renewable Energy World",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "www.renewableenergyworld.com",
+      "observed_time_utc": "2026-12-11T16:42:04+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 45,
       "sector_signals": [
         "sector_priority_3"
       ],
@@ -114,11 +181,11 @@
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "publisher_dated_count": 4,
+  "publisher_dated_count": 7,
   "index_only_review": [
     {
-      "title": "Philippine News Agency. . Media tour of Philippine Nuclear Power Plant in Morong, Bataan on Thursday (Dec. 10, 2026). It is initiated by Alpas Pinas, a non-profit organization advocating for nuclear energy as a clean, affordable and reliable source of electricity, and the office of Pangasinan 2nd Di",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVpUQ0RxQ0dPaDN3RnZYaE1RZllOVWlzZ054SFpxaW9CandWZlgyVDBsQy15dEF5bHJxdHNqN3Zmck5objZKVVpFTVZ5bk1kamtjaHlYR1hEdUJkeUlET2EtZWdpRDNUOUU4NEFfZGY2aEFtbHpDSEJsekJsSEJ1MDBBVG1VdVpFNE5aWUVOV05jM1hENVZJMHlhX1E5RGZ4WVVZYkNyZWVLVnBvd21KRk11RDJkMzdjWXZnLW1UUTJ6eHJOSGRYZ1htSFh3Rlg0NG83QlNB?oc=5",
+      "title": "Group, lawmaker push for revival of Bataan nuclear plant By Hilda Austria MALASIQUI, Pangasinan – non-profit organization Alpas Pinas and Pangasinan 2nd District Rep. Mark Cojuangco are calling for the revival of the Philippine Nuclear Power Plant (PNPP) in Bataan and opposing the sale of the facili",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVlFuT1dIZHMyeUJRVGEwWndaQlA3NjdWQi1mZVFKZm90TjRmeWlLOVlrM21hQW5LME1rS3JtbnA0Y2p2em9qcmxjQnlidVJneHdQcmZzOFFhWXdzTTE0bF9ENWpPdmZGRXROVWFQSVhESWpPNlZmdEFBejFhU1dvODkyRmhIcHo0dmdiTTU5VC1mT25DNkdkNXNMRGVBX3pGNzJUY3pBX1FJTEp0RGExcWQzX3hvODhjc3h4dVVXc3J2R0l5ekV5YWFJUEgwZzJXTTZoUA?oc=5",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
       "source": "Google News RSS Search",
@@ -126,34 +193,14 @@
       "aggregator_publisher_hint_unverified": "Facebook",
       "origin": "global_discovery",
       "domain": "news.google.com",
-      "observed_time_utc": "2026-12-10T13:35:35+00:00",
-      "first_collector_observed_utc": "2026-12-10T20:47:39.059513+00:00",
+      "observed_time_utc": "2026-12-11T11:04:32+00:00",
+      "first_collector_observed_utc": "2026-12-11T11:59:44.273261+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 98,
+      "priority_score": 82,
       "sector_signals": [
         "sector_priority_3"
       ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Renewable energy news: Coal India, NLC India Renewables, Battery Storage Capacity in India - GreentechLead",
-      "url": "https://greentechlead.com/energy-news/renewable-energy-news-coal-india-nlc-india-renewables-battery-storage-capacity-in-india-57042",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "greentechlead.com",
-      "observed_time_utc": "2026-12-11T03:31:00+00:00",
-      "first_collector_observed_utc": "2026-12-11T03:42:03.979315+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 97,
-      "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -172,7 +219,7 @@
       "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 90,
+      "priority_score": 81,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -192,7 +239,7 @@
       "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 90,
+      "priority_score": 81,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -211,21 +258,47 @@
       ]
     },
     {
-      "title": "Renewable energy news: FP Lux European Battery Storage, GameChange Energy, Beebop - GreentechLead",
-      "url": "https://greentechlead.com/energy-news/renewable-energy-news-fp-lux-european-battery-storage-gamechange-energy-beebop-57044",
+      "title": "IAEA to assess damage at key substations after Zaporizhzhia nuclear plant outage",
+      "url": "http://www.bignewsnetwork.com/news/279498577/iaea-to-assess-damage-at-key-substations-after-zaporizhzhia-nuclear-plant-outage",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
       "origin": "global_discovery",
-      "domain": "greentechlead.com",
-      "observed_time_utc": "2026-12-11T03:31:00+00:00",
-      "first_collector_observed_utc": "2026-12-11T03:42:03.979315+00:00",
+      "domain": "www.bignewsnetwork.com",
+      "observed_time_utc": "2026-12-11T21:02:00+00:00",
+      "first_collector_observed_utc": "2026-12-11T21:12:51.458381+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 81,
-      "sector_signals": [],
+      "priority_score": 76,
+      "sector_signals": [
+        "supply_change",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection",
+      "url": "https://www.powermag.com/batch-zero-to-sixty-ercot-offers-ai-load-applicants-new-paths-to-interconnection",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.powermag.com",
+      "observed_time_utc": "2026-12-11T21:01:00+00:00",
+      "first_collector_observed_utc": "2026-12-11T21:12:51.458381+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 74,
+      "sector_signals": [
+        "sector_priority_1",
+        "sector_priority_3"
+      ],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -247,30 +320,29 @@
       "first_collector_observed_utc": "2026-12-11T11:37:33.597481+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 90,
+      "priority_score": 81,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Argonne Partners on $8.8 Million Project to Advance Recycled Nuclear Fuel Technologies",
-      "url": "https://finance.yahoo.com/energy/articles/argonne-partners-8-8-million-204600883.html",
+      "title": "Electrotechnical Paper Market in Australia Report 2026-2035: Transformers to Lead Growth as Renewable Energy and Grid Modernization Lift Demand for Insulation Papers",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420031/28124/en/electrotechnical-paper-market-in-australia-report-2026-2035-transformers-to-lead-growth-as-renewable-energy-and-grid-modernization-lift-demand-for-insulation-papers.html",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
       "source": "Press Release Feed",
       "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
       "origin": "company_announcement",
-      "domain": "finance.yahoo.com",
-      "observed_time_utc": "2026-12-10T20:46:00+00:00",
-      "first_collector_observed_utc": "2026-12-11T11:37:33.597481+00:00",
+      "domain": "www.globenewswire.com",
+      "observed_time_utc": "2026-12-11T15:07:00+00:00",
+      "first_collector_observed_utc": "2026-12-12T08:16:31.252781+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 71,
+      "priority_score": 55,
       "sector_signals": [
-        "material_capacity",
-        "sector_priority_3"
+        "sector_priority_2"
       ],
       "agent": "power",
       "source_facts_verified": false,
@@ -282,74 +354,74 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-10T17:00:00+00:00",
-      "publication_age_hours": 19.0,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T14:07:04+00:00",
+      "publication_age_hours": 18.2,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-10T19:39:37+00:00",
-      "publication_age_hours": 16.3,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T16:42:04+00:00",
+      "publication_age_hours": 15.6,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-11T08:07:20+00:00",
-      "publication_age_hours": 3.9,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T14:37:08+00:00",
+      "publication_age_hours": 17.7,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-11T11:30:00+00:00",
-      "publication_age_hours": 0.5,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-12T08:00:00+00:00",
+      "publication_age_hours": 0.3,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-10T15:13:59+00:00",
-      "publication_age_hours": 20.8,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T16:27:31+00:00",
+      "publication_age_hours": 15.8,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-11T04:57:55+00:00",
-      "publication_age_hours": 7.0,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-12T04:51:57+00:00",
+      "publication_age_hours": 3.4,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-10T06:00:00+00:00",
-      "publication_age_hours": 30.0,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T12:36:10+00:00",
+      "publication_age_hours": 19.7,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-11T11:30:00+00:00",
-      "publication_age_hours": 0.5,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-11T23:00:00+00:00",
+      "publication_age_hours": 9.3,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
-      "newest_feed_published_utc": "2026-12-11T08:25:50+00:00",
-      "publication_age_hours": 3.6,
-      "last_success_utc": "2026-12-11T11:37:06.844140+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-12T00:24:40+00:00",
+      "publication_age_hours": 7.9,
+      "last_success_utc": "2026-12-12T08:16:07.042288+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -389,7 +461,7 @@
   },
   "discovery_topic_health": {
     "power_markets": {
-      "last_attempt_utc": "2026-12-02T08:04:47.793517+00:00",
+      "last_attempt_utc": "2026-12-12T08:16:09.387386+00:00",
       "last_success_utc": null,
       "hours_since_success": null,
       "state": "attempted_no_success"
@@ -397,7 +469,7 @@
     "data_centers": {
       "last_attempt_utc": "2026-12-08T05:09:52.032309+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 545.7,
+      "hours_since_success": 565.9,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
@@ -407,15 +479,15 @@
       "state": "attempted_no_success"
     }
   },
-  "global_discovery_cooldown_until_utc": "2026-12-11T23:37:08.363348+00:00",
-  "sector_leads_examined": 906,
+  "global_discovery_cooldown_until_utc": "2026-12-12T20:16:09.387386+00:00",
+  "sector_leads_examined": 866,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 154,
-    "outside_research_window": 679,
-    "insufficient_origin_evidence": 8,
-    "editorial_review_required": 15
+    "below_materiality_threshold": 89,
+    "outside_research_window": 733,
+    "insufficient_origin_evidence": 7,
+    "editorial_review_required": 8
   },
-  "potential_same_event_duplicates": 0,
+  "potential_same_event_duplicates": 1,
   "gaps": [],
   "model_used": false,
   "summaries_written": 0,
