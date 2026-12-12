@@ -1,59 +1,57 @@
 # EnergyBrew free-source reconciliation (editorial review only)
 
-Generated: 2026-12-11T11:37:36.929348+00:00
+Generated: 2026-12-12T08:16:35.233707+00:00
 **This is not proof of complete news coverage or publisher publication time.**
 
-Publisher-dated direct RSS links (24h): **43**
-GDELT index-first-seen distinct URLs (24h): **133**
+Publisher-dated direct RSS links (24h): **41**
+GDELT index-first-seen distinct URLs (24h): **99**
 GDELT original publisher dates verified: **0**
-Additional GDELT links suppressed as possible same-event copies in review: **4**
+Additional GDELT links suppressed as possible same-event copies in review: **2**
 
 ## Potential direct-feed gaps requiring verification
 
-1. [Renewable energy news: Coal India, NLC India Renewables, Battery Storage Capacity in India - GreentechLead](https://greentechlead.com/energy-news/renewable-energy-news-coal-india-nlc-india-renewables-battery-storage-capacity-in-india-57042) — Power & Electricity | greentechlead.com (GDELT index-only timestamp; unverified)
-2. [Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms) — Oil & Energy | economictimes.indiatimes.com (GDELT index-only timestamp; unverified)
-3. [India to diversify crude oil imports in 2027 as demand set to rise: S&P Global](https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms) — Oil & Energy | timesofindia.indiatimes.com (GDELT index-only timestamp; unverified)
-4. [Crude Oil Slips As Investors Weigh Hormuz Attacks Against U.S. Protection Claims](https://www.rttnews.com/3722345/crude-oil-slips-as-investors-weigh-hormuz-attacks-against-u-s-protection-claims.aspx) — Geopolitics | www.rttnews.com (GDELT index-only timestamp; unverified)
-5. [US blockade prevents Iran from exporting oil by sea, cuts over USD 35 billion in revenue: CENTCOM chief](http://www.mainemirror.com/news/279495728/us-blockade-prevents-iran-from-exporting-oil-by-sea-cuts-over-usd-35-billion-in-revenue-centcom-chief) — Geopolitics | www.mainemirror.com (GDELT index-only timestamp; unverified)
-6. [Oil prices were flat as investors weighed the risks of an Israel-Hamas war](https://www.digbycourier.ca/oil-prices-were-flat-as-investors-weighed-the-risks-of-an-israel-hamas-war) — Geopolitics | www.digbycourier.ca (GDELT index-only timestamp; unverified)
-7. [DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind](https://www.northernnews.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it) — Power & Electricity | www.northernnews.ca (GDELT index-only timestamp; unverified)
-8. [Renewable energy news: FP Lux European Battery Storage, GameChange Energy, Beebop - GreentechLead](https://greentechlead.com/energy-news/renewable-energy-news-fp-lux-european-battery-storage-gamechange-energy-beebop-57044) — Power & Electricity | greentechlead.com (GDELT index-only timestamp; unverified)
-9. [ADNOC Drilling secures five-year, $800 million contract for oilfield services](https://www.worldoil.com/news/2025/6/30/adnoc-drilling-secures-five-year-800-million-contract-for-oilfield-services) — Oil & Energy | www.worldoil.com (GDELT index-only timestamp; unverified)
-10. [Vassiliko LNG vessel costing €12,500 per day](https://cyprus-mail.com/2026/12/10/vassiliko-lng-vessel-costing-e12500-per-day) — LNG | cyprus-mail.com (GDELT index-only timestamp; unverified)
-11. ['Are we getting a fair share?' Critics question the benefits of natural gas in B.C.   Daily Hive   Urbanized](https://dailyhive.com/vancouver/economists-letter-bc-conservatives-natural-gas-royalties) — Natural Gas | dailyhive.com (GDELT index-only timestamp; unverified)
-12. [Comstock, SOCAR advance $1.65-billion Haynesville partnership with framework agreement](https://www.worldoil.com/news/2026/9/28/comstock-socar-advance-1-65-billion-haynesville-partnership-with-framework-agreement) — Natural Gas | www.worldoil.com (GDELT index-only timestamp; unverified)
-13. [Golden Pass e parole in cucina   Masterchef alza l’asticella della sfida](https://www.zazoom.it/2026-12-11/golden-pass-e-parole-in-cucina-masterchef-alza-lasticella-della-sfida/20043025) — LNG | www.zazoom.it (GDELT index-only timestamp; unverified)
-14. [Why Iran Is Struggling To Heat Homes Despite Holding The World’s Second-Largest Gas Reserves - Analysis - Eurasia Review](https://www.eurasiareview.com/11122026-why-iran-is-struggling-to-heat-homes-despite-holding-the-worlds-second-largest-gas-reserves-analysis) — Natural Gas | www.eurasiareview.com (GDELT index-only timestamp; unverified)
+1. [Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms) — Oil & Energy | economictimes.indiatimes.com (GDELT index-only timestamp; unverified)
+2. [India to diversify crude oil imports in 2027 as demand set to rise: S&P Global](https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms) — Oil & Energy | timesofindia.indiatimes.com (GDELT index-only timestamp; unverified)
+3. [Crude Oil Rates Drop Sharply, What About Petrol and Diesel Prices?](https://www.sakshipost.com/news/telangana/crude-oil-rates-drop-sharply-what-about-petrol-and-diesel-prices-484020) — Oil & Energy | www.sakshipost.com (GDELT index-only timestamp; unverified)
+4. [Four Killed in Kyiv Car Blast, Russian Strikes Hit Ukraine Power Grid](https://english.aawsat.com/world/5351558-four-killed-kyiv-car-blast-russian-strikes-hit-ukraine-power-grid) — Geopolitics | english.aawsat.com (GDELT index-only timestamp; unverified)
+5. [DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind](https://www.northernnews.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it) — Power & Electricity | www.northernnews.ca (GDELT index-only timestamp; unverified)
+6. [Hormuz crisis deepens: US redirects 170 ships as Iran blockade continues, traffic down 80%](https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736) — Geopolitics | gulfnews.com (GDELT index-only timestamp; unverified)
+7. [U.S. Blockade Cuts Iran’s Oil Revenue as Hormuz Risks Mount   EconoTimes](https://econotimes.com/U-S-Blockade-Cuts-Iran-s-Oil-Revenue-as-Hormuz-Risks-Mount-1785788) — Geopolitics | econotimes.com (GDELT index-only timestamp; unverified)
+8. [Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection](https://www.powermag.com/batch-zero-to-sixty-ercot-offers-ai-load-applicants-new-paths-to-interconnection) — Power & Electricity | www.powermag.com (GDELT index-only timestamp; unverified)
+9. [IAEA to assess damage at key substations after Zaporizhzhia nuclear plant outage](http://www.bignewsnetwork.com/news/279498577/iaea-to-assess-damage-at-key-substations-after-zaporizhzhia-nuclear-plant-outage) — Power & Electricity | www.bignewsnetwork.com (GDELT index-only timestamp; unverified)
+10. [Golden Pass e parole in cucina   Masterchef alza l’asticella della sfida](https://www.zazoom.it/2026-12-11/golden-pass-e-parole-in-cucina-masterchef-alza-lasticella-della-sfida/20043025) — LNG | www.zazoom.it (GDELT index-only timestamp; unverified)
+11. [Kazakhstan: Upgrading refineries, developing gas reserves - Shafaqna English   International Shia News & Fatwas](https://en.shafaqna.com/498187/kazakhstan-upgrading-refineries-developing-gas-reserves) — Natural Gas | en.shafaqna.com (GDELT index-only timestamp; unverified)
+12. [Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana](https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana) — Natural Gas | www.powermag.com (GDELT index-only timestamp; unverified)
 
 ## Direct publisher-dated counts by beat
 
 | Beat | Direct RSS | GDELT index |
 |---|---:|---:|
-| Natural Gas | 2 | 6 |
-| LNG | 3 | 2 |
-| Power & Electricity | 20 | 51 |
-| Oil & Energy | 14 | 58 |
-| Infrastructure & Investment | 1 | 1 |
-| Geopolitics | 3 | 15 |
+| Natural Gas | 0 | 2 |
+| LNG | 3 | 1 |
+| Power & Electricity | 17 | 42 |
+| Oil & Energy | 16 | 32 |
+| Infrastructure & Investment | 1 | 0 |
+| Geopolitics | 4 | 22 |
 
 ## Feed liveness
 
 | Feed | Publisher links (24h) | Latest item age (h) | Consecutive failures | Activity |
 |---|---:|---:|---:|---|
-| Carbon Brief | 0 | 29.6 | 0 | recent_publisher_activity |
-| CleanTechnica | 0 | 6.7 | 0 | recent_publisher_activity |
-| EIA Today in Energy | 0 | 45.6 | 0 | recent_publisher_activity |
-| Offshore Technology | 0 | 4.4 | 0 | recent_publisher_activity |
-| Renewable Energy World | 0 | 16.0 | 0 | recent_publisher_activity |
-| Energy Connects | 1 | 3.2 | 0 | recent_publisher_activity |
-| Oil & Gas 360 | 1 | 16.7 | 0 | recent_publisher_activity |
-| Utility Dive News | 1 | 18.6 | 0 | recent_publisher_activity |
-| Power Technology | 2 | 3.5 | 0 | recent_publisher_activity |
-| gCaptain Maritime | 4 | 15.0 | 0 | recent_publisher_activity |
-| World Nuclear News | 5 | 20.4 | 0 | recent_publisher_activity |
-| Baird Maritime | 7 | 0.8 | 0 | recent_publisher_activity |
-| pv magazine Global | 9 | 0.1 | 0 | recent_publisher_activity |
-| OilPrice.com News | 13 | 0.1 | 0 | recent_publisher_activity |
+| CleanTechnica | 0 | 3.4 | 0 | recent_publisher_activity |
+| EIA Today in Energy | 0 | 66.3 | 0 | recent_publisher_activity |
+| Offshore Technology | 0 | 19.7 | 0 | recent_publisher_activity |
+| Utility Dive News | 0 | 18.2 | 0 | recent_publisher_activity |
+| Carbon Brief | 1 | 19.7 | 0 | recent_publisher_activity |
+| Renewable Energy World | 1 | 15.6 | 0 | recent_publisher_activity |
+| Baird Maritime | 2 | ? | 0 | publisher_item_date_unknown |
+| Energy Connects | 2 | 7.9 | 0 | recent_publisher_activity |
+| Oil & Gas 360 | 3 | 10.8 | 0 | recent_publisher_activity |
+| Power Technology | 3 | 17.7 | 0 | recent_publisher_activity |
+| World Nuclear News | 3 | 15.8 | 0 | recent_publisher_activity |
+| gCaptain Maritime | 3 | 9.8 | 0 | recent_publisher_activity |
+| pv magazine Global | 8 | 0.3 | 0 | recent_publisher_activity |
+| OilPrice.com News | 15 | 9.3 | 0 | recent_publisher_activity |
 
 ## Interpretation
 
