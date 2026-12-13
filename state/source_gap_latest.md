@@ -1,56 +1,56 @@
 # EnergyBrew free-source reconciliation (editorial review only)
 
-Generated: 2026-12-13T02:05:27.315185+00:00
+Generated: 2026-12-13T19:14:35.988848+00:00
 **This is not proof of complete news coverage or publisher publication time.**
 
-Publisher-dated direct RSS links (24h): **5**
-GDELT index-first-seen distinct URLs (24h): **52**
+Publisher-dated direct RSS links (24h): **4**
+GDELT index-first-seen distinct URLs (24h): **47**
 GDELT original publisher dates verified: **0**
 Additional GDELT links suppressed as possible same-event copies in review: **0**
 
 ## Potential direct-feed gaps requiring verification
 
-1. [Crude Oil Rates Drop Sharply, What About Petrol and Diesel Prices?](https://www.sakshipost.com/news/telangana/crude-oil-rates-drop-sharply-what-about-petrol-and-diesel-prices-484020) — Oil & Energy | www.sakshipost.com (GDELT index-only timestamp; unverified)
-2. [IRGC: Supertanker that struck mine overnight was carrying over 2 million barrels of crude oil](https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835) — Oil & Energy | en.apa.az (GDELT index-only timestamp; unverified)
-3. [IEA says Ukraine drone strikes cut Russian oil output sharply](http://www.britainnews.net/news/279498373/iea-says-ukraine-drone-strikes-cut-russian-oil-output-sharply) — Geopolitics | www.britainnews.net (GDELT index-only timestamp; unverified)
-4. [Hoping for better times: Oil falls to lowest since Aug as US House votes to curb Iran war](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war) — Geopolitics | www.thestar.com.my (GDELT index-only timestamp; unverified)
-5. [Oil prices fall as new Israeli government eases risk of unilateral Iran attack](https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000) — Geopolitics | www.haaretz.com (GDELT index-only timestamp; unverified)
-6. [Accelerating the Energy Transition, IMIP Develops Large-Scale Solar Power Plant in Southeast Asia](https://www.azocleantech.com/news.aspx?newsID=36946) — Power & Electricity | www.azocleantech.com (GDELT index-only timestamp; unverified)
-7. [Oil prices drop to lowest level in months](https://www.omanobserver.om/article/1201015/business/markets/oil-prices-drop-to-lowest-level-in-months) — Oil & Energy | www.omanobserver.om (GDELT index-only timestamp; unverified)
-8. [Amundi Global Data Center ETF (IE000GA7JQV8): Warum der Rechenzentren-ETF fällt und welche Chancen 2027 bietet](https://www.finanzen.net/nachricht/etf/rechenzentren-etf-milliardeninvestitionen-trotz-ki-kurssturz-welche-chancen-bietet-der-amundi-data-center-etf-fuer-2027-00-16114743) — Power & Electricity | www.finanzen.net (GDELT index-only timestamp; unverified)
-9. [Dyer County commissioners to vote on proposed data center zoning regulations Monday](https://www.fox13memphis.com/news/dyer-county-commissioners-to-vote-on-proposed-data-center-zoning-regulations-monday/article_6f79cb9d-5b55-4d07-92f1-c26d67431244.html) — Power & Electricity | www.fox13memphis.com (GDELT index-only timestamp; unverified)
-10. [Energy Transfer Equity Aktie: Kurs, Chart, Kursziel & News](https://www.boerse-express.com/boerse/aktie/energy-transfer-equity) — Infrastructure & Investment | www.boerse-express.com (GDELT index-only timestamp; unverified)
-11. [Energy Transfer Equity Aktie: Sanierungsplan fürs Leck landet vor Gericht](https://www.boerse-express.com/news/articles/energy-transfer-equity-aktie-sanierungsplan-fuers-leck-landet-vor-gericht-971236) — Infrastructure & Investment | www.boerse-express.com (GDELT index-only timestamp; unverified)
+1. [WTI Crude Oil Breaks Key Support as Selling Accelerates](https://www.dailyforex.com/forex-technical-analysis/2026/12/14th-to-19th-crudeoil-forex-forecast/252753) — Oil & Energy | www.dailyforex.com (GDELT index-only timestamp; unverified)
+2. [Oman Oil Spill Threatens Tourism, Travel and Red Sea Cruises](https://eturbonews.com/oman-oil-spill-tourism-red-sea-cruise-travel) — Geopolitics | eturbonews.com (GDELT index-only timestamp; unverified)
+3. [Iran war fuel shock could hurt airlines into 2028, IATA warns](http://www.bruneinews.net/news/279491325/iran-war-fuel-shock-could-hurt-airlines-into-2028-iata-warns) — Geopolitics | www.bruneinews.net (GDELT index-only timestamp; unverified)
+4. [Why the US War in Iran Was Doomed From the Start – Investment Watch Blog](https://www.investmentwatchblog.com/why-the-us-war-in-iran-was-doomed-from-the-start) — Geopolitics | www.investmentwatchblog.com (GDELT index-only timestamp; unverified)
+5. [From $50 bn trade to nuclear energy: After 11 years, PM Modi's Canada visit delivers 20 outcomes to rebuild ties](https://timesofindia.indiatimes.com/business/india-business/from-70-bn-trade-to-nuclear-energy-after-11-yrs-pm-modis-canada-visit-delivers-20-outcomes-to-rebuild-ties/articleshow/136692635.cms) — Power & Electricity | timesofindia.indiatimes.com (GDELT index-only timestamp; unverified)
+6. [Japan is set to turn on water from the Fukushima nuclear power plant on August 24](https://www.digbycourier.ca/japan-is-set-to-turn-on-water-from-the-fukushima-nuclear-power-plant-on-august-24) — Power & Electricity | www.digbycourier.ca (GDELT index-only timestamp; unverified)
+7. [Nuclear New Hampshire: Old fears, novel ambitions and renewed warnings stir with plans for new atomic power generation](https://www.gloucestertimes.com/news/new_england/nuclear-new-hampshire-old-fears-novel-ambitions-and-renewed-warnings-stir-with-plans-for-new/article_8ce94ee4-d8c5-508b-9434-4da663f83d0d.html) — Power & Electricity | www.gloucestertimes.com (GDELT index-only timestamp; unverified)
+8. [China's oil demand slowdown could reshape global crude prices, supply and major oil exporters](https://www.hindustantimes.com/world-news/chinas-oil-demand-slowdown-could-reshape-global-crude-prices-supply-and-major-oil-exporters-101797166899717.html) — Oil & Energy | www.hindustantimes.com (GDELT index-only timestamp; unverified)
+9. [ADNOC Drilling enters offshore Kuwait with two jackup rig contracts from KOC](https://www.worldoil.com/news/2026/11/9/adnoc-drilling-enters-offshore-kuwait-with-two-jackup-rig-contracts-from-koc) — Oil & Energy | www.worldoil.com (GDELT index-only timestamp; unverified)
+10. [Oman LNG eyes 300 MW clean power partnership to produce greener LNG](https://www.omanobserver.om/article/1201087/business/energy/oman-lng-eyes-300-mw-clean-power-partnership-to-produce-greener-lng) — LNG | www.omanobserver.om (GDELT index-only timestamp; unverified)
+11. [Shale gas in context - opportunity or risk? - The Nordic Page](https://www.tnp.no/norway/comment/3830-shale-gas-in-context-opportunity-or-riskij) — Natural Gas | www.tnp.no (GDELT index-only timestamp; unverified)
 
 ## Direct publisher-dated counts by beat
 
 | Beat | Direct RSS | GDELT index |
 |---|---:|---:|
-| Natural Gas | 0 | 0 |
-| LNG | 0 | 0 |
-| Power & Electricity | 4 | 18 |
-| Oil & Energy | 1 | 12 |
-| Infrastructure & Investment | 0 | 2 |
-| Geopolitics | 0 | 20 |
+| Natural Gas | 0 | 1 |
+| LNG | 1 | 1 |
+| Power & Electricity | 2 | 26 |
+| Oil & Energy | 1 | 14 |
+| Infrastructure & Investment | 0 | 0 |
+| Geopolitics | 0 | 5 |
 
 ## Feed liveness
 
 | Feed | Publisher links (24h) | Latest item age (h) | Consecutive failures | Activity |
 |---|---:|---:|---:|---|
 | Baird Maritime | 0 | ? | 0 | publisher_item_date_unknown |
-| Carbon Brief | 0 | 37.5 | 0 | recent_publisher_activity |
-| EIA Today in Energy | 0 | 84.1 | 0 | recent_publisher_activity |
-| Energy Connects | 0 | 25.7 | 0 | recent_publisher_activity |
-| Offshore Technology | 0 | 37.6 | 0 | recent_publisher_activity |
-| Oil & Gas 360 | 0 | 28.6 | 0 | recent_publisher_activity |
-| OilPrice.com News | 0 | 2.1 | 0 | recent_publisher_activity |
-| Power Technology | 0 | 35.5 | 0 | recent_publisher_activity |
-| Renewable Energy World | 0 | 33.4 | 0 | recent_publisher_activity |
-| Utility Dive News | 0 | 36.0 | 0 | recent_publisher_activity |
-| World Nuclear News | 0 | 33.6 | 0 | recent_publisher_activity |
-| gCaptain Maritime | 1 | 0.5 | 0 | recent_publisher_activity |
-| CleanTechnica | 2 | 1.5 | 0 | recent_publisher_activity |
-| pv magazine Global | 2 | 16.1 | 0 | recent_publisher_activity |
+| Carbon Brief | 0 | 54.6 | 0 | recent_publisher_activity |
+| EIA Today in Energy | 0 | 101.2 | 0 | recent_publisher_activity |
+| Energy Connects | 0 | 11.2 | 0 | recent_publisher_activity |
+| Offshore Technology | 0 | 54.7 | 0 | recent_publisher_activity |
+| Oil & Gas 360 | 0 | 45.7 | 0 | recent_publisher_activity |
+| Power Technology | 0 | 52.6 | 0 | recent_publisher_activity |
+| Renewable Energy World | 0 | 50.5 | 0 | recent_publisher_activity |
+| Utility Dive News | 0 | 53.1 | 0 | recent_publisher_activity |
+| World Nuclear News | 0 | 50.8 | 0 | recent_publisher_activity |
+| pv magazine Global | 0 | 33.2 | 0 | recent_publisher_activity |
+| CleanTechnica | 1 | 2.5 | 0 | recent_publisher_activity |
+| OilPrice.com News | 1 | 3.2 | 0 | recent_publisher_activity |
+| gCaptain Maritime | 2 | 0.7 | 0 | recent_publisher_activity |
 
 ## Interpretation
 

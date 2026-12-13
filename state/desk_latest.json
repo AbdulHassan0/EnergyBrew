@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-13T02:05:23.488626+00:00",
+  "generated_utc": "2026-12-13T19:14:31.107535+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1241,
+  "unique_relevant_urls_7d": 1250,
   "selected_research_links": 32,
   "unique_domains_in_selection": 18,
   "queue_counts": {
-    "older_official_context": 234,
-    "discovery_unverified": 863,
-    "company_release_unverified": 139,
-    "specialist_publisher_24h": 5
+    "older_official_context": 238,
+    "discovery_unverified": 869,
+    "specialist_publisher_24h": 4,
+    "company_release_unverified": 139
   },
   "selected_category_counts": {
     "Natural Gas": 1,
@@ -176,45 +176,34 @@
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
-    },
-    {
-      "title": "Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms",
-      "category": "Oil & Energy",
-      "source_time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "market_price_claim",
-        "market_channels_mentioned": [
-          "crude_oil"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Which benchmark, delivery period and independently sourced price observations apply?",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
     }
   ],
   "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 5,
+  "publisher_timestamped_specialist_24h": 4,
   "system_operator_primary_24h": 0,
   "likely_same_event_links_suppressed": 2,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 230,
+  "held_from_main_storylist_count": 229,
   "held_from_main_reason_counts": {
-    "speculative_geopolitical_headline": 2,
-    "energy_market_exposure_inferred": 101,
-    "translation_and_source_review": 106,
+    "speculative_geopolitical_headline": 4,
+    "energy_market_exposure_inferred": 95,
+    "translation_and_source_review": 110,
     "low_commercial_impact": 24
   },
   "held_research_review_links": [
+    {
+      "title": "Iran war fuel shock could hurt airlines into 2028, IATA warns",
+      "url": "http://www.bruneinews.net/news/279491325/iran-war-fuel-shock-could-hurt-airlines-into-2028-iata-warns",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-13T16:16:00+00:00",
+      "hold_reasons": [
+        "speculative_geopolitical_headline"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
     {
       "title": "API’s Sommers warns U.S. diesel export ban could worsen fuel shortage",
       "url": "https://www.worldoil.com/news/2026/9/24/api-s-sommers-warns-u-s-diesel-export-ban-could-worsen-fuel-shortage",
@@ -252,30 +241,6 @@
       "editorial_status": "held_out_of_main_research_shortlist"
     },
     {
-      "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
-      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
-      "source": "GDELT DOC 2.0",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-06T16:00:00+00:00",
-      "hold_reasons": [
-        "translation_and_source_review"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "होर्मुज में क्रूड ऑयल ट्रांसफर करने के दौरान पांच तेल टैंकरों में धमाका, ईरान का दावा- गलत रास्ते पर जा रहे थे जहाज - explosions occur on five tankers in the strait of hormuz iran claims the incident happened during the transfer of crude oil",
-      "url": "https://www.jagran.com/world/middle-east-explosions-occur-on-five-tankers-in-the-strait-of-hormuz-iran-claims-the-incident-happened-during-the-transfer-of-crude-oil-40459375.html",
-      "source": "GDELT GAL RSS",
-      "category": "Oil & Energy",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-06T04:01:00+00:00",
-      "hold_reasons": [
-        "translation_and_source_review"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
       "title": "EIA: Brent to average $85/bbl in 2027 as global oil inventories build | Peak Oil News and Message Boards",
       "url": "https://peakoil.com/production/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build",
       "source": "GDELT GAL RSS",
@@ -284,6 +249,30 @@
       "observed_time_utc": "2026-12-08T23:32:00+00:00",
       "hold_reasons": [
         "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Why the US War in Iran Was Doomed From the Start – Investment Watch Blog",
+      "url": "https://www.investmentwatchblog.com/why-the-us-war-in-iran-was-doomed-from-the-start",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-13T19:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+      "url": "https://www.rnz.co.nz/news/world/3193978/ukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-13T19:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
     },
@@ -490,39 +479,51 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Ukraine: Russian strikes on buses kill 25 in Zaporizhzhia, car bomb kills general in Kyiv - i24NEWS",
-      "url": "https://www.i24news.tv/en/news/international/ukraine-russia-war/artc-ukraine-russian-strikes-on-buses-kill-25-in-zaporizhzhia-car-bomb-kills-general-in-kyiv",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-11T21:02:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-13T02:05:23.488626+00:00",
+    "generated_utc": "2026-12-13T19:14:31.107535+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
     "primary_publisher_dated": [
       {
-        "title": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns",
-        "headline_word_count": 16,
+        "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+        "headline_word_count": 13,
         "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns",
-        "domain": "www.oilandgas360.com",
-        "category": "Geopolitics",
-        "source": "Oil & Gas 360",
+        "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
+        "domain": "cleantechnica.com",
+        "category": "Power & Electricity",
+        "source": "CleanTechnica",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-11T20:30:04+00:00",
-        "priority_score": 84,
+        "observed_time_utc": "2026-12-13T12:06:25+00:00",
+        "priority_score": 57,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+        "headline_word_count": 10,
+        "headline_needs_condensing": false,
+        "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel",
+        "domain": "gcaptain.com",
+        "category": "LNG",
+        "source": "gCaptain Maritime",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-13T18:30:24+00:00",
+        "priority_score": 51,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -535,39 +536,36 @@
         "related_reports": []
       }
     ],
-    "primary_count": 1,
+    "primary_count": 2,
     "primary_beats": {
       "Natural Gas": 0,
-      "LNG": 0,
-      "Power & Electricity": 0,
+      "LNG": 1,
+      "Power & Electricity": 1,
       "Oil & Energy": 0,
       "Infrastructure & Investment": 0,
-      "Geopolitics": 1
+      "Geopolitics": 0
     },
     "primary_missing_beats": [
       "Natural Gas",
-      "LNG",
-      "Power & Electricity",
       "Oil & Energy",
-      "Infrastructure & Investment"
+      "Infrastructure & Investment",
+      "Geopolitics"
     ],
     "discovery_index_only_review": [
       {
-        "title": "IRGC: Supertanker that struck mine overnight was carrying over 2 million barrels of crude oil",
-        "headline_word_count": 15,
+        "title": "WTI Crude Oil Breaks Key Support as Selling Accelerates",
+        "headline_word_count": 9,
         "headline_needs_condensing": false,
-        "url": "https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835",
-        "domain": "en.apa.az",
+        "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/14th-to-19th-crudeoil-forex-forecast/252753",
+        "domain": "www.dailyforex.com",
         "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-12T10:31:00+00:00",
-        "priority_score": 104,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
+        "observed_time_utc": "2026-12-13T17:01:00+00:00",
+        "priority_score": 100,
+        "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -579,18 +577,42 @@
         "related_reports": []
       },
       {
-        "title": "Crude Oil Rates Drop Sharply, What About Petrol and Diesel Prices?",
-        "headline_word_count": 11,
+        "title": "Oman Oil Spill Threatens Tourism, Travel and Red Sea Cruises",
+        "headline_word_count": 10,
         "headline_needs_condensing": false,
-        "url": "https://www.sakshipost.com/news/telangana/crude-oil-rates-drop-sharply-what-about-petrol-and-diesel-prices-484020",
-        "domain": "www.sakshipost.com",
+        "url": "https://eturbonews.com/oman-oil-spill-tourism-red-sea-cruise-travel",
+        "domain": "eturbonews.com",
+        "category": "Geopolitics",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-13T02:16:00+00:00",
+        "priority_score": 84,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "China's oil demand slowdown could reshape global crude prices, supply and major oil exporters",
+        "headline_word_count": 14,
+        "headline_needs_condensing": false,
+        "url": "https://www.hindustantimes.com/world-news/chinas-oil-demand-slowdown-could-reshape-global-crude-prices-supply-and-major-oil-exporters-101797166899717.html",
+        "domain": "www.hindustantimes.com",
         "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-12T08:01:00+00:00",
-        "priority_score": 99,
+        "observed_time_utc": "2026-12-13T16:16:00+00:00",
+        "priority_score": 62,
         "explicit_market_signals": [
           "commodity_price"
         ],
@@ -605,19 +627,21 @@
         "related_reports": []
       },
       {
-        "title": "Oil prices fall as new Israeli government eases risk of unilateral Iran attack",
-        "headline_word_count": 13,
+        "title": "Oman LNG eyes 300 MW clean power partnership to produce greener LNG",
+        "headline_word_count": 12,
         "headline_needs_condensing": false,
-        "url": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
-        "domain": "www.haaretz.com",
-        "category": "Geopolitics",
+        "url": "https://www.omanobserver.om/article/1201087/business/energy/oman-lng-eyes-300-mw-clean-power-partnership-to-produce-greener-lng",
+        "domain": "www.omanobserver.om",
+        "category": "LNG",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-12T11:02:00+00:00",
-        "priority_score": 84,
-        "explicit_market_signals": [],
+        "observed_time_utc": "2026-12-13T19:01:00+00:00",
+        "priority_score": 55,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -629,42 +653,42 @@
         "related_reports": []
       },
       {
-        "title": "Hoping for better times: Oil falls to lowest since Aug as US House votes to curb Iran war",
-        "headline_word_count": 18,
+        "title": "From $50 bn trade to nuclear energy: After 11 years, PM Modi's Canada visit delivers 20 outcomes to rebuild ties",
+        "headline_word_count": 20,
         "headline_needs_condensing": true,
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war",
-        "domain": "www.thestar.com.my",
-        "category": "Geopolitics",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-12T10:31:00+00:00",
-        "priority_score": 84,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Accelerating the Energy Transition, IMIP Develops Large-Scale Solar Power Plant in Southeast Asia",
-        "headline_word_count": 13,
-        "headline_needs_condensing": false,
-        "url": "https://www.azocleantech.com/news.aspx?newsID=36946",
-        "domain": "www.azocleantech.com",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/from-70-bn-trade-to-nuclear-energy-after-11-yrs-pm-modis-canada-visit-delivers-20-outcomes-to-rebuild-ties/articleshow/136692635.cms",
+        "domain": "timesofindia.indiatimes.com",
         "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-12T10:31:00+00:00",
-        "priority_score": 78,
+        "observed_time_utc": "2026-12-13T02:46:00+00:00",
+        "priority_score": 54,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Japan is set to turn on water from the Fukushima nuclear power plant on August 24",
+        "headline_word_count": 16,
+        "headline_needs_condensing": false,
+        "url": "https://www.digbycourier.ca/japan-is-set-to-turn-on-water-from-the-fukushima-nuclear-power-plant-on-august-24",
+        "domain": "www.digbycourier.ca",
+        "category": "Power & Electricity",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-13T02:46:00+00:00",
+        "priority_score": 51,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -681,10 +705,9 @@
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 1129,
-      "not_eligible_for_primary_or_review": 3,
-      "below_materiality_threshold": 72,
-      "editorial_risk_flags": 27
+      "older_than_focus_window": 1177,
+      "editorial_risk_flags": 6,
+      "below_materiality_threshold": 57
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1430,6 +1453,57 @@
       "rank": 117
     },
     {
+      "title": "WTI Crude Oil Breaks Key Support as Selling Accelerates",
+      "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/14th-to-19th-crudeoil-forex-forecast/252753",
+      "domain": "www.dailyforex.com",
+      "first_collector_observed_utc": "2026-12-13T17:04:18.816882+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Oil & Energy",
+      "coverage_themes": [
+        "Oil & Energy"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "crude",
+        "crude oil",
+        "oil",
+        "wti"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "crude_oil"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-13T17:01:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
+    },
+    {
       "title": "IRGC: Supertanker that struck mine overnight was carrying over 2 million barrels of crude oil",
       "url": "https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835",
       "domain": "en.apa.az",
@@ -1472,7 +1546,7 @@
       "observed_time_utc": "2026-12-12T10:31:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -1523,7 +1597,7 @@
       "observed_time_utc": "2026-12-12T08:01:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -1568,57 +1642,6 @@
           "2027"
         ],
         "research_question": "What data release, period, baseline, units and revisions support the change?",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-11T11:32:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 112
-    },
-    {
-      "title": "Oil prices: Brent crude falls below $85/bbl for first time since August - The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms",
-      "domain": "economictimes.indiatimes.com",
-      "first_collector_observed_utc": "2026-12-11T11:37:32.347472+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_or_research_news_link",
-      "category": "Oil & Energy",
-      "coverage_themes": [
-        "Oil & Energy"
-      ],
-      "relevance_score": 100,
-      "relevance_evidence": [
-        "brent",
-        "crude",
-        "oil",
-        "oil prices"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "market_price_claim",
-        "market_channels_mentioned": [
-          "crude_oil"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Which benchmark, delivery period and independently sourced price observations apply?",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
@@ -1897,6 +1920,55 @@
       "rank": 111
     },
     {
+      "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
+      "domain": "cleantechnica.com",
+      "first_collector_observed_utc": "2026-12-13T19:14:07.453472+00:00",
+      "local_collection_time_known": true,
+      "source": "CleanTechnica",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 54,
+      "relevance_evidence": [
+        "battery",
+        "coal"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "power"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-13T12:06:25+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 109
+    },
+    {
       "title": "DEWA Sets New Global Record for Lowest PV and BESS Electricity Cost, Selects Preferred Bidder for Seventh Phase of Mohammed bin Rashid Al Maktoum Solar Park, One of the World's Largest Projects of Its Kind",
       "url": "https://www.simcoereformer.ca/press-releases/business-wire/dewa-sets-new-global-record-for-lowest-pv-and-bess-electricity-cost-selects-preferred-bidder-for-seventh-phase-of-mohammed-bin-rashid-al-maktoum-solar-park-one-of-the-worlds-largest-projects-of-it",
       "domain": "www.simcoereformer.ca",
@@ -2109,7 +2181,7 @@
       "observed_time_utc": "2026-12-12T10:31:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
@@ -2157,56 +2229,6 @@
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "observed_time_utc": "2026-12-11T03:31:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 96
-    },
-    {
-      "title": "Apply for Fitter Advanced Apprentice, National Grid Electricity Distribution (Worcester)",
-      "url": "https://engineering-jobs.theiet.org/apply/70873/fitter-advanced-apprentice-national-grid-electricity-distribution-worcester-?TrackID=20773",
-      "domain": "engineering-jobs.theiet.org",
-      "first_collector_observed_utc": "2026-12-07T12:10:44.223092+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_or_research_news_link",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 84,
-      "relevance_evidence": [
-        "electricity",
-        "grid",
-        "national grid"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "power"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-07T12:01:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": false,
