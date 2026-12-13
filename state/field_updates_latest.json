@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-13T02:19:56.224996+00:00",
-  "snapshot_sha": "d542db703f089544c2fe46c6564ddf267e8d6847",
+  "generated_utc": "2026-12-13T02:49:37.913189+00:00",
+  "snapshot_sha": "fb0ba6b5d82f09b5a8ad1be7ebbe86fd0835ab89",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
@@ -25,28 +25,6 @@
         "material_capacity"
       ],
       "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns",
-      "url": "https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns",
-      "category": "Geopolitics",
-      "original_primary_sector": "Geopolitics",
-      "source": "Oil & Gas 360",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "www.oilandgas360.com",
-      "observed_time_utc": "2026-12-11T20:30:04+00:00",
-      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 99,
-      "sector_signals": [
-        "sector_priority_3"
-      ],
-      "agent": "geopolitics",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
@@ -80,30 +58,7 @@
     ],
     "Oil & Energy": [],
     "Infrastructure & Investment": [],
-    "Geopolitics": [
-      {
-        "title": "Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns",
-        "url": "https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns",
-        "category": "Geopolitics",
-        "original_primary_sector": "Geopolitics",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "aggregator_publisher_hint_unverified": null,
-        "origin": "official_rss",
-        "domain": "www.oilandgas360.com",
-        "observed_time_utc": "2026-12-11T20:30:04+00:00",
-        "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
-        "time_basis": "specialist_publisher_rss_timestamp",
-        "publisher_time_verified": true,
-        "priority_score": 99,
-        "sector_signals": [
-          "sector_priority_3"
-        ],
-        "agent": "geopolitics",
-        "source_facts_verified": false,
-        "editorial_status": "unapproved_research_lead"
-      }
-    ]
+    "Geopolitics": []
   },
   "per_category_counts": {
     "Natural Gas": 0,
@@ -111,12 +66,12 @@
     "Power & Electricity": 1,
     "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 1
+    "Geopolitics": 0
   },
   "agent_activity": {
     "Natural Gas": {
       "publisher_dated": 0,
-      "discovery_review": 2,
+      "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -127,7 +82,7 @@
     },
     "LNG": {
       "publisher_dated": 0,
-      "discovery_review": 1,
+      "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -138,7 +93,7 @@
     },
     "Power & Electricity": {
       "publisher_dated": 1,
-      "discovery_review": 4,
+      "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -167,12 +122,15 @@
       ]
     },
     "Geopolitics": {
-      "publisher_dated": 1,
+      "publisher_dated": 0,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": []
+      "gaps": [
+        "no_qualifying_publisher_dated_story",
+        "direct_source_coverage_incomplete"
+      ]
     }
   },
   "summary_count": 0,
@@ -180,14 +138,14 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "www.pv-magazine.com": 1,
-    "www.oilandgas360.com": 1
+    "www.pv-magazine.com": 1
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
     "LNG",
     "Oil & Energy",
-    "Infrastructure & Investment"
+    "Infrastructure & Investment",
+    "Geopolitics"
   ]
 }

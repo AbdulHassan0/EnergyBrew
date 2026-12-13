@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: d542db703f089544c2fe46c6564ddf267e8d6847
+News snapshot: fb0ba6b5d82f09b5a8ad1be7ebbe86fd0835ab89
 
 ## Natural Gas
 
@@ -25,6 +25,6 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [Oil falls as U.S. House vote on Iran war and Netanyahu ouster ease supply concerns](https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns) — Oil & Gas 360; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
