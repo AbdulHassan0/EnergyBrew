@@ -1,29 +1,47 @@
 {
-  "generated_utc": "2026-12-13T02:49:37.913189+00:00",
-  "snapshot_sha": "fb0ba6b5d82f09b5a8ad1be7ebbe86fd0835ab89",
+  "generated_utc": "2026-12-13T19:14:54.109557+00:00",
+  "snapshot_sha": "a664223d219b23ef7a305b37ef9fe7c92a43f66d",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
   "edition_candidate_cap": 18,
   "edition_research_candidates": [
     {
-      "title": "Spain allocates €581 million to 722 renewable energy projects",
-      "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "pv magazine Global",
+      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+      "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel",
+      "category": "LNG",
+      "original_primary_sector": "LNG",
+      "source": "gCaptain Maritime",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "origin": "official_rss",
-      "domain": "www.pv-magazine.com",
-      "observed_time_utc": "2026-12-12T06:00:00+00:00",
-      "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
+      "domain": "gcaptain.com",
+      "observed_time_utc": "2026-12-13T18:30:24+00:00",
+      "first_collector_observed_utc": "2026-12-13T19:14:07.453472+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 45,
-      "sector_signals": [
-        "material_capacity"
-      ],
+      "priority_score": 59,
+      "sector_signals": [],
+      "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "CleanTechnica",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "cleantechnica.com",
+      "observed_time_utc": "2026-12-13T12:06:25+00:00",
+      "first_collector_observed_utc": "2026-12-13T19:14:07.453472+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 65,
+      "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -31,26 +49,45 @@
   ],
   "category_updates": {
     "Natural Gas": [],
-    "LNG": [],
-    "Power & Electricity": [
+    "LNG": [
       {
-        "title": "Spain allocates €581 million to 722 renewable energy projects",
-        "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
-        "category": "Power & Electricity",
-        "original_primary_sector": "Power & Electricity",
-        "source": "pv magazine Global",
+        "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+        "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel",
+        "category": "LNG",
+        "original_primary_sector": "LNG",
+        "source": "gCaptain Maritime",
         "source_class": "specialist_publisher",
         "aggregator_publisher_hint_unverified": null,
         "origin": "official_rss",
-        "domain": "www.pv-magazine.com",
-        "observed_time_utc": "2026-12-12T06:00:00+00:00",
-        "first_collector_observed_utc": "2026-12-12T08:16:07.042288+00:00",
+        "domain": "gcaptain.com",
+        "observed_time_utc": "2026-12-13T18:30:24+00:00",
+        "first_collector_observed_utc": "2026-12-13T19:14:07.453472+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 45,
-        "sector_signals": [
-          "material_capacity"
-        ],
+        "priority_score": 59,
+        "sector_signals": [],
+        "agent": "lng",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      }
+    ],
+    "Power & Electricity": [
+      {
+        "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+        "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
+        "category": "Power & Electricity",
+        "original_primary_sector": "Power & Electricity",
+        "source": "CleanTechnica",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "cleantechnica.com",
+        "observed_time_utc": "2026-12-13T12:06:25+00:00",
+        "first_collector_observed_utc": "2026-12-13T19:14:07.453472+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 65,
+        "sector_signals": [],
         "agent": "power",
         "source_facts_verified": false,
         "editorial_status": "unapproved_research_lead"
@@ -62,7 +99,7 @@
   },
   "per_category_counts": {
     "Natural Gas": 0,
-    "LNG": 0,
+    "LNG": 1,
     "Power & Electricity": 1,
     "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
@@ -71,7 +108,7 @@
   "agent_activity": {
     "Natural Gas": {
       "publisher_dated": 0,
-      "discovery_review": 5,
+      "discovery_review": 1,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -81,15 +118,12 @@
       ]
     },
     "LNG": {
-      "publisher_dated": 0,
-      "discovery_review": 5,
+      "publisher_dated": 1,
+      "discovery_review": 3,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": [
-        "no_qualifying_publisher_dated_story",
-        "direct_source_coverage_incomplete"
-      ]
+      "gaps": []
     },
     "Power & Electricity": {
       "publisher_dated": 1,
@@ -101,7 +135,7 @@
     },
     "Oil & Energy": {
       "publisher_dated": 0,
-      "discovery_review": 5,
+      "discovery_review": 3,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -123,7 +157,7 @@
     },
     "Geopolitics": {
       "publisher_dated": 0,
-      "discovery_review": 5,
+      "discovery_review": 2,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
@@ -138,12 +172,12 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "www.pv-magazine.com": 1
+    "gcaptain.com": 1,
+    "cleantechnica.com": 1
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
-    "LNG",
     "Oil & Energy",
     "Infrastructure & Investment",
     "Geopolitics"

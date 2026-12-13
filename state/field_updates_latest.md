@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: fb0ba6b5d82f09b5a8ad1be7ebbe86fd0835ab89
+News snapshot: a664223d219b23ef7a305b37ef9fe7c92a43f66d
 
 ## Natural Gas
 
@@ -9,11 +9,11 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## LNG
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel](https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-- [Spain allocates €581 million to 722 renewable energy projects](https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects) — pv magazine Global; specialist_publisher_rss_timestamp
+- [Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant](https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant) — CleanTechnica; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
