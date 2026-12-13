@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 7f6f773ffa4a334864399289a8e72d5641667a38
+News snapshot: d542db703f089544c2fe46c6564ddf267e8d6847
 
 ## Natural Gas
 
