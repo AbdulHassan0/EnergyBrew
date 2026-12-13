@@ -1,12 +1,12 @@
 # EnergyBrew Newsroom Collection Health
 
-Audit time: 2026-12-12T08:16:40.620224+00:00
-Status: **degraded**
+Audit time: 2026-12-13T02:05:31.538717+00:00
+Status: **critical**
 Official feeds connected: **14/14**
-Timestamped high-signal editorial leads (24h): **41** / target 12 (agency: 0, grid operator: 0, specialist RSS: 41)
-GDELT links first seen (24h): **119**, of which **119** headline-score as high signal
+Timestamped high-signal editorial leads (24h): **5** / target 12 (agency: 0, grid operator: 0, specialist RSS: 5)
+GDELT links first seen (24h): **62**, of which **62** headline-score as high signal
 GDELT publisher-verified times: **0** (requires a separate check)
-Company/newswire release leads (last 24h feed date): **22**
+Company/newswire release leads (last 24h feed date): **6**
 Company release provider status: **ok**
 FERC official newsroom: **not_run**; publication DATE only; retained links: **0**; first collected in last 24h: **0**
 Rolling GAL latest sample: **ok** (recent success: True)
@@ -15,17 +15,18 @@ Company release publication times and issuer claims independently verified: **0*
 
 ## Missing coverage
 - Natural Gas: 0 publisher-feed timestamped editorial leads
-- LNG: 3 publisher-feed timestamped editorial leads
-- Power & Electricity: 17 publisher-feed timestamped editorial leads
-- Oil & Energy: 16 publisher-feed timestamped editorial leads
-- Infrastructure & Investment: 1 publisher-feed timestamped editorial leads
-- Geopolitics: 4 publisher-feed timestamped editorial leads
+- LNG: 0 publisher-feed timestamped editorial leads
+- Power & Electricity: 4 publisher-feed timestamped editorial leads
+- Oil & Energy: 1 publisher-feed timestamped editorial leads
+- Infrastructure & Investment: 0 publisher-feed timestamped editorial leads
+- Geopolitics: 0 publisher-feed timestamped editorial leads
 
 ## Critical problems
-- None detected
+- Critical news coverage blind spot: publisher-timestamped leads below target, GDELT DOC discovery degraded, and rolling GAL 24h sampling under 50% (or not measurable)
 
 ## Warnings
-- No observed high-signal stories in: Natural Gas
+- Only 5 editorial leads within 24h; target 12
+- No observed high-signal stories in: Natural Gas, LNG, Infrastructure & Investment
 - GDELT DOC query API is degraded or rate limited; recent GAL poll does not establish continuous coverage
 - A missed rolling GAL sample interval was observed
 - Rolling GAL 24h sampling continuity weak: at most 4.17% of windows potentially sampled; at least 1380.0 minutes unobserved
