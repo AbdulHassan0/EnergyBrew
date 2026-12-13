@@ -18,8 +18,8 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "746b8b518197e96bfcb084aa71c1a928b796d663",
-  "generated_utc": "2026-12-13T19:30:27.541264+00:00",
+  "snapshot_sha": "fbcb75ff622c4c10f9cefda672dcd613540436ba",
+  "generated_utc": "2026-12-13T19:52:07.586393+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -41,6 +41,28 @@
       "priority_score": 91,
       "sector_signals": [
         "sector_priority_1"
+      ],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "US Extends Sanctions Waiver for Serbian Oil Company NIS",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ra2xHZ1FlU3ppN2R0QnY3VC1fb21kOXBrb3hTUUJkcE03VjFRZklodkxwUWZEbkZQMWVrSG96WVpQYVVTRms0UmNpejZjUWJQRko0?oc=5",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "شبكة تواصل الإخبارية",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-13T06:26:38+00:00",
+      "first_collector_observed_utc": "2026-12-13T19:51:43.523085+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 91,
+      "sector_signals": [
+        "sector_priority_2"
       ],
       "agent": "geopolitics",
       "source_facts_verified": false,
@@ -76,55 +98,55 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-13T16:00:00+00:00",
-      "publication_age_hours": 3.5,
+      "publication_age_hours": 3.9,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-11T12:32:23+00:00",
-      "publication_age_hours": 55.0,
+      "publication_age_hours": 55.3,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-11T21:30:58+00:00",
-      "publication_age_hours": 46.0,
+      "publication_age_hours": 46.4,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-11T12:36:10+00:00",
-      "publication_age_hours": 54.9,
+      "publication_age_hours": 55.3,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-13T08:00:00+00:00",
-      "publication_age_hours": 11.5,
+      "publication_age_hours": 11.9,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-13T18:30:24+00:00",
-      "publication_age_hours": 1.0,
+      "publication_age_hours": 1.4,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
       "last_success_utc": "2026-12-13T19:14:07.453472+00:00",
@@ -189,7 +211,7 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-12-07T15:41:10.387302+00:00",
       "last_success_utc": "2026-12-07T15:41:10.387302+00:00",
-      "hours_since_success": 147.8,
+      "hours_since_success": 148.2,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
@@ -201,14 +223,14 @@
     "geo_energy_conflict": {
       "last_attempt_utc": "2026-12-11T11:37:08.363348+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 592.9,
+      "hours_since_success": 593.2,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-14T07:14:09.049336+00:00",
-  "sector_leads_examined": 264,
+  "sector_leads_examined": 248,
   "excluded_reason_counts": {
-    "outside_research_window": 252,
+    "outside_research_window": 235,
     "editorial_review_required": 5,
     "below_materiality_threshold": 1,
     "insufficient_origin_evidence": 4
