@@ -1,12 +1,12 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-13T19:52:51.385327+00:00
+UTC evidence time: 2026-12-14T01:48:36.460096+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.65, "scan_state": "healthy"} |
-| seven day operating pilot | **BLOCKED** | {"good_runs": 10, "distinct_days": 7, "before_0630_CT_days": 1} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 6.57, "scan_state": "healthy"} |
+| seven day operating pilot | **BLOCKED** | {"good_runs": 9, "distinct_days": 6, "before_0630_CT_days": 1} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
 | sector lng | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
@@ -15,7 +15,7 @@ UTC evidence time: 2026-12-13T19:52:51.385327+00:00
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
 | sector geopolitics | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
 | coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-13T19:14:07.453472+00:00", "coverage_utc": "2026-12-13T19:14:07.453472+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.02, "index_only": true} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 5.95, "index_only": true} |
 | multi source research shortlist | PASS | {"selected": 2, "unique_urls": 2, "same_event_pairs": 0, "largest_domain_share": 0.5} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
