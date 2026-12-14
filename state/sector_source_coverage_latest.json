@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T19:14:07.453472+00:00",
+  "generated_utc": "2026-12-14T10:01:43.581055+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,10 +41,10 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-13T16:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-14T09:15:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 11,
+      "eligible_editorial_feed_entries_48h": 6,
       "error": null
     },
     "Utility Dive News": {
@@ -68,37 +68,37 @@
     "Offshore Technology": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-11T12:32:23+00:00",
-      "published_within_48h": false,
-      "feed_links_48h": 0,
+      "newest_publisher_item_utc": "2026-12-14T07:46:04+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 1,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Power Technology": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-11T14:37:08+00:00",
-      "published_within_48h": false,
-      "feed_links_48h": 0,
-      "eligible_editorial_feed_entries_48h": 0,
+      "newest_publisher_item_utc": "2026-12-14T08:12:45+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "pv magazine Global": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-12T10:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-14T10:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 9,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "Carbon Brief": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-11T12:36:10+00:00",
-      "published_within_48h": false,
-      "feed_links_48h": 0,
-      "eligible_editorial_feed_entries_48h": 0,
+      "newest_publisher_item_utc": "2026-12-14T01:01:00+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 1,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "CleanTechnica": {
@@ -106,17 +106,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-13T16:44:34+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 20,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 12,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-11T21:30:58+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 4,
-      "eligible_editorial_feed_entries_48h": 2,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "World Nuclear News": {
@@ -131,9 +131,9 @@
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-13T08:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-14T03:07:49+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
+      "feed_links_48h": 3,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -142,17 +142,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-13T18:30:24+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": null,
-      "published_within_48h": false,
-      "feed_links_48h": 0,
-      "eligible_editorial_feed_entries_48h": 0,
+      "newest_publisher_item_utc": "2026-12-14T09:34:43+00:00",
+      "published_within_48h": true,
+      "feed_links_48h": 14,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     }
   },
@@ -189,26 +189,34 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 3,
+      "observed_source_count": 3,
       "observed_sources": [
+        "Baird Maritime",
+        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 3,
       "independent_editorial_publishers": [
+        "Baird Maritime",
+        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 1,
+      "independent_editorial_domain_count": 3,
       "independent_editorial_domains": [
-        "gcaptain.com"
+        "bairdmaritime.com",
+        "gcaptain.com",
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 3,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com"
+        "gcaptain.com",
+        "oilprice.com",
+        "www.bairdmaritime.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -219,13 +227,33 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
-        "Baird Maritime",
         "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360",
-        "OilPrice.com News"
+        "Oil & Gas 360"
       ],
       "candidate_links": [
+        {
+          "title": "Europe Gets a Lifeline as Asian LNG Demand Slumps",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Gets-a-Lifeline-as-Asian-LNG-Demand-Slumps.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "China's Changsha Gangda Logistics welcomes LNG-powered Ro-Ro to fleet",
+          "url": "https://www.bairdmaritime.com/shipping/dry-cargo/ro-ro/gangda-29-lng-roro-delivery",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-14T07:44:14+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
           "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel",
@@ -242,29 +270,45 @@
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 2,
-      "observed_source_count": 2,
+      "publisher_dated_leads_24h": 10,
+      "observed_source_count": 6,
       "observed_sources": [
+        "Baird Maritime",
+        "Carbon Brief",
         "CleanTechnica",
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "Power Technology",
+        "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publisher_count": 6,
       "independent_editorial_publishers": [
+        "Baird Maritime",
+        "Carbon Brief",
         "CleanTechnica",
-        "OilPrice.com News"
+        "OilPrice.com News",
+        "Power Technology",
+        "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 2,
+      "independent_editorial_domain_count": 6,
       "independent_editorial_domains": [
+        "bairdmaritime.com",
+        "carbonbrief.org",
         "cleantechnica.com",
-        "oilprice.com"
+        "oilprice.com",
+        "power-technology.com",
+        "pv-magazine.com"
       ],
-      "distinct_editorial_events_24h": 2,
+      "distinct_editorial_events_24h": 10,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "cleantechnica.com",
-        "oilprice.com"
+        "oilprice.com",
+        "www.bairdmaritime.com",
+        "www.carbonbrief.org",
+        "www.power-technology.com",
+        "www.pv-magazine.com"
       ],
       "configured_daily_source_targets": [
         "Utility Dive News",
@@ -278,15 +322,100 @@
         "Energy Connects"
       ],
       "missing_target_sources": [
-        "Carbon Brief",
         "Energy Connects",
-        "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
-        "World Nuclear News",
-        "pv magazine Global"
+        "World Nuclear News"
       ],
       "candidate_links": [
+        {
+          "title": "Armenia clarifies solar connection rules amid quota uncertainty",
+          "url": "https://www.pv-magazine.com/2026/12/14/armenia-clarifies-solar-connection-rules-amid-quota-uncertainty",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-14T09:57:37+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Silicon-CIGS tandem solar cell based on transparent indium tin oxide layer achieves 23% efficiency",
+          "url": "https://www.pv-magazine.com/2026/12/14/silicon-cigs-tandem-solar-cell-based-on-transparent-indium-tin-oxide-layer-achieves-23-efficiency",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-14T09:22:59+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "AMEA Power secures $326m for two BESS projects in Egypt",
+          "url": "https://www.power-technology.com/news/amea-power-secures-326m-bess-egypt",
+          "source": "Power Technology",
+          "domain": "www.power-technology.com",
+          "published_utc": "2026-12-14T08:12:45+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "VESSEL REVIEW | JB 121 – Self-elevating accommodation platform with 354 berths for European offshore wind work",
+          "url": "https://www.bairdmaritime.com/offshore/vessels-rigs/offshore-accommodation/jb-121-jackup-vessel-review",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-14T07:56:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Gopin Semicon to expand into solar ingot and wafer manufacturing",
+          "url": "https://www.pv-magazine.com/2026/12/14/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-14T07:19:34+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Octopus advances 243 MW/486 MWh BESS in Australia",
+          "url": "https://www.pv-magazine.com/2026/12/14/octopus-completes-panel-installation-at-australian-solar-storage-project",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-14T06:15:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+          "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+          "source": "Carbon Brief",
+          "domain": "www.carbonbrief.org",
+          "published_utc": "2026-12-14T01:01:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+          "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-13T20:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
           "url": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
@@ -313,26 +442,34 @@
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 5,
+      "observed_source_count": 3,
       "observed_sources": [
-        "gCaptain Maritime"
+        "Baird Maritime",
+        "Energy Connects",
+        "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "gCaptain Maritime"
+        "Baird Maritime",
+        "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 1,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "gcaptain.com"
+        "bairdmaritime.com",
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 4,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
       "distinct_domains": [
-        "gcaptain.com"
+        "oilprice.com",
+        "www.bairdmaritime.com",
+        "www.energyconnects.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -344,22 +481,64 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
-        "Baird Maritime",
         "EIA Today in Energy",
-        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
-        "OilPrice.com News"
+        "gCaptain Maritime"
       ],
       "candidate_links": [
         {
-          "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
-          "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz",
-          "source": "gCaptain Maritime",
-          "domain": "gcaptain.com",
-          "published_utc": "2026-12-13T01:32:28+00:00",
+          "title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-14T09:15:00+00:00",
           "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-13T02:05:01.700622+00:00",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "COLUMN | The Twelve Days of Christmas 2026: Nine dollars off the oil price; Quintin Kneen stepping away after eight years at Tidewater; 7G rig market update [Offshore Accounts]",
+          "url": "https://www.bairdmaritime.com/offshore/column-the-twelve-days-of-christmas-2026-nine-dollars-off-the-oil-price-quintin-kneen-stepping-away-after-eight-years-at-tidewater-7g-rig-market-update-offshore-accounts",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-14T07:57:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-14T05:50:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
+          "url": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-august-low-as-glut-concerns-outweigh-hormuz",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-14T03:07:49+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-13T22:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -408,19 +587,27 @@
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_domain_count": 1,
+      "independent_editorial_domains": [
+        "oilprice.com"
+      ],
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
@@ -436,23 +623,32 @@
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-14T05:50:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-14T10:01:43.581055+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     }
   },
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
-    "LNG": "single_publisher_dependency",
-    "Oil & Energy": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
-    "Geopolitics": "no_recent_qualified_direct_story"
+    "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 285,
-    "outside_pubdate_window": 238
+    "not_eligible_timestamped_editorial": 294,
+    "outside_pubdate_window": 222
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
