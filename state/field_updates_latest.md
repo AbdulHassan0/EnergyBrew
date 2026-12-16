@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 830a6ad118f7aacfd0908edd3cacaf1b17ed77fa
+News snapshot: 1f14f40d89a3d61a252b554c3e674c08a512637f
 
 ## Natural Gas
 
@@ -10,9 +10,9 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 ## LNG
 
 - [Venture Global signs 20-year LNG supply agreement with PetroChina](https://www.oilandgas360.com/venture-global-signs-20-year-lng-supply-agreement-with-petrochina) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping](https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [High LNG Prices Keep Asia Hooked on Coal](https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel](https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Chinese shipbuilder wins Maersk order for 32 LNG dual-fuel boxships](https://www.bairdmaritime.com/shipping/boxships/maersk-hengli-lng-containership-orders) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit](https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
@@ -34,9 +34,8 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [UK Hits Russia With New Sanctions Over Energy Cyberattack](https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-rise-more-than-2-as-u-s-crude-inventories-decline-and-middle-east-tanker-attacks-renew-supply-concerns) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [US and Mideast Oil States Discuss Unlocking Sanctioned Tankers](https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Iran says oil sales continue despite U.S. blockade](https://www.oilandgas360.com/iran-says-oil-sales-continue-despite-u-s-blockade) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [US and Mideast Oil States Discuss Unlocking Sanctioned Tankers](https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
