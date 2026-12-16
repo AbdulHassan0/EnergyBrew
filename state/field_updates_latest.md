@@ -1,30 +1,32 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 964babc8eaeff712f269ec009a324d92a423b7d0
+News snapshot: 7d41d5d7d9403197caed630ca33269c84bd5cf3e
 
 ## Natural Gas
 
-- [Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter](https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Maurel & Prom signs new gas supply deal at Tanzania’s Mnazi Bay](https://www.offshore-technology.com/news/maurel-prom-tanzanias-mnazi) — Offshore Technology; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## LNG
 
 - [Venture Global signs 20-year LNG supply agreement with PetroChina](https://www.oilandgas360.com/venture-global-signs-20-year-lng-supply-agreement-with-petrochina) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping](https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit](https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Mild Weather and U.S. LNG Send European Gas Prices Tumbling](https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [High LNG Prices Keep Asia Hooked on Coal](https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel](https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-- [East Anglia Three offshore wind farm delivers first power to UK grid](https://www.bairdmaritime.com/offshore/renewables/offshore-wind/east-anglia-three-first-power) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Viewpoint: China, France and nuclear's value in future electricity markets](https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets) — World Nuclear News; specialist_publisher_rss_timestamp
+- [EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890) — Utility Dive News; specialist_publisher_rss_timestamp
+- [Doral Renewables completes 1.3GW Mammoth Solar complex in Indiana](https://www.power-technology.com/news/doral-renewables-completes-mammoth-solar) — Power Technology; specialist_publisher_rss_timestamp
+- [East Anglia THREE offshore wind farm delivers first power to UK grid](https://www.power-technology.com/news/east-anglia-three-first-power-uk-grid) — Power Technology; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
+- [U.S. crude oil inventories decrease by 2.1 million barrels](https://www.oilandgas360.com/crude-inventories-12-11) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [India’s Crude Oil Imports Slump 16% to Three-Month Low](https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Crude oil imports into India fall in November as refiners digest front-loaded cargoes](https://www.bairdmaritime.com/shipping/tankers/crude-oil-imports-into-india-fall-in-november-as-refiners-digest-front-loaded-cargoes) — Baird Maritime; specialist_publisher_rss_timestamp
 - [US Crude Oil Inventories Drop Despite Expected Build](https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [BP refocuses on oil and gas production with 2030 growth target](https://www.oilandgas360.com/bp-refocuses-on-oil-and-gas-production-with-2030-growth-target) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Oil and gas digitalisation scales through AI-led operations and tech partnerships](https://www.offshore-technology.com/analyst-comment/oil-gas-digitalisation-partnerships) — Offshore Technology; specialist_publisher_rss_timestamp
-- [Russia Resumes Crude Shipments to Syria Even as Total Flows Fall](https://www.energyconnects.com/news/gas-lng/2026/december/russia-resumes-crude-shipments-to-syria-even-as-total-flows-fall) — Energy Connects; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -33,6 +35,8 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 ## Geopolitics
 
 - [UK Hits Russia With New Sanctions Over Energy Cyberattack](https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-rise-more-than-2-as-u-s-crude-inventories-decline-and-middle-east-tanker-attacks-renew-supply-concerns) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [US and Mideast Oil States Discuss Unlocking Sanctioned Tankers](https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Iran says oil sales continue despite U.S. blockade](https://www.oilandgas360.com/iran-says-oil-sales-continue-despite-u-s-blockade) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
