@@ -1,12 +1,12 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 8a051051018ef7c35ac7533a1768e38545404f29
+News snapshot: 4ef4c783ecab60602278ddf1e2be824996fad5f6
 
 ## Natural Gas
 
-- [Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter](https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Maurel & Prom signs new gas supply deal at Tanzania’s Mnazi Bay](https://www.offshore-technology.com/news/maurel-prom-tanzanias-mnazi) — Offshore Technology; specialist_publisher_rss_timestamp
+- [Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter](https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## LNG
 
