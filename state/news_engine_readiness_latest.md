@@ -1,11 +1,11 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-16T15:57:07.144626+00:00
+UTC evidence time: 2026-12-16T19:53:45.436125+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 11.17, "scan_state": "healthy"} |
+| live ingestion | **BLOCKED** | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 15.11, "scan_state": "healthy"} |
 | seven day operating pilot | **BLOCKED** | {"good_runs": 8, "distinct_days": 6, "before_0630_CT_days": 1} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | PASS | {"qualified_links": 2, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "publisher_div |
@@ -15,11 +15,12 @@ UTC evidence time: 2026-12-16T15:57:07.144626+00:00
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
 | sector geopolitics | PASS | {"qualified_links": 4, "distinct_editorial_outlets": 4, "distinct_independent_domains": 4, "distinct_editorial_events": 4, "possible_reposts": 0, "status": "publisher_div |
 | coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-16T04:47:01.316732+00:00", "coverage_utc": "2026-12-16T04:47:01.316732+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.02, "index_only": true} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 3.97, "index_only": true} |
 | multi source research shortlist | PASS | {"selected": 13, "unique_urls": 13, "same_event_pairs": 0, "largest_domain_share": 0.385} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
 ## Current gaps
+- live_ingestion: Source HTTP connectivity, parser success or freshness not proven.
 - seven_day_operating_pilot: New live source configuration has not passed a multi-day before-office-hours reliability pilot.
 - five_day_source_to_research_handoff: Actual matched publisher-to-research morning handoffs are not yet proven across five distinct days. A collector HTTP success alone does not count.
 - sector_infrastructure_and_investment: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
