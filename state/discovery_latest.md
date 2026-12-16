@@ -1,16 +1,15 @@
 # EnergyBrew — broad discovery leads
 
-Run UTC: 2026-12-16T04:47:02.940106+00:00
+Run UTC: 2026-12-16T19:57:30.370688+00:00
 GDELT status: **degraded**
-Consecutive provider throttle episodes: **1**
-Provider retry after: **2026-12-16T06:17:02.940106+00:00**
-Topics attempted/succeeded: **2/1**
+Consecutive provider throttle episodes: **2**
+Provider retry after: **2026-12-16T22:57:30.370688+00:00**
+Topics attempted/succeeded: **1/0**
 New URL leads: **0**
-Links first seen by GDELT in past 24h: **89**
+Links first seen by GDELT in past 24h: **127**
 
 These are NOT publisher-verified publication dates or approved newsletter stories.
 
 | Sector | Topic | Result | Raw | New | Error |
 |---|---|---|---:|---:|---|
-| Geopolitics | geo_energy_sanctions | success | 0 | 0 |  |
-| Power & Electricity | renewables_nuclear | rate_limited | 0 | 0 | HTTP 429 |
+| Oil & Energy | oil_refining | rate_limited | 0 | 0 | HTTP 429 |
