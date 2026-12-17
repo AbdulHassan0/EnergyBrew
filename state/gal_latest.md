@@ -1,10 +1,10 @@
 # GDELT Global Article List — sampled backup
 
-Run: 2026-12-17T07:20:30.413960+00:00
+Run: 2026-12-17T07:30:49.665453+00:00
 Status: **ok**
 RSS entries examined: **4840**
 Latest GDELT index timestamp: **2026-12-17T07:17:00+00:00**
-Index lag (minutes): **3.5**
+Index lag (minutes): **13.8**
 Upstream feed stale: **False**
 High-signal sampled entries: **30**
 Minutes since previous scheduled sample: **None**
