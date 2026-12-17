@@ -1,25 +1,25 @@
 # EnergyBrew Newsroom Collection Health
 
-Audit time: 2026-12-17T02:32:47.078776+00:00
+Audit time: 2026-12-17T11:03:57.392593+00:00
 Status: **degraded**
 Official feeds connected: **14/14**
-Timestamped high-signal editorial leads (24h): **53** / target 12 (agency: 0, grid operator: 0, specialist RSS: 53)
-GDELT links first seen (24h): **118**, of which **118** headline-score as high signal
+Timestamped high-signal editorial leads (24h): **65** / target 12 (agency: 0, grid operator: 0, specialist RSS: 65)
+GDELT links first seen (24h): **100**, of which **100** headline-score as high signal
 GDELT publisher-verified times: **0** (requires a separate check)
-Company/newswire release leads (last 24h feed date): **25**
+Company/newswire release leads (last 24h feed date): **34**
 Company release provider status: **ok**
 FERC official newsroom: **not_run**; publication DATE only; retained links: **0**; first collected in last 24h: **0**
 Rolling GAL latest sample: **ok** (recent success: True)
-Rolling GAL 24h potential sampling coverage upper bound: **6.46%**; continuity adequate: **False**
+Rolling GAL 24h potential sampling coverage upper bound: **5.42%**; continuity adequate: **False**
 Company release publication times and issuer claims independently verified: **0**
 
 ## Missing coverage
 - Natural Gas: 2 publisher-feed timestamped editorial leads
-- LNG: 6 publisher-feed timestamped editorial leads
-- Power & Electricity: 24 publisher-feed timestamped editorial leads
-- Oil & Energy: 17 publisher-feed timestamped editorial leads
+- LNG: 7 publisher-feed timestamped editorial leads
+- Power & Electricity: 32 publisher-feed timestamped editorial leads
+- Oil & Energy: 21 publisher-feed timestamped editorial leads
 - Infrastructure & Investment: 1 publisher-feed timestamped editorial leads
-- Geopolitics: 3 publisher-feed timestamped editorial leads
+- Geopolitics: 2 publisher-feed timestamped editorial leads
 
 ## Critical problems
 - None detected
@@ -27,6 +27,6 @@ Company release publication times and issuer claims independently verified: **0*
 ## Warnings
 - GDELT DOC query API is degraded or rate limited; recent GAL poll does not establish continuous coverage
 - A missed rolling GAL sample interval was observed
-- Rolling GAL 24h sampling continuity weak: at most 6.46% of windows potentially sampled; at least 1347.0 minutes unobserved
+- Rolling GAL 24h sampling continuity weak: at most 5.42% of windows potentially sampled; at least 1362.0 minutes unobserved
 
 These are coverage observations, not proof of article correctness or licensing.

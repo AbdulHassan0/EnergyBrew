@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-17T02:32:18.068719+00:00",
+  "run_utc": "2026-12-17T11:03:11.119565+00:00",
   "provider": "GDELT DOC 2.0",
   "status": "degraded",
   "topics_configured": 15,
@@ -12,11 +12,11 @@
     "Geopolitics": 3
   },
   "queries_attempted_by_sector": {
-    "Natural Gas": 0,
-    "LNG": 1,
+    "Natural Gas": 1,
+    "LNG": 0,
     "Power & Electricity": 0,
     "Oil & Energy": 0,
-    "Infrastructure & Investment": 0,
+    "Infrastructure & Investment": 1,
     "Geopolitics": 0
   },
   "queries_succeeded_by_sector": {
@@ -27,26 +27,35 @@
     "Infrastructure & Investment": 0,
     "Geopolitics": 0
   },
-  "topics_attempted": 1,
+  "topics_attempted": 2,
   "topics_succeeded": 0,
-  "topics_pending_or_unsearched": 14,
+  "topics_pending_or_unsearched": 13,
   "new_discovered_urls": 0,
-  "leads_in_last_24h_first_seen": 94,
-  "leads_in_7d_state": 683,
-  "provider_cooldown_until_utc": "2026-12-17T08:32:18.068719+00:00",
-  "provider_throttle_streak": 3,
+  "leads_in_last_24h_first_seen": 100,
+  "leads_in_7d_state": 692,
+  "provider_cooldown_until_utc": "2026-12-17T23:03:11.119565+00:00",
+  "provider_throttle_streak": 4,
   "topic_attempts": [
     {
-      "topic": "lng_global",
-      "sector": "LNG",
-      "attempted_utc": "2026-12-17T02:32:18.068719+00:00",
+      "topic": "energy_policy",
+      "sector": "Infrastructure & Investment",
+      "attempted_utc": "2026-12-17T11:03:11.119565+00:00",
+      "status": "error",
+      "raw_results": 0,
+      "new_urls": 0,
+      "error": "ValueError: GDELT returned non-JSON data (invalid query or provider error)"
+    },
+    {
+      "topic": "us_natural_gas",
+      "sector": "Natural Gas",
+      "attempted_utc": "2026-12-17T11:03:11.119565+00:00",
       "status": "rate_limited",
       "raw_results": 0,
       "new_urls": 0,
       "http_status": 429,
       "error": "HTTP 429",
-      "backoff_seconds": 21600,
-      "throttle_streak": 3
+      "backoff_seconds": 43200,
+      "throttle_streak": 4
     }
   ],
   "notice": "Discovery index timestamps are NOT original article publication dates. All leads need publisher verification before newsletter use."
