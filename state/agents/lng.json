@@ -17,8 +17,8 @@
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "5ec92498dc5aaa9817e1617da8faedf53e2829d3",
-  "generated_utc": "2026-12-17T20:47:29.824068+00:00",
+  "snapshot_sha": "8f8aeda8316177f7a7cba13de1515b97128e06b9",
+  "generated_utc": "2026-12-17T21:10:38.934047+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -192,6 +192,37 @@
       ],
       "agent": "lng",
       "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project --Update",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV3FDZGszUHRDTGYxQ01aaGkxM0ZnX0s3OG1MU2R4cGNoRWdpQklRQXdjTnhaUHlRMURRNk5FbUNMRUxobnRPN05Lek1SUjc3M2s0Mm52elNHYy1Eei1jUG5HdUR0UlBvWXRydGF6RnJDY05rVWlzUE0xUTMxeXg5Y0xUME5WYlAzTl9BdW5JcFdrWm9QVGxWdDVUSGNGM3BXZUdqLWEwVWdGRC15ZlJWRGZRNmtWRjVzdFhHRmQwb05RUFhMTy1MaGVPRTEwZFBxaUNMOUQ4OXdFWEVqWkdj?oc=5",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
+    },
+    {
+      "title": "ExxonMobil Takes Final Investment Decision on $6 Million Tonne Papua LNG Project",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlkSHlZMHRUYUtiNThBX0hrZG1Gd1R1dy0yb3NFS0hSOGp3T281NlA3dXlyTUtmVDhsXzZidURYTFdRZWJEbUtYcFBJZUZRVDBNSFExR3BNWjY0SXdrejV6djQwT0EzbjZ1Y2RGZEhtZy1VYzc2cm5ldjE5WmExUk4zU1c1MWJneF9NaTR6cHZuQkdxTWpNcHM3X0hCUXFLRnliMkN6Z0RRZU5iRnVNaWpHNzU?oc=5",
+      "category": "LNG",
+      "original_primary_sector": "LNG",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "ChemAnalyst",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-17T12:42:25+00:00",
+      "first_collector_observed_utc": "2026-12-17T21:10:03.994963+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 112,
+      "sector_signals": [
+        "investment_decision",
+        "material_capacity",
+        "sector_priority_3"
+      ],
+      "agent": "lng",
+      "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
     {
@@ -264,32 +295,9 @@
       "agent": "lng",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Santos, Partners Greenlight $13.85B Papua LNG Project",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaENJcWtiazNsV2p5cDlzQ3Y3X0dWNndOOU9qYlVzTUxReFhTRzRiRC0xbFVPVXNNek9DZUtudzJaaUF3WnpOZTN0VlNqak5WOTFYWUFCdW9qdTNsekdKbzB6TmFkV0ZkbDEzcktMbE13Z0lQSHV0aktFc1l1SWxzNjU1aV9ndnBtUmJET2xoTzZzWEh0WllfRjhrUGJFQVpCSU1XYXRfRGd6dnNOc3lZ?oc=5",
-      "category": "LNG",
-      "original_primary_sector": "LNG",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Trending Now Sustainable Construction",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-17T10:36:15+00:00",
-      "first_collector_observed_utc": "2026-12-17T11:38:01.163108+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 105,
-      "sector_signals": [
-        "investment_decision",
-        "material_capacity"
-      ],
-      "agent": "lng",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
-  "discovery_duplicates_already_in_direct_rss_suppressed": 1,
+  "discovery_duplicates_already_in_direct_rss_suppressed": 5,
   "issuer_claims_review": [
     {
       "title": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG",
@@ -350,49 +358,49 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T20:00:00+00:00",
-      "publication_age_hours": 0.8,
+      "publication_age_hours": 1.2,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T09:25:06+00:00",
-      "publication_age_hours": 11.4,
+      "publication_age_hours": 11.8,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T20:30:50+00:00",
-      "publication_age_hours": 0.3,
+      "publication_age_hours": 0.7,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T12:30:00+00:00",
-      "publication_age_hours": 8.3,
+      "publication_age_hours": 8.7,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T18:50:22+00:00",
-      "publication_age_hours": 2.0,
+      "publication_age_hours": 2.3,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-17T18:14:36+00:00",
-      "publication_age_hours": 2.5,
+      "publication_age_hours": 2.9,
       "last_success_utc": "2026-12-17T20:38:10.353576+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -530,13 +538,13 @@
     "lng_exports": {
       "last_attempt_utc": "2026-12-13T19:14:09.049336+00:00",
       "last_success_utc": "2026-12-06T22:49:25.368771+00:00",
-      "hours_since_success": 262.0,
+      "hours_since_success": 262.4,
       "state": "old_query_success"
     },
     "lng_global": {
       "last_attempt_utc": "2026-12-17T02:32:18.068719+00:00",
       "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
-      "hours_since_success": 569.8,
+      "hours_since_success": 570.2,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -547,11 +555,11 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-17T23:03:11.119565+00:00",
-  "sector_leads_examined": 314,
+  "sector_leads_examined": 335,
   "excluded_reason_counts": {
-    "outside_research_window": 226,
+    "outside_research_window": 204,
     "editorial_review_required": 3,
-    "below_materiality_threshold": 19,
+    "below_materiality_threshold": 22,
     "insufficient_origin_evidence": 9
   },
   "potential_same_event_duplicates": 0,
