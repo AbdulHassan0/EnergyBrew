@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 77ecaabcfa1e6dbd32735dc12e43b63cd16be1f0
+News snapshot: 9a2bc19bfab9aee32836b6677fb88f228b30fea6
 
 ## Natural Gas
 
@@ -12,7 +12,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [LNG supply constraints drive renewed Asian demand for coal](https://www.oilandgas360.com/lng-supply-constraints-drive-renewed-asian-demand-for-coal) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Soaring LNG Prices Push Global Coal Demand Toward Another Record High](https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [U.S. LNG Attracts Another Japanese Energy Giant](https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel](https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Chinese shipbuilder wins Maersk order for 32 LNG dual-fuel boxships](https://www.bairdmaritime.com/shipping/boxships/maersk-hengli-lng-containership-orders) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
@@ -24,8 +24,8 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 ## Oil & Energy
 
 - [U.S. crude oil inventories decrease by 2.1 million barrels](https://www.oilandgas360.com/crude-inventories-12-11) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Crude oil imports into India fall in November as refiners digest front-loaded cargoes](https://www.bairdmaritime.com/shipping/tankers/crude-oil-imports-into-india-fall-in-november-as-refiners-digest-front-loaded-cargoes) — Baird Maritime; specialist_publisher_rss_timestamp
 - [India’s Crude Oil Imports Slump 16% to Three-Month Low](https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Crude oil imports into India fall in November as refiners digest front-loaded cargoes](https://www.bairdmaritime.com/shipping/tankers/crude-oil-imports-into-india-fall-in-november-as-refiners-digest-front-loaded-cargoes) — Baird Maritime; specialist_publisher_rss_timestamp
 - [India’s Reliance Joins $7.5 Billion Oil Project in Venezuela](https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
