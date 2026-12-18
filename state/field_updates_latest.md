@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 812a5122d773dbde40164e3cd540e73c15f2977d
+News snapshot: e8f620babf89bd2ba31a12d3f81c7d6d8107f611
 
 ## Natural Gas
 
@@ -16,8 +16,8 @@ News snapshot: 812a5122d773dbde40164e3cd540e73c15f2977d
 
 ## Power & Electricity
 
-- [The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper](https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [America’s AI Ambitions Depend on Winning the Nuclear Energy Race](https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper](https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [EnBW to build 2.7 GWh battery storage system in Germany](https://www.power-technology.com/news/enbw-2-7-gwh-battery-storage-germany) — Power Technology; specialist_publisher_rss_timestamp
 - [Regulator tightens Brazil distributed solar rules and battery exports](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports) — pv magazine Global; specialist_publisher_rss_timestamp
 
