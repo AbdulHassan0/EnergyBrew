@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 4479a4ee3e24578a0ee41784e730ba98c82c55ca
+News snapshot: 812a5122d773dbde40164e3cd540e73c15f2977d
 
 ## Natural Gas
 
@@ -36,7 +36,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 - [EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries](https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks](https://www.energyconnects.com/news/oil/2026/december/oil-steadies-after-two-day-jump-as-iran-steps-up-gulf-attacks) — Energy Connects; specialist_publisher_rss_timestamp
-- [India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti](https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Iran launches biggest 24-hour wave of tanker strikes since war began](https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began) — Baird Maritime; specialist_publisher_rss_timestamp
+- [India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti](https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti) — gCaptain Maritime; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
