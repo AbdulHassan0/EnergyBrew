@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "b5e31177764de80a29227d715f34fbfadab01e49",
-  "generated_utc": "2026-12-18T20:48:41.634220+00:00",
+  "snapshot_sha": "624d715f44478954cf75fe59d75f45050dd0a45c",
+  "generated_utc": "2026-12-18T21:06:54.496133+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -150,7 +150,14 @@
       ],
       "agent": "oil",
       "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "US in talks with China to resume crude oil exports to Chinese refineries",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDd3WDl6MnFVMTJWTGpqUmVLRGFHTTdONzM1R0IyUXlVWUdWSFFVMU85b3BaLXlGc1M1NGJGZFpuQUlOZF9VZlR4QWQ4X19ZbldoNjJLb3BIS2tHZmw5bzFFYzdlb1N2cGdkY3IydkRuQjRKMjY2UmRIYXJxZlBheXc0WDJwV09ZdDhuUG90akNIUEtXajVSaHZjZHFiUWZ2ZlFyMWdPVkhzSF9BYXc?oc=5",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
     },
     {
       "title": "Naphtha Catalyst Market Size, Manufacturer Rankings, Refinery Process Economics and Global Demand Forecast 2032 | Shell, ExxonMobil, Total, Chevron Phillips",
@@ -167,6 +174,50 @@
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
       "priority_score": 103,
+      "sector_signals": [
+        "sector_priority_2"
+      ],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Drones attacked the Ilsky Oil Refinery in the Krasnodar Krai of the Russian Federation",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFdIa1hmb3o5cGloSlNZZnRvTFN4elB1aTUtLUlDT2c2dndSVmZJcHc1V2FSWld6eFB2WDNsNjB5TENUUkx3ZUExVW9sSmRiLU5ORzAxdVRlM1IwdnczdmhxX1B6RTlzdkVicDVfcUZzdHY1cTFaM19ub1FfNmZkTVM5SnVPUHp2aS1SV2NleVhrTTNZcEF6THlUY0ZzelhXYmc?oc=5",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Geopolitics",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "UA.NEWS",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-18T20:23:34+00:00",
+      "first_collector_observed_utc": "2026-12-18T21:06:01.948086+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 97,
+      "sector_signals": [
+        "sector_priority_2"
+      ],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Ukraine Strikes the Heart of Ryazan Oil Refinery, Hitting Oil Processing Units",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFRPNlV1bGF2bFdtcmMwTFFCOTA1bGtCSlFXMVE3WjZKSGoyWWdsZ1BodFNEUms4T3RRMTBMM2JrUV9TaVJSZUVhTzdRem96N1hfZUt0cnBmb2szWXNKbmlyVmt1dkNHcHdRM05hbjBMbXVRcVdnWFdVUzNkOTg4MDlyU3UtbE84NHliTXVNTUJWN0dHeG9rX0FpbjZoaHVMektFcEl6UjlUQQ?oc=5",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Geopolitics",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "EMPR.media",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-18T18:32:58+00:00",
+      "first_collector_observed_utc": "2026-12-18T21:06:01.948086+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 97,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -195,111 +246,66 @@
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - AOL",
-      "url": "https://www.aol.com/articles/canadian-oil-gas-m-surges-110430000.html",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.aol.com",
-      "observed_time_utc": "2026-12-18T18:32:00+00:00",
-      "first_collector_observed_utc": "2026-12-18T18:47:58.520718+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 92,
-      "sector_signals": [
-        "commodity_price"
-      ],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "ADNOC Drilling secures five-year, $800 million contract for oilfield services",
-      "url": "https://www.worldoil.com/news/2025/6/30/adnoc-drilling-secures-five-year-800-million-contract-for-oilfield-services",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.worldoil.com",
-      "observed_time_utc": "2026-12-18T15:02:00+00:00",
-      "first_collector_observed_utc": "2026-12-18T15:12:41.345831+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 91,
-      "sector_signals": [
-        "commercial_contract",
-        "material_capacity"
-      ],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
-  "discovery_duplicates_already_in_direct_rss_suppressed": 0,
+  "discovery_duplicates_already_in_direct_rss_suppressed": 1,
   "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T20:00:00+00:00",
-      "publication_age_hours": 0.8,
+      "publication_age_hours": 1.1,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T14:00:00+00:00",
-      "publication_age_hours": 6.8,
+      "publication_age_hours": 7.1,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T12:25:42+00:00",
-      "publication_age_hours": 8.4,
+      "publication_age_hours": 8.7,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T20:30:20+00:00",
-      "publication_age_hours": 0.3,
+      "publication_age_hours": 0.6,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T09:49:18+00:00",
-      "publication_age_hours": 11.0,
+      "publication_age_hours": 11.3,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T18:49:19+00:00",
-      "publication_age_hours": 2.0,
+      "publication_age_hours": 2.3,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T18:24:36+00:00",
-      "publication_age_hours": 2.4,
+      "publication_age_hours": 2.7,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -400,17 +406,17 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 295.1,
+      "hours_since_success": 295.4,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-19T08:37:05.961725+00:00",
-  "sector_leads_examined": 573,
+  "sector_leads_examined": 552,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 119,
-    "outside_research_window": 385,
-    "insufficient_origin_evidence": 11,
-    "editorial_review_required": 6
+    "below_materiality_threshold": 129,
+    "outside_research_window": 335,
+    "insufficient_origin_evidence": 13,
+    "editorial_review_required": 7
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

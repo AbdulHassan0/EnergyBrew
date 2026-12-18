@@ -20,8 +20,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "b5e31177764de80a29227d715f34fbfadab01e49",
-  "generated_utc": "2026-12-18T20:48:41.634220+00:00",
+  "snapshot_sha": "624d715f44478954cf75fe59d75f45050dd0a45c",
+  "generated_utc": "2026-12-18T21:06:54.496133+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -211,6 +211,28 @@
       ]
     },
     {
+      "title": "Battery storage will take over a nuclear power plant",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zMzNnRERwRmxWRzg5Vm9JbXNFcC1ET2ZiNG10TmNxZW5EMFhBRC1EeE1vaGhhTFVXTWZsVEdTUW95VUEta2pNNW1GZlJ3UVBNZDhRcEhFOUJHdFNpUFJOX2U3dThFZzNocWd3bGZDT0NWY0pQT0t0WGpweVM?oc=5",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Inspenet",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-18T15:50:34+00:00",
+      "first_collector_observed_utc": "2026-12-18T21:06:01.948086+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 107,
+      "sector_signals": [
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "Power Transmission System Market Growth Driven by Grid Modernization, Renewable Energy Integration and Electricity Demand",
       "url": "https://www.openpr.com/news/4720177/power-transmission-system-market-growth-driven-by-grid",
       "category": "Power & Electricity",
@@ -254,7 +276,14 @@
       ],
       "agent": "power",
       "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "Nova Power & Gas reaches first fire at 114 MW power plant and expands battery storage capacity",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzlBUExnY1lTVVpqTHgxeTFtYXB1dXVDSGdHblc2dkdCYnFxbEhsUEh1QnFaajI0TzRZY0NNVjE1QU1kVEQxQjY5S0xDdWZrZmppY3k4c0M3VkhyQmJjd2NvaHlBNVZaV0Q2RHV0S09QRS0zVjZ5ZEx6ODFLSURta2gwaHZCc0tmeTlKczNTZFlWand2RGFYX3AteHp1MU0zWGFtTFdSbTFSbGk0Q0JjSFF2MlFYSWNyY0EycERodlBDTXBCQ1VQVUJLZENEZw?oc=5",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
     },
     {
       "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
@@ -272,28 +301,6 @@
       "publisher_time_verified": false,
       "priority_score": 90,
       "sector_signals": [],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Small Modular Reactor (SMR) Unlocks the Potential of Nuclear Energy",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wazRSQU1abHRwUnhYWmZWNlRxc0RaVnR1bHdZTm5COGdtSUJDYUM5bEZ2dE84eEJPYTNkaHk2R0JzZzZ5TGpvMXAtMm5FZ0FGNmpCcUMtQU9heEVidXZKQ0xfYlJycWxNanB6alFab2VkbXlkTTN1X3Rn?oc=5",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Hitachi Global",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-18T00:48:46+00:00",
-      "first_collector_observed_utc": "2026-12-18T02:11:18.830679+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 88,
-      "sector_signals": [
-        "sector_priority_3"
-      ],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -352,73 +359,73 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T16:12:41+00:00",
-      "publication_age_hours": 4.6,
+      "publication_age_hours": 4.9,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T18:10:06+00:00",
-      "publication_age_hours": 2.6,
+      "publication_age_hours": 2.9,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T12:18:07+00:00",
-      "publication_age_hours": 8.5,
+      "publication_age_hours": 8.8,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T16:40:36+00:00",
-      "publication_age_hours": 4.1,
+      "publication_age_hours": 4.4,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T15:23:36+00:00",
-      "publication_age_hours": 5.4,
+      "publication_age_hours": 5.7,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T15:30:39+00:00",
-      "publication_age_hours": 5.3,
+      "publication_age_hours": 5.6,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
-      "publication_age_hours": 8.6,
+      "publication_age_hours": 8.9,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T20:00:00+00:00",
-      "publication_age_hours": 0.8,
+      "publication_age_hours": 1.1,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-18T09:49:18+00:00",
-      "publication_age_hours": 11.0,
+      "publication_age_hours": 11.3,
       "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -467,7 +474,7 @@
     "data_centers": {
       "last_attempt_utc": "2026-12-18T01:32:30.228551+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 722.5,
+      "hours_since_success": 722.8,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
@@ -478,10 +485,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-19T08:37:05.961725+00:00",
-  "sector_leads_examined": 933,
+  "sector_leads_examined": 935,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 223,
-    "outside_research_window": 606,
+    "below_materiality_threshold": 254,
+    "outside_research_window": 563,
     "insufficient_origin_evidence": 9,
     "editorial_review_required": 32
   },
