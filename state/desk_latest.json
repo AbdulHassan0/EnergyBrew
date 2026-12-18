@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-17T20:38:24.053653+00:00",
+  "generated_utc": "2026-12-18T01:32:53.746920+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1160,
+  "unique_relevant_urls_7d": 1201,
   "selected_research_links": 32,
   "unique_domains_in_selection": 19,
   "queue_counts": {
-    "specialist_publisher_24h": 60,
-    "older_official_context": 198,
-    "discovery_unverified": 769,
-    "company_release_unverified": 133
+    "specialist_publisher_24h": 63,
+    "older_official_context": 199,
+    "discovery_unverified": 812,
+    "company_release_unverified": 127
   },
   "selected_category_counts": {
     "Natural Gas": 2,
@@ -20,7 +20,7 @@
   },
   "selected_topic_coverage_counts": {
     "Natural Gas": 2,
-    "LNG": 6,
+    "LNG": 7,
     "Power & Electricity": 8,
     "Oil & Energy": 9,
     "Infrastructure & Investment": 1,
@@ -44,29 +44,6 @@
           "transport_and_logistics"
         ],
         "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
-    },
-    {
-      "title": "Tougher cybersecurity rules for UK energy infrastructure following alleged Russian attack",
-      "url": "https://www.pv-magazine.com/2026/12/15/tougher-cybersecurity-rules-for-uk-energy-infrastructure-following-alleged-russian-attack",
-      "category": "Geopolitics",
-      "source_time_basis": "specialist_publisher_rss_timestamp",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "Russia"
-        ],
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
         "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
@@ -252,19 +229,31 @@
     }
   ],
   "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 60,
+  "publisher_timestamped_specialist_24h": 63,
   "system_operator_primary_24h": 0,
   "likely_same_event_links_suppressed": 3,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 236,
+  "held_from_main_storylist_count": 247,
   "held_from_main_reason_counts": {
-    "energy_market_exposure_inferred": 118,
+    "energy_market_exposure_inferred": 126,
     "speculative_geopolitical_headline": 4,
-    "translation_and_source_review": 94,
+    "translation_and_source_review": 97,
     "low_commercial_impact": 23
   },
   "held_research_review_links": [
+    {
+      "title": "Iran asks IMO to intervene over US naval blockade of its ports",
+      "url": "https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade",
+      "source": "Baird Maritime",
+      "category": "Geopolitics",
+      "origin": "official_rss",
+      "observed_time_utc": "2026-12-17T21:52:21+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
     {
       "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
       "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
@@ -334,6 +323,90 @@
       "observed_time_utc": "2026-12-17T07:17:00+00:00",
       "hold_reasons": [
         "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine hit by drone strikes as Russia accuses Kyiv of targeting Crimea",
+      "url": "https://www.digbycourier.ca/ukraine-hit-by-drone-strikes-as-russia-accuses-kyiv-of-targeting-crimea",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-18T01:17:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - AOL",
+      "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-russia-roll-004617000.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-18T01:17:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine war: Four killed in Lviv as Russian strike hits apartment building in western city",
+      "url": "https://www.digbycourier.ca/ukraine-war-four-killed-in-lviv-as-russian-strike-hits-apartment-building-in-western-city",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-18T01:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian drone strike torches monastery church in Ukraine: report",
+      "url": "https://www.christianpost.com/news/russian-drone-strike-burns-monastery-church-in-ukraine-report.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-17T22:47:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russia 'redeploying troops from Ukraine' after Putin claims invasion planned",
+      "url": "https://www.somersetlive.co.uk/news/uk-world-news/russia-redeploying-troops-ukraine-after-11284696",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-17T22:47:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russia 'redeploying troops from Ukraine' after Putin claims invasion planned",
+      "url": "https://www.bristolpost.co.uk/news/uk-world-news/russia-redeploying-troops-ukraine-after-11284696",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-17T22:46:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "url": "https://www.arabnews.com/world/putin-outlines-plans-to-modernize-russias-military-and-vows-to-meet-war-goals-in-ukraine-3016926",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-17T22:46:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
     },
@@ -456,172 +529,26 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "'He Is Taking Russia's Side': Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War",
-      "url": "https://www.huffingtonpost.co.uk/entry/zelenskyy-attacks-trump-ukraine-war_uk_6b2383f3e4b0f4f0202dbca0",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T07:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-      "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T07:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites – Ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/17/canada-accuses-iran-of-involvement-in-attacks-on-us-consulate-and-jewish-sites-8",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T07:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russian strikes batter southeastern Ukraine, kill one and injure more than 20",
-      "url": "https://cyprus-mail.com/2026/12/17/russian-strikes-batter-southeastern-ukraine-kill-one-and-injure-more-than-20",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T07:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russian strikes kill one, injure over 20 in Ukraine's Zaporizhzhia | News.az",
-      "url": "https://news.az/news/russian-strikes-kill-one-injure-over-20-in-ukraine-s-zaporizhzhia",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T07:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites – Ghanamma.com",
-      "url": "https://www.ghanamma.com/2026/12/17/canada-accuses-iran-of-involvement-in-attacks-on-us-consulate-and-jewish-sites-4",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-17T02:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
-      "url": "https://whbl.com/2026/12/16/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-16T19:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russia and Ukraine Each Free 500 Prisoners of War",
-      "url": "https://www.democracynow.org/2026/12/16/headlines/russia_and_ukraine_each_free_500_prisoners_of_war",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-16T19:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-17T20:38:24.053653+00:00",
+    "generated_utc": "2026-12-18T01:32:53.746920+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
     "primary_publisher_dated": [
       {
-        "title": "U.S. crude oil inventories decrease by 2.1 million barrels",
-        "headline_word_count": 11,
+        "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests",
+        "headline_word_count": 13,
         "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/crude-inventories-12-11",
-        "domain": "www.oilandgas360.com",
-        "category": "Oil & Energy",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-16T16:30:47+00:00",
-        "priority_score": 104,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti",
-        "headline_word_count": 12,
-        "headline_needs_condensing": false,
-        "url": "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti",
-        "domain": "gcaptain.com",
-        "category": "Geopolitics",
-        "source": "gCaptain Maritime",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-17T16:40:10+00:00",
-        "priority_score": 96,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Iran launches biggest 24-hour wave of tanker strikes since war began",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began",
+        "url": "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers",
         "domain": "www.bairdmaritime.com",
         "category": "Geopolitics",
         "source": "Baird Maritime",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-17T18:01:31+00:00",
+        "observed_time_utc": "2026-12-17T23:50:21+00:00",
         "priority_score": 96,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -661,18 +588,18 @@
         "related_reports": []
       },
       {
-        "title": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
-        "headline_word_count": 10,
+        "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+        "headline_word_count": 11,
         "headline_needs_condensing": false,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
-        "domain": "oilprice.com",
-        "category": "Oil & Energy",
-        "source": "OilPrice.com News",
+        "url": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries",
+        "domain": "gcaptain.com",
+        "category": "Geopolitics",
+        "source": "gCaptain Maritime",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-16T15:30:00+00:00",
-        "priority_score": 94,
+        "observed_time_utc": "2026-12-17T14:13:44+00:00",
+        "priority_score": 93,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -685,18 +612,18 @@
         "related_reports": []
       },
       {
-        "title": "Crude oil imports into India fall in November as refiners digest front-loaded cargoes",
-        "headline_word_count": 13,
+        "title": "Iran launches biggest 24-hour wave of tanker strikes since war began",
+        "headline_word_count": 11,
         "headline_needs_condensing": false,
-        "url": "https://www.bairdmaritime.com/shipping/tankers/crude-oil-imports-into-india-fall-in-november-as-refiners-digest-front-loaded-cargoes",
+        "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began",
         "domain": "www.bairdmaritime.com",
-        "category": "Oil & Energy",
+        "category": "Geopolitics",
         "source": "Baird Maritime",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-16T17:05:35+00:00",
-        "priority_score": 94,
+        "observed_time_utc": "2026-12-17T18:01:31+00:00",
+        "priority_score": 93,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -709,18 +636,18 @@
         "related_reports": []
       },
       {
-        "title": "Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns",
-        "headline_word_count": 20,
-        "headline_needs_condensing": true,
-        "url": "https://www.oilandgas360.com/oil-prices-rise-more-than-2-as-u-s-crude-inventories-decline-and-middle-east-tanker-attacks-renew-supply-concerns",
+        "title": "LNG supply constraints drive renewed Asian demand for coal",
+        "headline_word_count": 9,
+        "headline_needs_condensing": false,
+        "url": "https://www.oilandgas360.com/lng-supply-constraints-drive-renewed-asian-demand-for-coal",
         "domain": "www.oilandgas360.com",
-        "category": "Geopolitics",
+        "category": "LNG",
         "source": "Oil & Gas 360",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-16T17:30:21+00:00",
-        "priority_score": 84,
+        "observed_time_utc": "2026-12-16T20:30:44+00:00",
+        "priority_score": 78,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -744,7 +671,57 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-17T17:00:00+00:00",
-        "priority_score": 69,
+        "priority_score": 66,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+        "headline_word_count": 11,
+        "headline_needs_condensing": false,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+        "domain": "oilprice.com",
+        "category": "Oil & Energy",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-17T07:30:00+00:00",
+        "priority_score": 64,
+        "explicit_market_signals": [
+          "material_capacity"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "U.S. explores oil supply agreement with China for refining, energy secretary says",
+        "headline_word_count": 13,
+        "headline_needs_condensing": false,
+        "url": "https://www.oilandgas360.com/u-s-explores-oil-supply-agreement-with-china-for-refining-energy-secretary-says",
+        "domain": "www.oilandgas360.com",
+        "category": "Oil & Energy",
+        "source": "Oil & Gas 360",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-17T22:30:05+00:00",
+        "priority_score": 57,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -768,7 +745,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-17T12:26:11+00:00",
-        "priority_score": 57,
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -792,7 +769,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-17T08:45:00+00:00",
-        "priority_score": 57,
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -805,17 +782,17 @@
         "related_reports": []
       },
       {
-        "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
-        "headline_word_count": 10,
+        "title": "Japanese utility enters battery retrofit market for curtailed solar",
+        "headline_word_count": 9,
         "headline_needs_condensing": false,
-        "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
-        "domain": "www.world-nuclear-news.org",
+        "url": "https://www.pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar",
+        "domain": "www.pv-magazine.com",
         "category": "Power & Electricity",
-        "source": "World Nuclear News",
+        "source": "pv magazine Global",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-16T15:45:53+00:00",
+        "observed_time_utc": "2026-12-17T08:00:00+00:00",
         "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -832,9 +809,9 @@
     "primary_count": 11,
     "primary_beats": {
       "Natural Gas": 0,
-      "LNG": 1,
+      "LNG": 2,
       "Power & Electricity": 4,
-      "Oil & Energy": 3,
+      "Oil & Energy": 2,
       "Infrastructure & Investment": 0,
       "Geopolitics": 3
     },
@@ -870,17 +847,17 @@
         "related_reports": []
       },
       {
-        "title": "US stocks fall, oil rises on Middle East conflict",
-        "headline_word_count": 9,
+        "title": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues",
+        "headline_word_count": 10,
         "headline_needs_condensing": false,
-        "url": "https://www.digbycourier.ca/us-stocks-fall-oil-rises-on-middle-east-conflict",
-        "domain": "www.digbycourier.ca",
+        "url": "http://www.maritimeprofessional.com/news/european-countries-discuss-slowing-russian-425137",
+        "domain": "www.maritimeprofessional.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-17T19:02:00+00:00",
+        "observed_time_utc": "2026-12-17T20:32:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -894,17 +871,17 @@
         "related_reports": []
       },
       {
-        "title": "Iranian Army brings down another US MQM-170 drone near Strait of Hormuz",
-        "headline_word_count": 12,
+        "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+        "headline_word_count": 9,
         "headline_needs_condensing": false,
-        "url": "https://www.presstv.co.uk/Detail/2026/12/17/783415/rs-iranian-army-downs-us-mqm-170-drone-off-qeshm-island",
-        "domain": "www.presstv.co.uk",
+        "url": "http://www.saltlakecitysun.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+        "domain": "www.saltlakecitysun.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-17T19:02:00+00:00",
+        "observed_time_utc": "2026-12-17T22:47:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -915,7 +892,28 @@
         ],
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
+        "related_reports": [
+          {
+            "url": "http://www.caribbeanherald.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+            "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+            "note": "Possible same event, not independent corroboration"
+          },
+          {
+            "url": "http://www.europesun.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+            "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+            "note": "Possible same event, not independent corroboration"
+          },
+          {
+            "url": "http://www.hongkongherald.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+            "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+            "note": "Possible same event, not independent corroboration"
+          },
+          {
+            "url": "http://www.sierraleonetimes.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+            "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+            "note": "Possible same event, not independent corroboration"
+          }
+        ]
       },
       {
         "title": "Shapiro, 12 other governors target power grid operator",
@@ -942,18 +940,18 @@
         "related_reports": []
       },
       {
-        "title": "Plainfield’s efforts to tighten restrictions on solar and battery storage projects are facing delays | WHMP 101.5 / 1400 AM",
-        "headline_word_count": 20,
-        "headline_needs_condensing": true,
-        "url": "https://whmp.com/news/160061-plainfields-efforts-to-tighten-restrictions-on-solar-and-battery-storage-projects-are-facing-delays",
-        "domain": "whmp.com",
+        "title": "Westbridge Completes Sale of Red Willow Solar and Battery Storage Project",
+        "headline_word_count": 11,
+        "headline_needs_condensing": false,
+        "url": "https://www.prnewswire.com/news-releases/westbridge-completes-sale-of-red-willow-solar-and-battery-storage-project-302971295.html",
+        "domain": "www.prnewswire.com",
         "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-17T14:16:00+00:00",
-        "priority_score": 78,
+        "observed_time_utc": "2026-12-17T22:46:00+00:00",
+        "priority_score": 81,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -966,17 +964,17 @@
         "related_reports": []
       },
       {
-        "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns",
-        "headline_word_count": 12,
+        "title": "Budget: FG banks on higher oil prices for extra N2.2tn",
+        "headline_word_count": 11,
         "headline_needs_condensing": false,
-        "url": "https://english.aawsat.com/business/5353860-oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns",
-        "domain": "english.aawsat.com",
+        "url": "https://punchng.com/budget-fg-banks-on-higher-oil-prices-for-extra-n2-2tn",
+        "domain": "punchng.com",
         "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-17T19:02:00+00:00",
+        "observed_time_utc": "2026-12-18T01:16:00+00:00",
         "priority_score": 60,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -1018,18 +1016,18 @@
         "related_reports": []
       },
       {
-        "title": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG",
-        "headline_word_count": 11,
+        "title": "ExxonMobil Reaches Final Investment Decision on Papua LNG",
+        "headline_word_count": 8,
         "headline_needs_condensing": false,
-        "url": "https://finance.yahoo.com/energy/articles/papua-guinea-totalenergies-approves-final-093400390.html",
+        "url": "https://finance.yahoo.com/energy/articles/exxonmobil-reaches-final-investment-decision-080000444.html",
         "domain": "finance.yahoo.com",
         "category": "LNG",
         "source": "Press Release Feed",
         "source_class": "unclassified",
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
-        "observed_time_utc": "2026-12-17T09:34:00+00:00",
-        "priority_score": 59,
+        "observed_time_utc": "2026-12-17T08:00:00+00:00",
+        "priority_score": 56,
         "explicit_market_signals": [
           "investment_decision"
         ],
@@ -1047,10 +1045,10 @@
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 821,
+      "older_than_focus_window": 840,
       "not_eligible_for_primary_or_review": 3,
-      "editorial_risk_flags": 25,
-      "below_materiality_threshold": 242
+      "editorial_risk_flags": 32,
+      "below_materiality_threshold": 254
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1058,6 +1056,61 @@
   },
   "data_product_watch": [],
   "stories": [
+    {
+      "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers",
+      "domain": "www.bairdmaritime.com",
+      "first_collector_observed_utc": "2026-12-18T01:32:28.129803+00:00",
+      "local_collection_time_known": true,
+      "source": "Baird Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics",
+        "LNG"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:lng",
+        "geopolitical_event:sanctions",
+        "world_context:russian"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "lng",
+          "policy_and_regulation"
+        ],
+        "geographies_mentioned": [
+          "Europe",
+          "Russia"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-17T23:50:21+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 145
+    },
     {
       "title": "Iran launches biggest 24-hour wave of tanker strikes since war began",
       "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began",
@@ -1793,56 +1846,6 @@
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
       "observed_time_utc": "2026-12-15T17:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 120
-    },
-    {
-      "title": "Tougher cybersecurity rules for UK energy infrastructure following alleged Russian attack",
-      "url": "https://www.pv-magazine.com/2026/12/15/tougher-cybersecurity-rules-for-uk-energy-infrastructure-following-alleged-russian-attack",
-      "domain": "www.pv-magazine.com",
-      "first_collector_observed_utc": "2026-12-16T04:47:01.316732+00:00",
-      "local_collection_time_known": true,
-      "source": "pv magazine Global",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:energy",
-        "geopolitical_event:attack",
-        "world_context:russian"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "Russia"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-15T09:54:23+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": false,

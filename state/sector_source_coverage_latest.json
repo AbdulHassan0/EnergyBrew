@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T20:38:10.353576+00:00",
+  "generated_utc": "2026-12-18T01:32:28.129803+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-17T20:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-18T01:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 8,
@@ -61,7 +61,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-17T15:37:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
+      "feed_links_48h": 7,
       "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
@@ -104,16 +104,16 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-17T17:01:52+00:00",
+      "newest_publisher_item_utc": "2026-12-18T00:59:26+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 23,
+      "feed_links_48h": 24,
       "eligible_editorial_feed_entries_48h": 8,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-17T20:30:50+00:00",
+      "newest_publisher_item_utc": "2026-12-17T22:30:05+00:00",
       "published_within_48h": true,
       "feed_links_48h": 14,
       "eligible_editorial_feed_entries_48h": 13,
@@ -140,26 +140,26 @@
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-17T18:50:22+00:00",
+      "newest_publisher_item_utc": "2026-12-17T21:32:50+00:00",
       "published_within_48h": true,
       "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 6,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-17T18:14:36+00:00",
+      "newest_publisher_item_utc": "2026-12-18T00:38:35+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     }
   },
   "beat_health": {
     "Natural Gas": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
+      "publisher_dated_leads_24h": 3,
       "observed_source_count": 3,
       "observed_sources": [
         "Offshore Technology",
@@ -178,7 +178,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 4,
+      "distinct_editorial_events_24h": 3,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -231,49 +231,42 @@
           "original_collector_observation_utc": "2026-12-17T11:03:09.277278+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-17T00:00:00+00:00",
-          "category": "Natural Gas",
-          "original_collector_observation_utc": "2026-12-17T02:32:15.661445+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "LNG": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 5,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 6,
+      "observed_source_count": 4,
       "observed_sources": [
+        "Baird Maritime",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 4,
       "independent_editorial_publishers": [
+        "Baird Maritime",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 4,
       "independent_editorial_domains": [
+        "bairdmaritime.com",
         "gcaptain.com",
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 5,
+      "distinct_editorial_events_24h": 6,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "gcaptain.com",
         "oilprice.com",
+        "www.bairdmaritime.com",
         "www.oilandgas360.com"
       ],
       "configured_daily_source_targets": [
@@ -285,11 +278,21 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
-        "Baird Maritime",
         "Energy Connects",
         "Offshore Technology"
       ],
       "candidate_links": [
+        {
+          "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-17T23:50:21+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Global coal demand set to reach new record as LNG supplies tighten",
           "url": "https://www.oilandgas360.com/global-coal-demand-set-to-reach-new-record-as-lng-supplies-tighten",
@@ -350,7 +353,7 @@
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 31,
+      "publisher_dated_leads_24h": 34,
       "observed_source_count": 9,
       "observed_sources": [
         "Baird Maritime",
@@ -385,7 +388,7 @@
         "utilitydive.com",
         "world-nuclear-news.org"
       ],
-      "distinct_editorial_events_24h": 30,
+      "distinct_editorial_events_24h": 33,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -417,6 +420,39 @@
         "Carbon Brief"
       ],
       "candidate_links": [
+        {
+          "title": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks",
+          "url": "https://oilprice.com/Energy/Energy-General/US-Battery-Storage-Hits-Record-Highs-Despite-Policy-Rollbacks.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-18T00:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Energy Department Issues Emergency Order Lets TVA’s Cumberland Coal Plant Skip Permits",
+          "url": "https://cleantechnica.com/2026/12/17/energy-department-issues-emergency-order-lets-tvas-cumberland-coal-plant-skip-permits",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-17T23:35:31+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
+          "url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-17T21:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "France’s €84 Billion Nuclear Bet Comes With a Catch",
           "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Frances-84-Billion-Nuclear-Bet-Comes-With-a-Catch.html",
@@ -493,46 +529,13 @@
           "original_collector_observation_utc": "2026-12-17T20:38:10.353576+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Trump Stabs Coal Workers In Back Again With $4.3 Billion Geothermal Loan",
-          "url": "https://cleantechnica.com/2026/12/17/fervo-geothermal-energy-trump-policy-coal-fail",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-17T16:25:03+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-17T20:38:10.353576+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
-          "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project",
-          "source": "Renewable Energy World",
-          "domain": "www.renewableenergyworld.com",
-          "published_utc": "2026-12-17T15:37:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-17T20:38:10.353576+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Canada funds AI charging, grid codes and community solar projects",
-          "url": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-17T15:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-17T20:38:10.353576+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 17,
+      "publisher_dated_leads_24h": 16,
       "observed_source_count": 6,
       "observed_sources": [
         "Baird Maritime",
@@ -560,7 +563,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 17,
+      "distinct_editorial_events_24h": 16,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -586,6 +589,39 @@
         "Energy Connects"
       ],
       "candidate_links": [
+        {
+          "title": "Oil's Wildest Trading Days of 2026",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Oils-Wildest-Trading-Days-of-2026.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-18T01:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "U.S. explores oil supply agreement with China for refining, energy secretary says",
+          "url": "https://www.oilandgas360.com/u-s-explores-oil-supply-agreement-with-china-for-refining-energy-secretary-says",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-17T22:30:05+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Oil majors weigh growth investments against shareholder returns",
+          "url": "https://www.oilandgas360.com/oil-majors-weigh-growth-investments-against-shareholder-returns",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-17T21:30:49+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Global oil industry adapts to persistent Strait of Hormuz disruptions",
           "url": "https://www.oilandgas360.com/global-oil-industry-adapts-to-persistent-strait-of-hormuz-disruptions",
@@ -662,39 +698,6 @@
           "original_collector_observation_utc": "2026-12-17T20:38:10.353576+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-17T11:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-17T11:03:09.277278+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "OPINION | Has the oil industry moved past its reliance on the Strait of Hormuz?",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/opinion-has-the-oil-industry-moved-past-its-reliance-on-the-strait-of-hormuz",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-17T10:13:44+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-17T11:03:09.277278+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-17T07:30:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-17T11:03:09.277278+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -742,7 +745,7 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
+      "publisher_dated_leads_24h": 6,
       "observed_source_count": 3,
       "observed_sources": [
         "Baird Maritime",
@@ -761,7 +764,7 @@
         "gcaptain.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 4,
+      "distinct_editorial_events_24h": 6,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -786,6 +789,28 @@
         "Oil & Gas 360"
       ],
       "candidate_links": [
+        {
+          "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-17T23:50:21+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Iran asks IMO to intervene over US naval blockade of its ports",
+          "url": "https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-17T21:52:21+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-18T01:32:28.129803+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Iran launches biggest 24-hour wave of tanker strikes since war began",
           "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began",
@@ -838,8 +863,8 @@
     "Infrastructure & Investment": "no_recent_qualified_direct_story"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 308,
-    "outside_pubdate_window": 198
+    "not_eligible_timestamped_editorial": 313,
+    "outside_pubdate_window": 199
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
