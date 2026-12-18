@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 4676be990973819a541a121b72bd6f57eae54fd0
+News snapshot: f2ea6233bba76f2a43926d0a0c5e8f6f1ecf6405
 
 ## Natural Gas
 
@@ -12,7 +12,7 @@ News snapshot: 4676be990973819a541a121b72bd6f57eae54fd0
 - [EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests](https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project](https://gcaptain.com/exxon-totalenergies-santos-approve-14-billion-investment-for-papua-lng-project) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [LNG supply constraints drive renewed Asian demand for coal](https://www.oilandgas360.com/lng-supply-constraints-drive-renewed-asian-demand-for-coal) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Global coal demand set to reach new record as LNG supplies tighten](https://www.oilandgas360.com/global-coal-demand-set-to-reach-new-record-as-lng-supplies-tighten) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [Soaring LNG Prices Push Global Coal Demand Toward Another Record High](https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
@@ -37,6 +37,5 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries](https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [India Joins Search for Missing Crew After Tanker Lilac Attack Off Djibouti](https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Iran launches biggest 24-hour wave of tanker strikes since war began](https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began) — Baird Maritime; specialist_publisher_rss_timestamp
-- [Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day](https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
