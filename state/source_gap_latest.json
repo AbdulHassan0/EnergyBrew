@@ -1,61 +1,63 @@
 {
-  "generated_utc": "2026-12-18T10:39:03.398978+00:00",
+  "generated_utc": "2026-12-18T20:37:34.334100+00:00",
   "status": "source_gap_triage_not_a_verified_recall_score",
-  "publisher_dated_direct_rss_links_24h": 61,
+  "publisher_dated_direct_rss_links_24h": 54,
   "publisher_dated_direct_source_classes_24h": {
-    "specialist_publisher": 61
+    "specialist_publisher": 53,
+    "official_agency": 1
   },
-  "gdelt_observed_unique_urls_24h": 257,
+  "gdelt_observed_unique_urls_24h": 341,
   "gdelt_publisher_date_verified": 0,
   "cross_origin_classifications": {
-    "discovery_only_needs_source_verification": 252,
-    "exact_direct_publisher_link": 5
+    "discovery_only_needs_source_verification": 335,
+    "exact_direct_publisher_link": 5,
+    "possible_same_event_as_direct_publisher_link": 1
   },
   "direct_publisher_category_counts_24h": {
-    "Natural Gas": 3,
-    "LNG": 6,
-    "Power & Electricity": 30,
-    "Oil & Energy": 14,
+    "Natural Gas": 1,
+    "LNG": 7,
+    "Power & Electricity": 25,
+    "Oil & Energy": 11,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 8
+    "Geopolitics": 10
   },
   "indexed_candidate_category_counts_24h": {
-    "Natural Gas": 5,
-    "LNG": 10,
-    "Power & Electricity": 139,
-    "Oil & Energy": 49,
-    "Infrastructure & Investment": 0,
-    "Geopolitics": 54
+    "Natural Gas": 15,
+    "LNG": 14,
+    "Power & Electricity": 156,
+    "Oil & Energy": 105,
+    "Infrastructure & Investment": 1,
+    "Geopolitics": 50
   },
   "high_priority_discovery_only_leads_for_review": [
     {
-      "title": "US stocks fall, oil rises on Middle East conflict",
-      "url": "https://www.digbycourier.ca/us-stocks-fall-oil-rises-on-middle-east-conflict",
-      "domain": "www.digbycourier.ca",
+      "title": "Naphtha Catalyst Market Size, Manufacturer Rankings, Refinery Process Economics and Global Demand Forecast 2032 | Shell, ExxonMobil, Total, Chevron Phillips",
+      "url": "https://www.openpr.com/news/4720128/naphtha-catalyst-market-size-manufacturer-rankings-refinery",
+      "domain": "www.openpr.com",
+      "category": "Oil & Energy",
+      "gdelt_first_seen_utc": "2026-12-18T20:32:00+00:00",
+      "relevance_score": 96,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Tensions rise as Iran threatens US vessels in Hormuz",
+      "url": "http://www.saltlakecitysun.com/news/279508061/tensions-rise-as-iran-threatens-us-vessels-in-hormuz",
+      "domain": "www.saltlakecitysun.com",
       "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-12-17T19:02:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-17T22:47:00+00:00",
       "relevance_score": 90,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Iranian Army brings down another US MQM-170 drone near Strait of Hormuz",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/17/783415/rs-iranian-army-downs-us-mqm-170-drone-off-qeshm-island",
-      "domain": "www.presstv.co.uk",
+      "title": "Oil Surges as Iran Intensifies Attacks",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article",
+      "domain": "www.rigzone.com",
       "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-12-17T19:02:00+00:00",
-      "relevance_score": 90,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues",
-      "url": "http://www.maritimeprofessional.com/news/european-countries-discuss-slowing-russian-425137",
-      "domain": "www.maritimeprofessional.com",
-      "category": "Geopolitics",
-      "gdelt_first_seen_utc": "2026-12-17T20:32:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-18T02:01:00+00:00",
       "relevance_score": 90,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
@@ -73,6 +75,17 @@
       "requires_original_publisher_verification": true
     },
     {
+      "title": "US Sentences Russian Hacker for Attacks on Ukrainian and Western Energy Infrastructure",
+      "url": "https://www.kyivpost.com/post/93305",
+      "domain": "www.kyivpost.com",
+      "category": "Geopolitics",
+      "gdelt_first_seen_utc": "2026-12-18T08:17:00+00:00",
+      "relevance_score": 90,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
       "title": "AG&P LNG receives fourth shipment of LNG at Caip Mep LNG Terminal",
       "url": "https://vir.com.vn/agp-lng-receives-fourth-shipment-of-lng-at-caip-mep-lng-terminal-167539.html",
       "domain": "vir.com.vn",
@@ -84,34 +97,45 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Shapiro, 12 other governors target power grid operator",
-      "url": "https://www.delcotimes.com/2026/12/17/who-controls-your-electric-bill-shapiro-12-other-states-target-power-grid-operator",
-      "domain": "www.delcotimes.com",
+      "title": "Nord Gas Solutions selected to supply LNG Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel",
+      "url": "https://www.hellenicshippingnews.com/nord-gas-solutions-selected-to-supply-lng-cargo-handling-and-fuel-gas-supply-systems-for-a-new-12k-lng-bunkering-vessel",
+      "domain": "www.hellenicshippingnews.com",
+      "category": "LNG",
+      "gdelt_first_seen_utc": "2026-12-18T19:47:00+00:00",
+      "relevance_score": 87,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Power Transmission System Market Growth Driven by Grid Modernization, Renewable Energy Integration and Electricity Demand",
+      "url": "https://www.openpr.com/news/4720177/power-transmission-system-market-growth-driven-by-grid",
+      "domain": "www.openpr.com",
       "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-12-17T14:16:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-18T20:32:00+00:00",
+      "relevance_score": 87,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Nova Power & Gas reaches first fire at 114 MW power plant and expands battery storage capacity - Business Review",
+      "url": "https://business-review.eu/energy/nova-power-gas-reaches-first-fire-at-114-mw-power-plant-and-expands-battery-storage-capacity-304674",
+      "domain": "business-review.eu",
+      "category": "Power & Electricity",
+      "gdelt_first_seen_utc": "2026-12-18T13:47:00+00:00",
       "relevance_score": 84,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Plainfield’s efforts to tighten restrictions on solar and battery storage projects are facing delays | WHMP 101.5 / 1400 AM",
-      "url": "https://whmp.com/news/160061-plainfields-efforts-to-tighten-restrictions-on-solar-and-battery-storage-projects-are-facing-delays",
-      "domain": "whmp.com",
-      "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-12-17T14:16:00+00:00",
-      "relevance_score": 81,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "$14b Investment Approved for Papua LNG Project",
-      "url": "http://www.maritimeprofessional.com/news/investment-approved-papua-project-425138",
-      "domain": "www.maritimeprofessional.com",
-      "category": "LNG",
-      "gdelt_first_seen_utc": "2026-12-17T20:32:00+00:00",
-      "relevance_score": 81,
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - AOL",
+      "url": "https://www.aol.com/articles/canadian-oil-gas-m-surges-110430000.html",
+      "domain": "www.aol.com",
+      "category": "Oil & Energy",
+      "gdelt_first_seen_utc": "2026-12-18T18:32:00+00:00",
+      "relevance_score": 84,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -128,45 +152,12 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Petrolio in calo: cosa c’è dietro Wti a 81,34 dollari e Brent a 89,43 - SoldiOnline.it",
-      "url": "https://www.soldionline.it/notizie/forex-commodities/petrolio-in-calo-cosa-ce-dietro-wti-a-8134-dollari-e-brent-a-8943",
-      "domain": "www.soldionline.it",
+      "title": "ADNOC Drilling secures five-year, $800 million contract for oilfield services",
+      "url": "https://www.worldoil.com/news/2025/6/30/adnoc-drilling-secures-five-year-800-million-contract-for-oilfield-services",
+      "domain": "www.worldoil.com",
       "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-18T07:16:00+00:00",
-      "relevance_score": 66,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Oil Price Today: Brent jumps 3.62% to $86.18 - El-Balad.com",
-      "url": "https://www.el-balad.com/17076696",
-      "domain": "www.el-balad.com",
-      "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-17T14:32:00+00:00",
-      "relevance_score": 60,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Oil Prices Extend Gains as Middle East Tanker Attacks Fan Supply Concerns",
-      "url": "https://english.aawsat.com/business/5353860-oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns",
-      "domain": "english.aawsat.com",
-      "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-17T19:02:00+00:00",
-      "relevance_score": 60,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Azerbaijan's natural gas exports to Iran reach $14.4M in ten months",
-      "url": "https://www.trend.az/azerbaijan/4259138.html",
-      "domain": "www.trend.az",
-      "category": "Natural Gas",
-      "gdelt_first_seen_utc": "2026-12-17T14:32:00+00:00",
-      "relevance_score": 39,
+      "gdelt_first_seen_utc": "2026-12-18T15:02:00+00:00",
+      "relevance_score": 69,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -183,45 +174,87 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Kitchener Contractor Fined $25,000 for Gas Pipeline Strike",
-      "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/kitchener-contractor-fined-25000-for-gas-pipeline-strike",
-      "domain": "www.chathamdailynews.ca",
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+      "url": "http://www.gazettextra.com/news/nation_world/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for/article_5145bf2a-0de3-51b9-bf25-137e51534511.html",
+      "domain": "www.gazettextra.com",
       "category": "Natural Gas",
-      "gdelt_first_seen_utc": "2026-12-17T19:16:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-18T13:47:00+00:00",
+      "relevance_score": 39,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers",
+      "url": "https://www.insurancejournal.com/news/southcentral/2026/12/18/896466.htm",
+      "domain": "www.insurancejournal.com",
+      "category": "Natural Gas",
+      "gdelt_first_seen_utc": "2026-12-18T13:47:00+00:00",
+      "relevance_score": 39,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "DNV launches resilience framework as threats to critical energy infrastructure grow",
+      "url": "https://www.worldoil.com/news/2026/8/27/dnv-launches-resilience-framework-as-threats-to-critical-energy-infrastructure-grow",
+      "domain": "www.worldoil.com",
+      "category": "Infrastructure & Investment",
+      "gdelt_first_seen_utc": "2026-12-18T15:01:00+00:00",
       "relevance_score": 30,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     }
   ],
-  "additional_links_suppressed_as_possible_same_event_in_review": 1,
+  "additional_links_suppressed_as_possible_same_event_in_review": 14,
   "feed_liveness": [
     {
       "source": "Carbon Brief",
       "feed_url": "https://www.carbonbrief.org/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T07:00:00+00:00",
-      "hours_since_newest_publisher_item": 3.7,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
+      "hours_since_newest_publisher_item": 8.4,
       "timestamped_article_links_24h": 0,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "CleanTechnica",
+      "feed_url": "https://cleantechnica.com/feed/",
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T15:30:39+00:00",
+      "hours_since_newest_publisher_item": 5.1,
+      "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "EIA Today in Energy",
       "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 20.7,
-      "timestamped_article_links_24h": 0,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T14:00:00+00:00",
+      "hours_since_newest_publisher_item": 6.6,
+      "timestamped_article_links_24h": 1,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Power Technology",
+      "feed_url": "https://www.power-technology.com/feed/",
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T12:18:07+00:00",
+      "hours_since_newest_publisher_item": 8.3,
+      "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "Renewable Energy World",
       "feed_url": "https://www.renewableenergyworld.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T15:37:00+00:00",
-      "hours_since_newest_publisher_item": 19.0,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T18:10:06+00:00",
+      "hours_since_newest_publisher_item": 2.5,
       "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -229,9 +262,9 @@
     {
       "source": "Utility Dive News",
       "feed_url": "https://www.utilitydive.com/feeds/news/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T18:00:00+00:00",
-      "hours_since_newest_publisher_item": 16.7,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T16:12:41+00:00",
+      "hours_since_newest_publisher_item": 4.4,
       "timestamped_article_links_24h": 1,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -239,39 +272,19 @@
     {
       "source": "Offshore Technology",
       "feed_url": "https://www.offshore-technology.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T07:49:36+00:00",
-      "hours_since_newest_publisher_item": 2.8,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T12:25:42+00:00",
+      "hours_since_newest_publisher_item": 8.2,
       "timestamped_article_links_24h": 2,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
-      "source": "Power Technology",
-      "feed_url": "https://www.power-technology.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T09:27:58+00:00",
-      "hours_since_newest_publisher_item": 1.2,
-      "timestamped_article_links_24h": 2,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "CleanTechnica",
-      "feed_url": "https://cleantechnica.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T04:08:29+00:00",
-      "hours_since_newest_publisher_item": 6.5,
-      "timestamped_article_links_24h": 3,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "World Nuclear News",
-      "feed_url": "https://world-nuclear-news.org/rss",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T14:13:42+00:00",
-      "hours_since_newest_publisher_item": 20.4,
+      "source": "gCaptain Maritime",
+      "feed_url": "https://gcaptain.com/feed/",
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T18:49:19+00:00",
+      "hours_since_newest_publisher_item": 1.8,
       "timestamped_article_links_24h": 3,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -279,49 +292,49 @@
     {
       "source": "Energy Connects",
       "feed_url": "https://www.energyconnects.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T08:27:58+00:00",
-      "hours_since_newest_publisher_item": 2.2,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T09:49:18+00:00",
+      "hours_since_newest_publisher_item": 10.8,
       "timestamped_article_links_24h": 4,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "gCaptain Maritime",
-      "feed_url": "https://gcaptain.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T21:32:50+00:00",
-      "hours_since_newest_publisher_item": 13.1,
-      "timestamped_article_links_24h": 5,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "Baird Maritime",
-      "feed_url": "https://www.bairdmaritime.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T10:14:23+00:00",
-      "hours_since_newest_publisher_item": 0.4,
-      "timestamped_article_links_24h": 6,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "Oil & Gas 360",
       "feed_url": "https://www.oilandgas360.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-17T22:30:05+00:00",
-      "hours_since_newest_publisher_item": 12.1,
-      "timestamped_article_links_24h": 7,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T20:30:20+00:00",
+      "hours_since_newest_publisher_item": 0.1,
+      "timestamped_article_links_24h": 4,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "World Nuclear News",
+      "feed_url": "https://world-nuclear-news.org/rss",
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T15:23:36+00:00",
+      "hours_since_newest_publisher_item": 5.2,
+      "timestamped_article_links_24h": 4,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Baird Maritime",
+      "feed_url": "https://www.bairdmaritime.com/feed/",
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T18:24:36+00:00",
+      "hours_since_newest_publisher_item": 2.2,
+      "timestamped_article_links_24h": 5,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "pv magazine Global",
       "feed_url": "https://www.pv-magazine.com/feed/",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T10:36:35+00:00",
-      "hours_since_newest_publisher_item": 0.0,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T16:40:36+00:00",
+      "hours_since_newest_publisher_item": 3.9,
       "timestamped_article_links_24h": 12,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -329,9 +342,9 @@
     {
       "source": "OilPrice.com News",
       "feed_url": "https://oilprice.com/rss.xml",
-      "last_success_utc": "2026-12-18T10:38:40.228504+00:00",
-      "newest_feed_published_utc": "2026-12-18T10:00:00+00:00",
-      "hours_since_newest_publisher_item": 0.7,
+      "last_success_utc": "2026-12-18T20:37:04.005600+00:00",
+      "newest_feed_published_utc": "2026-12-18T20:00:00+00:00",
+      "hours_since_newest_publisher_item": 0.6,
       "timestamped_article_links_24h": 15,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
