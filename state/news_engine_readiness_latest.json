@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-17T21:11:56.093867+00:00",
+  "as_of_utc": "2026-12-18T01:34:20.626975+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
   "remaining_blocker_count": 3,
@@ -11,7 +11,7 @@
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.56,
+        "age_hours": 0.03,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
@@ -21,7 +21,7 @@
       "id": "seven_day_operating_pilot",
       "pass": false,
       "observed": {
-        "good_runs": 11,
+        "good_runs": 12,
         "distinct_days": 7,
         "before_0630_CT_days": 1
       },
@@ -43,10 +43,10 @@
       "id": "sector_natural_gas",
       "pass": true,
       "observed": {
-        "qualified_links": 4,
+        "qualified_links": 3,
         "distinct_editorial_outlets": 3,
         "distinct_independent_domains": 3,
-        "distinct_editorial_events": 4,
+        "distinct_editorial_events": 3,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -57,10 +57,10 @@
       "id": "sector_lng",
       "pass": true,
       "observed": {
-        "qualified_links": 5,
-        "distinct_editorial_outlets": 3,
-        "distinct_independent_domains": 3,
-        "distinct_editorial_events": 5,
+        "qualified_links": 6,
+        "distinct_editorial_outlets": 4,
+        "distinct_independent_domains": 4,
+        "distinct_editorial_events": 6,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -71,10 +71,10 @@
       "id": "sector_power_and_electricity",
       "pass": true,
       "observed": {
-        "qualified_links": 31,
+        "qualified_links": 34,
         "distinct_editorial_outlets": 8,
         "distinct_independent_domains": 8,
-        "distinct_editorial_events": 30,
+        "distinct_editorial_events": 33,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -85,10 +85,10 @@
       "id": "sector_oil_and_energy",
       "pass": true,
       "observed": {
-        "qualified_links": 17,
+        "qualified_links": 16,
         "distinct_editorial_outlets": 6,
         "distinct_independent_domains": 6,
-        "distinct_editorial_events": 17,
+        "distinct_editorial_events": 16,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -113,10 +113,10 @@
       "id": "sector_geopolitics",
       "pass": true,
       "observed": {
-        "qualified_links": 4,
+        "qualified_links": 6,
         "distinct_editorial_outlets": 3,
         "distinct_independent_domains": 3,
-        "distinct_editorial_events": 4,
+        "distinct_editorial_events": 6,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -127,8 +127,8 @@
       "id": "coverage_snapshot_matches_scan",
       "pass": true,
       "observed": {
-        "source_scan_utc": "2026-12-17T20:38:10.353576+00:00",
-        "coverage_utc": "2026-12-17T20:38:10.353576+00:00"
+        "source_scan_utc": "2026-12-18T01:32:28.129803+00:00",
+        "coverage_utc": "2026-12-18T01:32:28.129803+00:00"
       },
       "required": "Coverage report from same validated source scan",
       "failure_reason": null
@@ -138,7 +138,7 @@
       "pass": true,
       "observed": {
         "sector_queries_connected": 6,
-        "age_hours": 0.03,
+        "age_hours": 4.4,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
@@ -168,34 +168,34 @@
   ],
   "sector_observation": {
     "Natural Gas": {
-      "qualified_links": 4,
+      "qualified_links": 3,
       "distinct_editorial_outlets": 3,
       "distinct_independent_domains": 3,
-      "distinct_editorial_events": 4,
+      "distinct_editorial_events": 3,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "LNG": {
-      "qualified_links": 5,
-      "distinct_editorial_outlets": 3,
-      "distinct_independent_domains": 3,
-      "distinct_editorial_events": 5,
+      "qualified_links": 6,
+      "distinct_editorial_outlets": 4,
+      "distinct_independent_domains": 4,
+      "distinct_editorial_events": 6,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Power & Electricity": {
-      "qualified_links": 31,
+      "qualified_links": 34,
       "distinct_editorial_outlets": 8,
       "distinct_independent_domains": 8,
-      "distinct_editorial_events": 30,
+      "distinct_editorial_events": 33,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
     "Oil & Energy": {
-      "qualified_links": 17,
+      "qualified_links": 16,
       "distinct_editorial_outlets": 6,
       "distinct_independent_domains": 6,
-      "distinct_editorial_events": 17,
+      "distinct_editorial_events": 16,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
@@ -208,10 +208,10 @@
       "status": "no_recent_qualified_direct_story"
     },
     "Geopolitics": {
-      "qualified_links": 4,
+      "qualified_links": 6,
       "distinct_editorial_outlets": 3,
       "distinct_independent_domains": 3,
-      "distinct_editorial_events": 4,
+      "distinct_editorial_events": 6,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     }
