@@ -1,11 +1,11 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-19T19:59:14.766623+00:00
+UTC evidence time: 2026-12-19T20:15:35.336589+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.1, "scan_state": "healthy"} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.37, "scan_state": "healthy"} |
 | seven day operating pilot | **BLOCKED** | {"good_runs": 16, "distinct_days": 8, "before_0630_CT_days": 0} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
@@ -15,7 +15,7 @@ UTC evidence time: 2026-12-19T19:59:14.766623+00:00
 | sector infrastructure and investment | PASS | {"qualified_links": 2, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "publisher_div |
 | sector geopolitics | PASS | {"qualified_links": 2, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "publisher_div |
 | coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-19T19:53:07.889508+00:00", "coverage_utc": "2026-12-19T19:53:07.889508+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 4.13, "index_only": true} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.03, "index_only": true} |
 | multi source research shortlist | PASS | {"selected": 13, "unique_urls": 13, "same_event_pairs": 0, "largest_domain_share": 0.231} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
