@@ -1,30 +1,30 @@
 {
-  "generated_utc": "2026-12-19T01:24:51.316669+00:00",
+  "generated_utc": "2026-12-19T10:09:47.778664+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 1433,
+  "unique_relevant_urls_7d": 1496,
   "selected_research_links": 32,
-  "unique_domains_in_selection": 16,
+  "unique_domains_in_selection": 17,
   "queue_counts": {
-    "specialist_publisher_24h": 48,
-    "older_official_context": 220,
-    "discovery_unverified": 1034,
+    "specialist_publisher_24h": 38,
+    "older_official_context": 234,
+    "discovery_unverified": 1089,
     "timestamped_official": 1,
-    "company_release_unverified": 130
+    "company_release_unverified": 134
   },
   "selected_category_counts": {
     "Natural Gas": 1,
-    "LNG": 7,
-    "Power & Electricity": 7,
+    "LNG": 6,
+    "Power & Electricity": 8,
     "Oil & Energy": 8,
     "Infrastructure & Investment": 1,
     "Geopolitics": 8
   },
   "selected_topic_coverage_counts": {
     "Natural Gas": 1,
-    "LNG": 8,
-    "Power & Electricity": 7,
+    "LNG": 7,
+    "Power & Electricity": 8,
     "Oil & Energy": 10,
-    "Infrastructure & Investment": 1,
+    "Infrastructure & Investment": 2,
     "Geopolitics": 8
   },
   "missing_categories": [],
@@ -143,29 +143,6 @@
       }
     },
     {
-      "title": "Nigeria faces widespread electricity outage after national power grid failure",
-      "url": "http://www.dailyadvance.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_326ea9ec-a8d7-5adc-9921-a82000a9b5eb.html",
-      "category": "Power & Electricity",
-      "source_time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "operational_disruption_report",
-        "market_channels_mentioned": [
-          "power"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Which asset was affected, for how long, and what measured volumes were interrupted?",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
-    },
-    {
       "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
       "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
       "category": "Geopolitics",
@@ -184,6 +161,30 @@
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
         "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      }
+    },
+    {
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+      "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects",
+      "category": "Power & Electricity",
+      "source_time_basis": "specialist_publisher_rss_timestamp",
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "commercial_agreement",
+        "market_channels_mentioned": [
+          "power",
+          "investment_and_capacity"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Are volumes, counterparties, start dates and binding contract terms confirmed?",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
@@ -254,20 +255,44 @@
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
+    },
+    {
+      "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+      "url": "https://y94.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center",
+      "category": "Power & Electricity",
+      "source_time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "approval_or_investment_decision",
+        "market_channels_mentioned": [
+          "power",
+          "storage_inventory"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "What was approved, what approvals remain, and when could capacity enter service?",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      }
     }
   ],
   "publisher_timestamped_official_24h": 1,
-  "publisher_timestamped_specialist_24h": 48,
+  "publisher_timestamped_specialist_24h": 38,
   "system_operator_primary_24h": 0,
-  "likely_same_event_links_suppressed": 1,
+  "likely_same_event_links_suppressed": 0,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 263,
+  "held_from_main_storylist_count": 271,
   "held_from_main_reason_counts": {
-    "speculative_geopolitical_headline": 3,
-    "energy_market_exposure_inferred": 134,
-    "translation_and_source_review": 112,
-    "low_commercial_impact": 17
+    "speculative_geopolitical_headline": 4,
+    "energy_market_exposure_inferred": 139,
+    "translation_and_source_review": 118,
+    "low_commercial_impact": 14
   },
   "held_research_review_links": [
     {
@@ -327,6 +352,78 @@
       "observed_time_utc": "2026-12-17T07:17:00+00:00",
       "hold_reasons": [
         "low_commercial_impact"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "url": "https://www.record-eagle.com/ap/international/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining/article_b193f1be-b4a0-56fe-af03-a03bbfb4d6c2.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T10:02:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
+      "url": "https://www.messenger-inquirer.com/news/national/this-ukrainian-shelter-was-the-pulse-of-the-community-then-a-russian-strike-killed-72/article_c1db16dd-7976-5966-b51a-dda4ae404e3f.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T08:17:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "url": "https://www.newindianexpress.com/world/2026/Dec/19/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining-residents",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T08:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine reportedly strikes Russia's largest military helicopter plant",
+      "url": "https://en.apa.az/cis-countries/ukraine-reportedly-strikes-russias-largest-military-helicopter-plant-543191",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T08:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "url": "https://www.the-messenger.com/news/world/article_316a973d-5547-5b3e-a25a-a57d9ca4f055.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T06:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "url": "http://www.idahopress.com/news/world/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining/article_458c4f97-b950-5aa3-826a-431882d4941b.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-19T06:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
     },
@@ -485,110 +582,14 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-      "url": "https://lancasteronline.com/news/world/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/article_5e1d68b3-56f6-56a0-a232-277144052078.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T10:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-      "url": "https://www.nvdaily.com/associated_press_national/ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says/article_ecf75f54-f45e-5993-a15d-36abfaf07dd7.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T10:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
-      "url": "https://www.the-messenger.com/news/world/article_c3383454-1109-56c3-a614-870c41b5bd7c.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T10:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
-      "url": "https://krmg.com/2026/12/18/this-ukrainian-shelter-was-the-pulse-of-the-community-then-a-russian-strike-killed-72",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T10:32:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Takeaways from AP investigation on Russia's bombing of a civilian Ukrainian shelter",
-      "url": "https://krmg.com/2026/12/18/takeaways-from-ap-investigation-on-russias-bombing-of-a-civilian-ukrainian-shelter",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T10:31:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-18T08:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-19T01:24:51.316669+00:00",
+    "generated_utc": "2026-12-19T10:09:47.778664+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
     "primary_publisher_dated": [
-      {
-        "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-        "headline_word_count": 8,
-        "headline_needs_condensing": false,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-        "domain": "oilprice.com",
-        "category": "Geopolitics",
-        "source": "OilPrice.com News",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-18T21:30:00+00:00",
-        "priority_score": 96,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
       {
         "title": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
         "headline_word_count": 11,
@@ -601,7 +602,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T17:00:56+00:00",
-        "priority_score": 93,
+        "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -625,7 +626,31 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T17:06:54+00:00",
-        "priority_score": 93,
+        "priority_score": 90,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+        "headline_word_count": 8,
+        "headline_needs_condensing": false,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+        "domain": "oilprice.com",
+        "category": "Geopolitics",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-18T21:30:00+00:00",
+        "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -649,7 +674,31 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T17:51:15+00:00",
-        "priority_score": 93,
+        "priority_score": 90,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+        "headline_word_count": 14,
+        "headline_needs_condensing": false,
+        "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects",
+        "domain": "cleantechnica.com",
+        "category": "Power & Electricity",
+        "source": "CleanTechnica",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-19T02:53:48+00:00",
+        "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -673,7 +722,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T12:30:00+00:00",
-        "priority_score": 87,
+        "priority_score": 84,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -697,7 +746,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T13:22:54+00:00",
-        "priority_score": 84,
+        "priority_score": 81,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -721,7 +770,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T09:43:37+00:00",
-        "priority_score": 81,
+        "priority_score": 75,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -745,34 +794,10 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T15:23:36+00:00",
-        "priority_score": 78,
+        "priority_score": 72,
         "explicit_market_signals": [
           "supply_change"
         ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "FERC pipeline approval highlights evolving energy permitting landscape",
-        "headline_word_count": 8,
-        "headline_needs_condensing": false,
-        "url": "https://www.oilandgas360.com/ferc-pipeline-approval-highlights-evolving-energy-permitting-landscape",
-        "domain": "www.oilandgas360.com",
-        "category": "Infrastructure & Investment",
-        "source": "Oil & Gas 360",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-18T21:30:19+00:00",
-        "priority_score": 63,
-        "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -795,7 +820,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T16:30:52+00:00",
-        "priority_score": 63,
+        "priority_score": 60,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -808,18 +833,42 @@
         "related_reports": []
       },
       {
-        "title": "Poland’s solar capacity to overtake coal in 2027",
-        "headline_word_count": 9,
+        "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
+        "headline_word_count": 16,
         "headline_needs_condensing": false,
-        "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027",
-        "domain": "www.pv-magazine.com",
+        "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power",
+        "domain": "cleantechnica.com",
         "category": "Power & Electricity",
-        "source": "pv magazine Global",
+        "source": "CleanTechnica",
         "source_class": "specialist_publisher",
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-18T11:03:32+00:00",
-        "priority_score": 54,
+        "observed_time_utc": "2026-12-19T02:15:09+00:00",
+        "priority_score": 57,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "FERC pipeline approval highlights evolving energy permitting landscape",
+        "headline_word_count": 8,
+        "headline_needs_condensing": false,
+        "url": "https://www.oilandgas360.com/ferc-pipeline-approval-highlights-evolving-energy-permitting-landscape",
+        "domain": "www.oilandgas360.com",
+        "category": "Infrastructure & Investment",
+        "source": "Oil & Gas 360",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-18T21:30:19+00:00",
+        "priority_score": 57,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -843,30 +892,6 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-18T18:03:56+00:00",
-        "priority_score": 48,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
-        "headline_word_count": 13,
-        "headline_needs_condensing": false,
-        "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter",
-        "domain": "www.energyconnects.com",
-        "category": "LNG",
-        "source": "Energy Connects",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-18T08:27:58+00:00",
         "priority_score": 45,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -883,8 +908,8 @@
     "primary_count": 13,
     "primary_beats": {
       "Natural Gas": 0,
-      "LNG": 4,
-      "Power & Electricity": 3,
+      "LNG": 3,
+      "Power & Electricity": 4,
       "Oil & Energy": 1,
       "Infrastructure & Investment": 1,
       "Geopolitics": 4
@@ -894,18 +919,18 @@
     ],
     "discovery_index_only_review": [
       {
-        "title": "Nigeria faces widespread electricity outage after national power grid failure",
-        "headline_word_count": 10,
+        "title": "Iran War Disrupts Gulf Shipping as 200 Attacks Target Commercial Vessels",
+        "headline_word_count": 11,
         "headline_needs_condensing": false,
-        "url": "http://www.dailyadvance.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_326ea9ec-a8d7-5adc-9921-a82000a9b5eb.html",
-        "domain": "www.dailyadvance.com",
-        "category": "Power & Electricity",
+        "url": "https://www.arabtimesonline.com/news/iran-war-disrupts-gulf-shipping-as-200-attacks-target-commercial-vessels",
+        "domain": "www.arabtimesonline.com",
+        "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-18T08:17:00+00:00",
-        "priority_score": 102,
+        "observed_time_utc": "2026-12-19T08:16:00+00:00",
+        "priority_score": 108,
         "explicit_market_signals": [
           "supply_change"
         ],
@@ -917,27 +942,21 @@
         ],
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
-        "related_reports": [
-          {
-            "url": "http://www.rockymounttelegram.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_b29fc5d0-deb0-5aee-b9d5-6f3c98a1917a.html",
-            "title": "Nigeria faces widespread electricity outage after national power grid failure",
-            "note": "Possible same event, not independent corroboration"
-          }
-        ]
+        "related_reports": []
       },
       {
-        "title": "Naphtha Catalyst Market Size, Manufacturer Rankings, Refinery Process Economics and Global Demand Forecast 2032 | Shell, ExxonMobil, Total, Chevron Phillips",
-        "headline_word_count": 19,
-        "headline_needs_condensing": true,
-        "url": "https://www.openpr.com/news/4720128/naphtha-catalyst-market-size-manufacturer-rankings-refinery",
-        "domain": "www.openpr.com",
-        "category": "Oil & Energy",
+        "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+        "headline_word_count": 12,
+        "headline_needs_condensing": false,
+        "url": "https://y94.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center",
+        "domain": "y94.com",
+        "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-18T20:32:00+00:00",
-        "priority_score": 96,
+        "observed_time_utc": "2026-12-19T02:16:00+00:00",
+        "priority_score": 97,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -950,43 +969,17 @@
         "related_reports": []
       },
       {
-        "title": "Nova Power & Gas reaches first fire at 114 MW power plant and expands battery storage capacity - Business Review",
-        "headline_word_count": 18,
-        "headline_needs_condensing": true,
-        "url": "https://business-review.eu/energy/nova-power-gas-reaches-first-fire-at-114-mw-power-plant-and-expands-battery-storage-capacity-304674",
-        "domain": "business-review.eu",
-        "category": "Power & Electricity",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-18T13:47:00+00:00",
-        "priority_score": 91,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Houthis attack electricity distribution station in Saudi Arabia’s Jazan: Coalition",
-        "headline_word_count": 11,
+        "title": "Drones Hit Russia’s Rostvertol Helicopter Plant After Strike on Ilsky Oil Refinery",
+        "headline_word_count": 13,
         "headline_needs_condensing": false,
-        "url": "https://aa.com.tr/en/middle-east/houthis-attack-electricity-distribution-station-in-saudi-arabia-s-jazan-coalition/4164216",
-        "domain": "aa.com.tr",
+        "url": "https://www.kyivpost.com/post/93429",
+        "domain": "www.kyivpost.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-18T19:47:00+00:00",
+        "observed_time_utc": "2026-12-19T08:16:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -1000,17 +993,41 @@
         "related_reports": []
       },
       {
-        "title": "Nord Gas Solutions selected to supply LNG Cargo Handling and Fuel Gas Supply systems for a new 12k LNG bunkering vessel",
-        "headline_word_count": 21,
+        "title": "Naphtha Catalyst Market Size, Manufacturer Rankings, Refinery Process Economics and Global Demand Forecast 2032 | Shell, ExxonMobil, Total, Chevron Phillips",
+        "headline_word_count": 19,
         "headline_needs_condensing": true,
-        "url": "https://www.hellenicshippingnews.com/nord-gas-solutions-selected-to-supply-lng-cargo-handling-and-fuel-gas-supply-systems-for-a-new-12k-lng-bunkering-vessel",
-        "domain": "www.hellenicshippingnews.com",
+        "url": "https://www.openpr.com/news/4720128/naphtha-catalyst-market-size-manufacturer-rankings-refinery",
+        "domain": "www.openpr.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-18T20:32:00+00:00",
+        "priority_score": 90,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Equinor selected to supply LNG cargo to Greece in January 2027",
+        "headline_word_count": 11,
+        "headline_needs_condensing": false,
+        "url": "https://www.trend.az/world/europe/4259622.html",
+        "domain": "www.trend.az",
         "category": "LNG",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-18T19:47:00+00:00",
+        "observed_time_utc": "2026-12-19T06:31:00+00:00",
         "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -1035,7 +1052,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-18T23:02:00+00:00",
-        "priority_score": 66,
+        "priority_score": 63,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -1061,7 +1078,7 @@
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
         "observed_time_utc": "2026-12-18T20:01:51+00:00",
-        "priority_score": 100,
+        "priority_score": 94,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -1087,7 +1104,7 @@
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
         "observed_time_utc": "2026-12-18T12:16:54+00:00",
-        "priority_score": 88,
+        "priority_score": 85,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -1105,10 +1122,10 @@
     "regulatory_date_only_review": [],
     "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 893,
-      "below_materiality_threshold": 375,
-      "not_eligible_for_primary_or_review": 13,
-      "editorial_risk_flags": 36
+      "older_than_focus_window": 990,
+      "below_materiality_threshold": 367,
+      "not_eligible_for_primary_or_review": 12,
+      "editorial_risk_flags": 28
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1425,56 +1442,6 @@
       "rank": 145
     },
     {
-      "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
-      "url": "https://www.energyconnects.com/news/oil/2026/december/oil-steadies-after-two-day-jump-as-iran-steps-up-gulf-attacks",
-      "domain": "www.energyconnects.com",
-      "first_collector_observed_utc": "2026-12-18T10:38:40.228504+00:00",
-      "local_collection_time_known": true,
-      "source": "Energy Connects",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:oil",
-        "geopolitical_event:attacks",
-        "world_context:iran"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "incident_reported",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "Iran"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-18T04:10:45+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 145
-    },
-    {
       "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
       "domain": "oilprice.com",
@@ -1525,6 +1492,58 @@
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
       "rank": 142
+    },
+    {
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects",
+      "url": "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects",
+      "domain": "cleantechnica.com",
+      "first_collector_observed_utc": "2026-12-19T10:09:25.428639+00:00",
+      "local_collection_time_known": true,
+      "source": "CleanTechnica",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity",
+        "Infrastructure & Investment"
+      ],
+      "relevance_score": 84,
+      "relevance_evidence": [
+        "data center",
+        "solar",
+        "solar power"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "commercial_agreement",
+        "market_channels_mentioned": [
+          "power",
+          "investment_and_capacity"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Are volumes, counterparties, start dates and binding contract terms confirmed?",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-19T02:53:48+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 139
     },
     {
       "title": "Sodium-ion battery storage enters China’s data center market",
@@ -1578,55 +1597,6 @@
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
       "rank": 139
-    },
-    {
-      "title": "NextDecade and TotalEnergies agree on Rio Grande LNG framework",
-      "url": "https://www.offshore-technology.com/news/nextdecade-totalenergies-rio-grande-lng-framework",
-      "domain": "www.offshore-technology.com",
-      "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
-      "local_collection_time_known": true,
-      "source": "Offshore Technology",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "lng",
-        "nextdecade"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "lng"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-18T09:43:37+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 136
     },
     {
       "title": "Crude oil imports into India fall in November as refiners digest front-loaded cargoes",
@@ -1838,6 +1808,56 @@
       "rank": 123
     },
     {
+      "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
+      "url": "https://www.energyconnects.com/news/oil/2026/december/oil-steadies-after-two-day-jump-as-iran-steps-up-gulf-attacks",
+      "domain": "www.energyconnects.com",
+      "first_collector_observed_utc": "2026-12-18T10:38:40.228504+00:00",
+      "local_collection_time_known": true,
+      "source": "Energy Connects",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:oil",
+        "geopolitical_event:attacks",
+        "world_context:iran"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "incident_reported",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "Iran"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
+        "editorial_triage": "priority_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-18T04:10:45+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 120
+    },
+    {
       "title": "EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests",
       "url": "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers",
       "domain": "www.bairdmaritime.com",
@@ -1938,6 +1958,58 @@
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
       "rank": 115
+    },
+    {
+      "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+      "url": "https://y94.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center",
+      "domain": "y94.com",
+      "first_collector_observed_utc": "2026-12-19T02:26:05.638846+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 100,
+      "relevance_evidence": [
+        "battery",
+        "battery storage",
+        "data center",
+        "grid"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "approval_or_investment_decision",
+        "market_channels_mentioned": [
+          "power",
+          "storage_inventory"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "What was approved, what approvals remain, and when could capacity enter service?",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-19T02:16:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 112
     },
     {
       "title": "FERC pipeline approval highlights evolving energy permitting landscape",
@@ -2298,6 +2370,55 @@
       "rank": 112
     },
     {
+      "title": "NextDecade and TotalEnergies agree on Rio Grande LNG framework",
+      "url": "https://www.offshore-technology.com/news/nextdecade-totalenergies-rio-grande-lng-framework",
+      "domain": "www.offshore-technology.com",
+      "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
+      "local_collection_time_known": true,
+      "source": "Offshore Technology",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 81,
+      "relevance_evidence": [
+        "lng",
+        "nextdecade"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "lng"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-18T09:43:37+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 111
+    },
+    {
       "title": "Exxon, TotalEnergies, Santos Approve $14 Billion Investment for Papua LNG Project",
       "url": "https://gcaptain.com/exxon-totalenergies-santos-approve-14-billion-investment-for-papua-lng-project",
       "domain": "gcaptain.com",
@@ -2401,6 +2522,55 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 111
+    },
+    {
+      "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
+      "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power",
+      "domain": "cleantechnica.com",
+      "first_collector_observed_utc": "2026-12-19T10:09:25.428639+00:00",
+      "local_collection_time_known": true,
+      "source": "CleanTechnica",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 54,
+      "relevance_evidence": [
+        "offshore wind",
+        "wind power"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "power"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-19T02:15:09+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "specialist_publisher_24h",
+      "rank": 109
     },
     {
       "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
@@ -2508,116 +2678,6 @@
       "rank": 109
     },
     {
-      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-      "domain": "www.eia.gov",
-      "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
-      "local_collection_time_known": true,
-      "source": "EIA Today in Energy",
-      "source_class": "official_agency",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 27,
-      "relevance_evidence": [
-        "nuclear"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "power",
-          "investment_and_capacity"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [
-          "2034"
-        ],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "publisher_feed_publication_time",
-      "observed_time_utc": "2026-12-18T14:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "timestamped_official",
-      "rank": 102
-    },
-    {
-      "title": "Nigeria faces widespread electricity outage after national power grid failure",
-      "url": "http://www.dailyadvance.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_326ea9ec-a8d7-5adc-9921-a82000a9b5eb.html",
-      "domain": "www.dailyadvance.com",
-      "first_collector_observed_utc": "2026-12-18T08:23:26.956612+00:00",
-      "local_collection_time_known": true,
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_or_research_news_link",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "electricity",
-        "grid",
-        "power grid"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "operational_disruption_report",
-        "market_channels_mentioned": [
-          "power"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Which asset was affected, for how long, and what measured volumes were interrupted?",
-        "editorial_triage": "priority_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "global_discovery",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "observed_time_utc": "2026-12-18T08:17:00+00:00",
-      "publisher_time_verified": false,
-      "date_confidence": "not_verified",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "discovery_unverified",
-      "rank": 102,
-      "related_reports": [
-        {
-          "title": "Nigeria faces widespread electricity outage after national power grid failure",
-          "url": "http://www.rockymounttelegram.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_b29fc5d0-deb0-5aee-b9d5-6f3c98a1917a.html",
-          "source": "GDELT GAL RSS",
-          "origin": "global_discovery",
-          "note": "Potential same-event source link; not independently corroborated"
-        }
-      ]
-    },
-    {
       "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder",
       "url": "https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels",
       "domain": "www.bairdmaritime.com",
@@ -2667,75 +2727,23 @@
       "rank": 100
     },
     {
-      "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
-      "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter",
-      "domain": "gcaptain.com",
-      "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
+      "title": "What We Are Reading: Environmental + Energy Series | Permitting Acceleration, Natural Gas Storage, Residential Solar, PFAS, Trade Secrets + Wildlife Restoration",
+      "url": "https://natlawreview.com/article/what-we-are-reading-environmental-energy-series-permitting-acceleration-natural-gas",
+      "domain": "natlawreview.com",
+      "first_collector_observed_utc": "2026-12-15T23:41:03.179127+00:00",
       "local_collection_time_known": true,
-      "source": "gCaptain Maritime",
-      "source_class": "specialist_publisher",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 45,
-      "relevance_evidence": [
-        "lng"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "lng"
-        ],
-        "geographies_mentioned": [
-          "Europe",
-          "Russia"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-18T13:44:26+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [
-        "global_discovery"
-      ],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 100
-    },
-    {
-      "title": "Black Bayou finalises $1.4bn financing for Louisiana gas storage",
-      "url": "https://www.offshore-technology.com/news/black-bayou-1-4bn-financing-louisiana-gas-storage",
-      "domain": "www.offshore-technology.com",
-      "first_collector_observed_utc": "2026-12-18T10:38:40.228504+00:00",
-      "local_collection_time_known": true,
-      "source": "Offshore Technology",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
+      "source_role": "publisher_or_research_news_link",
       "category": "Natural Gas",
       "coverage_themes": [
         "Natural Gas"
       ],
-      "relevance_score": 36,
+      "relevance_score": 75,
       "relevance_evidence": [
-        "gas storage"
+        "gas storage",
+        "natural gas"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -2746,31 +2754,28 @@
         "event_stage": "not_classified",
         "market_channels_mentioned": [
           "natural_gas",
+          "power",
           "storage_inventory"
         ],
-        "geographies_mentioned": [
-          "Louisiana"
-        ],
-        "quantities_quoted_from_headline": [
-          "$1.4bn"
-        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
         "years_mentioned": [],
         "research_question": "Read the original source before choosing an event, market variable or implication.",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-18T07:49:36+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-15T23:31:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": false,
       "needs_editor_review": [],
       "editorial_status": "research_only_not_approved",
       "other_origins": [],
       "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 91
+      "queue": "discovery_unverified",
+      "rank": 87
     }
   ],
   "definitions": {
