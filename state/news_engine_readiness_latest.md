@@ -1,22 +1,22 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-18T21:08:08.319022+00:00
+UTC evidence time: 2026-12-19T01:26:35.163035+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.52, "scan_state": "healthy"} |
-| seven day operating pilot | **BLOCKED** | {"good_runs": 13, "distinct_days": 7, "before_0630_CT_days": 0} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.03, "scan_state": "healthy"} |
+| seven day operating pilot | **BLOCKED** | {"good_runs": 14, "distinct_days": 7, "before_0630_CT_days": 0} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
-| sector lng | PASS | {"qualified_links": 8, "distinct_editorial_outlets": 4, "distinct_independent_domains": 4, "distinct_editorial_events": 6, "possible_reposts": 0, "status": "publisher_div |
-| sector power and electricity | PASS | {"qualified_links": 25, "distinct_editorial_outlets": 7, "distinct_independent_domains": 7, "distinct_editorial_events": 24, "possible_reposts": 0, "status": "publisher_d |
-| sector oil and energy | PASS | {"qualified_links": 14, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 13, "possible_reposts": 0, "status": "publisher_d |
-| sector infrastructure and investment | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
-| sector geopolitics | PASS | {"qualified_links": 10, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 9, "possible_reposts": 0, "status": "publisher_di |
-| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-18T20:37:04.005600+00:00", "coverage_utc": "2026-12-18T20:37:04.005600+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.03, "index_only": true} |
-| multi source research shortlist | PASS | {"selected": 16, "unique_urls": 16, "same_event_pairs": 0, "largest_domain_share": 0.312} |
+| sector lng | PASS | {"qualified_links": 6, "distinct_editorial_outlets": 4, "distinct_independent_domains": 4, "distinct_editorial_events": 5, "possible_reposts": 0, "status": "publisher_div |
+| sector power and electricity | PASS | {"qualified_links": 24, "distinct_editorial_outlets": 7, "distinct_independent_domains": 7, "distinct_editorial_events": 23, "possible_reposts": 0, "status": "publisher_d |
+| sector oil and energy | PASS | {"qualified_links": 12, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 11, "possible_reposts": 0, "status": "publisher_d |
+| sector infrastructure and investment | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
+| sector geopolitics | PASS | {"qualified_links": 9, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 8, "possible_reposts": 0, "status": "publisher_div |
+| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-19T01:24:41.283413+00:00", "coverage_utc": "2026-12-19T01:24:41.283413+00:00"} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 4.34, "index_only": true} |
+| multi source research shortlist | PASS | {"selected": 17, "unique_urls": 17, "same_event_pairs": 0, "largest_domain_share": 0.235} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
 ## Current gaps
