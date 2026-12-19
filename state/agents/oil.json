@@ -18,30 +18,10 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "0703c50a8a2e06c6bd7dc28397febe8aa889479c",
-  "generated_utc": "2026-12-19T10:42:20.975455+00:00",
+  "snapshot_sha": "2bd099b593b019a45755d1c8182921a3bf7d0042",
+  "generated_utc": "2026-12-19T15:30:53.215389+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
-    {
-      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Geopolitics",
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "oilprice.com",
-      "observed_time_utc": "2026-12-18T21:30:00+00:00",
-      "first_collector_observed_utc": "2026-12-19T01:24:41.283413+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 98,
-      "sector_signals": [],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
     {
       "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
       "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
@@ -54,6 +34,26 @@
       "domain": "oilprice.com",
       "observed_time_utc": "2026-12-18T16:00:00+00:00",
       "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 95,
+      "sector_signals": [],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Geopolitics",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-18T21:30:00+00:00",
+      "first_collector_observed_utc": "2026-12-19T01:24:41.283413+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
       "priority_score": 95,
@@ -76,7 +76,7 @@
       "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 72,
+      "priority_score": 69,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -121,7 +121,7 @@
       "first_collector_observed_utc": "2026-12-19T10:41:49.865491+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 107,
+      "priority_score": 104,
       "sector_signals": [
         "sector_priority_1"
       ],
@@ -143,7 +143,7 @@
       "first_collector_observed_utc": "2026-12-19T08:25:17.443135+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 97,
+      "priority_score": 94,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -165,7 +165,7 @@
       "first_collector_observed_utc": "2026-12-18T20:37:29.026840+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 97,
+      "priority_score": 94,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -209,7 +209,7 @@
       "first_collector_observed_utc": "2026-12-19T10:41:49.865491+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 91,
+      "priority_score": 88,
       "sector_signals": [
         "sector_priority_2"
       ],
@@ -234,7 +234,7 @@
       "first_collector_observed_utc": "2026-12-19T10:09:47.584956+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 57,
+      "priority_score": 54,
       "sector_signals": [],
       "agent": "oil",
       "source_facts_verified": false,
@@ -246,58 +246,58 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-18T23:00:00+00:00",
-      "publication_age_hours": 11.7,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "publication_age_hours": 16.5,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-18T14:00:00+00:00",
-      "publication_age_hours": 20.7,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "publication_age_hours": 25.5,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-18T12:25:42+00:00",
-      "publication_age_hours": 22.3,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "publication_age_hours": 27.1,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-18T22:30:56+00:00",
-      "publication_age_hours": 12.2,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "publication_age_hours": 17.0,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
-      "newest_feed_published_utc": "2026-12-18T17:50:14+00:00",
-      "publication_age_hours": 16.9,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-19T02:29:02+00:00",
+      "publication_age_hours": 13.0,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-18T19:04:22+00:00",
-      "publication_age_hours": 15.6,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "publication_age_hours": 20.4,
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.5,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
-      "last_success_utc": "2026-12-19T10:09:25.428639+00:00",
+      "last_success_utc": "2026-12-19T15:30:07.653051+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -397,17 +397,17 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 309.0,
+      "hours_since_success": 313.8,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-19T22:09:27.163361+00:00",
-  "sector_leads_examined": 565,
+  "sector_leads_examined": 564,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 127,
-    "outside_research_window": 354,
-    "insufficient_origin_evidence": 14,
-    "editorial_review_required": 5
+    "below_materiality_threshold": 124,
+    "outside_research_window": 372,
+    "insufficient_origin_evidence": 22,
+    "editorial_review_required": 8
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

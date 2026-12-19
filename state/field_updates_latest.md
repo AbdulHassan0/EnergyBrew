@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 0703c50a8a2e06c6bd7dc28397febe8aa889479c
+News snapshot: 2bd099b593b019a45755d1c8182921a3bf7d0042
 
 ## Natural Gas
 
@@ -19,12 +19,12 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects](https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects) — CleanTechnica; specialist_publisher_rss_timestamp
 - [Sodium-ion battery storage enters China’s data center market](https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Taipower applies to restart second nuclear power plant](https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant) — World Nuclear News; specialist_publisher_rss_timestamp
-- [Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power](https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power) — CleanTechnica; specialist_publisher_rss_timestamp
+- [Amazon Plans to Back Vistra Nuclear Project in Pennsylvania](https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) — Energy Connects; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
-- [Houthis Claim Attacks on Two Saudi Oil Refineries](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Iran’s Escalation Threatens to Send Oil Prices Even Higher](https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Houthis Claim Attacks on Two Saudi Oil Refineries](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Organic chloride contamination keeps 2%–5% of North Dakota oil production offline](https://www.oilandgas360.com/organic-chloride-contamination-keeps-2-5-of-north-dakota-oil-production-offline) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Oil prices rebound as Middle East tensions challenge supply outlook](https://www.oilandgas360.com/oil-prices-rebound-as-middle-east-tensions-challenge-supply-outlook) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
