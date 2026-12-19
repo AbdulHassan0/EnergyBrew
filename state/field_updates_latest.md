@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: f1ea9dffebd7ec74b6895c416dd4ac13e1fac155
+News snapshot: 442e0eb2e133fafe158a0d32be98f8926fd772bc
 
 ## Natural Gas
 
@@ -12,7 +12,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion](https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [EU reimposes sanctions on three former MOL LNG carriers sold to Russian interests](https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers) — Baird Maritime; specialist_publisher_rss_timestamp
 - [NextDecade and TotalEnergies agree on Rio Grande LNG framework](https://www.offshore-technology.com/news/nextdecade-totalenergies-rio-grande-lng-framework) — Offshore Technology; specialist_publisher_rss_timestamp
-- [Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter](https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Avenir LNG orders bunker vessel pair from Chinese shipbuilder](https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
