@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 4abc67cb0ff1a08dcbed3a600257964422b9f5d9
+News snapshot: 067292ecb6c27c6b2236d4e173b62bb6de080129
 
 ## Natural Gas
 
@@ -37,6 +37,5 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden](https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Hormuz War Insurance Costs Rise After Latest Wave of Attacks](https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [EU adds 74 vessels to Russia sanctions list and bars services to Russian-insured tankers](https://www.bairdmaritime.com/security/incidents/piracy/eu-russia-sanctions-add-vessels) — Baird Maritime; specialist_publisher_rss_timestamp
-- [Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks](https://www.energyconnects.com/news/oil/2026/december/oil-steadies-after-two-day-jump-as-iran-steps-up-gulf-attacks) — Energy Connects; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
