@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T10:09:25.428639+00:00",
+  "generated_utc": "2026-12-19T15:30:07.653051+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -34,7 +34,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T14:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
+      "feed_links_48h": 1,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -61,7 +61,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T21:06:46+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
+      "feed_links_48h": 4,
       "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
@@ -70,8 +70,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T12:25:42+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Power Technology": {
@@ -79,8 +79,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T12:18:07+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 7,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 5,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "pv magazine Global": {
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-19T04:12:35+00:00",
+      "newest_publisher_item_utc": "2026-12-19T14:45:32+00:00",
       "published_within_48h": true,
       "feed_links_48h": 21,
-      "eligible_editorial_feed_entries_48h": 8,
+      "eligible_editorial_feed_entries_48h": 9,
       "error": null
     },
     "Oil & Gas 360": {
@@ -124,17 +124,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T15:23:36+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 11,
-      "eligible_editorial_feed_entries_48h": 7,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-18T17:50:14+00:00",
+      "newest_publisher_item_utc": "2026-12-19T02:29:02+00:00",
       "published_within_48h": true,
       "feed_links_48h": 11,
-      "eligible_editorial_feed_entries_48h": 5,
+      "eligible_editorial_feed_entries_48h": 7,
       "error": null
     },
     "gCaptain Maritime": {
@@ -189,33 +189,25 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 3,
-      "observed_source_count": 3,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
       "observed_sources": [
-        "Baird Maritime",
-        "OilPrice.com News",
-        "gCaptain Maritime"
+        "Baird Maritime"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "Baird Maritime",
-        "OilPrice.com News",
-        "gCaptain Maritime"
+        "Baird Maritime"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "bairdmaritime.com",
-        "gcaptain.com",
-        "oilprice.com"
+        "bairdmaritime.com"
       ],
-      "distinct_editorial_events_24h": 3,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com",
-        "oilprice.com",
         "www.bairdmaritime.com"
       ],
       "configured_daily_source_targets": [
@@ -229,7 +221,9 @@
       "missing_target_sources": [
         "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360"
+        "Oil & Gas 360",
+        "OilPrice.com News",
+        "gCaptain Maritime"
       ],
       "candidate_links": [
         {
@@ -242,77 +236,43 @@
           "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
-          "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter",
-          "source": "gCaptain Maritime",
-          "domain": "gcaptain.com",
-          "published_utc": "2026-12-18T13:44:26+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T12:30:00+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 23,
-      "observed_source_count": 7,
+      "publisher_dated_leads_24h": 13,
+      "observed_source_count": 4,
       "observed_sources": [
         "CleanTechnica",
-        "EIA Today in Energy",
-        "OilPrice.com News",
-        "Renewable Energy World",
+        "Energy Connects",
         "Utility Dive News",
-        "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 6,
+      "independent_editorial_publisher_count": 3,
       "independent_editorial_publishers": [
         "CleanTechnica",
-        "OilPrice.com News",
-        "Renewable Energy World",
         "Utility Dive News",
-        "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 6,
+      "independent_editorial_domain_count": 3,
       "independent_editorial_domains": [
         "cleantechnica.com",
-        "oilprice.com",
         "pv-magazine.com",
-        "renewableenergyworld.com",
-        "utilitydive.com",
-        "world-nuclear-news.org"
+        "utilitydive.com"
       ],
-      "distinct_editorial_events_24h": 22,
+      "distinct_editorial_events_24h": 12,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
-        "EIA Today in Energy"
+        "Energy Connects"
       ],
       "distinct_domains": [
         "cleantechnica.com",
-        "oilprice.com",
-        "www.eia.gov",
+        "www.energyconnects.com",
         "www.pv-magazine.com",
-        "www.renewableenergyworld.com",
-        "www.utilitydive.com",
-        "www.world-nuclear-news.org"
+        "www.utilitydive.com"
       ],
       "configured_daily_source_targets": [
         "Utility Dive News",
@@ -327,10 +287,23 @@
       ],
       "missing_target_sources": [
         "Carbon Brief",
-        "Energy Connects",
-        "Power Technology"
+        "OilPrice.com News",
+        "Power Technology",
+        "Renewable Energy World",
+        "World Nuclear News"
       ],
       "candidate_links": [
+        {
+          "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+          "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-19T14:45:32+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-19T15:30:07.653051+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
           "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
@@ -398,6 +371,17 @@
           "editorial_approved": false
         },
         {
+          "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-19T02:29:02+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-19T15:30:07.653051+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
           "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power",
           "url": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power",
           "source": "CleanTechnica",
@@ -418,35 +402,13 @@
           "original_collector_observation_utc": "2026-12-19T01:24:41.283413+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "A Year Since First Illegal Order, the Trump Administration Renews Coal Extension in Indiana for a Fifth Time",
-          "url": "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-19T00:55:38+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-19T01:24:41.283413+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
-          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-18T16:40:36+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 8,
+      "publisher_dated_leads_24h": 5,
       "observed_source_count": 2,
       "observed_sources": [
         "Oil & Gas 360",
@@ -462,7 +424,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 8,
+      "distinct_editorial_events_24h": 5,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -537,39 +499,6 @@
           "source": "OilPrice.com News",
           "domain": "oilprice.com",
           "published_utc": "2026-12-18T16:00:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Angola’s Oil Production Dips Below Government Target",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T15:30:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T13:30:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
-          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T12:30:00+00:00",
           "category": "Geopolitics",
           "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
           "source_facts_verified": false,
@@ -655,7 +584,7 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 7,
+      "publisher_dated_leads_24h": 5,
       "observed_source_count": 3,
       "observed_sources": [
         "Baird Maritime",
@@ -674,7 +603,7 @@
         "gcaptain.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 7,
+      "distinct_editorial_events_24h": 5,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -753,39 +682,18 @@
           "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
-          "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T12:30:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
-          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-18T12:30:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-18T20:37:04.005600+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     }
   },
   "beat_gaps": {
-    "Natural Gas": "no_recent_qualified_direct_story"
+    "Natural Gas": "no_recent_qualified_direct_story",
+    "LNG": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 320,
-    "outside_pubdate_window": 234
+    "not_eligible_timestamped_editorial": 318,
+    "outside_pubdate_window": 253
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,

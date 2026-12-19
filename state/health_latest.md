@@ -1,12 +1,12 @@
 # EnergyBrew Newsroom Collection Health
 
-Audit time: 2026-12-19T10:10:01.436519+00:00
+Audit time: 2026-12-19T15:30:33.097329+00:00
 Status: **degraded**
 Official feeds connected: **14/14**
-Timestamped high-signal editorial leads (24h): **39** / target 12 (agency: 1, grid operator: 0, specialist RSS: 38)
-GDELT links first seen (24h): **372**, of which **372** headline-score as high signal
+Timestamped high-signal editorial leads (24h): **23** / target 12 (agency: 0, grid operator: 0, specialist RSS: 23)
+GDELT links first seen (24h): **252**, of which **252** headline-score as high signal
 GDELT publisher-verified times: **0** (requires a separate check)
-Company/newswire release leads (last 24h feed date): **24**
+Company/newswire release leads (last 24h feed date): **16**
 Company release provider status: **ok**
 FERC official newsroom: **not_run**; publication DATE only; retained links: **0**; first collected in last 24h: **0**
 Rolling GAL latest sample: **ok** (recent success: True)
@@ -15,11 +15,11 @@ Company release publication times and issuer claims independently verified: **0*
 
 ## Missing coverage
 - Natural Gas: 0 publisher-feed timestamped editorial leads
-- LNG: 3 publisher-feed timestamped editorial leads
-- Power & Electricity: 23 publisher-feed timestamped editorial leads
-- Oil & Energy: 5 publisher-feed timestamped editorial leads
+- LNG: 1 publisher-feed timestamped editorial leads
+- Power & Electricity: 13 publisher-feed timestamped editorial leads
+- Oil & Energy: 3 publisher-feed timestamped editorial leads
 - Infrastructure & Investment: 1 publisher-feed timestamped editorial leads
-- Geopolitics: 7 publisher-feed timestamped editorial leads
+- Geopolitics: 5 publisher-feed timestamped editorial leads
 
 ## Critical problems
 - None detected
