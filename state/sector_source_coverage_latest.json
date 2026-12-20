@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T15:43:31.018585+00:00",
+  "generated_utc": "2026-12-20T20:10:12.954887+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,9 +41,9 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-20T00:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-20T18:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 14,
+      "feed_links_48h": 9,
       "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
@@ -51,9 +51,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T16:12:41+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Renewable Energy World": {
@@ -61,7 +61,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T21:06:46+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
+      "feed_links_48h": 1,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -88,8 +88,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-19T09:30:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "Carbon Brief": {
@@ -115,8 +115,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T22:30:56+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 3,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "World Nuclear News": {
@@ -133,17 +133,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-19T16:00:12+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 3,
+      "feed_links_48h": 2,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-20T02:58:37+00:00",
+      "newest_publisher_item_utc": "2026-12-20T15:34:06+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 11,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Baird Maritime": {
@@ -223,25 +223,25 @@
     },
     "Power & Electricity": {
       "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
+      "publisher_dated_leads_24h": 2,
       "observed_source_count": 1,
       "observed_sources": [
-        "CleanTechnica"
+        "OilPrice.com News"
       ],
       "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "CleanTechnica"
+        "OilPrice.com News"
       ],
       "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "cleantechnica.com"
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "cleantechnica.com"
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "Utility Dive News",
@@ -256,8 +256,8 @@
       ],
       "missing_target_sources": [
         "Carbon Brief",
+        "CleanTechnica",
         "Energy Connects",
-        "OilPrice.com News",
         "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
@@ -266,13 +266,24 @@
       ],
       "candidate_links": [
         {
-          "title": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
-          "url": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-19T15:48:29+00:00",
+          "title": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
+          "url": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-20T18:00:00+00:00",
           "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-19T19:53:07.889508+00:00",
+          "original_collector_observation_utc": "2026-12-20T20:10:12.954887+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+          "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-20T16:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-20T20:10:12.954887+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -280,19 +291,27 @@
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "gCaptain Maritime"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "gCaptain Maritime"
+      ],
+      "independent_editorial_domain_count": 1,
+      "independent_editorial_domains": [
+        "gcaptain.com"
+      ],
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [],
+      "distinct_domains": [
+        "gcaptain.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "EIA Today in Energy",
@@ -308,10 +327,21 @@
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
-        "OilPrice.com News",
-        "gCaptain Maritime"
+        "OilPrice.com News"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
+          "source": "gCaptain Maritime",
+          "domain": "gcaptain.com",
+          "published_utc": "2026-12-20T15:13:55+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-20T20:10:12.954887+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     },
     "Infrastructure & Investment": {
@@ -396,13 +426,13 @@
       ],
       "candidate_links": [
         {
-          "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-          "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers",
+          "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+          "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
           "source": "gCaptain Maritime",
           "domain": "gcaptain.com",
-          "published_utc": "2026-12-19T18:55:49+00:00",
+          "published_utc": "2026-12-20T15:13:55+00:00",
           "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-19T19:53:07.889508+00:00",
+          "original_collector_observation_utc": "2026-12-20T20:10:12.954887+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -414,13 +444,13 @@
     "Natural Gas": "no_recent_qualified_direct_story",
     "LNG": "no_recent_qualified_direct_story",
     "Power & Electricity": "single_publisher_dependency",
-    "Oil & Energy": "no_recent_qualified_direct_story",
+    "Oil & Energy": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 323,
-    "outside_pubdate_window": 273
+    "not_eligible_timestamped_editorial": 318,
+    "outside_pubdate_window": 272
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
