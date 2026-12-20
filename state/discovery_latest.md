@@ -1,14 +1,15 @@
 # EnergyBrew — broad discovery leads
 
-Run UTC: 2026-12-19T19:53:09.258295+00:00
-GDELT status: **provider_cooldown**
-Consecutive provider throttle episodes: **7**
-Provider retry after: **2026-12-19T22:09:27.163361+00:00**
-Topics attempted/succeeded: **0/0**
+Run UTC: 2026-12-20T01:05:58.421303+00:00
+GDELT status: **degraded**
+Consecutive provider throttle episodes: **8**
+Provider retry after: **2026-12-20T13:05:58.421303+00:00**
+Topics attempted/succeeded: **1/0**
 New URL leads: **0**
-Links first seen by GDELT in past 24h: **223**
+Links first seen by GDELT in past 24h: **211**
 
 These are NOT publisher-verified publication dates or approved newsletter stories.
 
 | Sector | Topic | Result | Raw | New | Error |
 |---|---|---|---:|---:|---|
+| LNG | lng_exports | rate_limited | 0 | 0 | HTTP 429 |
