@@ -6,12 +6,12 @@ Discovered research URLs new to state: 0
 
 | Sector | Index links seen in 24h | Title-signaled leads | Publisher hints |
 |---|---:|---:|---:|
-| Natural Gas | 19 | 17 | 15 |
-| LNG | 20 | 16 | 18 |
-| Power & Electricity | 32 | 19 | 28 |
-| Oil & Energy | 22 | 16 | 22 |
-| Infrastructure & Investment | 25 | 20 | 24 |
-| Geopolitics | 27 | 12 | 22 |
+| Natural Gas | 14 | 14 | 11 |
+| LNG | 19 | 16 | 17 |
+| Power & Electricity | 27 | 17 | 24 |
+| Oil & Energy | 18 | 12 | 18 |
+| Infrastructure & Investment | 20 | 18 | 19 |
+| Geopolitics | 19 | 7 | 15 |
 
 Provider 429/403 pauses all remaining queries; no retries or bypass.
 These links are *research discovery*, NOT a second independent newsroom.
