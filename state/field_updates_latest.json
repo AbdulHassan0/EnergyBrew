@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-20T15:50:39.767851+00:00",
-  "snapshot_sha": "c0c0bfd0bb8ad023a9a180e562de4522b732b5c3",
+  "generated_utc": "2026-12-20T20:10:55.331486+00:00",
+  "snapshot_sha": "739681851e34383cbb860bbf3608f38e4382f555",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
@@ -27,6 +27,26 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Geopolitics",
+      "source": "gCaptain Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "gcaptain.com",
+      "observed_time_utc": "2026-12-20T15:13:55+00:00",
+      "first_collector_observed_utc": "2026-12-20T20:10:12.954887+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 104,
+      "sector_signals": [],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
       "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers",
       "category": "Geopolitics",
@@ -40,7 +60,7 @@
       "first_collector_observed_utc": "2026-12-19T19:53:07.889508+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 95,
+      "priority_score": 92,
       "sector_signals": [],
       "agent": "geopolitics",
       "source_facts_verified": false,
@@ -72,7 +92,28 @@
         "editorial_status": "unapproved_research_lead"
       }
     ],
-    "Oil & Energy": [],
+    "Oil & Energy": [
+      {
+        "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+        "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
+        "category": "Oil & Energy",
+        "original_primary_sector": "Geopolitics",
+        "source": "gCaptain Maritime",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "gcaptain.com",
+        "observed_time_utc": "2026-12-20T15:13:55+00:00",
+        "first_collector_observed_utc": "2026-12-20T20:10:12.954887+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 104,
+        "sector_signals": [],
+        "agent": "oil",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      }
+    ],
     "Infrastructure & Investment": [],
     "Geopolitics": [
       {
@@ -89,7 +130,7 @@
         "first_collector_observed_utc": "2026-12-19T19:53:07.889508+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 95,
+        "priority_score": 92,
         "sector_signals": [],
         "agent": "geopolitics",
         "source_facts_verified": false,
@@ -101,7 +142,7 @@
     "Natural Gas": 0,
     "LNG": 0,
     "Power & Electricity": 1,
-    "Oil & Energy": 0,
+    "Oil & Energy": 1,
     "Infrastructure & Investment": 0,
     "Geopolitics": 1
   },
@@ -137,15 +178,12 @@
       "gaps": []
     },
     "Oil & Energy": {
-      "publisher_dated": 0,
+      "publisher_dated": 1,
       "discovery_review": 5,
       "issuer_claims_review": 1,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": [
-        "no_qualifying_publisher_dated_story",
-        "direct_source_coverage_incomplete"
-      ]
+      "gaps": []
     },
     "Infrastructure & Investment": {
       "publisher_dated": 0,
@@ -159,7 +197,7 @@
       ]
     },
     "Geopolitics": {
-      "publisher_dated": 1,
+      "publisher_dated": 2,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
@@ -173,13 +211,12 @@
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
     "cleantechnica.com": 1,
-    "gcaptain.com": 1
+    "gcaptain.com": 2
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
     "LNG",
-    "Oil & Energy",
     "Infrastructure & Investment"
   ]
 }
