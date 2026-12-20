@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-20T10:14:19.519049+00:00
-Distinct relevant URLs in retained data: **1632**
+Generated (UTC): 2026-12-20T15:43:51.799075+00:00
+Distinct relevant URLs in retained data: **1669**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **3**
+Specialist-publisher timestamped links within 24h: **2**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **1**
 Discovery publisher dates verified: **0**
@@ -15,7 +15,7 @@ Discovery publisher dates verified: **0**
 
 Publisher-dated priority leads: **2** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
-Company-claim leads kept separate: **0**.
+Company-claim leads kept separate: **1**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
@@ -56,9 +56,9 @@ The research questions identify facts to check in the original source.
 3. [Nigeria’s National Grid Collapses Twice In 24 Hours As Electricity Allocation Falls To 20MW / Naija247news](https://naija247news.com/nigerias-national-grid-collapses-twice-in-24-hours-as-electricity-allocation-falls-to-20mw) — Power & Electricity | INDEX TIME ONLY
 4. [Hormuz Crisis Triggered by Iran War Threatens Developing Economies With $57B Debt Bomb](https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html) — Geopolitics | INDEX TIME ONLY
 5. [Long-delayed $14 billion Papua New Guinea LNG project gets go-ahead](http://www.brazilsun.com/news/279510132/long-delayed-usd14-billion-papua-new-guinea-lng-project-gets-go-ahead) — LNG | INDEX TIME ONLY
-6. [Home Solar Battery Storage Melbourne & Victoria / RACV Solar](http://www.racv.com.au/home/solar/batteries.html) — Power & Electricity | INDEX TIME ONLY
+6. [LNG supply set to rise 60pc by 2031 amid shipping disruptions: Goldman Sachs](https://tradearabia.com:443/News/491532/LNG-supply-set-to-rise-60pc-by-2031-amid-shipping-disruptions-Goldman-Sachs) — LNG | INDEX TIME ONLY
 
-Issuer announcements held for separate review: **0**.
+Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
 
 ## Official statistical product updates (NOT market news)
@@ -67,14 +67,25 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**302** source-linked leads withheld from the public research shortlist.
+**316** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=153, low_commercial_impact=19, speculative_geopolitical_headline=5, translation_and_source_review=130
+Hold reasons: energy_market_exposure_inferred=164, low_commercial_impact=19, speculative_geopolitical_headline=5, translation_and_source_review=133
 
 - [Iran war fuel shock could hurt airlines into 2028, IATA warns](http://www.bruneinews.net/news/279491325/iran-war-fuel-shock-could-hurt-airlines-into-2028-iata-warns) — Geopolitics | speculative_geopolitical_headline
 - [Iran asks IMO to intervene over US naval blockade of its ports](https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange](https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html) — Geopolitics | energy_market_exposure_inferred
 - [Stock markets fall in early trade amid rising crude oil prices](https://www.newindianexpress.com/business/2026/Dec/17/stock-markets-fall-in-early-trade-amid-rising-crude-oil-prices) — Oil & Energy | low_commercial_impact
+- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](http://www.goskagit.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_35a7eeef-50cb-523b-8d93-7a56b5c99ec6.html) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.asiaone.com:443/world/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-200-drones-and-missiles) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](http://www.idahopress.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_c1cbb9e9-2b8b-5e36-b6b9-8a8d23c5a96f.html) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills four as Ukraine attacks Crimean bridge](https://www.dailyadvertiser.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge) — Geopolitics | energy_market_exposure_inferred
+- [Trump says war in Ukraine must end as Russia agrees to Christmas ceasefire](https://www.christianpost.com/news/trump-says-ukraine-war-must-end-after-holiday-truce-deal.html) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills four as Ukraine attacks Crimean bridge](https://www.juneesoutherncross.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge) — Geopolitics | energy_market_exposure_inferred
+- [Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea](https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea) — Geopolitics | energy_market_exposure_inferred
+- [Iran ready to use force to lift US blockade - commander](http://www.bignewsnetwork.com/news/279514946/iran-ready-to-use-force-to-lift-us-blockade-commander) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.wokv.com/news/world/russia-kills-4/WZAV3NYOXY6PHM6Q5WQC3ZBXAU) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills four as Ukraine attacks Crimean bridge](https://www.westernadvocate.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge) — Geopolitics | energy_market_exposure_inferred
+- [Russia says Ukraine fired missiles at Moscow, drone strikes in Crimea](https://www.digbycourier.ca/russia-says-ukraine-fired-missiles-at-moscow-drone-strikes-in-crimea) — Geopolitics | energy_market_exposure_inferred
 - [Ukraine launches fresh attack on Crimean Bridge, Russia says](https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says) — Geopolitics | energy_market_exposure_inferred
 - [Russian drones have turned this Ukrainian city into a kill zone](https://www.4029tv.com/article/russian-drones-have-turn-ukrainian-city-kill-zone/74751628) — Geopolitics | energy_market_exposure_inferred
 - [Russian drones have turned this Ukrainian city into a kill zone](https://www.wlky.com/article/russian-drones-have-turn-ukrainian-city-kill-zone/74751628) — Geopolitics | energy_market_exposure_inferred
@@ -84,17 +95,6 @@ Hold reasons: energy_market_exposure_inferred=153, low_commercial_impact=19, spe
 - [US Air Force member commits suicide after war on Iran deployment, citing moral anguish over Minab school attack: Report](https://www.presstv.co.uk/Detail/2026/12/18/783508/us-airman-dies-by-suicide-after-war-on-iran-deployment-citing-anguish-over-minab-school-attack-repor) — Geopolitics | energy_market_exposure_inferred
 - [Putin Outlines Plans to Modernize Russia’s Military and Vows to Meet War Goals in Ukraine](https://www.military.com/putin-outlines-plans-to-modernize-russias-military-and-vows-to-meet-war-goals-in-ukraine) — Geopolitics | energy_market_exposure_inferred
 - [Russia says Ukrainian drones hit Crimea bridge again, trains briefly halted – Ghanamma.com](https://www.ghanamma.com/2026/12/19/russia-says-ukrainian-drones-hit-crimea-bridge-again-trains-briefly-halted) — Geopolitics | energy_market_exposure_inferred
-- [Russian-born man charged with Ukraine bombing that killed military commander](https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing) — Geopolitics | energy_market_exposure_inferred
-- [Iran condemns US “war of choice” after airman’s suicide, demands answers over his tragedy - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iran-condemns-us-war-of-choice-after-airmans-suicide-demands-answers-over-his-tragedy) — Geopolitics | energy_market_exposure_inferred
-- [Iran Demands Accountability for Children Killed in US-israeli War - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iran-demands-accountability-for-children-killed-in-us-israeli-war) — Geopolitics | energy_market_exposure_inferred
-- [Newly discovered cyberweapon used in Iran-linked attack on US water systems, report claims](https://www.hindustantimes.com/world-news/us-news/newly-discovered-cyberweapon-used-in-iran-linked-attack-on-us-water-systems-report-claims-101797697626924.html) — Geopolitics | energy_market_exposure_inferred
-- [Russian base bombed after deep penetration by Ukrainian drone](https://www.digbycourier.ca/russian-base-bombed-after-deep-penetration-by-ukrainian-drone) — Geopolitics | energy_market_exposure_inferred
-- [Iranian Official Links Soldier’s Suicide Report to Alleged U.S. War Crimes, Says Troops “Cannot Stomach” Them - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iranian-official-links-soldiers-suicide-report-to-alleged-u-s-war-crimes-says-troops-cannot-stomach-them) — Geopolitics | energy_market_exposure_inferred
-- [Iran’s Top Military Commander Warns of ‘Greater Risk’ to US Troops in Future War - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/irans-top-military-commander-warns-of-greater-risk-to-us-troops-in-future-war) — Geopolitics | energy_market_exposure_inferred
-- [Russia: What the Ukraine War Cost](http://www.strategypage.com/qnd/russia/articles/20261202121830.aspx) — Geopolitics | energy_market_exposure_inferred
-- [Air Defense: Ukraine Sends Russian Missiles to Peru](http://www.strategypage.com/htmw/htada/articles/20261219103902.aspx) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine War Live Updates: Bridge Damaged to Russian Occupied Crimea](https://www.southerngazette.ca/ukraine-war-live-updates-bridge-damaged-to-russian-occupied-crimea) — Geopolitics | energy_market_exposure_inferred
-- [Iran demands accountability for children killed in US-Israeli war of aggression](https://www.presstv.co.uk/Detail/2026/12/19/783564/world-must-not-remain-silent-over-us-israeli-killing-of-innocent-infants-irans-vp) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -149,18 +149,17 @@ Hold reasons: energy_market_exposure_inferred=153, low_commercial_impact=19, spe
    - Also discovered by: global_discovery
 25. **[ExxonMobil and partners approve $14bn Papua LNG project](https://www.offshore-technology.com/news/exxonmobil-14bn-papua-lng-project)** — LNG | official_rss | score 81
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-17T12:31:50+00:00). Editorial status: **unapproved**.
-26. **[Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.](https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth)** — Power & Electricity | official_rss | score 54
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-19T14:45:32+00:00). Editorial status: **unapproved**.
-   - Also discovered by: global_discovery
-27. **[Colorado regulators adopt ‘large load tariff’ plan to address data center electricity use](https://www.montrosepress.com/news/colorado-regulators-adopt-large-load-tariff-plan-to-address-data-center-electricity-use/article_e0fabf41-3624-4767-9801-477ba0c49aaa.html)** — Power & Electricity | global_discovery | score 90
+26. **[Colorado regulators adopt ‘large load tariff’ plan to address data center electricity use](https://www.montrosepress.com/news/colorado-regulators-adopt-large-load-tariff-plan-to-address-data-center-electricity-use/article_e0fabf41-3624-4767-9801-477ba0c49aaa.html)** — Power & Electricity | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-19T02:17:00+00:00). Editorial status: **unapproved**.
-28. **[Nigeria faces widespread electricity outage after national power grid failure](http://www.dailyadvance.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_326ea9ec-a8d7-5adc-9921-a82000a9b5eb.html)** — Power & Electricity | global_discovery | score 90
+27. **[Nigeria faces widespread electricity outage after national power grid failure](http://www.dailyadvance.com/news/world/nigeria-faces-widespread-electricity-outage-after-national-power-grid-failure/article_326ea9ec-a8d7-5adc-9921-a82000a9b5eb.html)** — Power & Electricity | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-18T08:17:00+00:00). Editorial status: **unapproved**.
    - 1 likely same-event publisher links preserved for review (not independent corroboration).
-29. **[Power Grid Launches Rs 440 Crore Sovereign Data Center in Manesar, SiliconIndia](https://www.siliconindia.com/news/power-grid-launches-rs-440-crore-sovereign-data-center-in-manesar-nwid-56087.html)** — Power & Electricity | global_discovery | score 87
+28. **[Power Grid Launches Rs 440 Crore Sovereign Data Center in Manesar, SiliconIndia](https://www.siliconindia.com/news/power-grid-launches-rs-440-crore-sovereign-data-center-in-manesar-nwid-56087.html)** — Power & Electricity | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-19T08:16:00+00:00). Editorial status: **unapproved**.
-30. **[Equinor selected to supply LNG cargo to Greece in January 2027](https://www.trend.az/world/europe/4259622.html)** — LNG | global_discovery | score 87
+29. **[Equinor selected to supply LNG cargo to Greece in January 2027](https://www.trend.az/world/europe/4259622.html)** — LNG | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-19T06:31:00+00:00). Editorial status: **unapproved**.
+30. **[Power Transmission System Market Growth Driven by Grid Modernization, Renewable Energy Integration and Electricity Demand](https://www.openpr.com/news/4720177/power-transmission-system-market-growth-driven-by-grid)** — Power & Electricity | global_discovery | score 87
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-18T20:32:00+00:00). Editorial status: **unapproved**.
 31. **[FERC pipeline approval highlights evolving energy permitting landscape](https://www.oilandgas360.com/ferc-pipeline-approval-highlights-evolving-energy-permitting-landscape)** — Infrastructure & Investment | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-18T21:30:19+00:00). Editorial status: **unapproved**.
 32. **[What We Are Reading: Environmental + Energy Series / Permitting Acceleration, Natural Gas Storage, Residential Solar, PFAS, Trade Secrets + Wildlife Restoration](https://natlawreview.com/article/what-we-are-reading-environmental-energy-series-permitting-acceleration-natural-gas)** — Natural Gas | global_discovery | score 75

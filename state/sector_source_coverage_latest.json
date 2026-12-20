@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T10:14:09.710504+00:00",
+  "generated_utc": "2026-12-20T15:43:31.018585+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -33,9 +33,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T14:00:00+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "OilPrice.com News": {
@@ -43,8 +43,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-20T00:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 14,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Utility Dive News": {
@@ -52,7 +52,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T16:12:41+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
+      "feed_links_48h": 1,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -61,16 +61,16 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T21:06:46+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 3,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Offshore Technology": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T12:25:42+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -78,8 +78,8 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T12:18:07+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -88,25 +88,25 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-19T09:30:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 8,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Carbon Brief": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T12:10:52+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-20T03:41:16+00:00",
+      "newest_publisher_item_utc": "2026-12-20T14:56:05+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 18,
+      "feed_links_48h": 17,
       "eligible_editorial_feed_entries_48h": 7,
       "error": null
     },
@@ -123,9 +123,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T15:23:36+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 3,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Energy Connects": {
@@ -133,7 +133,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-19T16:00:12+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
+      "feed_links_48h": 3,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -142,8 +142,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-20T02:58:37+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 11,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Baird Maritime": {
@@ -223,7 +223,7 @@
     },
     "Power & Electricity": {
       "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 2,
+      "publisher_dated_leads_24h": 1,
       "observed_source_count": 1,
       "observed_sources": [
         "CleanTechnica"
@@ -236,7 +236,7 @@
       "independent_editorial_domains": [
         "cleantechnica.com"
       ],
-      "distinct_editorial_events_24h": 2,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -273,17 +273,6 @@
           "published_utc": "2026-12-19T15:48:29+00:00",
           "category": "Power & Electricity",
           "original_collector_observation_utc": "2026-12-19T19:53:07.889508+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
-          "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-19T14:45:32+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-19T15:30:07.653051+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -430,7 +419,7 @@
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 324,
+    "not_eligible_timestamped_editorial": 323,
     "outside_pubdate_window": 273
   },
   "independently_verified_source_facts": 0,
