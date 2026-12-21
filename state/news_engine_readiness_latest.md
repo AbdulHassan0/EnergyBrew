@@ -1,29 +1,28 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-21T19:46:47.948530+00:00
+UTC evidence time: 2026-12-21T23:08:40.446801+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 7.8, "scan_state": "healthy"} |
-| seven day operating pilot | **BLOCKED** | {"good_runs": 19, "distinct_days": 7, "before_0630_CT_days": 1} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.04, "scan_state": "healthy"} |
+| seven day operating pilot | **BLOCKED** | {"good_runs": 20, "distinct_days": 7, "before_0630_CT_days": 1} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
-| sector natural gas | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
-| sector lng | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
-| sector power and electricity | PASS | {"qualified_links": 6, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 5, "possible_reposts": 0, "status": "publisher_div |
-| sector oil and energy | PASS | {"qualified_links": 11, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 10, "possible_reposts": 0, "status": "publisher_d |
+| sector natural gas | **BLOCKED** | {"qualified_links": 2, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
+| sector lng | PASS | {"qualified_links": 5, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 5, "possible_reposts": 0, "status": "publisher_div |
+| sector power and electricity | PASS | {"qualified_links": 22, "distinct_editorial_outlets": 6, "distinct_independent_domains": 6, "distinct_editorial_events": 21, "possible_reposts": 0, "status": "publisher_d |
+| sector oil and energy | PASS | {"qualified_links": 19, "distinct_editorial_outlets": 4, "distinct_independent_domains": 4, "distinct_editorial_events": 18, "possible_reposts": 0, "status": "publisher_d |
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
-| sector geopolitics | PASS | {"qualified_links": 6, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 3, "possible_reposts": 0, "status": "publisher_div |
-| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-21T11:58:58.053645+00:00", "coverage_utc": "2026-12-21T11:58:58.053645+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 6.88, "index_only": true} |
-| multi source research shortlist | PASS | {"selected": 9, "unique_urls": 9, "same_event_pairs": 0, "largest_domain_share": 0.333} |
+| sector geopolitics | PASS | {"qualified_links": 4, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 3, "possible_reposts": 0, "status": "publisher_div |
+| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-21T23:06:04.033749+00:00", "coverage_utc": "2026-12-21T23:06:04.033749+00:00"} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 10.25, "index_only": true} |
+| multi source research shortlist | PASS | {"selected": 16, "unique_urls": 16, "same_event_pairs": 0, "largest_domain_share": 0.312} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
 ## Current gaps
 - seven_day_operating_pilot: New live source configuration has not passed a multi-day before-office-hours reliability pilot.
 - five_day_source_to_research_handoff: Actual matched publisher-to-research morning handoffs are not yet proven across five distinct days. A collector HTTP success alone does not count.
 - sector_natural_gas: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
-- sector_lng: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
 - sector_infrastructure_and_investment: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
 
 **Always require independent verification of facts, publisher rights review, editorial approval and explicit user authorization to change scope.**
