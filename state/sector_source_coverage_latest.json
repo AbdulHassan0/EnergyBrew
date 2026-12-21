@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:10:12.954887+00:00",
+  "generated_utc": "2026-12-21T01:21:13.130583+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-20T18:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-21T00:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 9,
       "eligible_editorial_feed_entries_48h": 3,
@@ -60,8 +60,8 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T21:06:46+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -104,19 +104,19 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-20T14:56:05+00:00",
+      "newest_publisher_item_utc": "2026-12-20T23:57:07+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 17,
-      "eligible_editorial_feed_entries_48h": 7,
+      "feed_links_48h": 16,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-18T22:30:56+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 3,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "World Nuclear News": {
@@ -291,26 +291,30 @@
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 2,
       "observed_sources": [
+        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
+        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 1,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "gcaptain.com"
+        "gcaptain.com",
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com"
+        "gcaptain.com",
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -326,10 +330,20 @@
         "EIA Today in Energy",
         "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360",
-        "OilPrice.com News"
+        "Oil & Gas 360"
       ],
       "candidate_links": [
+        {
+          "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-21T00:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-21T01:21:13.130583+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
           "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports",
@@ -444,13 +458,12 @@
     "Natural Gas": "no_recent_qualified_direct_story",
     "LNG": "no_recent_qualified_direct_story",
     "Power & Electricity": "single_publisher_dependency",
-    "Oil & Energy": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 318,
-    "outside_pubdate_window": 272
+    "not_eligible_timestamped_editorial": 317,
+    "outside_pubdate_window": 269
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,

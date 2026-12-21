@@ -2,18 +2,18 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-20T20:10:23.470152+00:00
-Distinct relevant URLs in retained data: **1703**
+Generated (UTC): 2026-12-21T01:21:21.554185+00:00
+Distinct relevant URLs in retained data: **1739**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **3**
+Specialist-publisher timestamped links within 24h: **4**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **1**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **3** / 18 maximum.
+Publisher-dated priority leads: **2** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **1**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
@@ -22,9 +22,7 @@ No source text is available here to write evidence-backed summaries; none is aut
 
 1. **[Two Oil Tankers Struck By Drone At Iraq’s Basra Ports](https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-2. **[US Treasury Lifts Sanctions On Six Companies And Nine Tankers](https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-3. **[Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.](https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth)** — Power & Electricity | CleanTechnica | specialist_publisher_rss_timestamp
+2. **[Oil Exports through Hormuz Have Rebounded, At A Cost](https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html)** — Oil & Energy | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
@@ -54,10 +52,10 @@ The research questions identify facts to check in the original source.
 ## Discovery-only leads requiring verification
 
 1. [US In Talks With China To Resume Crude Oil Exports To Chinese Refineries / Naija247news](https://naija247news.com/us-in-talks-with-china-to-resume-crude-oil-exports-to-chinese-refineries) — Oil & Energy | INDEX TIME ONLY
-2. [Iran warns US of ‘greater’ risks if war resumes; 4 tankers ablaze in Hormuz](https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes) — Geopolitics | INDEX TIME ONLY
-3. [Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port](https://www.morungexpress.com/houthis-threaten-to-target-all-saudi-red-sea-ports-in-response-to-attack-on-yemeni-port) — Geopolitics | INDEX TIME ONLY
+2. [Iran order government shutdown to conserve energy amid US blockade](https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade) — Geopolitics | INDEX TIME ONLY
+3. [Drone hits oil tanker off Iraq: authorities](https://www.arabnews.com/middle-east/drone-hits-oil-tanker-off-iraq-authorities-3017176) — Geopolitics | INDEX TIME ONLY
 4. [Nigeria’s National Grid Collapses Twice In 24 Hours As Electricity Allocation Falls To 20MW / Naija247news](https://naija247news.com/nigerias-national-grid-collapses-twice-in-24-hours-as-electricity-allocation-falls-to-20mw) — Power & Electricity | INDEX TIME ONLY
-5. [Long-delayed $14 billion Papua New Guinea LNG project gets go-ahead](http://www.cincinnatisun.com/news/279510132/long-delayed-usd14-billion-papua-new-guinea-lng-project-gets-go-ahead) — LNG | INDEX TIME ONLY
+5. [Long-delayed $14 billion Papua New Guinea LNG project gets go-ahead](http://www.phoenixherald.com/news/279510132/long-delayed-usd14-billion-papua-new-guinea-lng-project-gets-go-ahead) — LNG | INDEX TIME ONLY
 6. [LNG supply set to rise 60pc by 2031 amid shipping disruptions: Goldman Sachs](https://tradearabia.com:443/News/491532/LNG-supply-set-to-rise-60pc-by-2031-amid-shipping-disruptions-Goldman-Sachs) — LNG | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **1**.
@@ -69,13 +67,18 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**319** source-linked leads withheld from the public research shortlist.
+**329** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=176, low_commercial_impact=19, speculative_geopolitical_headline=3, translation_and_source_review=126
+Hold reasons: energy_market_exposure_inferred=180, low_commercial_impact=19, speculative_geopolitical_headline=3, translation_and_source_review=132
 
 - [Iran asks IMO to intervene over US naval blockade of its ports](https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange](https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html) — Geopolitics | energy_market_exposure_inferred
+- [Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz](https://pt.euronews.com/2026/12/20/ataque-de-drone-trava-fluxo-de-petroleo-no-iraque-guardas-da-revolucao-do-irao-relatam-exp) — Geopolitics | translation_and_source_review
 - [Stock markets fall in early trade amid rising crude oil prices](https://www.newindianexpress.com/business/2026/Dec/17/stock-markets-fall-in-early-trade-amid-rising-crude-oil-prices) — Oil & Energy | low_commercial_impact
+- [Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says / Cedar News](https://cedarnews.net/newstasks/1313314/fresh-strikes-crimea-bridge-have-cut-off) — Geopolitics | energy_market_exposure_inferred
+- [Iran ready to use force to lift US blockade - commander](https://www.sott.net/article/510041-Iran-ready-to-use-force-to-lift-US-blockade-commander) — Geopolitics | energy_market_exposure_inferred
+- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.the-messenger.com/news/world/article_13a0ed69-6064-55eb-9cdf-e198e4ffe831.html) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine strikes Kerch Bridge again as Russian attacks kill 4](https://www.cjme.com/2026/12/20/ukraine-strikes-kerch-bridge-again-as-russian-attacks-kill-4) — Geopolitics | energy_market_exposure_inferred
 - [Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea](https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea) — Geopolitics | energy_market_exposure_inferred
 - [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.ksat.com/news/world/2026/12/20/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles) — Geopolitics | energy_market_exposure_inferred
 - [Iran-US war: Tehran face new threat, arrests over 25, warns US of 'civilisational war' - The Economic Times](https://economictimes.indiatimes.com/world/us/iran-us-war-tehran-face-new-threat-arrests-over-25-warns-us-of-civilisational-war/articleshow/136904321.cms) — Geopolitics | energy_market_exposure_inferred
@@ -92,11 +95,6 @@ Hold reasons: energy_market_exposure_inferred=176, low_commercial_impact=19, spe
 - [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.oskaloosa.com/news/national_news/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_5537f1bc-692f-5d29-a003-c4cfafa780f2.html) — Geopolitics | energy_market_exposure_inferred
 - [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](http://www.goskagit.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_35a7eeef-50cb-523b-8d93-7a56b5c99ec6.html) — Geopolitics | energy_market_exposure_inferred
 - [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](https://www.asiaone.com:443/world/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-200-drones-and-missiles) — Geopolitics | energy_market_exposure_inferred
-- [Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles](http://www.idahopress.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_c1cbb9e9-2b8b-5e36-b6b9-8a8d23c5a96f.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia kills four as Ukraine attacks Crimean bridge](https://www.dailyadvertiser.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge) — Geopolitics | energy_market_exposure_inferred
-- [Trump says war in Ukraine must end as Russia agrees to Christmas ceasefire](https://www.christianpost.com/news/trump-says-ukraine-war-must-end-after-holiday-truce-deal.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia kills four as Ukraine attacks Crimean bridge](https://www.juneesoutherncross.com.au/story/9412558/russia-kills-four-as-ukraine-attacks-crimean-bridge) — Geopolitics | energy_market_exposure_inferred
-- [Europe hides Ukraine strike plans from US as Russia threatens NATO factories over Crimea](https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
