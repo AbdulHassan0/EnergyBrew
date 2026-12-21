@@ -1,57 +1,59 @@
 {
-  "run_utc": "2026-12-21T01:59:04.640562+00:00",
-  "completed_utc": "2026-12-21T01:59:13.397475+00:00",
+  "run_utc": "2026-12-21T12:53:36.400351+00:00",
+  "completed_utc": "2026-12-21T12:53:45.601728+00:00",
   "status": "source_research_only",
   "feeds_connected": 6,
   "feeds_configured": 6,
-  "urls_new_to_state": 154,
+  "urls_new_to_state": 208,
   "stored_index_urls": 1200,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
-      "links": 32,
-      "high_signal": 28,
-      "publisher_hints": 26
+      "links": 62,
+      "high_signal": 56,
+      "publisher_hints": 52
     },
     "LNG": {
-      "links": 34,
-      "high_signal": 28,
-      "publisher_hints": 27
+      "links": 54,
+      "high_signal": 42,
+      "publisher_hints": 38
     },
     "Power & Electricity": {
       "links": 43,
-      "high_signal": 31,
-      "publisher_hints": 37
+      "high_signal": 37,
+      "publisher_hints": 41
     },
     "Oil & Energy": {
-      "links": 42,
-      "high_signal": 27,
-      "publisher_hints": 40
+      "links": 59,
+      "high_signal": 37,
+      "publisher_hints": 48
     },
     "Infrastructure & Investment": {
-      "links": 30,
-      "high_signal": 14,
-      "publisher_hints": 27
+      "links": 44,
+      "high_signal": 23,
+      "publisher_hints": 32
     },
     "Geopolitics": {
-      "links": 47,
-      "high_signal": 14,
-      "publisher_hints": 40
+      "links": 52,
+      "high_signal": 16,
+      "publisher_hints": 50
     }
   },
   "source_checks": [
     {
       "beat": "Natural Gas",
       "connected": true,
-      "url_count": 36,
-      "high_signal": 31,
-      "rejected": {},
+      "url_count": 60,
+      "high_signal": 53,
+      "rejected": {
+        "beat_cap": 1
+      },
       "http_status": 200
     },
     {
       "beat": "LNG",
       "connected": true,
-      "url_count": 33,
-      "high_signal": 28,
+      "url_count": 56,
+      "high_signal": 44,
       "rejected": {},
       "http_status": 200
     },
@@ -59,23 +61,23 @@
       "beat": "Power & Electricity",
       "connected": true,
       "url_count": 44,
-      "high_signal": 33,
+      "high_signal": 39,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Oil & Energy",
       "connected": true,
-      "url_count": 46,
-      "high_signal": 30,
+      "url_count": 49,
+      "high_signal": 32,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Infrastructure & Investment",
       "connected": true,
-      "url_count": 30,
-      "high_signal": 15,
+      "url_count": 43,
+      "high_signal": 23,
       "rejected": {},
       "http_status": 200
     },
@@ -83,7 +85,7 @@
       "beat": "Geopolitics",
       "connected": true,
       "url_count": 49,
-      "high_signal": 13,
+      "high_signal": 16,
       "rejected": {},
       "http_status": 200
     }
