@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 6f43a7f3800e44e4ceac68f4de0e8a87482d9c53
+News snapshot: 609fee86af012af97c9c51c0600fb6d65f7ef01a
 
 ## Natural Gas
 
@@ -13,11 +13,12 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Power & Electricity
 
-- [Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.](https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth) — CleanTechnica; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## Oil & Energy
 
 - [Two Oil Tankers Struck By Drone At Iraq’s Basra Ports](https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Oil Exports through Hormuz Have Rebounded, At A Cost](https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -25,6 +26,6 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [US Treasury Lifts Sanctions On Six Companies And Nine Tankers](https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers) — gCaptain Maritime; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
