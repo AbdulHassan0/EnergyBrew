@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 961640908ef274c3074b4ab655a6dfcaa09e5961
+News snapshot: e7ed449951407dd6f62fbc028b329ca953c330d7
 
 ## Natural Gas
 
@@ -20,7 +20,7 @@ News snapshot: 961640908ef274c3074b4ab655a6dfcaa09e5961
 - [Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity) — Renewable Energy World; specialist_publisher_rss_timestamp
 - [South Wales solar farm bypasses wholesale electricity market to supply 150 customers](https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Amazon, Vistra, X-energy announce Pennsylvania SMR project](https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project) — World Nuclear News; specialist_publisher_rss_timestamp
-- [Amazon-backed X-energy expands nuclear development opportunities with Vistra](https://www.oilandgas360.com/amazon-backed-x-energy-expands-nuclear-development-opportunities-with-vistra) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce](https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
