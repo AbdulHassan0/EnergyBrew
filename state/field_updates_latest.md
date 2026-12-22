@@ -1,33 +1,32 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: e7ed449951407dd6f62fbc028b329ca953c330d7
+News snapshot: 255f85b893eac7be6175f9784e7a40773d4a016f
 
 ## Natural Gas
 
-- [EU natural gas storage levels are the lowest since 2012](https://www.eia.gov/todayinenergy/detail.php?id=68645) — EIA Today in Energy; publisher_feed_publication_time
-- [Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project](https://www.offshore-technology.com/news/mubadala-fid-indonesias-tangkulo-project) — Offshore Technology; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## LNG
 
-- [Baker Hughes signs service deal for NextDecade’s LNG facility](https://www.offshore-technology.com/news/baker-hughes-service-deal-nextdecades-lng-facility) — Offshore Technology; specialist_publisher_rss_timestamp
-- [TotalEnergies expands U.S. LNG investment through NextDecade partnership](https://www.oilandgas360.com/totalenergies-expands-u-s-lng-investment-through-nextdecade-partnership) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [U.S. shale deals expected to exceed $100 billion as AI and LNG drive investment](https://www.oilandgas360.com/u-s-shale-deals-expected-to-exceed-100-billion-as-ai-and-lng-drive-investment) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms](https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Nigeria's first floating LNG project gets $2.5b greenlight](https://www.bairdmaritime.com/shipping/tankers/gas/nigerias-first-floating-lng-project-gets-25b-greenlight) — Baird Maritime; specialist_publisher_rss_timestamp
+- [QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS](https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Nigeria to Proceed With $2.5 Billion Floating LNG Project](https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project) — Energy Connects; specialist_publisher_rss_timestamp
+- [QatarEnergy agrees three-year LNG supply deal with KOGAS](https://www.offshore-technology.com/news/qatarenergy-three-year-lng-kogas) — Offshore Technology; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
+- [American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan](https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Texas approves Amazon-Vistra nuclear co-location deal](https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468) — Utility Dive News; specialist_publisher_rss_timestamp
 - [Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity) — Renewable Energy World; specialist_publisher_rss_timestamp
-- [South Wales solar farm bypasses wholesale electricity market to supply 150 customers](https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Amazon, Vistra, X-energy announce Pennsylvania SMR project](https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project) — World Nuclear News; specialist_publisher_rss_timestamp
-- [Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce](https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
-- [Refinery Attacks Push Russia’s Oil Output to 23-Year Low](https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [OPEC Loses Its Grip on Oil Markets After Iran War](https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Wave of attacks hits at least four oil tankers off Iraq and UAE](https://www.bairdmaritime.com/security/incidents/acts-of-war/wave-of-attacks-hits-at-least-four-oil-tankers-off-iraq-and-uae) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Oil prices jump 3% as escalating Middle East attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-jump-3-as-escalating-middle-east-attacks-renew-supply-concerns) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Norway's oil and gas output falls short of expectations in November](https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-output-falls-short-of-expectations-in-november) — Baird Maritime; specialist_publisher_rss_timestamp
-- [Energy security push: Vietnam aims for 90 days of oil reserves by 2030](https://www.bairdmaritime.com/shipping/tankers/energy-security-push-vietnam-aims-for-90-days-of-oil-reserves-by-2030) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -35,6 +34,6 @@ News snapshot: e7ed449951407dd6f62fbc028b329ca953c330d7
 
 ## Geopolitics
 
-- [Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify](https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets](https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
