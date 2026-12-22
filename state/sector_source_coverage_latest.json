@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T23:06:04.033749+00:00",
+  "generated_utc": "2026-12-22T11:46:01.217298+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T23:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-22T11:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 11,
@@ -59,37 +59,37 @@
     "Renewable Energy World": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T11:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-22T11:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 1,
-      "eligible_editorial_feed_entries_48h": 0,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Offshore Technology": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T12:45:10+00:00",
+      "newest_publisher_item_utc": "2026-12-22T09:40:58+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 4,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Power Technology": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T13:02:11+00:00",
+      "newest_publisher_item_utc": "2026-12-22T11:37:44+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 9,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "pv magazine Global": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T16:45:00+00:00",
+      "newest_publisher_item_utc": "2026-12-22T11:30:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 7,
+      "eligible_editorial_feed_entries_48h": 6,
       "error": null
     },
     "Carbon Brief": {
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T20:31:34+00:00",
+      "newest_publisher_item_utc": "2026-12-22T04:57:26+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 14,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Oil & Gas 360": {
@@ -131,10 +131,10 @@
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T16:04:14+00:00",
+      "newest_publisher_item_utc": "2026-12-22T03:45:40+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 8,
+      "eligible_editorial_feed_entries_48h": 6,
       "error": null
     },
     "gCaptain Maritime": {
@@ -149,10 +149,10 @@
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-21T18:46:11+00:00",
+      "newest_publisher_item_utc": "2026-12-22T10:51:47+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 0,
+      "feed_links_48h": 17,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     }
   },
@@ -223,32 +223,36 @@
     },
     "LNG": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 5,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 7,
+      "observed_source_count": 4,
       "observed_sources": [
         "Baird Maritime",
+        "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 4,
       "independent_editorial_publishers": [
         "Baird Maritime",
+        "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 4,
       "independent_editorial_domains": [
         "bairdmaritime.com",
+        "offshore-technology.com",
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 5,
+      "distinct_editorial_events_24h": 7,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "oilprice.com",
         "www.bairdmaritime.com",
+        "www.offshore-technology.com",
         "www.oilandgas360.com"
       ],
       "configured_daily_source_targets": [
@@ -261,10 +265,42 @@
       ],
       "missing_target_sources": [
         "Energy Connects",
-        "Offshore Technology",
         "gCaptain Maritime"
       ],
       "candidate_links": [
+        {
+          "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-22T11:00:00+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "MSC Cruises finalises orders for four LNG-powered ships",
+          "url": "https://www.bairdmaritime.com/passenger/cruise/msc-cruises-meyer-werft-order",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-22T09:36:22+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Baker Hughes signs service deal for NextDecade’s LNG facility",
+          "url": "https://www.offshore-technology.com/news/baker-hughes-service-deal-nextdecades-lng-facility",
+          "source": "Offshore Technology",
+          "domain": "www.offshore-technology.com",
+          "published_utc": "2026-12-22T07:03:22+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "U.S. shale deals expected to exceed $100 billion as AI and LNG drive investment",
           "url": "https://www.oilandgas360.com/u-s-shale-deals-expected-to-exceed-100-billion-as-ai-and-lng-drive-investment",
@@ -308,65 +344,54 @@
           "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Langh Ship orders three LNG-fuelled cargo vessels from Chinese yard",
-          "url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/langh-ship-lng-vessel-order",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-21T10:59:27+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-21T11:58:58.053645+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 22,
+      "publisher_dated_leads_24h": 27,
       "observed_source_count": 7,
       "observed_sources": [
         "CleanTechnica",
-        "Energy Connects",
         "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
+        "Renewable Energy World",
         "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 6,
+      "independent_editorial_publisher_count": 7,
       "independent_editorial_publishers": [
         "CleanTechnica",
         "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
+        "Renewable Energy World",
         "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 6,
+      "independent_editorial_domain_count": 7,
       "independent_editorial_domains": [
         "cleantechnica.com",
         "oilandgas360.com",
         "oilprice.com",
         "power-technology.com",
         "pv-magazine.com",
+        "renewableenergyworld.com",
         "world-nuclear-news.org"
       ],
-      "distinct_editorial_events_24h": 21,
+      "distinct_editorial_events_24h": 27,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
         "cleantechnica.com",
         "oilprice.com",
-        "www.energyconnects.com",
         "www.oilandgas360.com",
         "www.power-technology.com",
         "www.pv-magazine.com",
+        "www.renewableenergyworld.com",
         "www.world-nuclear-news.org"
       ],
       "configured_daily_source_targets": [
@@ -382,10 +407,109 @@
       ],
       "missing_target_sources": [
         "Carbon Brief",
-        "Renewable Energy World",
+        "Energy Connects",
         "Utility Dive News"
       ],
       "candidate_links": [
+        {
+          "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
+          "url": "https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity",
+          "source": "Renewable Energy World",
+          "domain": "www.renewableenergyworld.com",
+          "published_utc": "2026-12-22T11:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Spanish solar capture price reaches €121.11/MWh in November",
+          "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T10:45:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
+          "url": "https://www.pv-magazine.com/2026/12/22/ofgem-cyberattack-creates-solar-payment-uncertainty-for-uk-households",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T09:22:38+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
+          "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T09:15:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Zelestra signs seven-year agreement with BKW for Thunder BESS",
+          "url": "https://www.power-technology.com/news/zelestra-signs-agreement-bkw-thunder",
+          "source": "Power Technology",
+          "domain": "www.power-technology.com",
+          "published_utc": "2026-12-22T08:42:16+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+          "url": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T08:30:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Sonnedix signs ten-year renewable energy deal with Bondalti",
+          "url": "https://www.power-technology.com/news/sonnedix-ten-year-energy-deal-bondalti",
+          "source": "Power Technology",
+          "domain": "www.power-technology.com",
+          "published_utc": "2026-12-22T06:18:58+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "A smaller, stronger solar pipeline",
+          "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T05:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+          "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-22T01:33:20+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
           "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
@@ -396,135 +520,39 @@
           "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
-          "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-21T20:31:34+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Amazon-backed X-energy expands nuclear development opportunities with Vistra",
-          "url": "https://www.oilandgas360.com/amazon-backed-x-energy-expands-nuclear-development-opportunities-with-vistra",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-21T18:30:01+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Washington Moves Against Cuba's Solar Supply",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T17:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Bolivia establishes renewable energy and storage auctions",
-          "url": "https://www.pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-21T16:45:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "South Wales solar farm bypasses wholesale electricity market to supply 150 customers",
-          "url": "https://www.pv-magazine.com/2026/12/21/south-wales-solar-farm-bypasses-wholesale-electricity-market-to-supply-150-customers",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-21T16:40:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "New York governor vetoes plug-in solar legislation",
-          "url": "https://www.pv-magazine.com/2026/12/21/new-york-governor-vetoes-plug-in-solar-legislation",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-21T16:22:02+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "First criticality for MARVEL research reactor",
-          "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
-          "source": "World Nuclear News",
-          "domain": "www.world-nuclear-news.org",
-          "published_utc": "2026-12-21T15:46:13+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
-          "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T15:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
-          "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-21T13:45:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 19,
-      "observed_source_count": 5,
+      "publisher_dated_leads_24h": 17,
+      "observed_source_count": 6,
       "observed_sources": [
         "Baird Maritime",
         "Energy Connects",
+        "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 4,
+      "independent_editorial_publisher_count": 5,
       "independent_editorial_publishers": [
         "Baird Maritime",
+        "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 4,
+      "independent_editorial_domain_count": 5,
       "independent_editorial_domains": [
         "bairdmaritime.com",
         "gcaptain.com",
+        "offshore-technology.com",
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 18,
+      "distinct_editorial_events_24h": 16,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -535,6 +563,7 @@
         "oilprice.com",
         "www.bairdmaritime.com",
         "www.energyconnects.com",
+        "www.offshore-technology.com",
         "www.oilandgas360.com"
       ],
       "configured_daily_source_targets": [
@@ -547,10 +576,97 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
-        "EIA Today in Energy",
-        "Offshore Technology"
+        "EIA Today in Energy"
       ],
       "candidate_links": [
+        {
+          "title": "Tanker hit by unknown projectile at Saudi's Jazan oil terminal, full impact still unknown",
+          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-unknown-projectile-at-saudis-jazan-oil-terminal-full-impact-still-unknown",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-22T10:47:25+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Norway's oil and gas output falls short of expectations in November",
+          "url": "https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-output-falls-short-of-expectations-in-november",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-22T10:29:28+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Energy security push: Vietnam aims for 90 days of oil reserves by 2030",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/energy-security-push-vietnam-aims-for-90-days-of-oil-reserves-by-2030",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-22T10:18:42+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-22T09:45:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "EPH to acquire German oil and gas producer Neptune Energy",
+          "url": "https://www.offshore-technology.com/news/eph-acquire-german-neptune-energy",
+          "source": "Offshore Technology",
+          "domain": "www.offshore-technology.com",
+          "published_utc": "2026-12-22T09:40:58+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-22T07:30:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-22T05:50:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "US Aims to Boost Refining 40,000 Barrels Per Day Amid Crunch",
+          "url": "https://www.energyconnects.com/news/oil/2026/december/us-aims-to-boost-refining-40-000-barrels-per-day-amid-crunch",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-22T00:53:46+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
           "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
@@ -572,112 +688,32 @@
           "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T20:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Venezuela’s oil recovery hinges on rebuilding aging infrastructure in 2027",
-          "url": "https://www.oilandgas360.com/venezuelas-oil-recovery-hinges-on-rebuilding-aging-infrastructure-in-2027",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-21T19:30:16+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T19:30:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T18:30:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Oil prices fluctuate as Middle East attacks compete with global supply expectations",
-          "url": "https://www.oilandgas360.com/oil-prices-fluctuate-as-middle-east-attacks-compete-with-global-supply-expectations",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-21T17:30:58+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Libyan Firm Boasts More Oil and Gas at Al-Khair Field",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T14:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
-          "url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low",
-          "source": "gCaptain Maritime",
-          "domain": "gcaptain.com",
-          "published_utc": "2026-12-21T13:30:57+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Drone strikes two oil tankers in Iraqi waters, no casualties",
-          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/drone-strikes-two-oil-tankers-in-iraqi-waters-no-casualties",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-21T11:15:07+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-21T11:58:58.053645+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Infrastructure & Investment": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "pv magazine Global"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "pv magazine Global"
+      ],
+      "independent_editorial_domain_count": 1,
+      "independent_editorial_domains": [
+        "pv-magazine.com"
+      ],
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [],
+      "distinct_domains": [
+        "www.pv-magazine.com"
+      ],
       "configured_daily_source_targets": [
         "Utility Dive News",
         "Renewable Energy World",
@@ -699,41 +735,44 @@
         "Renewable Energy World",
         "Utility Dive News",
         "World Nuclear News",
-        "gCaptain Maritime",
-        "pv magazine Global"
+        "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+          "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2026-12-22T11:30:00+00:00",
+          "category": "Infrastructure & Investment",
+          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
-      "observed_source_count": 3,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
       "observed_sources": [
-        "Energy Connects",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 2,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "gcaptain.com",
-        "oilprice.com"
+        "gcaptain.com"
       ],
-      "distinct_editorial_events_24h": 3,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com",
-        "oilprice.com",
-        "www.energyconnects.com"
+        "gcaptain.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -747,8 +786,10 @@
       "missing_target_sources": [
         "Baird Maritime",
         "Carbon Brief",
+        "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360"
+        "Oil & Gas 360",
+        "OilPrice.com News"
       ],
       "candidate_links": [
         {
@@ -761,39 +802,6 @@
           "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Iran War Deepens China’s Dependence on U.S. Ethane",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T08:30:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-21T11:58:58.053645+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-21T07:30:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-21T11:58:58.053645+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-          "url": "https://www.energyconnects.com/news/oil/2026/december/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-21T03:58:53+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-21T11:58:58.053645+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -801,11 +809,12 @@
   },
   "beat_gaps": {
     "Natural Gas": "single_publisher_dependency",
-    "Infrastructure & Investment": "no_recent_qualified_direct_story"
+    "Infrastructure & Investment": "single_publisher_dependency",
+    "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 318,
-    "outside_pubdate_window": 238
+    "not_eligible_timestamped_editorial": 324,
+    "outside_pubdate_window": 230
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
