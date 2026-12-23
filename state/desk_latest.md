@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-22T21:33:16.670453+00:00
-Distinct relevant URLs in retained data: **2000**
+Generated (UTC): 2026-12-23T02:34:52.705168+00:00
+Distinct relevant URLs in retained data: **2031**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **53**
+Specialist-publisher timestamped links within 24h: **55**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **0**
 Discovery publisher dates verified: **0**
@@ -34,17 +34,17 @@ No source text is available here to write evidence-backed summaries; none is aut
    - Research lead only; original facts and two-sentence summary still require review.
 7. **[American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan](https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html)** — Power & Electricity | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-8. **[Oil prices jump 3% as escalating Middle East attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-jump-3-as-escalating-middle-east-attacks-renew-supply-concerns)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+8. **[Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning](https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning)** — Oil & Energy | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-9. **[Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity)** — Power & Electricity | Renewable Energy World | specialist_publisher_rss_timestamp
+9. **[Oil prices jump 3% as escalating Middle East attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-jump-3-as-escalating-middle-east-attacks-renew-supply-concerns)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-10. **[Texas approves Amazon-Vistra nuclear co-location deal](https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468)** — Power & Electricity | Utility Dive News | specialist_publisher_rss_timestamp
+10. **[Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity)** — Power & Electricity | Renewable Energy World | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-11. **[EPH to acquire German oil and gas producer Neptune Energy](https://www.offshore-technology.com/news/eph-acquire-german-neptune-energy)** — Oil & Energy | Offshore Technology | specialist_publisher_rss_timestamp
+11. **[Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did](https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing)** — Power & Electricity | CleanTechnica | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-12. **[Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
+12. **[Texas approves Amazon-Vistra nuclear co-location deal](https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468)** — Power & Electricity | Utility Dive News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-13. **[Oil prices fluctuate as Middle East attacks compete with global supply expectations](https://www.oilandgas360.com/oil-prices-fluctuate-as-middle-east-attacks-compete-with-global-supply-expectations)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+13. **[EPH to acquire German oil and gas producer Neptune Energy](https://www.offshore-technology.com/news/eph-acquire-german-neptune-energy)** — Oil & Energy | Offshore Technology | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
@@ -73,11 +73,11 @@ The research questions identify facts to check in the original source.
 
 ## Discovery-only leads requiring verification
 
-1. [Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices](http://www.mexicostar.com/news/279518534/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices) — Oil & Energy | INDEX TIME ONLY
-2. [Indian markets open lower amid rising US bond yields, elevated crude oil prices](http://www.bignewsnetwork.com/news/279518158/indian-markets-open-lower-amid-rising-us-bond-yields-elevated-crude-oil-prices) — Oil & Energy | INDEX TIME ONLY
-3. [Iran Says It Downed a Second US Drone Over Hormuz in One Day - Voice of Vienna](https://voiceofvienna.org/iran-says-it-downed-a-second-us-drone-over-hormuz-in-one-day) — Geopolitics | INDEX TIME ONLY
-4. [Kumul Petroleum, Osaka Gas and Equinor Sign a SPA for LNG from the PNG LNG Project](https://www.euro-petrole.com/kumul-petroleum-osaka-gas-and-equinor-sign-a-spa-for-lng-from-the-png-lng-project-n-i-31167) — LNG | INDEX TIME ONLY
-5. [European natural gas prices plunge over 7% as LNG supplies surge](https://aa.com.tr/en/economy/european-natural-gas-prices-plunge-over-7-as-lng-supplies-surge/4166147) — Natural Gas | INDEX TIME ONLY
+1. [Crude Oil Soars As Gulf Supply Disruption Concerns Increase](https://www.rttnews.com/3725058/crude-oil-soars-as-gulf-supply-disruption-concerns-increase.aspx) — Oil & Energy | INDEX TIME ONLY
+2. [Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices](http://www.mexicostar.com/news/279518534/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices) — Oil & Energy | INDEX TIME ONLY
+3. [Hormuz ship attacks reach new weekly record / Hellenic Shipping News Worldwide](https://www.hellenicshippingnews.com/hormuz-ship-attacks-reach-new-weekly-record) — Geopolitics | INDEX TIME ONLY
+4. [Venture Global and PTT Announce 20-Year LNG Sales and Purchase Agreement](https://www.timminspress.com/press-releases/business-wire/venture-global-and-ptt-announce-20-year-lng-sales-and-purchase-agreement) — LNG | INDEX TIME ONLY
+5. [European natural gas prices pop with storage outlook, Mideast disruptions in focus](https://www.hellenicshippingnews.com/european-natural-gas-prices-pop-with-storage-outlook-mideast-disruptions-in-focus) — Natural Gas | INDEX TIME ONLY
 6. [Kyrgyzstan commissions four solar power plants totaling 475 MW in 2026](https://www.trend.az/casia/kyrgyzstan/4260613.html) — Power & Electricity | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **2**.
@@ -89,9 +89,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**392** source-linked leads withheld from the public research shortlist.
+**386** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=215, low_commercial_impact=17, promotional_or_generic_marketing=1, speculative_geopolitical_headline=3, translation_and_source_review=160
+Hold reasons: energy_market_exposure_inferred=213, low_commercial_impact=17, promotional_or_generic_marketing=1, speculative_geopolitical_headline=3, translation_and_source_review=156
 
 - [Iran Turns to Caspian Trade Route as US Tries to Expand Blockade](https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Iran War Deepens China’s Dependence on U.S. Ethane](https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html) — Geopolitics | energy_market_exposure_inferred
@@ -102,28 +102,28 @@ Hold reasons: energy_market_exposure_inferred=215, low_commercial_impact=17, pro
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Stock markets fall in early trade amid rising crude oil prices](https://www.newindianexpress.com/business/2026/Dec/17/stock-markets-fall-in-early-trade-amid-rising-crude-oil-prices) — Oil & Energy | low_commercial_impact
-- [IMF approves $1.6 billion for Ukraine as Russian attacks strain economy](https://japantoday.com/category/world/imf-approves-1.6-billion-for-ukraine-as-russian-attacks-strain-economy) — Geopolitics | energy_market_exposure_inferred
-- [Hegseth summoned to answer for US war on Iran as Senate probes Pentagon failures](https://www.presstv.co.uk/Detail/2026/12/22/783828/hegseth-summoned-to-testify-before-senate-panel-in-january) — Geopolitics | energy_market_exposure_inferred
-- [Iranian Short Film ‘Stay,’ Depicting Human Cost of U.S.-israeli War, Wins Award at Turkish Film Festival - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iranian-short-film-stay-depicting-human-cost-of-u-s-israeli-war-wins-award-at-turkish-film-festival) — Geopolitics | energy_market_exposure_inferred
-- [Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi](https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece) — Geopolitics | energy_market_exposure_inferred
-- [Iran vows revenge after blaming US for deadly attack in Iraq](https://www.stripes.com/theaters/middle_east/2026-12-22/iran-blames-us-deadly-attack-23832959.html) — Geopolitics | energy_market_exposure_inferred
-- [Data Centers, Economic Costs and Deterrence: The Hidden Risks of a U.S. War with Iran - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/data-centers-economic-costs-and-deterrence-the-hidden-risks-of-a-u-s-war-with-iran) — Geopolitics | energy_market_exposure_inferred
-- [Russia-ukraine War: 10 drones hit bridge to Crimea - El-Balad.com](https://el-balad.com/17078212) — Geopolitics | energy_market_exposure_inferred
-- [Iran Reportedly Fired Missiles at US Defense Systems in Kuwait](https://townhall.com/news/amy-curtis/2026/12/22/iran-fires-missiles-at-us-base-in-kuwait-n2688484) — Geopolitics | energy_market_exposure_inferred
-- [Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile](https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece) — Geopolitics | energy_market_exposure_inferred
-- [Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile](https://www.2news.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_5ae5abf7-acf2-5dc1-b779-82f5e45010ea.html) — Geopolitics | energy_market_exposure_inferred
-- [WATCH / Trump’s meeting with Israel’s new prime minister and what it means for the Iran war](https://www.businessday.co.za/bdtv/2026-12-22-watch-trumps-meeting-with-israels-new-prime-minister-and-what-it-means-for-the-iran-war) — Geopolitics | energy_market_exposure_inferred
-- [Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi](https://www.sandiegouniontribune.com/2026/12/22/iran-us-drone-strike-iraq) — Geopolitics | energy_market_exposure_inferred
-- [Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile](https://www.dailylocal.com/2026/12/22/zelenskyy-strike-ukrainian-made-ballistic-missile) — Geopolitics | energy_market_exposure_inferred
-- [Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi](https://www.wgauradio.com/news/world/iran-blames-us-rare/7F6CD6UVRE2CDP7C7YLZZYSS4Q) — Geopolitics | energy_market_exposure_inferred
-- [Pete Hegseth called to testify before Senate over US’ war with Iran](https://nypost.com/2026/12/22/us-news/pete-hegseth-called-to-testify-in-senate-on-iran-next-month) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt](https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel’s Eisenkot have ‘no immediate plan’ for new military action against Iran](https://www.durangoherald.com/articles/associated-press/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks) — Geopolitics | energy_market_exposure_inferred
+- [Iran warns of retaliation after US-linked drone strike kills 3 Quds Force commanders in Iraq](https://www.hindustantimes.com/world-news/iran-warns-of-retaliation-after-us-linked-drone-strike-kills-3-quds-force-commanders-in-iraq-101797986247602.html) — Geopolitics | energy_market_exposure_inferred
+- [Nvidia chips powered Iranian drones that attacked American forces](https://www.twincities.com/2026/12/22/u-s-chips-powered-iranian-drones-that-attacked-american-forces) — Geopolitics | energy_market_exposure_inferred
+- [Zelensky says counter-offensive measures are underway against Russia Russia-Ukraine War News](https://www.southerngazette.ca/zelensky-says-counter-offensive-measures-are-underway-against-russia-russia-ukraine-war-news) — Geopolitics | energy_market_exposure_inferred
+- [Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents](https://www.ncnewsonline.com/news/national/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining/article_201e4cc1-985b-5c4a-a27e-5040ffbcb40c.html) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran](https://www.kmbc.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062) — Geopolitics | energy_market_exposure_inferred
+- [Iran used smuggled Nvidia chips in drones to attack US forces in the Gulf: Report](https://www.hindustantimes.com/world-news/iran-used-smuggled-nvidia-chips-in-drones-to-attack-us-forces-in-the-gulf-report-101797989727734.html) — Geopolitics | energy_market_exposure_inferred
+- [Nvidia chips powered Iranian drones that attacked American forces](https://www.pressdemocrat.com/2026/12/22/u-s-chips-powered-iranian-drones-that-attacked-american-forces) — Geopolitics | energy_market_exposure_inferred
+- [US agencies find Nvidia chips inside Iranian drones used to target US forces / The Jerusalem Post](http://www.jpost.com/international/article-919065) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran](https://www.wapt.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran](http://www.idahopress.com/ap_news/us/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against/article_49666a4c-d366-52a5-be0e-7a79dc4b0767.html) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran](https://www.kcra.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062) — Geopolitics | energy_market_exposure_inferred
+- [Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran](https://www.wcvb.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062) — Geopolitics | energy_market_exposure_inferred
+- [Russia's war in Ukraine](https://www.dw.com/en/russias-war-in-ukraine/t-60931789) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
-1. **[OPEC Loses Its Grip on Oil Markets After Iran War](https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html)** — Geopolitics | official_rss | score 90
+1. **[Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says](https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html)** — Geopolitics | official_rss | score 90
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T00:00:00+00:00). Editorial status: **unapproved**.
+2. **[OPEC Loses Its Grip on Oil Markets After Iran War](https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T21:00:00+00:00). Editorial status: **unapproved**.
-2. **[Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets](https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html)** — Geopolitics | official_rss | score 90
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T18:00:00+00:00). Editorial status: **unapproved**.
 3. **[Wave of attacks hits at least four oil tankers off Iraq and UAE](https://www.bairdmaritime.com/security/incidents/acts-of-war/wave-of-attacks-hits-at-least-four-oil-tankers-off-iraq-and-uae)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T17:51:53+00:00). Editorial status: **unapproved**.
 4. **[Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html)** — Oil & Energy | official_rss | score 87

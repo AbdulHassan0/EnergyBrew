@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T21:33:02.813204+00:00",
+  "generated_utc": "2026-12-23T02:34:28.510402+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T21:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-23T01:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 9,
@@ -104,19 +104,19 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T18:41:12+00:00",
+      "newest_publisher_item_utc": "2026-12-23T01:56:39+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 17,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 19,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T20:30:25+00:00",
+      "newest_publisher_item_utc": "2026-12-22T22:30:19+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 7,
+      "feed_links_48h": 12,
+      "eligible_editorial_feed_entries_48h": 8,
       "error": null
     },
     "World Nuclear News": {
@@ -133,26 +133,26 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-22T14:26:52+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T20:19:08+00:00",
+      "newest_publisher_item_utc": "2026-12-22T22:19:27+00:00",
       "published_within_48h": true,
       "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 4,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T20:41:25+00:00",
+      "newest_publisher_item_utc": "2026-12-23T01:59:16+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     }
   },
@@ -209,33 +209,30 @@
     },
     "LNG": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 10,
-      "observed_source_count": 6,
+      "publisher_dated_leads_24h": 9,
+      "observed_source_count": 5,
       "observed_sources": [
         "Baird Maritime",
         "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 5,
+      "independent_editorial_publisher_count": 4,
       "independent_editorial_publishers": [
         "Baird Maritime",
         "Offshore Technology",
-        "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 5,
+      "independent_editorial_domain_count": 4,
       "independent_editorial_domains": [
         "bairdmaritime.com",
         "gcaptain.com",
         "offshore-technology.com",
-        "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 9,
+      "distinct_editorial_events_24h": 8,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -246,8 +243,7 @@
         "oilprice.com",
         "www.bairdmaritime.com",
         "www.energyconnects.com",
-        "www.offshore-technology.com",
-        "www.oilandgas360.com"
+        "www.offshore-technology.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -257,7 +253,9 @@
         "gCaptain Maritime",
         "Baird Maritime"
       ],
-      "missing_target_sources": [],
+      "missing_target_sources": [
+        "Oil & Gas 360"
+      ],
       "candidate_links": [
         {
           "title": "Nigeria's first floating LNG project gets $2.5b greenlight",
@@ -357,17 +355,6 @@
           "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "U.S. shale deals expected to exceed $100 billion as AI and LNG drive investment",
-          "url": "https://www.oilandgas360.com/u-s-shale-deals-expected-to-exceed-100-billion-as-ai-and-lng-drive-investment",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-21T22:30:28+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-21T23:06:04.033749+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -441,6 +428,28 @@
         "Carbon Brief"
       ],
       "candidate_links": [
+        {
+          "title": "Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did",
+          "url": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-22T23:56:57+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "PJM Energy Auction Caps at Record High Energy Prices",
+          "url": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-22T22:43:59+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Apollo deepens U.S. renewable energy investment with Silicon Ranch transaction",
           "url": "https://www.oilandgas360.com/apollo-deepens-u-s-renewable-energy-investment-with-silicon-ranch-transaction",
@@ -528,39 +537,16 @@
           "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
-          "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-22T13:09:49+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Peab to help develop SEALER reactor buildings",
-          "url": "https://www.world-nuclear-news.org/articles/peab-to-help-develop-sealer-reactor-buildings",
-          "source": "World Nuclear News",
-          "domain": "www.world-nuclear-news.org",
-          "published_utc": "2026-12-22T12:05:38+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 17,
-      "observed_source_count": 6,
+      "publisher_dated_leads_24h": 19,
+      "observed_source_count": 5,
       "observed_sources": [
         "Baird Maritime",
-        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
@@ -582,17 +568,14 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 16,
+      "distinct_editorial_events_24h": 19,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
         "gcaptain.com",
         "oilprice.com",
         "www.bairdmaritime.com",
-        "www.energyconnects.com",
         "www.offshore-technology.com",
         "www.oilandgas360.com"
       ],
@@ -606,9 +589,54 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
-        "EIA Today in Energy"
+        "EIA Today in Energy",
+        "Energy Connects"
       ],
       "candidate_links": [
+        {
+          "title": "Industry Surveys Point To Higher Oil for Longer",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-23T01:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Supertanker market enters 2027 amid elevated freight rates",
+          "url": "https://www.oilandgas360.com/supertanker-market-enters-2027-amid-elevated-freight-rates",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-22T22:30:19+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
+          "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning",
+          "source": "gCaptain Maritime",
+          "domain": "gcaptain.com",
+          "published_utc": "2026-12-22T22:19:27+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "US Petroleum Inventories See Big Gains",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-22T22:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
           "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
@@ -672,50 +700,6 @@
           "published_utc": "2026-12-22T17:51:53+00:00",
           "category": "Geopolitics",
           "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Oil prices jump 3% as escalating Middle East attacks renew supply concerns",
-          "url": "https://www.oilandgas360.com/oil-prices-jump-3-as-escalating-middle-east-attacks-renew-supply-concerns",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-22T17:30:03+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-22T16:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-22T21:33:02.813204+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Tanker hit by unknown projectile at Saudi's Jazan oil terminal, full impact still unknown",
-          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-unknown-projectile-at-saudis-jazan-oil-terminal-full-impact-still-unknown",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-22T10:47:25+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Norway's oil and gas output falls short of expectations in November",
-          "url": "https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-output-falls-short-of-expectations-in-november",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-22T10:29:28+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-22T11:46:01.217298+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -784,7 +768,7 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
+      "publisher_dated_leads_24h": 5,
       "observed_source_count": 3,
       "observed_sources": [
         "Baird Maritime",
@@ -803,7 +787,7 @@
         "gcaptain.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 4,
+      "distinct_editorial_events_24h": 5,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -828,6 +812,17 @@
         "Oil & Gas 360"
       ],
       "candidate_links": [
+        {
+          "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-23T00:00:00+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
           "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
@@ -881,8 +876,8 @@
     "Infrastructure & Investment": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 334,
-    "outside_pubdate_window": 238
+    "not_eligible_timestamped_editorial": 335,
+    "outside_pubdate_window": 237
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
