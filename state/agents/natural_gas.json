@@ -16,8 +16,8 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "4a31a075d32aaac25a431f69029ab908cdb66142",
-  "generated_utc": "2026-12-23T02:55:49.470612+00:00",
+  "snapshot_sha": "a43634ed69474d372c3f11abae039e68f7c3a40b",
+  "generated_utc": "2026-12-23T03:17:31.353357+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -39,6 +39,28 @@
       "priority_score": 91,
       "sector_signals": [
         "material_capacity"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "US Natural Gas Futures Dip on Lower Flows to LNG Export Plants",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalRaWTZ0Qlc1aENmN0I1a2lDYWZaWkktT1c4RXpnM2gzbjBNR0ZWanYzNWw2UVBFMzZkUUk0SlBLaUxKR29RNVNtVjlaRmxLMGVmNXB1b21CMnM0ZzZCTWhsdDRfS0YyRG5lNWdCUmpIeDZRSjM0Mkg5dGN4bnppLVJIVF9WeDZNd3Y5M05KaDhtQUVudGRGXw?oc=5",
+      "category": "Natural Gas",
+      "original_primary_sector": "LNG",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "EnergyNow.com",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-22T10:09:49+00:00",
+      "first_collector_observed_utc": "2026-12-23T03:16:55.091841+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 89,
+      "sector_signals": [
+        "commodity_price"
       ],
       "agent": "natural_gas",
       "source_facts_verified": false,
@@ -118,29 +140,6 @@
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Higher natural gas prices could prolong food inflation in Greece",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTN2MkFLVEV2bFotNUN3Sk16WkhKMkhVenpXUzlPT3hRNlhmQXFuRzhKYXVzb2NZSDRNYUozbFFvLTFWMUV1ZjJmcTlnb0RhYmVrVlFBZzVTbzhqVUJ6d3BLRjNXQ0RwLWJ1OHEzQllTWURqTU5FR3Z6VVZtTGRzR2lCSXRfSnViWlFlcGhMa0lXZDd6Z2owNENMMzhKXzRIZmRlcjJEdw?oc=5",
-      "category": "Natural Gas",
-      "original_primary_sector": "Natural Gas",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Anadolu Ajansı",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-22T17:07:21+00:00",
-      "first_collector_observed_utc": "2026-12-22T21:54:17.482345+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 84,
-      "sector_signals": [
-        "commodity_price",
-        "sector_priority_2"
-      ],
-      "agent": "natural_gas",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -174,41 +173,41 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-23T01:00:00+00:00",
-      "publication_age_hours": 1.9,
+      "publication_age_hours": 2.3,
       "last_success_utc": "2026-12-23T02:34:28.510402+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 36.9,
+      "publication_age_hours": 37.3,
       "last_success_utc": "2026-12-23T02:34:28.510402+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-22T11:34:38+00:00",
-      "publication_age_hours": 15.4,
+      "publication_age_hours": 15.7,
       "last_success_utc": "2026-12-23T02:34:28.510402+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-22T22:30:19+00:00",
-      "publication_age_hours": 4.4,
+      "publication_age_hours": 4.8,
       "last_success_utc": "2026-12-23T02:34:28.510402+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.4,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-22T14:26:52+00:00",
-      "publication_age_hours": 12.5,
+      "publication_age_hours": 12.8,
       "last_success_utc": "2026-12-23T02:34:28.510402+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -324,13 +323,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2026-12-20T15:43:32.507863+00:00",
       "last_success_utc": "2026-12-01T07:01:46.393806+00:00",
-      "hours_since_success": 523.9,
+      "hours_since_success": 524.3,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-12-21T11:59:00.071108+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 539.2,
+      "hours_since_success": 539.6,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -341,10 +340,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-23T14:34:30.827520+00:00",
-  "sector_leads_examined": 280,
+  "sector_leads_examined": 278,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 55,
-    "outside_research_window": 200,
+    "below_materiality_threshold": 66,
+    "outside_research_window": 183,
     "insufficient_origin_evidence": 5
   },
   "potential_same_event_duplicates": 0,
