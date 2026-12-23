@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 522ad6cede312d35422d49abf9cd0d5bdc77235b
+News snapshot: e63cfe52325f79898197e6c7febdc39797f0721c
 
 ## Natural Gas
 
@@ -19,14 +19,14 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan](https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Texas approves Amazon-Vistra nuclear co-location deal](https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468) — Utility Dive News; specialist_publisher_rss_timestamp
 - [Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity) — Renewable Energy World; specialist_publisher_rss_timestamp
-- [Scottish government approves solar co-location in Fife, three standalone BESS](https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess) — pv magazine Global; specialist_publisher_rss_timestamp
+- [Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did](https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing) — CleanTechnica; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
 - [OPEC Loses Its Grip on Oil Markets After Iran War](https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Wave of attacks hits at least four oil tankers off Iraq and UAE](https://www.bairdmaritime.com/security/incidents/acts-of-war/wave-of-attacks-hits-at-least-four-oil-tankers-off-iraq-and-uae) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets](https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning](https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [Oil prices jump 3% as escalating Middle East attacks renew supply concerns](https://www.oilandgas360.com/oil-prices-jump-3-as-escalating-middle-east-attacks-renew-supply-concerns) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Norway's oil and gas output falls short of expectations in November](https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-output-falls-short-of-expectations-in-november) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -34,6 +34,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets](https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says](https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Wave of attacks hits at least four oil tankers off Iraq and UAE](https://www.bairdmaritime.com/security/incidents/acts-of-war/wave-of-attacks-hits-at-least-four-oil-tankers-off-iraq-and-uae) — Baird Maritime; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
