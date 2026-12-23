@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "93759ddfb659febc994abb69b8b2e32d7c07068c",
-  "generated_utc": "2026-12-23T21:24:55.359698+00:00",
+  "snapshot_sha": "77f759b9399ed8408febbbf99926210aeafbd564",
+  "generated_utc": "2026-12-23T21:34:52.082808+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -218,28 +218,6 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Kazakhstan's crude oil exports to Italy decline 16.6% by volume",
-      "url": "https://www.trend.az/casia/kazakhstan/4260733.html",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.trend.az",
-      "observed_time_utc": "2026-12-23T15:32:00+00:00",
-      "first_collector_observed_utc": "2026-12-23T15:36:43.119686+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 107,
-      "sector_signals": [
-        "sector_priority_2"
-      ],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
       "title": "Kazakhstan's crude oil exports to France rise 23.5% in January-October",
       "url": "https://www.trend.az/casia/kazakhstan/4260828.html",
       "category": "Oil & Energy",
@@ -283,6 +261,28 @@
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Kazakhstan's crude oil exports to Italy decline 16.6% by volume",
+      "url": "https://www.trend.az/casia/kazakhstan/4260733.html",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Oil & Energy",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.trend.az",
+      "observed_time_utc": "2026-12-23T15:32:00+00:00",
+      "first_collector_observed_utc": "2026-12-23T15:36:43.119686+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 104,
+      "sector_signals": [
+        "sector_priority_2"
+      ],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -292,57 +292,57 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T21:00:00+00:00",
-      "publication_age_hours": 0.4,
+      "publication_age_hours": 0.6,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 55.4,
+      "publication_age_hours": 55.6,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T09:31:48+00:00",
-      "publication_age_hours": 11.9,
+      "publication_age_hours": 12.1,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T19:30:38+00:00",
-      "publication_age_hours": 1.9,
+      "publication_age_hours": 2.1,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T14:08:13+00:00",
-      "publication_age_hours": 7.3,
+      "publication_age_hours": 7.4,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T18:36:43+00:00",
-      "publication_age_hours": 2.8,
+      "publication_age_hours": 3.0,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T18:05:39+00:00",
-      "publication_age_hours": 3.3,
+      "publication_age_hours": 3.5,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -443,15 +443,15 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 415.7,
+      "hours_since_success": 415.9,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-24T09:23:46.389762+00:00",
-  "sector_leads_examined": 749,
+  "sector_leads_examined": 748,
   "excluded_reason_counts": {
     "below_materiality_threshold": 96,
-    "outside_research_window": 575,
+    "outside_research_window": 574,
     "editorial_review_required": 20,
     "insufficient_origin_evidence": 7
   },
