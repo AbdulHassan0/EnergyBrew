@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 3c599984319d8058da69c31de98ba20a5364510e
+News snapshot: 594972b908c54bdda34977f340ae230720061361
 
 ## Natural Gas
 
@@ -19,7 +19,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan](https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Texas approves Amazon-Vistra nuclear co-location deal](https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468) — Utility Dive News; specialist_publisher_rss_timestamp
 - [Poland’s solar capacity to overtake coal in power mix by 2027, says GlobalData](https://www.power-technology.com/analyst-comment/poland-solar-capacity-coal-2027) — Power Technology; specialist_publisher_rss_timestamp
-- [Shell Ditches Leading Independent Solar Power Producer Silicon Ranch, Because Of Course They Did](https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing) — CleanTechnica; specialist_publisher_rss_timestamp
+- [Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity) — Renewable Energy World; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
@@ -34,7 +34,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says](https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Oil Declines After Trump Says No Immediate Plan to Strike Iran](https://www.energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran) — Energy Connects; specialist_publisher_rss_timestamp
+- [Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says](https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
