@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "77f759b9399ed8408febbbf99926210aeafbd564",
-  "generated_utc": "2026-12-23T21:34:52.082808+00:00",
+  "snapshot_sha": "8d7ad5b8223fd8829132c2fe46a9346f354be56d",
+  "generated_utc": "2026-12-23T21:55:31.666182+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -196,6 +196,28 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
+      "title": "EIA: US crude oil inventories up 800,000 bbl",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Oil & Energy",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Oil & Gas Journal",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-23T18:32:06+00:00",
+      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 107,
+      "sector_signals": [
+        "sector_priority_2"
+      ],
+      "agent": "oil",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
       "title": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher",
       "url": "https://www.rttnews.com/3725296/u-s-crude-oil-inventories-unexpectedly-edge-modestly-higher.aspx",
       "category": "Oil & Energy",
@@ -261,88 +283,66 @@
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Kazakhstan's crude oil exports to Italy decline 16.6% by volume",
-      "url": "https://www.trend.az/casia/kazakhstan/4260733.html",
-      "category": "Oil & Energy",
-      "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.trend.az",
-      "observed_time_utc": "2026-12-23T15:32:00+00:00",
-      "first_collector_observed_utc": "2026-12-23T15:36:43.119686+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 104,
-      "sector_signals": [
-        "sector_priority_2"
-      ],
-      "agent": "oil",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
-  "discovery_duplicates_already_in_direct_rss_suppressed": 0,
+  "discovery_duplicates_already_in_direct_rss_suppressed": 1,
   "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T21:00:00+00:00",
-      "publication_age_hours": 0.6,
+      "publication_age_hours": 0.9,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 55.6,
+      "publication_age_hours": 55.9,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T09:31:48+00:00",
-      "publication_age_hours": 12.1,
+      "publication_age_hours": 12.4,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T19:30:38+00:00",
-      "publication_age_hours": 2.1,
+      "publication_age_hours": 2.4,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T14:08:13+00:00",
-      "publication_age_hours": 7.4,
+      "publication_age_hours": 7.8,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T18:36:43+00:00",
-      "publication_age_hours": 3.0,
+      "publication_age_hours": 3.3,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T18:05:39+00:00",
-      "publication_age_hours": 3.5,
+      "publication_age_hours": 3.8,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -443,17 +443,17 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 415.9,
+      "hours_since_success": 416.2,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-24T09:23:46.389762+00:00",
   "sector_leads_examined": 748,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 96,
-    "outside_research_window": 574,
+    "below_materiality_threshold": 102,
+    "outside_research_window": 556,
     "editorial_review_required": 20,
-    "insufficient_origin_evidence": 7
+    "insufficient_origin_evidence": 4
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

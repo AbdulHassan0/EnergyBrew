@@ -17,8 +17,8 @@
     "lng_global",
     "energy_policy"
   ],
-  "snapshot_sha": "77f759b9399ed8408febbbf99926210aeafbd564",
-  "generated_utc": "2026-12-23T21:34:52.082808+00:00",
+  "snapshot_sha": "8d7ad5b8223fd8829132c2fe46a9346f354be56d",
+  "generated_utc": "2026-12-23T21:55:31.666182+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -160,23 +160,75 @@
   "publisher_dated_count": 6,
   "index_only_review": [
     {
-      "title": "NNPC, UTM FLNG reach final investment decision on $2.5bn floating LNG project",
-      "url": "https://www.nigerianeye.com/2026/12/nnpc-utm-flng-reach-final-investment.html",
+      "title": "ECA LNG Exports Restart as US Natural Gas Flows to Baja California Jump",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmRxWExRSTg3U0E2aTMtQ3ZZdE8wN1NnakJ6TGlsWm9SQU5DZXpncGZhZnNEeHREN0VsaWZyVTA5QjI0aVRZWGNVRU5zSmVIN3UxU2xEbkFScWc1Y1Jxa3pBd0VYcDZnQ0huOVd0dnRzazFDZUNsS1FZY3Y4S3lYZnZqOWx5bzhYWmhNVjVXZHpvYkQ2RDNHLWFkRlRfVG12LXFXeHNMNnhIX2RjTXc?oc=5",
       "category": "LNG",
       "original_primary_sector": "LNG",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Natural Gas Intelligence",
       "origin": "global_discovery",
-      "domain": "www.nigerianeye.com",
-      "observed_time_utc": "2026-12-23T20:46:00+00:00",
-      "first_collector_observed_utc": "2026-12-23T20:55:38.329308+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-23T18:19:29+00:00",
+      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 119,
+      "sector_signals": [
+        "supply_change"
+      ],
+      "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "NNPC, UTM FLNG reach final investment decision on $2.5bn floating LNG project",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1RBcTJBcllFbEFnOTU5eFpmazdlU2VySEJXQ3hVN2hmMTVJekJxUUFJUW1naVAwTVlFWHBXUl9HdzJtMERGSlJPTW9IMlpyT25tM3ZRY2dubURHbTFpT3FXSmp3aGlkRzhQejNaSWJGZzd4RHl6aU5uREhIdFFudkRvVQ?oc=5",
+      "category": "LNG",
+      "original_primary_sector": "LNG",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Nigerian Eye",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-23T17:43:00+00:00",
+      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
       "priority_score": 105,
       "sector_signals": [
         "investment_decision",
         "sector_priority_3"
+      ],
+      "agent": "lng",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "NNPC, UTM FLNG reach final investment decision on $2.5bn floating LNG project",
+          "url": "https://www.nigerianeye.com/2026/12/nnpc-utm-flng-reach-final-investment.html",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
+    },
+    {
+      "title": "Nigeria Greenlights $2.5B Floating LNG Project to Curb Gas Flaring",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1RxSGlPRkdWd1FMLUtZWS1sVFhMRnBydmRoTU4yR1I0YU5ya21BdkpsdEVvSWszVkt2cllWczZVendZaEp1RFA4NHh0SHdLM3JtRG0xUFVUdkpfbHpXTEsxbnlKMkRnSEh5M1RjNHhzNHNhaktfd3pmYVVLbjAwc05HdHh2bDBFYURacm9weVZVQng1bnpjdFpvaDZOR3VxN0V6UkppMExGazNz?oc=5",
+      "category": "LNG",
+      "original_primary_sector": "LNG",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Dosya Haber",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-23T09:37:50+00:00",
+      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 102,
+      "sector_signals": [
+        "investment_decision",
+        "material_capacity"
       ],
       "agent": "lng",
       "source_facts_verified": false,
@@ -234,103 +286,58 @@
           "note": "Possible same event; NOT independent corroboration"
         }
       ]
-    },
-    {
-      "title": "Venture Global Lands 20-Year LNG Supply Deal With PTT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2dxcFlVdjJZdVlBTXg1bU9QbURLWjE2cHRkSnVYY0cxZ21rb2ZPSDlqZV84YS1zbENVZF9tZDFrcDR1WWp4NElQcFFKM2NyZ1dHdE50RkhneDk1dDNUb1h5akZvc0ZSb21neFlwN1ZicEZFT1c5dEg4and2OXN1b0JPMmJvVUxhakp1TWpyT0M2cXhZWVVTN2NqbU44VXFyVTdjeFFZODQxQ203R3RNZVZ3ZGdhQQ?oc=5",
-      "category": "LNG",
-      "original_primary_sector": "LNG",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "StockTitan",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-23T02:00:00+00:00",
-      "first_collector_observed_utc": "2026-12-23T03:16:55.091841+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 98,
-      "sector_signals": [
-        "sector_priority_1"
-      ],
-      "agent": "lng",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Nigeria takes final investment decision on $2.5bn floating LNG Project",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzVIRl80c3A2czlhcnZyMTJOeHdwR2w5VnJ3YXNydFRYb2tvaWhJbTkwXzhRYko4TnFPcWc1d0J6R3JyWV8xN19DaE9EVTNKTHFBWEdsSEN5Yl9fTzFkVVdWTk8xQ1lubjVZd1BTV1hDaFd2ZU9LT3VQVlBUT1hFVVBNQkFqZjYtT1d3OW51TjZpUHhxTEo3N0hGakZuamRNV2tCNWxURERuSjg?oc=5",
-      "category": "LNG",
-      "original_primary_sector": "LNG",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "PM News Nigeria",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-22T23:22:07+00:00",
-      "first_collector_observed_utc": "2026-12-23T03:16:55.091841+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 96,
-      "sector_signals": [
-        "investment_decision",
-        "sector_priority_3"
-      ],
-      "agent": "lng",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
-  "discovery_duplicates_already_in_direct_rss_suppressed": 4,
+  "discovery_duplicates_already_in_direct_rss_suppressed": 10,
   "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T21:00:00+00:00",
-      "publication_age_hours": 0.6,
+      "publication_age_hours": 0.9,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T09:31:48+00:00",
-      "publication_age_hours": 12.1,
+      "publication_age_hours": 12.4,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T19:30:38+00:00",
-      "publication_age_hours": 2.1,
+      "publication_age_hours": 2.4,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T14:08:13+00:00",
-      "publication_age_hours": 7.4,
+      "publication_age_hours": 7.8,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T18:36:43+00:00",
-      "publication_age_hours": 3.0,
+      "publication_age_hours": 3.3,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T18:05:39+00:00",
-      "publication_age_hours": 3.5,
+      "publication_age_hours": 3.8,
       "last_success_utc": "2026-12-23T21:23:44.531178+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -468,13 +475,13 @@
     "lng_exports": {
       "last_attempt_utc": "2026-12-20T01:05:58.421303+00:00",
       "last_success_utc": "2026-12-06T22:49:25.368771+00:00",
-      "hours_since_success": 406.8,
+      "hours_since_success": 407.1,
       "state": "old_query_success"
     },
     "lng_global": {
       "last_attempt_utc": "2026-12-17T02:32:18.068719+00:00",
       "last_success_utc": "2026-11-24T02:56:38.908504+00:00",
-      "hours_since_success": 714.6,
+      "hours_since_success": 715.0,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -485,12 +492,12 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-24T09:23:46.389762+00:00",
-  "sector_leads_examined": 433,
+  "sector_leads_examined": 446,
   "excluded_reason_counts": {
-    "outside_research_window": 303,
-    "editorial_review_required": 7,
-    "below_materiality_threshold": 17,
-    "insufficient_origin_evidence": 34
+    "outside_research_window": 279,
+    "editorial_review_required": 6,
+    "below_materiality_threshold": 19,
+    "insufficient_origin_evidence": 32
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],
