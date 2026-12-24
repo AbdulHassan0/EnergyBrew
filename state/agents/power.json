@@ -20,8 +20,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "13a0d18aea8c4df5f637f38cbb5132e8cb00e1b0",
-  "generated_utc": "2026-12-24T11:56:43.923487+00:00",
+  "snapshot_sha": "42ab47714a98ced7b0baeb6fe364c8f7008b8518",
+  "generated_utc": "2026-12-24T12:21:58.893740+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -152,32 +152,78 @@
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
+    }
+  ],
+  "publisher_dated_count": 6,
+  "index_only_review": [
     {
-      "title": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
-      "url": "https://cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas",
+      "title": "Rooppur nuclear plant supplies power to national grid for third time",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YM2hfbUdiSVU5QV9UYjhDN0ttU0xjbXRLcEVNM05zdjU1dUNDdGc2TGhfaHpBeF9xZDlpWjl3T3VYS2RUN2tpRVVkM2k0TzNJNHlhSmthQmNnR3hnUXc?oc=5",
       "category": "Power & Electricity",
       "original_primary_sector": "Power & Electricity",
-      "source": "CleanTechnica",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "cleantechnica.com",
-      "observed_time_utc": "2026-12-23T18:20:55+00:00",
-      "first_collector_observed_utc": "2026-12-23T21:23:44.531178+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 45,
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Jagonews24",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-24T08:35:39+00:00",
+      "first_collector_observed_utc": "2026-12-24T12:21:23.735385+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 107,
       "sector_signals": [
-        "material_capacity"
+        "sector_priority_3"
       ],
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    }
-  ],
-  "publisher_dated_count": 7,
-  "index_only_review": [
+    },
+    {
+      "title": "Belarusian nuclear power plant breaks record for annual electricity generation",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemdsWDRPMTVSV3F4dTBqbEEtNkdnN3dKYVVNN1Z0dGxXVTRHNWh2cHVOdzNxdWtzaFBCRkswSzZkTHhqckQ0UDB2UmdjS2pRLVVpQWhjc3VMWldNY2dOV3dmQ2tOYWV1UmFlYWpLZ3VyUV9iTTl1ZEpYNjNJMVFZLWpmSGk2bXA1dGdhb3JvZHpoSFZJNVRXZWZZVXpJNTBFWmFYR05pWQ?oc=5",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "СБ. Беларусь сегодня",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-24T07:25:00+00:00",
+      "first_collector_observed_utc": "2026-12-24T12:21:23.735385+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 104,
+      "sector_signals": [
+        "sector_priority_2",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Vistra, Amazon,and X-energy partner to advance development advanced nuclear project in PJM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3laUTZ4NTZKaWdiZDUyQ3BQS2ZmV19zZUttWkE1UjJ5Uk84LWRMeUhacGNqcHBIVC1SNGdBMGpndDl4dUtHbXlIVUxlcU80cUFVZTI0cWhNb0stdnd0b0ptSGJib0V2U1JYeTYyVnYwX05ST1p3em44QzFnclJtZFdwTGw3VEliSUtXd29CNzBvYXc?oc=5",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "BIC Magazine",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-23T14:58:29+00:00",
+      "first_collector_observed_utc": "2026-12-24T12:21:23.735385+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 92,
+      "sector_signals": [
+        "sector_priority_1",
+        "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
     {
       "title": "Nuclear Plant Uprates Expected To Add 1,049 MW To US Grid",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3E4NURFYTRnRVFLcUctQ0tXTEZjaklFdUktUDA1QlBhTS1tWTJER2x5S2o1bkNxdWtfTk5vUUcxalBXclhSb0JOWXluSnlLTGlIczBHa2wtUzhDeFVnSHBVYW1UanREMmhlTlZtbzlfazI4cDlZZk1NUi1xbi03MjJaLTNnU1ozdGNJZ2pqb19RMDhIVm1SVk1rbV8?oc=5",
@@ -222,70 +268,6 @@
       "agent": "power",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "X-energy, Amazon and Vistra Plan 960-MW SMR Project in Pennsylvania to Boost US Nuclear Power",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNk5aSGdqdnppa1FOdEF4UG95dHY3cG41MW8wUEJKTkVqS1hNMEloUUtjQ19PYjd1Z200eVRibUZEZ3kydWxxa3ZtaF9uTjRmM0R3Yk9RVmkyTXktQ0Zna2IxUWdDZzFYeTZQQ0lYcEtkWkxYUUlUU2FiaW4zcU5yckNiR0FWREVlekRrWXNqek0taWk1NlFOdmNORjBoVE9IOHFYc3IxLXFNUFVVUHBJNUxsY3Vna01TY25r?oc=5",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "CarbonCredits.com",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-23T17:05:50+00:00",
-      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 85,
-      "sector_signals": [
-        "sector_priority_3"
-      ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant",
-      "url": "https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-544191",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "en.apa.az",
-      "observed_time_utc": "2026-12-24T11:32:00+00:00",
-      "first_collector_observed_utc": "2026-12-24T11:41:22.107695+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 84,
-      "sector_signals": [],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "America’s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVWZ0QXRaa2V6REg3U05lMFRWYWpIUXA2bVN4WGp2Y1N6aHhqRkRLbEl6enF0eTdCRjE0NnVib0IwckpVN1ZrSHRfWlFiR3V2WDFjeEptYklFbW5uZlBDZmlMSkdBRk9Wd2JHbGE1elpIRmZna3REM1FBOGJlbjN2R2E4UGhXOVZweDI5X1d2bVowTERYajlFMW80QlVaZ1hZdGxHYl81OUo1Q1Rwb0Z5R2hJakNaeEF1bzhmb2xwcS1HeTlIWjlkYXlucDRNR3dKSEowMklYZGduNFBoNFJ3M1VEZGd6WGJ4djlfVg?oc=5",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "24/7 Wall St.",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-23T16:45:00+00:00",
-      "first_collector_observed_utc": "2026-12-23T21:54:40.083177+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 82,
-      "sector_signals": [
-        "sector_priority_3"
-      ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -295,73 +277,73 @@
   "source_health": {
     "Utility Dive News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-23T16:01:45+00:00",
-      "publication_age_hours": 19.9,
+      "publication_age_hours": 20.3,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-23T23:42:46+00:00",
-      "publication_age_hours": 12.2,
+      "publication_age_hours": 12.7,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-24T06:45:14+00:00",
-      "publication_age_hours": 5.2,
+      "publication_age_hours": 5.6,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-24T10:30:00+00:00",
-      "publication_age_hours": 1.4,
+      "publication_age_hours": 1.9,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-23T11:46:02+00:00",
-      "publication_age_hours": 24.2,
+      "publication_age_hours": 24.6,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-24T03:05:38+00:00",
-      "publication_age_hours": 8.9,
+      "publication_age_hours": 9.3,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
-      "publication_age_hours": 143.8,
+      "publication_age_hours": 144.2,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-23T23:00:00+00:00",
-      "publication_age_hours": 12.9,
+      "publication_age_hours": 13.4,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.3,
+      "last_success_age_hours": 0.7,
       "newest_feed_published_utc": "2026-12-24T10:06:09+00:00",
-      "publication_age_hours": 1.8,
+      "publication_age_hours": 2.3,
       "last_success_utc": "2026-12-24T11:40:58.771346+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -410,7 +392,7 @@
     "data_centers": {
       "last_attempt_utc": "2026-12-18T01:32:30.228551+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 857.6,
+      "hours_since_success": 858.0,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
@@ -421,10 +403,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-24T23:41:00.660760+00:00",
-  "sector_leads_examined": 1282,
+  "sector_leads_examined": 1295,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 170,
-    "outside_research_window": 1054,
+    "below_materiality_threshold": 189,
+    "outside_research_window": 1039,
     "insufficient_origin_evidence": 8,
     "editorial_review_required": 16
   },
