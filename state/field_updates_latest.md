@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 8d7ad5b8223fd8829132c2fe46a9346f354be56d
+News snapshot: 02e834382384fed47f0245b47b3857dd8b48437f
 
 ## Natural Gas
 
@@ -10,16 +10,16 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 ## LNG
 
 - [Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan](https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Nigeria's first floating LNG project gets $2.5b greenlight](https://www.bairdmaritime.com/shipping/tankers/gas/nigerias-first-floating-lng-project-gets-25b-greenlight) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet](https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Global LNG prices to stay elevated in 2027 despite new supply](https://www.bairdmaritime.com/shipping/tankers/gas/global-lng-prices-to-stay-elevated-in-2027-despite-new-supply) — Baird Maritime; specialist_publisher_rss_timestamp
+- [$320 Billion LNG Investment Boom Revives Oversupply Fears](https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Asia-Europe LNG competition to keep market tight despite 2027 supply gains](https://www.oilandgas360.com/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
 - [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries) — pv magazine Global; specialist_publisher_rss_timestamp
 - [PJM Watchdog Wants Data Center Hookups Stopped Immediately](https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Nuclear energy's key moments in 2026](https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026) — World Nuclear News; specialist_publisher_rss_timestamp
-- [American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan](https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Germany finalizes grid tariff reform, keeps battery storage deadline](https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
