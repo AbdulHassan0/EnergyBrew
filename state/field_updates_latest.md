@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 326ce8b8349f3bac8c46779a30eaf05c39cb8148
+News snapshot: 9f380a3ceffb83f61edf63ab722a58f2ff586760
 
 ## Natural Gas
 
@@ -19,14 +19,14 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries) — pv magazine Global; specialist_publisher_rss_timestamp
 - [PJM Watchdog Wants Data Center Hookups Stopped Immediately](https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Nuclear energy's key moments in 2026](https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026) — World Nuclear News; specialist_publisher_rss_timestamp
-- [Germany finalizes grid tariff reform, keeps battery storage deadline](https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline) — pv magazine Global; specialist_publisher_rss_timestamp
+- [Poland’s solar capacity to overtake coal in power mix by 2027, says GlobalData](https://www.power-technology.com/analyst-comment/poland-solar-capacity-coal-2027) — Power Technology; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
 - [U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [OPEC Loses Its Grip on Oil Markets After Iran War](https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Price surge can't save Russia's oil and gas revenue from hitting six-year low](https://www.bairdmaritime.com/shipping/tankers/price-surge-cant-save-russias-oil-and-gas-revenue-from-hitting-six-year-low) — Baird Maritime; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
