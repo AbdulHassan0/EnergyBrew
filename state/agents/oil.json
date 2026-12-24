@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "2e7da6baf87442f59c7842f99b5b8c6c4502c18c",
-  "generated_utc": "2026-12-24T21:32:12.257781+00:00",
+  "snapshot_sha": "ee90fdf518e99adc477d24bc3ecc9593dca5626d",
+  "generated_utc": "2026-12-24T21:57:50.495325+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -181,41 +181,46 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "PEMEX's oil exports decline as nation boosts domestic refining capacity",
-      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity",
+      "title": "A Review of International Crude Oil Price Trends in 2026 and Outlook for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RRVpRY1ZaX2xoTXFSQnJ6T3I3NXgwTVR1LUx0Y1VPbEVIVUVDVWs4NzFTVDk3T2l3U1J4VHdmNEVvS1pna1hGbm13UE9XOEN1dGtaem1aaFo3YlJ6LXc?oc=5",
       "category": "Oil & Energy",
       "original_primary_sector": "Oil & Energy",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Sunsirs",
       "origin": "global_discovery",
-      "domain": "www.hydrocarbonprocessing.com",
-      "observed_time_utc": "2026-12-24T20:31:00+00:00",
-      "first_collector_observed_utc": "2026-12-24T20:37:57.425659+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-24T01:42:27+00:00",
+      "first_collector_observed_utc": "2026-12-24T21:57:18.292132+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 81,
-      "sector_signals": [],
+      "priority_score": 96,
+      "sector_signals": [
+        "commodity_price",
+        "sector_priority_2"
+      ],
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Report: US blockade brings Iran's oil exports to a near standstill",
-      "url": "https://www.israelnationalnews.com/news/439424",
+      "title": "Russia's oil and gas revenue falls 10.2% despite higher crude prices",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEZVaU8zZ1RfNVgwaTZiQTlZTDJMQl95REVXeFlfaGYyRXE1SDIxcmVqbnQ4dlc0dTljRENsVEhtb1kyS0tEMGRlUHRWUXVCQzBNWUJFd2o5RVROMThqeFVjSU1hSHZwZGpjc1RQV3dRNEpNUHExM0dQZk1KT3NvenVTVjA4UTM5VV9LVnA1VG1QUQ?oc=5",
       "category": "Oil & Energy",
-      "original_primary_sector": "Geopolitics",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
+      "original_primary_sector": "Oil & Energy",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "energynews.pro",
       "origin": "global_discovery",
-      "domain": "www.israelnationalnews.com",
-      "observed_time_utc": "2026-12-24T01:32:00+00:00",
-      "first_collector_observed_utc": "2026-12-24T01:39:12.632005+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-24T08:33:23+00:00",
+      "first_collector_observed_utc": "2026-12-24T21:57:18.292132+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 81,
-      "sector_signals": [],
+      "priority_score": 86,
+      "sector_signals": [
+        "commodity_price"
+      ],
       "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -249,55 +254,55 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T20:00:00+00:00",
-      "publication_age_hours": 1.5,
+      "publication_age_hours": 2.0,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 79.5,
+      "publication_age_hours": 80.0,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T11:12:42+00:00",
-      "publication_age_hours": 10.3,
+      "publication_age_hours": 10.8,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-23T22:30:16+00:00",
-      "publication_age_hours": 23.0,
+      "publication_age_hours": 23.5,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T12:21:35+00:00",
-      "publication_age_hours": 9.2,
+      "publication_age_hours": 9.6,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T13:14:33+00:00",
-      "publication_age_hours": 8.3,
+      "publication_age_hours": 8.7,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
       "last_success_utc": "2026-12-24T21:20:52.366697+00:00",
@@ -400,17 +405,17 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 439.9,
+      "hours_since_success": 440.3,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-24T23:41:00.660760+00:00",
   "sector_leads_examined": 748,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 90,
-    "outside_research_window": 605,
+    "below_materiality_threshold": 102,
+    "outside_research_window": 586,
     "insufficient_origin_evidence": 15,
-    "editorial_review_required": 7
+    "editorial_review_required": 8
   },
   "potential_same_event_duplicates": 0,
   "gaps": [],

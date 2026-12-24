@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 2e7da6baf87442f59c7842f99b5b8c6c4502c18c
+News snapshot: ee90fdf518e99adc477d24bc3ecc9593dca5626d
 
 ## Natural Gas
 
@@ -19,7 +19,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [PJM Watchdog Wants Data Center Hookups Stopped Immediately](https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania](https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568) — Utility Dive News; specialist_publisher_rss_timestamp
+- [Japan’s Nuclear Comeback Is Running Out of Time](https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
