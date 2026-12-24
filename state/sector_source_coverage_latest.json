@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T21:23:44.531178+00:00",
+  "generated_utc": "2026-12-24T02:44:29.502647+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-23T21:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-23T23:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 9,
@@ -59,9 +59,9 @@
     "Renewable Energy World": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-22T17:57:36+00:00",
+      "newest_publisher_item_utc": "2026-12-23T23:42:46+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
+      "feed_links_48h": 3,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -104,19 +104,19 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-23T18:46:58+00:00",
+      "newest_publisher_item_utc": "2026-12-24T02:27:25+00:00",
       "published_within_48h": true,
       "feed_links_48h": 22,
-      "eligible_editorial_feed_entries_48h": 8,
+      "eligible_editorial_feed_entries_48h": 9,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-23T19:30:38+00:00",
+      "newest_publisher_item_utc": "2026-12-23T22:30:16+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 9,
+      "feed_links_48h": 13,
+      "eligible_editorial_feed_entries_48h": 10,
       "error": null
     },
     "World Nuclear News": {
@@ -133,8 +133,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-23T14:08:13+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 7,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 6,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "gCaptain Maritime": {
@@ -149,10 +149,10 @@
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-23T18:05:39+00:00",
+      "newest_publisher_item_utc": "2026-12-24T02:20:03+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     }
   },
@@ -190,33 +190,37 @@
     },
     "LNG": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 7,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 10,
+      "observed_source_count": 4,
       "observed_sources": [
         "Baird Maritime",
+        "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 4,
       "independent_editorial_publishers": [
         "Baird Maritime",
+        "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 4,
       "independent_editorial_domains": [
         "bairdmaritime.com",
         "gcaptain.com",
+        "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 7,
-      "likely_republished_editorial_links_24h": 0,
+      "distinct_editorial_events_24h": 9,
+      "likely_republished_editorial_links_24h": 1,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "gcaptain.com",
         "oilprice.com",
-        "www.bairdmaritime.com"
+        "www.bairdmaritime.com",
+        "www.oilandgas360.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -228,10 +232,42 @@
       ],
       "missing_target_sources": [
         "Energy Connects",
-        "Offshore Technology",
-        "Oil & Gas 360"
+        "Offshore Technology"
       ],
       "candidate_links": [
+        {
+          "title": "Woodside ships first Scarborough LNG cargo to Japan",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo",
+          "source": "Baird Maritime",
+          "domain": "www.bairdmaritime.com",
+          "published_utc": "2026-12-24T01:59:44+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+          "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-23T23:00:00+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Asia-Europe LNG competition to keep market tight despite 2027 supply gains",
+          "url": "https://www.oilandgas360.com/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-23T22:30:16+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
           "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
@@ -314,41 +350,45 @@
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 22,
-      "observed_source_count": 6,
+      "publisher_dated_leads_24h": 23,
+      "observed_source_count": 7,
       "observed_sources": [
         "CleanTechnica",
+        "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
         "Utility Dive News",
         "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 6,
+      "independent_editorial_publisher_count": 7,
       "independent_editorial_publishers": [
         "CleanTechnica",
+        "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
         "Utility Dive News",
         "World Nuclear News",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 6,
+      "independent_editorial_domain_count": 7,
       "independent_editorial_domains": [
         "cleantechnica.com",
+        "oilandgas360.com",
         "oilprice.com",
         "power-technology.com",
         "pv-magazine.com",
         "utilitydive.com",
         "world-nuclear-news.org"
       ],
-      "distinct_editorial_events_24h": 22,
+      "distinct_editorial_events_24h": 23,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "cleantechnica.com",
         "oilprice.com",
+        "www.oilandgas360.com",
         "www.power-technology.com",
         "www.pv-magazine.com",
         "www.utilitydive.com",
@@ -371,6 +411,39 @@
         "Renewable Energy World"
       ],
       "candidate_links": [
+        {
+          "title": "US Solar Industry Cheers Passage of the Farm Bill",
+          "url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-24T02:27:25+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+          "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-24T01:36:08+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Asia’s largest coal consumers challenge expectations of a rapid decline in demand",
+          "url": "https://www.oilandgas360.com/asias-largest-coal-consumers-challenge-expectations-of-a-rapid-decline-in-demand",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-23T20:30:35+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
           "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes",
@@ -447,73 +520,36 @@
           "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
-          "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-23T15:05:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Italy awards 12 GW of battery storage in record capacity auction",
-          "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-23T13:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "SEG Solar plans automated HJT module factory in Texas",
-          "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-23T12:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 16,
-      "observed_source_count": 4,
+      "publisher_dated_leads_24h": 13,
+      "observed_source_count": 3,
       "observed_sources": [
         "Baird Maritime",
         "Oil & Gas 360",
-        "OilPrice.com News",
-        "gCaptain Maritime"
+        "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 4,
+      "independent_editorial_publisher_count": 3,
       "independent_editorial_publishers": [
         "Baird Maritime",
         "Oil & Gas 360",
-        "OilPrice.com News",
-        "gCaptain Maritime"
+        "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 4,
+      "independent_editorial_domain_count": 3,
       "independent_editorial_domains": [
         "bairdmaritime.com",
-        "gcaptain.com",
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 16,
+      "distinct_editorial_events_24h": 13,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com",
         "oilprice.com",
         "www.bairdmaritime.com",
         "www.oilandgas360.com"
@@ -530,9 +566,21 @@
       "missing_target_sources": [
         "EIA Today in Energy",
         "Energy Connects",
-        "Offshore Technology"
+        "Offshore Technology",
+        "gCaptain Maritime"
       ],
       "candidate_links": [
+        {
+          "title": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions",
+          "url": "https://www.oilandgas360.com/goldman-sachs-says-middle-east-oil-exports-withstand-hormuz-disruptions",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-23T21:30:20+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
           "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
@@ -631,17 +679,6 @@
           "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-23T13:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-23T21:23:44.531178+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -689,7 +726,7 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 10,
+      "publisher_dated_leads_24h": 9,
       "observed_source_count": 5,
       "observed_sources": [
         "Baird Maritime",
@@ -712,7 +749,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 8,
+      "distinct_editorial_events_24h": 7,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -837,17 +874,6 @@
           "original_collector_observation_utc": "2026-12-23T11:38:01.181208+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-23T00:00:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-23T02:34:28.510402+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -858,8 +884,8 @@
     "Infrastructure & Investment": "no_recent_qualified_direct_story"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 333,
-    "outside_pubdate_window": 238
+    "not_eligible_timestamped_editorial": 327,
+    "outside_pubdate_window": 239
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,

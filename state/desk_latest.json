@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-23T21:24:11.914644+00:00",
+  "generated_utc": "2026-12-24T02:44:42.516692+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 2232,
+  "unique_relevant_urls_7d": 2236,
   "selected_research_links": 32,
   "unique_domains_in_selection": 15,
   "queue_counts": {
     "specialist_publisher_24h": 53,
-    "older_official_context": 238,
-    "discovery_unverified": 1789,
-    "company_release_unverified": 152
+    "older_official_context": 239,
+    "discovery_unverified": 1793,
+    "company_release_unverified": 151
   },
   "selected_category_counts": {
     "Natural Gas": 1,
@@ -57,6 +57,30 @@
       "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
       "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market",
       "category": "Geopolitics",
+      "source_time_basis": "specialist_publisher_rss_timestamp",
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "incident_reported",
+        "market_channels_mentioned": [
+          "lng",
+          "transport_and_logistics"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
+        "editorial_triage": "priority_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      }
+    },
+    {
+      "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping",
+      "category": "LNG",
       "source_time_basis": "specialist_publisher_rss_timestamp",
       "market_intelligence": {
         "schema_version": 1,
@@ -231,15 +255,15 @@
   "publisher_timestamped_official_24h": 0,
   "publisher_timestamped_specialist_24h": 53,
   "system_operator_primary_24h": 0,
-  "likely_same_event_links_suppressed": 0,
+  "likely_same_event_links_suppressed": 1,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 487,
+  "held_from_main_storylist_count": 494,
   "held_from_main_reason_counts": {
     "speculative_geopolitical_headline": 7,
-    "energy_market_exposure_inferred": 289,
-    "translation_and_source_review": 172,
-    "low_commercial_impact": 26,
+    "energy_market_exposure_inferred": 296,
+    "translation_and_source_review": 171,
+    "low_commercial_impact": 27,
     "promotional_or_generic_marketing": 1
   },
   "held_research_review_links": [
@@ -400,6 +424,102 @@
       "editorial_status": "held_out_of_main_research_shortlist"
     },
     {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "url": "https://kathmandupost.com/world/2026/12/24/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T02:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine truce starts after day of massive Russian attacks",
+      "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T02:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T02:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russia-Ukraine war: Elon Musk's SpaceX admits to throttling Starlink, explains why its systems restricted drone speed | Today News",
+      "url": "https://www.livemint.com/news/us-news/russiaukraine-war-elon-musks-spacex-admits-to-throttling-starlink-explains-why-its-systems-restricted-drone-speed-11798073927828.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T02:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "url": "https://www.ncnewsonline.com/news/national/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_ec9a966e-2c55-5ce7-a013-4305e700aead.html",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T02:31:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+      "url": "https://wsau.com/2026/12/23/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T01:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "World News: Russian attacks kill 19 in Ukraine hours before Christmas ceasefire",
+      "url": "https://www.gdnonline.com:443/Details/1416766",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T01:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+      "url": "https://kfgo.com/2026/12/23/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-24T01:02:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
       "title": "Nvidia chips found in Iranian drones used to attack US forces: report",
       "url": "https://fox8tv.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
       "source": "GDELT GAL RSS",
@@ -434,106 +554,10 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump meets with new Israeli PM, says no ‘immediate’ plan to strike Iran",
-      "url": "https://www.columbian.com/news/2026/dec/23/trump-meets-with-new-israeli-pm-says-no-immediate-plan-to-strike-iran",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Nvidia chips found in Iranian drones used to attack US forces: report",
-      "url": "https://foxbaltimore.com/station/share/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Nvidia chips found in Iranian drones used to attack US forces: report",
-      "url": "https://wjactv.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Nvidia Chips Found in Iranian Drones Used Against U.S. Forces",
-      "url": "https://sanangelolive.com/news/national/2026-12-23/nvidia-chips-found-iranian-drones-used-against-us-forces",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
-      "url": "https://www.sandiegouniontribune.com/2026/12/23/thailand-russia-ukraine-war",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russia, Ukraine attacks continue as Kremlin backs truce",
-      "url": "https://www.canberratimes.com.au/story/9413801/russia-ukraine-attacks-continue-as-kremlin-backs-truce",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T20:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Ukrainian officials say Russia has carried out its largest drone attack on Kyiv since the war began",
-      "url": "https://www.digbycourier.ca/ukrainian-officials-say-russia-has-carried-out-its-largest-drone-attack-on-kyiv-since-the-war-began",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T20:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Nvidia chips found in Iranian drones used to attack US forces: report",
-      "url": "https://bakersfieldnow.com/news/nation-world/nvidia-chips-were-found-in-iranian-drones-used-to-attack-us-forces-southeast-asia-china-russia-donald-trump-chinese-communist-party-rrt",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-23T20:47:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-23T21:24:11.914644+00:00",
+    "generated_utc": "2026-12-24T02:44:42.516692+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
@@ -550,7 +574,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T16:30:27+00:00",
-        "priority_score": 116,
+        "priority_score": 113,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -576,7 +600,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T17:30:42+00:00",
-        "priority_score": 106,
+        "priority_score": 103,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -600,7 +624,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T16:38:02+00:00",
-        "priority_score": 103,
+        "priority_score": 100,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -612,34 +636,13 @@
         ],
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Nigeria's first floating LNG project gets $2.5b greenlight",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.bairdmaritime.com/shipping/tankers/gas/nigerias-first-floating-lng-project-gets-25b-greenlight",
-        "domain": "www.bairdmaritime.com",
-        "category": "LNG",
-        "source": "Baird Maritime",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-22T18:15:37+00:00",
-        "priority_score": 102,
-        "explicit_market_signals": [
-          "investment_decision",
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
+        "related_reports": [
+          {
+            "url": "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo",
+            "title": "Woodside ships first Scarborough LNG cargo to Japan",
+            "note": "Possible same event, not independent corroboration"
+          }
+        ]
       },
       {
         "title": "Italy awards 12 GW of battery storage in record capacity auction",
@@ -653,7 +656,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T13:00:00+00:00",
-        "priority_score": 97,
+        "priority_score": 94,
         "explicit_market_signals": [
           "material_capacity"
         ],
@@ -679,7 +682,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T16:45:43+00:00",
-        "priority_score": 96,
+        "priority_score": 93,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -703,7 +706,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T08:40:00+00:00",
-        "priority_score": 90,
+        "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -727,7 +730,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T05:38:00+00:00",
-        "priority_score": 90,
+        "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -751,7 +754,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T03:57:18+00:00",
-        "priority_score": 90,
+        "priority_score": 87,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -775,7 +778,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T17:44:03+00:00",
-        "priority_score": 63,
+        "priority_score": 60,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -799,31 +802,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T10:05:56+00:00",
-        "priority_score": 63,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Poland’s solar capacity to overtake coal in power mix by 2027, says GlobalData",
-        "headline_word_count": 14,
-        "headline_needs_condensing": false,
-        "url": "https://www.power-technology.com/analyst-comment/poland-solar-capacity-coal-2027",
-        "domain": "www.power-technology.com",
-        "category": "Power & Electricity",
-        "source": "Power Technology",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-23T09:53:37+00:00",
-        "priority_score": 57,
+        "priority_score": 60,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -848,6 +827,54 @@
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-23T15:05:00+00:00",
         "priority_score": 57,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Poland’s solar capacity to overtake coal in power mix by 2027, says GlobalData",
+        "headline_word_count": 14,
+        "headline_needs_condensing": false,
+        "url": "https://www.power-technology.com/analyst-comment/poland-solar-capacity-coal-2027",
+        "domain": "www.power-technology.com",
+        "category": "Power & Electricity",
+        "source": "Power Technology",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-23T09:53:37+00:00",
+        "priority_score": 54,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Nakilat says LNG carrier hit in Persian Gulf waters, damage unclear",
+        "headline_word_count": 11,
+        "headline_needs_condensing": false,
+        "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/nakilat-says-lng-carrier-hit-in-persian-gulf-waters-damage-unclear",
+        "domain": "www.bairdmaritime.com",
+        "category": "LNG",
+        "source": "Baird Maritime",
+        "source_class": "specialist_publisher",
+        "origin": "official_rss",
+        "timestamp_basis": "specialist_publisher_rss_timestamp",
+        "observed_time_utc": "2026-12-23T17:23:23+00:00",
+        "priority_score": 48,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -886,34 +913,10 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-23T11:31:00+00:00",
-        "priority_score": 105,
+        "priority_score": 102,
         "explicit_market_signals": [
           "commodity_price"
         ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Kazakhstan's crude oil exports to Italy decline 16.6% by volume",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.trend.az/casia/kazakhstan/4260733.html",
-        "domain": "www.trend.az",
-        "category": "Oil & Energy",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-23T15:32:00+00:00",
-        "priority_score": 100,
-        "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -951,17 +954,41 @@
         "related_reports": []
       },
       {
-        "title": "World Insights: Record attacks on ships near Hormuz threaten Gulf oil trade lifeline",
-        "headline_word_count": 13,
+        "title": "Kazakhstan's crude oil exports to Italy decline 16.6% by volume",
+        "headline_word_count": 11,
         "headline_needs_condensing": false,
-        "url": "http://www.theuknews.com/news/279520880/world-insights-record-attacks-on-ships-near-hormuz-threaten-gulf-oil-trade-lifeline",
-        "domain": "www.theuknews.com",
-        "category": "Geopolitics",
+        "url": "https://www.trend.az/casia/kazakhstan/4260733.html",
+        "domain": "www.trend.az",
+        "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-23T15:32:00+00:00",
+        "priority_score": 97,
+        "explicit_market_signals": [],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "Qatar condemns Iranian attack on Al Shamal LNG carrier, reaffirms right to protect its security",
+        "headline_word_count": 15,
+        "headline_needs_condensing": false,
+        "url": "http://www.iranherald.com/news/279521343/qatar-condemns-iranian-attack-on-al-shamal-lng-carrier-reaffirms-right-to-protect-its-security",
+        "domain": "www.iranherald.com",
+        "category": "Geopolitics",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-23T20:46:00+00:00",
         "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -975,21 +1002,19 @@
         "related_reports": []
       },
       {
-        "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus",
-        "headline_word_count": 12,
-        "headline_needs_condensing": false,
-        "url": "https://www.hellenicshippingnews.com/european-natural-gas-prices-pop-with-storage-outlook-mideast-disruptions-in-focus",
-        "domain": "www.hellenicshippingnews.com",
+        "title": "GF Mayor Bochenski to lobby the Legislature for natural gas pipeline funding & more money for a Youth Assessment Center",
+        "headline_word_count": 19,
+        "headline_needs_condensing": true,
+        "url": "https://y94.com/2026/12/23/mayor-bochenski-to-lobby-the-legislature-for-natural-gas-pipeline-funding-more-money-for-a-youth-assessment-center",
+        "domain": "y94.com",
         "category": "Natural Gas",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-22T22:16:00+00:00",
-        "priority_score": 71,
-        "explicit_market_signals": [
-          "commodity_price"
-        ],
+        "observed_time_utc": "2026-12-23T20:47:00+00:00",
+        "priority_score": 69,
+        "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
         "suggested_summary_word_range": [
@@ -1001,17 +1026,17 @@
         "related_reports": []
       },
       {
-        "title": "Massive blackouts loom over the north: Vietnam's power grid faces a high-stakes race against time",
-        "headline_word_count": 15,
+        "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+        "headline_word_count": 12,
         "headline_needs_condensing": false,
-        "url": "https://pravdareport.com/news/business/178082-vietnam-evn-energy-infrastructure-investment-2027",
-        "domain": "pravdareport.com",
+        "url": "https://kfgo.com/2026/12/23/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid",
+        "domain": "kfgo.com",
         "category": "Power & Electricity",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-23T16:17:00+00:00",
+        "observed_time_utc": "2026-12-24T01:02:00+00:00",
         "priority_score": 57,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -1027,12 +1052,12 @@
     ],
     "issuer_claims_review": [],
     "regulatory_date_only_review": [],
-    "potential_duplicates_collapsed_in_primary": 0,
+    "potential_duplicates_collapsed_in_primary": 1,
     "excluded_reason_counts": {
-      "editorial_risk_flags": 138,
-      "older_than_focus_window": 1657,
-      "not_eligible_for_primary_or_review": 7,
-      "below_materiality_threshold": 334
+      "editorial_risk_flags": 128,
+      "older_than_focus_window": 1726,
+      "not_eligible_for_primary_or_review": 10,
+      "below_materiality_threshold": 275
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -1457,24 +1482,23 @@
       "rank": 145
     },
     {
-      "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-12-23T02:34:28.510402+00:00",
+      "title": "Woodside ships first Scarborough LNG cargo to Japan",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo",
+      "domain": "www.bairdmaritime.com",
+      "first_collector_observed_utc": "2026-12-24T02:44:29.502647+00:00",
       "local_collection_time_known": true,
-      "source": "OilPrice.com News",
+      "source": "Baird Maritime",
       "source_class": "specialist_publisher",
       "aggregator_publisher_hint_unverified": null,
       "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
+      "category": "LNG",
       "coverage_themes": [
-        "Geopolitics"
+        "LNG"
       ],
-      "relevance_score": 90,
+      "relevance_score": 87,
       "relevance_evidence": [
-        "energy_market_hook:oil",
-        "geopolitical_event:blockade",
-        "world_context:iranian"
+        "lng",
+        "lng cargo"
       ],
       "market_intelligence": {
         "schema_version": 1,
@@ -1483,12 +1507,10 @@
         "market_impact_verified": false,
         "impact_direction": "not_assessed",
         "event_stage": "not_classified",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "US",
-          "Iraq",
-          "Iran"
+        "market_channels_mentioned": [
+          "lng"
         ],
+        "geographies_mentioned": [],
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
         "research_question": "Read the original source before choosing an event, market variable or implication.",
@@ -1497,7 +1519,7 @@
       },
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-23T00:00:00+00:00",
+      "observed_time_utc": "2026-12-24T01:59:44+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -1506,7 +1528,16 @@
       "other_origins": [],
       "independent_corroboration_verified": false,
       "queue": "specialist_publisher_24h",
-      "rank": 145
+      "rank": 142,
+      "related_reports": [
+        {
+          "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+          "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan",
+          "source": "gCaptain Maritime",
+          "origin": "official_rss",
+          "note": "Potential same-event source link; not independently corroborated"
+        }
+      ]
     },
     {
       "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
@@ -1547,57 +1578,6 @@
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
       "observed_time_utc": "2026-12-23T18:36:43+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 142
-    },
-    {
-      "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
-      "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan",
-      "domain": "gcaptain.com",
-      "first_collector_observed_utc": "2026-12-23T21:23:44.531178+00:00",
-      "local_collection_time_known": true,
-      "source": "gCaptain Maritime",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 87,
-      "relevance_evidence": [
-        "lng",
-        "lng cargo"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "lng"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [
-          "$12.5 Billion"
-        ],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-23T16:38:02+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": true,
@@ -1713,6 +1693,58 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 125
+    },
+    {
+      "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-12-23T02:34:28.510402+00:00",
+      "local_collection_time_known": true,
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:oil",
+        "geopolitical_event:blockade",
+        "world_context:iranian"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "US",
+          "Iraq",
+          "Iran"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-23T00:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 120
     },
     {
       "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
@@ -2390,6 +2422,56 @@
       "rank": 111
     },
     {
+      "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping",
+      "domain": "gcaptain.com",
+      "first_collector_observed_utc": "2026-12-22T21:33:02.813204+00:00",
+      "local_collection_time_known": true,
+      "source": "gCaptain Maritime",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 81,
+      "relevance_evidence": [
+        "lng",
+        "lng tanker"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "incident_reported",
+        "market_channels_mentioned": [
+          "lng",
+          "transport_and_logistics"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Verify the incident and whether operations or energy flows were actually affected.",
+        "editorial_triage": "priority_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-22T16:34:23+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 111
+    },
+    {
       "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
       "url": "https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project",
       "domain": "www.energyconnects.com",
@@ -2528,57 +2610,6 @@
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
       "observed_time_utc": "2026-12-18T09:43:37+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 111
-    },
-    {
-      "title": "ExxonMobil and partners approve $14bn Papua LNG project",
-      "url": "https://www.offshore-technology.com/news/exxonmobil-14bn-papua-lng-project",
-      "domain": "www.offshore-technology.com",
-      "first_collector_observed_utc": "2026-12-18T10:38:40.228504+00:00",
-      "local_collection_time_known": true,
-      "source": "Offshore Technology",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 81,
-      "relevance_evidence": [
-        "lng",
-        "lng project"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "approval_or_investment_decision",
-        "market_channels_mentioned": [
-          "lng"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [
-          "$14bn"
-        ],
-        "years_mentioned": [],
-        "research_question": "What was approved, what approvals remain, and when could capacity enter service?",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-17T12:31:50+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": false,
