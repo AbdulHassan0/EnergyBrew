@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-25T11:38:30.807326+00:00",
+  "generated_utc": "2026-12-25T21:22:42.075971+00:00",
   "status": "research_only_not_approved",
-  "unique_relevant_urls_7d": 2009,
+  "unique_relevant_urls_7d": 1831,
   "selected_research_links": 32,
-  "unique_domains_in_selection": 16,
+  "unique_domains_in_selection": 17,
   "queue_counts": {
-    "specialist_publisher_24h": 7,
-    "older_official_context": 219,
-    "discovery_unverified": 1655,
-    "company_release_unverified": 128
+    "older_official_context": 200,
+    "discovery_unverified": 1512,
+    "company_release_unverified": 117,
+    "specialist_publisher_24h": 2
   },
   "selected_category_counts": {
     "Natural Gas": 1,
@@ -125,29 +125,6 @@
       }
     },
     {
-      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-      "category": "Geopolitics",
-      "source_time_basis": "specialist_publisher_rss_timestamp",
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "risk_or_possibility",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "Russia"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      }
-    },
-    {
       "title": "U.S. crude oil, gasoline and distillate inventories rise, EIA reports",
       "url": "https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports",
       "category": "Oil & Energy",
@@ -195,6 +172,29 @@
         "quantities_quoted_from_headline": [],
         "years_mentioned": [],
         "research_question": "What data release, period, baseline, units and revisions support the change?",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      }
+    },
+    {
+      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "category": "Geopolitics",
+      "source_time_basis": "specialist_publisher_rss_timestamp",
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "risk_or_possibility",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "Russia"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
         "editorial_triage": "standard_source_verification",
         "editorial_status": "research_questions_only_not_publishable"
       }
@@ -275,17 +275,17 @@
     }
   ],
   "publisher_timestamped_official_24h": 0,
-  "publisher_timestamped_specialist_24h": 7,
+  "publisher_timestamped_specialist_24h": 2,
   "system_operator_primary_24h": 0,
   "likely_same_event_links_suppressed": 1,
   "discovery_publisher_dates_verified": 0,
   "promotional_or_language_review_count": 0,
-  "held_from_main_storylist_count": 464,
+  "held_from_main_storylist_count": 458,
   "held_from_main_reason_counts": {
-    "speculative_geopolitical_headline": 6,
+    "speculative_geopolitical_headline": 7,
     "energy_market_exposure_inferred": 284,
-    "translation_and_source_review": 154,
-    "low_commercial_impact": 26,
+    "translation_and_source_review": 146,
+    "low_commercial_impact": 28,
     "promotional_or_generic_marketing": 1
   },
   "held_research_review_links": [
@@ -410,6 +410,90 @@
       "editorial_status": "held_out_of_main_research_shortlist"
     },
     {
+      "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce - National | Globalnews.ca",
+      "url": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T20:16:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Russian strikes kill two in Ukraine amid mutual truce violation claims | News.az",
+      "url": "https://news.az/news/russian-strikes-kill-two-in-ukraine-amid-mutual-truce-violation-claims",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T20:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T20:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Eisenkot: Israel, U.S. to establish forum to discuss long-term Iran war goals",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T20:01:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran threatens US data centers and aircraft carriers in new war warning",
+      "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T14:47:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Iran threatens US data centers and aircraft carriers in new war warning",
+      "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning%20title=",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T14:46:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
+      "title": "Putin Tells Russian Business Elites Ukraine War Is About Centuries of Survival",
+      "url": "https://www.kyivpost.com/post/93944",
+      "source": "GDELT GAL RSS",
+      "category": "Geopolitics",
+      "origin": "global_discovery",
+      "observed_time_utc": "2026-12-25T14:32:00+00:00",
+      "hold_reasons": [
+        "energy_market_exposure_inferred"
+      ],
+      "editorial_status": "held_out_of_main_research_shortlist"
+    },
+    {
       "title": "Trump-Eisenkot meeting exposes gaps over Iran, Syria, and US military aid | The Jerusalem Post",
       "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-919306",
       "source": "GDELT GAL RSS",
@@ -492,94 +576,10 @@
         "energy_market_exposure_inferred"
       ],
       "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Russia Ukraine War Starlink",
-      "url": "https://www.timesdaily.com/russia-ukraine-war-starlink/image_a8f995c2-40b7-4ea6-a255-cb6744a378f7.html",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-25T00:46:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://wjactv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://abc7amarillo.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://nbcmontana.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:17:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://turnto10.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:16:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://news3lv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:16:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
-    },
-    {
-      "title": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
-      "url": "https://wgxa.tv/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister",
-      "source": "GDELT GAL RSS",
-      "category": "Geopolitics",
-      "origin": "global_discovery",
-      "observed_time_utc": "2026-12-24T21:16:00+00:00",
-      "hold_reasons": [
-        "energy_market_exposure_inferred"
-      ],
-      "editorial_status": "held_out_of_main_research_shortlist"
     }
   ],
   "editorial_focus": {
-    "generated_utc": "2026-12-25T11:38:30.807326+00:00",
+    "generated_utc": "2026-12-25T21:22:42.075971+00:00",
     "status": "research_triage_only_not_fact_checked",
     "focus_window_hours": 30,
     "max_primary_stories": 18,
@@ -596,111 +596,7 @@
         "origin": "official_rss",
         "timestamp_basis": "specialist_publisher_rss_timestamp",
         "observed_time_utc": "2026-12-24T16:00:00+00:00",
-        "priority_score": 87,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Woodside ships first LNG cargo from Scarborough Energy Project",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough",
-        "domain": "www.offshore-technology.com",
-        "category": "LNG",
-        "source": "Offshore Technology",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-24T12:22:51+00:00",
         "priority_score": 84,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-        "headline_word_count": 13,
-        "headline_needs_condensing": false,
-        "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says",
-        "domain": "gcaptain.com",
-        "category": "LNG",
-        "source": "gCaptain Maritime",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-24T13:12:07+00:00",
-        "priority_score": 52,
-        "explicit_market_signals": [
-          "material_capacity"
-        ],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": [
-          {
-            "url": "https://www.energyconnects.com/news/gas-lng/2026/december/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says",
-            "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-            "note": "Possible same event, not independent corroboration"
-          }
-        ]
-      },
-      {
-        "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-        "headline_word_count": 11,
-        "headline_needs_condensing": false,
-        "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics",
-        "domain": "www.pv-magazine.com",
-        "category": "Power & Electricity",
-        "source": "pv magazine Global",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-24T08:28:53+00:00",
-        "priority_score": 48,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "Swatten unveils 120 kWh C&I battery storage system",
-        "headline_word_count": 9,
-        "headline_needs_condensing": false,
-        "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system",
-        "domain": "www.pv-magazine.com",
-        "category": "Power & Electricity",
-        "source": "pv magazine Global",
-        "source_class": "specialist_publisher",
-        "origin": "official_rss",
-        "timestamp_basis": "specialist_publisher_rss_timestamp",
-        "observed_time_utc": "2026-12-24T09:30:00+00:00",
-        "priority_score": 48,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -713,17 +609,19 @@
         "related_reports": []
       }
     ],
-    "primary_count": 5,
+    "primary_count": 1,
     "primary_beats": {
       "Natural Gas": 0,
-      "LNG": 2,
-      "Power & Electricity": 2,
+      "LNG": 0,
+      "Power & Electricity": 0,
       "Oil & Energy": 0,
       "Infrastructure & Investment": 0,
       "Geopolitics": 1
     },
     "primary_missing_beats": [
       "Natural Gas",
+      "LNG",
+      "Power & Electricity",
       "Oil & Energy",
       "Infrastructure & Investment"
     ],
@@ -740,7 +638,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-25T00:46:00+00:00",
-        "priority_score": 105,
+        "priority_score": 99,
         "explicit_market_signals": [
           "supply_change"
         ],
@@ -755,18 +653,18 @@
         "related_reports": []
       },
       {
-        "title": "Yemen's Houthis claim strikes on Saudi refineries, power plant",
-        "headline_word_count": 9,
+        "title": "US Blockade Crushes Iran’s Crude Exports to Zero As the Regime’s Cash Flow Dies",
+        "headline_word_count": 16,
         "headline_needs_condensing": false,
-        "url": "http://www.iraqsun.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
-        "domain": "www.iraqsun.com",
+        "url": "https://redstate.com/streiff/2026/12/24/us-blockade-crushes-irans-crude-exports-to-zero-as-the-regimes-cash-flow-dies-n2210848",
+        "domain": "redstate.com",
         "category": "Geopolitics",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-25T00:46:00+00:00",
-        "priority_score": 87,
+        "observed_time_utc": "2026-12-25T21:16:00+00:00",
+        "priority_score": 90,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -776,13 +674,7 @@
         ],
         "estimated_original_article_read_minutes": null,
         "editorial_status": "candidate_only_not_approved",
-        "related_reports": [
-          {
-            "url": "http://www.arabherald.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
-            "title": "Yemen's Houthis claim strikes on Saudi refineries, power plant",
-            "note": "Possible same event, not independent corroboration"
-          }
-        ]
+        "related_reports": []
       },
       {
         "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL",
@@ -796,7 +688,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-25T00:46:00+00:00",
-        "priority_score": 84,
+        "priority_score": 78,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -820,7 +712,7 @@
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
         "observed_time_utc": "2026-12-25T02:31:00+00:00",
-        "priority_score": 84,
+        "priority_score": 78,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -833,42 +725,44 @@
         "related_reports": []
       },
       {
-        "title": "Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt",
-        "headline_word_count": 18,
-        "headline_needs_condensing": true,
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm",
-        "domain": "www.finanznachrichten.de",
-        "category": "LNG",
-        "source": "GDELT GAL RSS",
-        "source_class": "unclassified",
-        "origin": "global_discovery",
-        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-24T15:02:00+00:00",
-        "priority_score": 75,
-        "explicit_market_signals": [],
-        "source_facts_verified": false,
-        "summary_status": "not_authored_requires_source_evidence",
-        "suggested_summary_word_range": [
-          30,
-          65
-        ],
-        "estimated_original_article_read_minutes": null,
-        "editorial_status": "candidate_only_not_approved",
-        "related_reports": []
-      },
-      {
-        "title": "PEMEX's oil exports decline as nation boosts domestic refining capacity",
-        "headline_word_count": 10,
+        "title": "Libya resumes oil flows to largest refinery",
+        "headline_word_count": 7,
         "headline_needs_condensing": false,
-        "url": "https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity",
-        "domain": "www.hydrocarbonprocessing.com",
+        "url": "http://www.bignewsnetwork.com/news/279524593/libya-resumes-oil-flows-to-largest-refinery",
+        "domain": "www.bignewsnetwork.com",
         "category": "Oil & Energy",
         "source": "GDELT GAL RSS",
         "source_class": "unclassified",
         "origin": "global_discovery",
         "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
-        "observed_time_utc": "2026-12-24T20:31:00+00:00",
-        "priority_score": 75,
+        "observed_time_utc": "2026-12-25T11:31:00+00:00",
+        "priority_score": 72,
+        "explicit_market_signals": [
+          "supply_change"
+        ],
+        "source_facts_verified": false,
+        "summary_status": "not_authored_requires_source_evidence",
+        "suggested_summary_word_range": [
+          30,
+          65
+        ],
+        "estimated_original_article_read_minutes": null,
+        "editorial_status": "candidate_only_not_approved",
+        "related_reports": []
+      },
+      {
+        "title": "\"US Debt Secretary\": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American \"superpower\" status",
+        "headline_word_count": 15,
+        "headline_needs_condensing": true,
+        "url": "http://www.bangladeshsun.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+        "domain": "www.bangladeshsun.com",
+        "category": "Oil & Energy",
+        "source": "GDELT GAL RSS",
+        "source_class": "unclassified",
+        "origin": "global_discovery",
+        "timestamp_basis": "gdelt_gal_rss_provider_time_unverified",
+        "observed_time_utc": "2026-12-25T11:31:00+00:00",
+        "priority_score": 54,
         "explicit_market_signals": [],
         "source_facts_verified": false,
         "summary_status": "not_authored_requires_source_evidence",
@@ -883,17 +777,17 @@
     ],
     "issuer_claims_review": [
       {
-        "title": "Marquis Who's Who Honors and Interviews Dakota D. Dixon for Leadership in Oil and Gas",
-        "headline_word_count": 15,
+        "title": "Five Reputable Home Energy Storage Battery Manufacturers in China 2026: Advancing Residential Energy Solutions",
+        "headline_word_count": 14,
         "headline_needs_condensing": false,
-        "url": "https://www.newswire.com/newsroom/en/publishing-and-media/marquis-whos-who-honors-and-interviews-dakota-d.-dixon-for-leadership-in-oil-and-gas-1564852",
-        "domain": "www.newswire.com",
-        "category": "Oil & Energy",
+        "url": "https://www.einpresswire.com/article/964932720/five-reputable-home-energy-storage-battery-manufacturers-in-china-2026-advancing-residential-energy-solutions",
+        "domain": "www.einpresswire.com",
+        "category": "Power & Electricity",
         "source": "Press Release Feed",
         "source_class": "unclassified",
         "origin": "company_announcement",
         "timestamp_basis": "third_party_release_feed_date_unverified",
-        "observed_time_utc": "2026-12-24T17:45:00+00:00",
+        "observed_time_utc": "2026-12-25T11:53:09+00:00",
         "priority_score": 51,
         "explicit_market_signals": [],
         "source_facts_verified": false,
@@ -908,12 +802,12 @@
       }
     ],
     "regulatory_date_only_review": [],
-    "potential_duplicates_collapsed_in_primary": 1,
+    "potential_duplicates_collapsed_in_primary": 0,
     "excluded_reason_counts": {
-      "older_than_focus_window": 1799,
-      "not_eligible_for_primary_or_review": 10,
-      "below_materiality_threshold": 147,
-      "editorial_risk_flags": 30
+      "older_than_focus_window": 1688,
+      "not_eligible_for_primary_or_review": 3,
+      "below_materiality_threshold": 101,
+      "editorial_risk_flags": 27
     },
     "source_text_available_for_summary": false,
     "briefs_written": 0,
@@ -921,105 +815,6 @@
   },
   "data_product_watch": [],
   "stories": [
-    {
-      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-      "domain": "oilprice.com",
-      "first_collector_observed_utc": "2026-12-24T21:20:52.366697+00:00",
-      "local_collection_time_known": true,
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Geopolitics",
-      "coverage_themes": [
-        "Geopolitics"
-      ],
-      "relevance_score": 90,
-      "relevance_evidence": [
-        "energy_market_hook:energy",
-        "geopolitical_event:threatens",
-        "world_context:russia"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "risk_or_possibility",
-        "market_channels_mentioned": [],
-        "geographies_mentioned": [
-          "Russia"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-24T16:00:00+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 145
-    },
-    {
-      "title": "Woodside ships first LNG cargo from Scarborough Energy Project",
-      "url": "https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough",
-      "domain": "www.offshore-technology.com",
-      "first_collector_observed_utc": "2026-12-25T11:38:19.937997+00:00",
-      "local_collection_time_known": true,
-      "source": "Offshore Technology",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "LNG",
-      "coverage_themes": [
-        "LNG"
-      ],
-      "relevance_score": 87,
-      "relevance_evidence": [
-        "lng",
-        "lng cargo"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "lng"
-        ],
-        "geographies_mentioned": [],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-24T12:22:51+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": true,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "specialist_publisher_24h",
-      "rank": 142
-    },
     {
       "title": "U.S. crude oil, gasoline and distillate inventories rise, EIA reports",
       "url": "https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports",
@@ -1179,6 +974,56 @@
       "independent_corroboration_verified": false,
       "queue": "older_official_context",
       "rank": 125
+    },
+    {
+      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "domain": "oilprice.com",
+      "first_collector_observed_utc": "2026-12-24T21:20:52.366697+00:00",
+      "local_collection_time_known": true,
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "Geopolitics",
+      "coverage_themes": [
+        "Geopolitics"
+      ],
+      "relevance_score": 90,
+      "relevance_evidence": [
+        "energy_market_hook:energy",
+        "geopolitical_event:threatens",
+        "world_context:russia"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "risk_or_possibility",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [
+          "Russia"
+        ],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Is this only a reported risk, or has a concrete action occurred? Check primary evidence.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-24T16:00:00+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 120
     },
     {
       "title": "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus",
@@ -1539,6 +1384,55 @@
       "rank": 120
     },
     {
+      "title": "Woodside ships first LNG cargo from Scarborough Energy Project",
+      "url": "https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough",
+      "domain": "www.offshore-technology.com",
+      "first_collector_observed_utc": "2026-12-25T11:38:19.937997+00:00",
+      "local_collection_time_known": true,
+      "source": "Offshore Technology",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_news_or_official_notice",
+      "category": "LNG",
+      "coverage_themes": [
+        "LNG"
+      ],
+      "relevance_score": 87,
+      "relevance_evidence": [
+        "lng",
+        "lng cargo"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [
+          "lng"
+        ],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "official_rss",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "observed_time_utc": "2026-12-24T12:22:51+00:00",
+      "publisher_time_verified": true,
+      "date_confidence": "publisher_rss_timestamp",
+      "within_24h_on_own_time_basis": false,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "older_official_context",
+      "rank": 117
+    },
+    {
       "title": "Woodside ships first Scarborough LNG cargo to Japan",
       "url": "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo",
       "domain": "www.bairdmaritime.com",
@@ -1842,59 +1736,6 @@
       "origin": "official_rss",
       "time_basis": "specialist_publisher_rss_timestamp",
       "observed_time_utc": "2026-12-19T02:53:48+00:00",
-      "publisher_time_verified": true,
-      "date_confidence": "publisher_rss_timestamp",
-      "within_24h_on_own_time_basis": false,
-      "needs_editor_review": [],
-      "editorial_status": "research_only_not_approved",
-      "other_origins": [],
-      "independent_corroboration_verified": false,
-      "queue": "older_official_context",
-      "rank": 114
-    },
-    {
-      "title": "Sodium-ion battery storage enters China’s data center market",
-      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market",
-      "domain": "www.pv-magazine.com",
-      "first_collector_observed_utc": "2026-12-18T20:37:04.005600+00:00",
-      "local_collection_time_known": true,
-      "source": "pv magazine Global",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "source_role": "publisher_news_or_official_notice",
-      "category": "Power & Electricity",
-      "coverage_themes": [
-        "Power & Electricity"
-      ],
-      "relevance_score": 84,
-      "relevance_evidence": [
-        "battery",
-        "battery storage",
-        "data center"
-      ],
-      "market_intelligence": {
-        "schema_version": 1,
-        "classification_basis": "headline_metadata_only",
-        "source_facts_verified": false,
-        "market_impact_verified": false,
-        "impact_direction": "not_assessed",
-        "event_stage": "not_classified",
-        "market_channels_mentioned": [
-          "power",
-          "storage_inventory"
-        ],
-        "geographies_mentioned": [
-          "China"
-        ],
-        "quantities_quoted_from_headline": [],
-        "years_mentioned": [],
-        "research_question": "Read the original source before choosing an event, market variable or implication.",
-        "editorial_triage": "standard_source_verification",
-        "editorial_status": "research_questions_only_not_publishable"
-      },
-      "origin": "official_rss",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "observed_time_utc": "2026-12-18T13:22:54+00:00",
       "publisher_time_verified": true,
       "date_confidence": "publisher_rss_timestamp",
       "within_24h_on_own_time_basis": false,
@@ -2512,6 +2353,54 @@
       "origin": "global_discovery",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "observed_time_utc": "2026-12-25T02:31:00+00:00",
+      "publisher_time_verified": false,
+      "date_confidence": "not_verified",
+      "within_24h_on_own_time_basis": true,
+      "needs_editor_review": [],
+      "editorial_status": "research_only_not_approved",
+      "other_origins": [],
+      "independent_corroboration_verified": false,
+      "queue": "discovery_unverified",
+      "rank": 99
+    },
+    {
+      "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL",
+      "url": "https://www.aol.com/articles/3-renewable-energy-stocks-built-003502000.html",
+      "domain": "www.aol.com",
+      "first_collector_observed_utc": "2026-12-25T00:51:23.202998+00:00",
+      "local_collection_time_known": true,
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "source_role": "publisher_or_research_news_link",
+      "category": "Power & Electricity",
+      "coverage_themes": [
+        "Power & Electricity"
+      ],
+      "relevance_score": 87,
+      "relevance_evidence": [
+        "grid",
+        "power demand",
+        "renewable energy"
+      ],
+      "market_intelligence": {
+        "schema_version": 1,
+        "classification_basis": "headline_metadata_only",
+        "source_facts_verified": false,
+        "market_impact_verified": false,
+        "impact_direction": "not_assessed",
+        "event_stage": "not_classified",
+        "market_channels_mentioned": [],
+        "geographies_mentioned": [],
+        "quantities_quoted_from_headline": [],
+        "years_mentioned": [],
+        "research_question": "Read the original source before choosing an event, market variable or implication.",
+        "editorial_triage": "standard_source_verification",
+        "editorial_status": "research_questions_only_not_publishable"
+      },
+      "origin": "global_discovery",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "observed_time_utc": "2026-12-25T00:46:00+00:00",
       "publisher_time_verified": false,
       "date_confidence": "not_verified",
       "within_24h_on_own_time_basis": true,

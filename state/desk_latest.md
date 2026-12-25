@@ -2,18 +2,18 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-25T11:38:30.807326+00:00
-Distinct relevant URLs in retained data: **2009**
+Generated (UTC): 2026-12-25T21:22:42.075971+00:00
+Distinct relevant URLs in retained data: **1831**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **7**
+Specialist-publisher timestamped links within 24h: **2**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **1**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **5** / 18 maximum.
+Publisher-dated priority leads: **1** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **1**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
@@ -21,14 +21,6 @@ No source text is available here to write evidence-backed summaries; none is aut
 ## Publisher-dated priority leads
 
 1. **[Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-2. **[Woodside ships first LNG cargo from Scarborough Energy Project](https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough)** — LNG | Offshore Technology | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-3. **[US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says)** — LNG | gCaptain Maritime | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-4. **[3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-5. **[Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
@@ -44,12 +36,12 @@ The research questions identify facts to check in the original source.
   - Verify: Verify the incident and whether operations or energy flows were actually affected.
 - [LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping](https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping) — incident_reported | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: Verify the incident and whether operations or energy flows were actually affected.
-- [Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html) — risk_or_possibility | headline figures: none | specialist_publisher_rss_timestamp
-  - Verify: Is this only a reported risk, or has a concrete action occurred? Check primary evidence.
 - [U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports) — reported_data_change | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: What data release, period, baseline, units and revisions support the change?
 - [U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18) — reported_data_change | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: What data release, period, baseline, units and revisions support the change?
+- [Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html) — risk_or_possibility | headline figures: none | specialist_publisher_rss_timestamp
+  - Verify: Is this only a reported risk, or has a concrete action occurred? Check primary evidence.
 - [IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war) — risk_or_possibility | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: Is this only a reported risk, or has a concrete action occurred? Check primary evidence.
 - [Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html) — market_price_claim | headline figures: none | specialist_publisher_rss_timestamp
@@ -60,11 +52,11 @@ The research questions identify facts to check in the original source.
 ## Discovery-only leads requiring verification
 
 1. [Al-Sadr Urges Iran to Halt Attacks on Iraqi Tankers](https://diplomat.so/articles/1693/Al-Sadr-Urges-Iran-to-Halt-Attacks-on-Iraqi-Tankers) — Geopolitics | INDEX TIME ONLY
-2. [Yemen's Houthis claim strikes on Saudi refineries, power plant](http://www.iraqsun.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant) — Geopolitics | INDEX TIME ONLY
+2. [US Blockade Crushes Iran’s Crude Exports to Zero As the Regime’s Cash Flow Dies](https://redstate.com/streiff/2026/12/24/us-blockade-crushes-irans-crude-exports-to-zero-as-the-regimes-cash-flow-dies-n2210848) — Geopolitics | INDEX TIME ONLY
 3. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL](https://www.aol.com/articles/3-renewable-energy-stocks-built-003502000.html) — Power & Electricity | INDEX TIME ONLY
 4. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain / The Motley Fool](https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain?source=iedfolrf0000001) — Power & Electricity | INDEX TIME ONLY
-5. [Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt](https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm) — LNG | INDEX TIME ONLY
-6. [PEMEX's oil exports decline as nation boosts domestic refining capacity](https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity) — Oil & Energy | INDEX TIME ONLY
+5. [Libya resumes oil flows to largest refinery](http://www.bignewsnetwork.com/news/279524593/libya-resumes-oil-flows-to-largest-refinery) — Oil & Energy | INDEX TIME ONLY
+6. ["US Debt Secretary": Iran's Abbas Pazouki mocks Bessent over oil reserves, questions American "superpower" status](http://www.bangladeshsun.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status) — Oil & Energy | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
@@ -75,9 +67,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**464** source-linked leads withheld from the public research shortlist.
+**458** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=284, low_commercial_impact=26, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=154
+Hold reasons: energy_market_exposure_inferred=284, low_commercial_impact=28, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=146
 
 - [Iran's Oil Blockade Could Reignite the War, DBS Warns](https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html) — Geopolitics | speculative_geopolitical_headline
 - [European Gas Drops as US Rules Out Immediate Strike on Iran](https://www.energyconnects.com/news/utilities/2026/december/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran) — Geopolitics | energy_market_exposure_inferred
@@ -89,6 +81,13 @@ Hold reasons: energy_market_exposure_inferred=284, low_commercial_impact=26, pro
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- [2 killed in Ukraine by Russian attack amid disputed Christmas truce - National / Globalnews.ca](https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas) — Geopolitics | energy_market_exposure_inferred
+- [Russian strikes kill two in Ukraine amid mutual truce violation claims / News.az](https://news.az/news/russian-strikes-kill-two-in-ukraine-amid-mutual-truce-violation-claims) — Geopolitics | energy_market_exposure_inferred
+- [Iran vows to destroy US artificial intelligence infrastructure if war resumes](https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes) — Geopolitics | energy_market_exposure_inferred
+- [Eisenkot: Israel, U.S. to establish forum to discuss long-term Iran war goals](https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000) — Geopolitics | energy_market_exposure_inferred
+- [Iran threatens US data centers and aircraft carriers in new war warning](https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning) — Geopolitics | energy_market_exposure_inferred
+- [Iran threatens US data centers and aircraft carriers in new war warning](https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning%20title=) — Geopolitics | energy_market_exposure_inferred
+- [Putin Tells Russian Business Elites Ukraine War Is About Centuries of Survival](https://www.kyivpost.com/post/93944) — Geopolitics | energy_market_exposure_inferred
 - [Trump-Eisenkot meeting exposes gaps over Iran, Syria, and US military aid / The Jerusalem Post](http://www.jpost.com/israel-news/politics-and-diplomacy/article-919306) — Geopolitics | energy_market_exposure_inferred
 - [Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire](https://www.naharnet.com/stories/en/324635-russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire) — Geopolitics | energy_market_exposure_inferred
 - [Iran claims US Pentagon compromised, unveils drone production site](https://dailypost.ng/2026/12/25/iran-claims-us-pentagon-compromised-unveils-drone-production-site) — Geopolitics | energy_market_exposure_inferred
@@ -96,41 +95,34 @@ Hold reasons: energy_market_exposure_inferred=284, low_commercial_impact=26, pro
 - [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.middleeaststar.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
 - [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.nashvilleherald.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
 - [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.brazilsun.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
-- [Russia Ukraine War Starlink](https://www.timesdaily.com/russia-ukraine-war-starlink/image_a8f995c2-40b7-4ea6-a255-cb6744a378f7.html) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://wjactv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://abc7amarillo.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://nbcmontana.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://turnto10.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://news3lv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://wgxa.tv/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
-1. **[Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html)** — Geopolitics | official_rss | score 90
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T16:00:00+00:00). Editorial status: **unapproved**.
-2. **[Woodside ships first LNG cargo from Scarborough Energy Project](https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough)** — LNG | official_rss | score 87
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T12:22:51+00:00). Editorial status: **unapproved**.
-3. **[U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports)** — Oil & Energy | official_rss | score 100
+1. **[U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T17:30:42+00:00). Editorial status: **unapproved**.
-4. **[U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18)** — Oil & Energy | official_rss | score 100
+2. **[U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T16:30:27+00:00). Editorial status: **unapproved**.
-5. **[EU natural gas storage levels are the lowest since 2012](https://www.eia.gov/todayinenergy/detail.php?id=68645)** — Natural Gas | official_rss | score 75
+3. **[EU natural gas storage levels are the lowest since 2012](https://www.eia.gov/todayinenergy/detail.php?id=68645)** — Natural Gas | official_rss | score 75
    - Timestamp basis: publisher_feed_publication_time (2026-12-21T14:00:00+00:00). Editorial status: **unapproved**.
-6. **[Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus)** — Geopolitics | official_rss | score 90
+4. **[Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html)** — Geopolitics | official_rss | score 90
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T16:00:00+00:00). Editorial status: **unapproved**.
+5. **[Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T03:05:16+00:00). Editorial status: **unapproved**.
-7. **[IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war)** — Geopolitics | official_rss | score 90
+6. **[IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T19:30:38+00:00). Editorial status: **unapproved**.
-8. **[Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught)** — Geopolitics | official_rss | score 90
+7. **[Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T16:45:43+00:00). Editorial status: **unapproved**.
-9. **[Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market](https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market)** — Geopolitics | official_rss | score 90
+8. **[Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market](https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T08:55:01+00:00). Editorial status: **unapproved**.
-10. **[IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html)** — Geopolitics | official_rss | score 90
+9. **[IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T08:40:00+00:00). Editorial status: **unapproved**.
-11. **[Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html)** — Geopolitics | official_rss | score 90
+10. **[Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T05:38:00+00:00). Editorial status: **unapproved**.
    - Also discovered by: global_discovery
-12. **[Oil Declines After Trump Says No Immediate Plan to Strike Iran](https://www.energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran)** — Geopolitics | official_rss | score 90
+11. **[Oil Declines After Trump Says No Immediate Plan to Strike Iran](https://www.energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T03:57:18+00:00). Editorial status: **unapproved**.
+12. **[Woodside ships first LNG cargo from Scarborough Energy Project](https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough)** — LNG | official_rss | score 87
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T12:22:51+00:00). Editorial status: **unapproved**.
 13. **[Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo)** — LNG | official_rss | score 87
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T01:59:44+00:00). Editorial status: **unapproved**.
    - 1 likely same-event publisher links preserved for review (not independent corroboration).
@@ -145,32 +137,32 @@ Hold reasons: energy_market_exposure_inferred=284, low_commercial_impact=26, pro
    - Also discovered by: global_discovery
 18. **[Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects](https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects)** — Power & Electricity | official_rss | score 84
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-19T02:53:48+00:00). Editorial status: **unapproved**.
-19. **[Sodium-ion battery storage enters China’s data center market](https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market)** — Power & Electricity | official_rss | score 84
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-18T13:22:54+00:00). Editorial status: **unapproved**.
-20. **[Kazakhstan's crude oil exports to France rise 23.5% in January-October](https://www.trend.az/casia/kazakhstan/4260828.html)** — Oil & Energy | global_discovery | score 100
+19. **[Kazakhstan's crude oil exports to France rise 23.5% in January-October](https://www.trend.az/casia/kazakhstan/4260828.html)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T16:17:00+00:00). Editorial status: **unapproved**.
-21. **[U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher](https://www.rttnews.com/3725296/u-s-crude-oil-inventories-unexpectedly-edge-modestly-higher.aspx)** — Oil & Energy | global_discovery | score 100
+20. **[U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher](https://www.rttnews.com/3725296/u-s-crude-oil-inventories-unexpectedly-edge-modestly-higher.aspx)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T16:17:00+00:00). Editorial status: **unapproved**.
-22. **[Kazakhstan's crude oil exports to Italy decline 16.6% by volume](https://www.trend.az/casia/kazakhstan/4260733.html)** — Oil & Energy | global_discovery | score 100
+21. **[Kazakhstan's crude oil exports to Italy decline 16.6% by volume](https://www.trend.az/casia/kazakhstan/4260733.html)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T15:32:00+00:00). Editorial status: **unapproved**.
-23. **[Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points](https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece)** — Oil & Energy | global_discovery | score 100
+22. **[Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points](https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T11:31:00+00:00). Editorial status: **unapproved**.
-24. **[Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices](http://www.mexicostar.com/news/279518534/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices)** — Oil & Energy | global_discovery | score 100
+23. **[Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices](http://www.mexicostar.com/news/279518534/sensex-tumbles-446-points-nifty-slips-below-25500-amid-rising-us-bond-yields-crude-oil-prices)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-22T15:46:00+00:00). Editorial status: **unapproved**.
-25. **[North Dakota approves battery storage, wind farm, grid upgrade for data center](https://y94.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center)** — Power & Electricity | global_discovery | score 100
+24. **[North Dakota approves battery storage, wind farm, grid upgrade for data center](https://y94.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center)** — Power & Electricity | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-19T02:16:00+00:00). Editorial status: **unapproved**.
-26. **[Nigeria's first floating LNG project gets $2.5b greenlight](https://www.bairdmaritime.com/shipping/tankers/gas/nigerias-first-floating-lng-project-gets-25b-greenlight)** — LNG | official_rss | score 81
+25. **[Nigeria's first floating LNG project gets $2.5b greenlight](https://www.bairdmaritime.com/shipping/tankers/gas/nigerias-first-floating-lng-project-gets-25b-greenlight)** — LNG | official_rss | score 81
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T18:15:37+00:00). Editorial status: **unapproved**.
-27. **[LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping](https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping)** — LNG | official_rss | score 81
+26. **[LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping](https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping)** — LNG | official_rss | score 81
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T16:34:23+00:00). Editorial status: **unapproved**.
-28. **[Nigeria to Proceed With $2.5 Billion Floating LNG Project](https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project)** — LNG | official_rss | score 81
+27. **[Nigeria to Proceed With $2.5 Billion Floating LNG Project](https://www.energyconnects.com/news/gas-lng/2026/december/nigeria-to-proceed-with-25-billion-floating-lng-project)** — LNG | official_rss | score 81
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T14:26:52+00:00). Editorial status: **unapproved**.
-29. **[Baker Hughes signs service deal for NextDecade’s LNG facility](https://www.offshore-technology.com/news/baker-hughes-service-deal-nextdecades-lng-facility)** — LNG | official_rss | score 81
+28. **[Baker Hughes signs service deal for NextDecade’s LNG facility](https://www.offshore-technology.com/news/baker-hughes-service-deal-nextdecades-lng-facility)** — LNG | official_rss | score 81
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T07:03:22+00:00). Editorial status: **unapproved**.
-30. **[Colorado regulators adopt ‘large load tariff’ plan to address data center electricity use](https://www.montrosepress.com/news/colorado-regulators-adopt-large-load-tariff-plan-to-address-data-center-electricity-use/article_e0fabf41-3624-4767-9801-477ba0c49aaa.html)** — Power & Electricity | global_discovery | score 90
+29. **[Colorado regulators adopt ‘large load tariff’ plan to address data center electricity use](https://www.montrosepress.com/news/colorado-regulators-adopt-large-load-tariff-plan-to-address-data-center-electricity-use/article_e0fabf41-3624-4767-9801-477ba0c49aaa.html)** — Power & Electricity | global_discovery | score 90
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-19T02:17:00+00:00). Editorial status: **unapproved**.
-31. **[3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain / The Motley Fool](https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain?source=iedfolrf0000001)** — Power & Electricity | global_discovery | score 87
+30. **[3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain / The Motley Fool](https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain?source=iedfolrf0000001)** — Power & Electricity | global_discovery | score 87
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-25T02:31:00+00:00). Editorial status: **unapproved**.
+31. **[3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL](https://www.aol.com/articles/3-renewable-energy-stocks-built-003502000.html)** — Power & Electricity | global_discovery | score 87
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-25T00:46:00+00:00). Editorial status: **unapproved**.
 32. **[FERC pipeline approval highlights evolving energy permitting landscape](https://www.oilandgas360.com/ferc-pipeline-approval-highlights-evolving-energy-permitting-landscape)** — Infrastructure & Investment | official_rss | score 57
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-18T21:30:19+00:00). Editorial status: **unapproved**.
 
