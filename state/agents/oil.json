@@ -18,8 +18,8 @@
     "us_upstream",
     "oil_refining"
   ],
-  "snapshot_sha": "7d395654bf1ae83896a4ff1f56c057832cdd3010",
-  "generated_utc": "2026-12-25T11:39:00.568928+00:00",
+  "snapshot_sha": "b2889fa7509506d66a2012eb49552f10fb650cdb",
+  "generated_utc": "2026-12-25T11:48:15.705691+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -161,7 +161,7 @@
       "first_collector_observed_utc": "2026-12-24T21:21:04.987095+00:00",
       "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
-      "priority_score": 51,
+      "priority_score": 48,
       "sector_signals": [],
       "agent": "oil",
       "source_facts_verified": false,
@@ -173,55 +173,55 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-24T20:00:00+00:00",
-      "publication_age_hours": 15.7,
+      "publication_age_hours": 15.8,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 93.7,
+      "publication_age_hours": 93.8,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-24T12:22:51+00:00",
-      "publication_age_hours": 23.3,
+      "publication_age_hours": 23.4,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-23T22:30:16+00:00",
-      "publication_age_hours": 37.1,
+      "publication_age_hours": 37.3,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-25T02:03:37+00:00",
-      "publication_age_hours": 9.6,
+      "publication_age_hours": 9.7,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": "2026-12-24T13:14:33+00:00",
-      "publication_age_hours": 22.4,
+      "publication_age_hours": 22.6,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.2,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
       "last_success_utc": "2026-12-25T11:38:19.937997+00:00",
@@ -324,17 +324,17 @@
     "oil_refining": {
       "last_attempt_utc": "2026-12-16T19:57:30.370688+00:00",
       "last_success_utc": "2026-12-06T13:40:58.489224+00:00",
-      "hours_since_success": 454.0,
+      "hours_since_success": 454.1,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-25T14:39:13.913283+00:00",
-  "sector_leads_examined": 716,
+  "sector_leads_examined": 715,
   "excluded_reason_counts": {
     "below_materiality_threshold": 54,
     "outside_research_window": 633,
     "editorial_review_required": 3,
-    "insufficient_origin_evidence": 16
+    "insufficient_origin_evidence": 15
   },
   "potential_same_event_duplicates": 0,
   "gaps": [
