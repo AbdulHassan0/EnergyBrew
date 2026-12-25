@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: ee90fdf518e99adc477d24bc3ecc9593dca5626d
+News snapshot: 5a1f6d4343b292279a7a961976c672099b26a0ec
 
 ## Natural Gas
 
@@ -9,24 +9,20 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## LNG
 
-- [Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan](https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet](https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo) — Baird Maritime; specialist_publisher_rss_timestamp
+- [US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [$320 Billion LNG Investment Boom Revives Oversupply Fears](https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Asia-Europe LNG competition to keep market tight despite 2027 supply gains](https://www.oilandgas360.com/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027](https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
-- [PJM Watchdog Wants Data Center Hookups Stopped Immediately](https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system) — pv magazine Global; specialist_publisher_rss_timestamp
+- [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Japan’s Nuclear Comeback Is Running Out of Time](https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
-- [U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Price surge can't save Russia's oil and gas revenue from hitting six-year low](https://www.bairdmaritime.com/shipping/tankers/price-surge-cant-save-russias-oil-and-gas-revenue-from-hitting-six-year-low) — Baird Maritime; specialist_publisher_rss_timestamp
-- [EIA Shows US Petroleum Inventories Resume Their Climb](https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Goldman Sachs says Middle East oil exports withstand Hormuz disruptions](https://www.oilandgas360.com/goldman-sachs-says-middle-east-oil-exports-withstand-hormuz-disruptions) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
@@ -35,8 +31,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 ## Geopolitics
 
 - [Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus) — Energy Connects; specialist_publisher_rss_timestamp
-- [Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Oil Gives Back War Premium After Tanker Attacks Spark Rally](https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
