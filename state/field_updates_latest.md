@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: f997d4e219b4f36a0cbb0b472c15b4526abfbbe5
+News snapshot: 0ee5e2e0819563052b9e483c1b3280ac6ed7688e
 
 ## Natural Gas
 
@@ -12,7 +12,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 - [Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo) — Baird Maritime; specialist_publisher_rss_timestamp
 - [US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says) — gCaptain Maritime; specialist_publisher_rss_timestamp
 - [$320 Billion LNG Investment Boom Revives Oversupply Fears](https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027](https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Asia-Europe LNG competition to keep market tight despite 2027 supply gains](https://www.oilandgas360.com/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
