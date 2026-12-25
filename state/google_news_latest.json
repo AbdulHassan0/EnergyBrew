@@ -1,41 +1,41 @@
 {
-  "run_utc": "2026-12-24T21:57:18.292132+00:00",
-  "completed_utc": "2026-12-24T21:57:26.863185+00:00",
-  "status": "source_research_only",
-  "feeds_connected": 6,
+  "run_utc": "2026-12-25T03:01:53.679050+00:00",
+  "completed_utc": "2026-12-25T03:01:55.786620+00:00",
+  "status": "degraded_research",
+  "feeds_connected": 1,
   "feeds_configured": 6,
-  "urls_new_to_state": 152,
+  "urls_new_to_state": 8,
   "stored_index_urls": 1200,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
       "links": 55,
-      "high_signal": 50,
+      "high_signal": 52,
       "publisher_hints": 33
     },
     "LNG": {
-      "links": 45,
-      "high_signal": 41,
-      "publisher_hints": 35
+      "links": 37,
+      "high_signal": 33,
+      "publisher_hints": 29
     },
     "Power & Electricity": {
-      "links": 55,
-      "high_signal": 41,
-      "publisher_hints": 51
+      "links": 46,
+      "high_signal": 33,
+      "publisher_hints": 44
     },
     "Oil & Energy": {
-      "links": 50,
-      "high_signal": 33,
-      "publisher_hints": 43
+      "links": 34,
+      "high_signal": 22,
+      "publisher_hints": 31
     },
     "Infrastructure & Investment": {
-      "links": 28,
-      "high_signal": 19,
-      "publisher_hints": 25
+      "links": 22,
+      "high_signal": 16,
+      "publisher_hints": 21
     },
     "Geopolitics": {
-      "links": 55,
-      "high_signal": 18,
-      "publisher_hints": 46
+      "links": 38,
+      "high_signal": 14,
+      "publisher_hints": 36
     }
   },
   "source_checks": [
@@ -43,7 +43,7 @@
       "beat": "Natural Gas",
       "connected": true,
       "url_count": 60,
-      "high_signal": 57,
+      "high_signal": 59,
       "rejected": {
         "beat_cap": 1
       },
@@ -51,46 +51,51 @@
     },
     {
       "beat": "LNG",
-      "connected": true,
-      "url_count": 49,
-      "high_signal": 45,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "error": "HTTP 429",
+      "provider_backoff_until_utc": "2026-12-25T11:01:53.679050+00:00",
+      "skipped_remaining_queries": true
     },
     {
       "beat": "Power & Electricity",
-      "connected": true,
-      "url_count": 57,
-      "high_signal": 42,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-25T11:01:53.679050+00:00"
     },
     {
       "beat": "Oil & Energy",
-      "connected": true,
-      "url_count": 59,
-      "high_signal": 39,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-25T11:01:53.679050+00:00"
     },
     {
       "beat": "Infrastructure & Investment",
-      "connected": true,
-      "url_count": 30,
-      "high_signal": 21,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-25T11:01:53.679050+00:00"
     },
     {
       "beat": "Geopolitics",
-      "connected": true,
-      "url_count": 57,
-      "high_signal": 21,
-      "rejected": {},
-      "http_status": 200
+      "connected": false,
+      "url_count": 0,
+      "high_signal": 0,
+      "skipped_upstream_cooldown": true,
+      "error": "Provider cooldown; no request attempted",
+      "provider_cooldown_until_utc": "2026-12-25T11:01:53.679050+00:00"
     }
   ],
-  "provider_cooldown_until_utc": null,
+  "provider_cooldown_until_utc": "2026-12-25T11:01:53.679050+00:00",
   "publisher_publication_dates_verified": 0,
   "independent_publisher_stories_verified": 0,
   "newsletter_eligible": 0,
