@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:39:12.137875+00:00",
+  "generated_utc": "2026-12-25T11:38:19.937997+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -68,10 +68,10 @@
     "Offshore Technology": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-24T11:12:42+00:00",
+      "newest_publisher_item_utc": "2026-12-24T12:22:51+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 0,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Power Technology": {
@@ -79,17 +79,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T09:12:19+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 7,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 3,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "pv magazine Global": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-24T14:09:41+00:00",
+      "newest_publisher_item_utc": "2026-12-25T08:30:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 9,
+      "eligible_editorial_feed_entries_48h": 8,
       "error": null
     },
     "Carbon Brief": {
@@ -104,9 +104,9 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-25T01:08:23+00:00",
+      "newest_publisher_item_utc": "2026-12-25T04:34:09+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 15,
+      "feed_links_48h": 14,
       "eligible_editorial_feed_entries_48h": 7,
       "error": null
     },
@@ -124,17 +124,17 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-23T16:05:56+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 3,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-24T12:21:35+00:00",
+      "newest_publisher_item_utc": "2026-12-25T02:03:37+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 9,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "gCaptain Maritime": {
@@ -142,8 +142,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T13:14:33+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
     "Baird Maritime": {
@@ -189,26 +189,30 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 2,
       "observed_sources": [
+        "Offshore Technology",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
+        "Offshore Technology",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 1,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "gcaptain.com"
+        "gcaptain.com",
+        "offshore-technology.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com"
+        "gcaptain.com",
+        "www.offshore-technology.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -221,7 +225,6 @@
       "missing_target_sources": [
         "Baird Maritime",
         "Energy Connects",
-        "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
       ],
@@ -236,38 +239,49 @@
           "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
+        },
+        {
+          "title": "Woodside ships first LNG cargo from Scarborough Energy Project",
+          "url": "https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough",
+          "source": "Offshore Technology",
+          "domain": "www.offshore-technology.com",
+          "published_utc": "2026-12-24T12:22:51+00:00",
+          "category": "LNG",
+          "original_collector_observation_utc": "2026-12-25T11:38:19.937997+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 10,
+      "publisher_dated_leads_24h": 3,
       "observed_source_count": 3,
       "observed_sources": [
+        "Energy Connects",
         "OilPrice.com News",
-        "Power Technology",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
         "OilPrice.com News",
-        "Power Technology",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
         "oilprice.com",
-        "power-technology.com",
         "pv-magazine.com"
       ],
-      "distinct_editorial_events_24h": 10,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
       "distinct_domains": [
         "oilprice.com",
-        "www.power-technology.com",
+        "www.energyconnects.com",
         "www.pv-magazine.com"
       ],
       "configured_daily_source_targets": [
@@ -284,12 +298,23 @@
       "missing_target_sources": [
         "Carbon Brief",
         "CleanTechnica",
-        "Energy Connects",
+        "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
         "World Nuclear News"
       ],
       "candidate_links": [
+        {
+          "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+          "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-25T02:03:37+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-25T11:38:19.937997+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Japan’s Nuclear Comeback Is Running Out of Time",
           "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
@@ -311,123 +336,31 @@
           "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Swatten unveils 120 kWh C&I battery storage system",
-          "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T09:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "‘We came up with the recipe for the perfect solar panel in Ireland’",
-          "url": "https://www.pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:34:14+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
-          "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-          "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:28:53+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "China retrofits coal plant with 480 MWh of molten salt storage",
-          "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:25:23+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
-          "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:19:12+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
-          "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-24T08:16:34+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
-          "url": "https://www.power-technology.com/news/petrobras-edf-167-4mw-wind-farm-bahia",
-          "source": "Power Technology",
-          "domain": "www.power-technology.com",
-          "published_utc": "2026-12-24T06:45:14+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 2,
-      "observed_source_count": 2,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
       "observed_sources": [
-        "OilPrice.com News",
-        "Power Technology"
+        "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "OilPrice.com News",
-        "Power Technology"
+        "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 2,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "oilprice.com",
-        "power-technology.com"
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 2,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "oilprice.com",
-        "www.power-technology.com"
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -455,17 +388,6 @@
           "published_utc": "2026-12-24T15:08:00+00:00",
           "category": "Oil & Energy",
           "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
-          "url": "https://www.power-technology.com/news/petrobras-edf-167-4mw-wind-farm-bahia",
-          "source": "Power Technology",
-          "domain": "www.power-technology.com",
-          "published_utc": "2026-12-24T06:45:14+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -515,10 +437,9 @@
     },
     "Geopolitics": {
       "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 3,
-      "observed_source_count": 2,
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 1,
       "observed_sources": [
-        "Energy Connects",
         "OilPrice.com News"
       ],
       "independent_editorial_publisher_count": 1,
@@ -531,13 +452,10 @@
       ],
       "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
-        "oilprice.com",
-        "www.energyconnects.com"
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -551,6 +469,7 @@
       "missing_target_sources": [
         "Baird Maritime",
         "Carbon Brief",
+        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "gCaptain Maritime"
@@ -577,17 +496,6 @@
           "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus",
-          "url": "https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-24T03:05:16+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -595,13 +503,13 @@
   },
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
-    "LNG": "single_publisher_dependency",
+    "Oil & Energy": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 268,
-    "outside_pubdate_window": 229
+    "not_eligible_timestamped_editorial": 254,
+    "outside_pubdate_window": 219
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
