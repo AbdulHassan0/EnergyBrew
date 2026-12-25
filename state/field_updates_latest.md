@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 5e3845aae86da9a1d345637a9e63b6b927545f3e
+News snapshot: 75788361beb873bce4369fcc4f085185bcb70bfb
 
 ## Natural Gas
 
@@ -9,14 +9,11 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## LNG
 
-- [Woodside ships first LNG cargo from Scarborough Energy Project](https://www.offshore-technology.com/news/woodside-first-lng-cargo-scarborough) — Offshore Technology; specialist_publisher_rss_timestamp
-- [US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says) — gCaptain Maritime; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## Power & Electricity
 
 - [Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause](https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause) — Energy Connects; specialist_publisher_rss_timestamp
-- [3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics) — pv magazine Global; specialist_publisher_rss_timestamp
-- [Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
