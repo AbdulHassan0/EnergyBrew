@@ -2,45 +2,39 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-24T21:21:05.086211+00:00
-Distinct relevant URLs in retained data: **2165**
+Generated (UTC): 2026-12-25T02:39:36.538055+00:00
+Distinct relevant URLs in retained data: **2088**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **22**
+Specialist-publisher timestamped links within 24h: **14**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **1**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **11** / 18 maximum.
+Publisher-dated priority leads: **8** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **1**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
 
-1. **[U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+1. **[Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-2. **[Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
+2. **[Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus)** — Geopolitics | Energy Connects | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-3. **[U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+3. **[Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo)** — LNG | Baird Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-4. **[Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan](https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan)** — LNG | gCaptain Maritime | specialist_publisher_rss_timestamp
+4. **[US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says)** — LNG | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-5. **[Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus)** — Geopolitics | Energy Connects | specialist_publisher_rss_timestamp
+5. **[Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-6. **[Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
+6. **[Goldman Sachs says Middle East oil exports withstand Hormuz disruptions](https://www.oilandgas360.com/goldman-sachs-says-middle-east-oil-exports-withstand-hormuz-disruptions)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-7. **[Swatten unveils 120 kWh C&I battery storage system](https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
+7. **[3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-8. **[PJM Watchdog Wants Data Center Hookups Stopped Immediately](https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html)** — Power & Electricity | OilPrice.com News | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-9. **[3D-printed lithium-ion battery anodes made from waste solar cells, household plastics](https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics)** — Power & Electricity | pv magazine Global | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-10. **[Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania](https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568)** — Power & Electricity | Utility Dive News | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-11. **[Price surge can't save Russia's oil and gas revenue from hitting six-year low](https://www.bairdmaritime.com/shipping/tankers/price-surge-cant-save-russias-oil-and-gas-revenue-from-hitting-six-year-low)** — Oil & Energy | Baird Maritime | specialist_publisher_rss_timestamp
+8. **[$320 Billion LNG Investment Boom Revives Oversupply Fears](https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html)** — LNG | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
@@ -73,12 +67,12 @@ The research questions identify facts to check in the original source.
 
 ## Discovery-only leads requiring verification
 
-1. [IRGC downs 60th US MQ-9 drone over Jask, destroys fourth US unmanned surface vessel in Hormuz](https://www.presstv.co.uk/Detail/2026/12/24/783943/irgc-downs-60th-us-mq-9-drone-over-jask-destroys-fourth-us-unmanned-surface-vessel-in-hormuz) — Geopolitics | INDEX TIME ONLY
-2. [India condemns attack on Oman tanker, calls for safe navigation](https://www.siasat.com/india-condemns-attack-on-oman-tanker-calls-for-safe-navigation-3607449) — Geopolitics | INDEX TIME ONLY
-3. [President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant](https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-544191) — Power & Electricity | INDEX TIME ONLY
-4. [Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt](https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm) — LNG | INDEX TIME ONLY
-5. [PEMEX's oil exports decline as nation boosts domestic refining capacity](https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity) — Oil & Energy | INDEX TIME ONLY
-6. [Montana PSC allows NorthWestern Energy to raise rates to pay for gas-fired power plant](https://missoulian.com/news/local/business/article_7171917c-7030-417f-8daf-275336262d21.html) — Natural Gas | INDEX TIME ONLY
+1. [Al-Sadr Urges Iran to Halt Attacks on Iraqi Tankers](https://diplomat.so/articles/1693/Al-Sadr-Urges-Iran-to-Halt-Attacks-on-Iraqi-Tankers) — Geopolitics | INDEX TIME ONLY
+2. [Yemen's Houthis claim strikes on Saudi refineries, power plant](http://www.iraqsun.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant) — Geopolitics | INDEX TIME ONLY
+3. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL](https://www.aol.com/articles/3-renewable-energy-stocks-built-003502000.html) — Power & Electricity | INDEX TIME ONLY
+4. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain / The Motley Fool](https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain?source=iedfolrf0000001) — Power & Electricity | INDEX TIME ONLY
+5. [Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt](https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm) — LNG | INDEX TIME ONLY
+6. [PEMEX's oil exports decline as nation boosts domestic refining capacity](https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity) — Oil & Energy | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
@@ -89,9 +83,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**488** source-linked leads withheld from the public research shortlist.
+**473** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=299, low_commercial_impact=27, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=162
+Hold reasons: energy_market_exposure_inferred=290, low_commercial_impact=26, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=157
 
 - [Iran's Oil Blockade Could Reignite the War, DBS Warns](https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html) — Geopolitics | speculative_geopolitical_headline
 - [European Gas Drops as US Rules Out Immediate Strike on Iran](https://www.energyconnects.com/news/utilities/2026/december/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran) — Geopolitics | energy_market_exposure_inferred
@@ -99,11 +93,14 @@ Hold reasons: energy_market_exposure_inferred=299, low_commercial_impact=27, pro
 - [Iran Turns to Caspian Trade Route as US Tries to Expand Blockade](https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Iran War Deepens China’s Dependence on U.S. Ethane](https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html) — Geopolitics | energy_market_exposure_inferred
 - [China Becomes Even More Dependent on US Ethane Due to Iran War](https://www.energyconnects.com/news/oil/2026/december/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war) — Geopolitics | energy_market_exposure_inferred
-- [Iran asks IMO to intervene over US naval blockade of its ports](https://www.bairdmaritime.com/security/naval/iran-imo-us-naval-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz](https://pt.euronews.com/2026/12/20/ataque-de-drone-trava-fluxo-de-petroleo-no-iraque-guardas-da-revolucao-do-irao-relatam-exp) — Geopolitics | translation_and_source_review
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.middleeaststar.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.nashvilleherald.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine reports ceasefire violations despite pause in Russian strikes](http://www.brazilsun.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes) — Geopolitics | energy_market_exposure_inferred
+- [Russia Ukraine War Starlink](https://www.timesdaily.com/russia-ukraine-war-starlink/image_a8f995c2-40b7-4ea6-a255-cb6744a378f7.html) — Geopolitics | energy_market_exposure_inferred
 - [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://wjactv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
 - [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://abc7amarillo.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
 - [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://nbcmontana.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
@@ -114,9 +111,6 @@ Hold reasons: energy_market_exposure_inferred=299, low_commercial_impact=27, pro
 - [Israeli PM warns Iran over nonconventional attacks](https://www.manilatimes.net/2026/12/25/world/asia-oceania/israeli-pm-warns-iran-over-nonconventional-attacks/2497266) — Geopolitics | energy_market_exposure_inferred
 - [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://krcgtv.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
 - [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://fox17.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Trump says there's no plan to strike Iran after meeting with new Israeli prime minister](https://wsbt.com/news/nation-world/trump-says-theres-no-plan-to-strike-iran-after-meeting-with-new-israeli-prime-minister) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes](https://foxsanantonio.com/news/nation-world/russia-and-ukraine-begin-christmas-ceasefire-after-deadly-wave-of-russian-strikes-president-putin-trump-zelenskyy-united-states-brokered-truce) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes](https://wjla.com/news/nation-world/russia-and-ukraine-begin-christmas-ceasefire-after-deadly-wave-of-russian-strikes-president-putin-trump-zelenskyy-united-states-brokered-truce) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -124,28 +118,28 @@ Hold reasons: energy_market_exposure_inferred=299, low_commercial_impact=27, pro
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T16:00:00+00:00). Editorial status: **unapproved**.
 2. **[Oil Steady With Vessel Attacks and Pace of Hormuz Flows in Focus](https://www.energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T03:05:16+00:00). Editorial status: **unapproved**.
-3. **[Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo)** — LNG | official_rss | score 87
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T01:59:44+00:00). Editorial status: **unapproved**.
-   - 1 likely same-event publisher links preserved for review (not independent corroboration).
-4. **[U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports)** — Oil & Energy | official_rss | score 100
+3. **[U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T17:30:42+00:00). Editorial status: **unapproved**.
-5. **[U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18)** — Oil & Energy | official_rss | score 100
+4. **[U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18)** — Oil & Energy | official_rss | score 100
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T16:30:27+00:00). Editorial status: **unapproved**.
-6. **[EU natural gas storage levels are the lowest since 2012](https://www.eia.gov/todayinenergy/detail.php?id=68645)** — Natural Gas | official_rss | score 75
+5. **[EU natural gas storage levels are the lowest since 2012](https://www.eia.gov/todayinenergy/detail.php?id=68645)** — Natural Gas | official_rss | score 75
    - Timestamp basis: publisher_feed_publication_time (2026-12-21T14:00:00+00:00). Editorial status: **unapproved**.
-7. **[IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war)** — Geopolitics | official_rss | score 90
+6. **[IEA chief warns of lasting changes to global energy markets following U.S.-Iran war](https://www.oilandgas360.com/iea-chief-warns-of-lasting-changes-to-global-energy-markets-following-u-s-iran-war)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T19:30:38+00:00). Editorial status: **unapproved**.
-8. **[Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught)** — Geopolitics | official_rss | score 90
+7. **[Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught](https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T16:45:43+00:00). Editorial status: **unapproved**.
-9. **[Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market](https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market)** — Geopolitics | official_rss | score 90
+8. **[Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market](https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T08:55:01+00:00). Editorial status: **unapproved**.
-10. **[IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html)** — Geopolitics | official_rss | score 90
+9. **[IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T08:40:00+00:00). Editorial status: **unapproved**.
-11. **[Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html)** — Geopolitics | official_rss | score 90
+10. **[Oil Prices Fall as Trump Signals No Immediate Strikes on Iran](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T05:38:00+00:00). Editorial status: **unapproved**.
    - Also discovered by: global_discovery
-12. **[Oil Declines After Trump Says No Immediate Plan to Strike Iran](https://www.energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran)** — Geopolitics | official_rss | score 90
+11. **[Oil Declines After Trump Says No Immediate Plan to Strike Iran](https://www.energyconnects.com/news/oil/2026/december/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran)** — Geopolitics | official_rss | score 90
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T03:57:18+00:00). Editorial status: **unapproved**.
+12. **[Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo)** — LNG | official_rss | score 87
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T01:59:44+00:00). Editorial status: **unapproved**.
+   - 1 likely same-event publisher links preserved for review (not independent corroboration).
 13. **[Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet](https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet)** — LNG | official_rss | score 87
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T18:36:43+00:00). Editorial status: **unapproved**.
 14. **[Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html)** — Oil & Energy | official_rss | score 87

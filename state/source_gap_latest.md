@@ -1,59 +1,59 @@
 # EnergyBrew free-source reconciliation (editorial review only)
 
-Generated: 2026-12-24T21:21:10.570878+00:00
+Generated: 2026-12-25T02:39:43.437015+00:00
 **This is not proof of complete news coverage or publisher publication time.**
 
-Publisher-dated direct RSS links (24h): **22**
-GDELT index-first-seen distinct URLs (24h): **162**
+Publisher-dated direct RSS links (24h): **14**
+GDELT index-first-seen distinct URLs (24h): **136**
 GDELT original publisher dates verified: **0**
-Additional GDELT links suppressed as possible same-event copies in review: **3**
+Additional GDELT links suppressed as possible same-event copies in review: **2**
 
 ## Potential direct-feed gaps requiring verification
 
-1. [Qatar condemns Iranian attack on Al Shamal LNG carrier, reaffirms right to protect its security](https://www.emirates247.com/world/qatar-condemns-iranian-attack-on-al-shamal-lng-carrier-reaffirms-right-to-protect-its-security/9158) — Geopolitics | www.emirates247.com (GDELT index-only timestamp; unverified)
-2. [Report: US blockade brings Iran's oil exports to a near standstill](https://www.israelnationalnews.com/news/439424) — Geopolitics | www.israelnationalnews.com (GDELT index-only timestamp; unverified)
-3. [Western oil firms’ profits likely to top $200bn this year amid Iran war - AOL](https://www.aol.co.uk/articles/western-oil-firms-profits-likely-070055000.html) — Geopolitics | www.aol.co.uk (GDELT index-only timestamp; unverified)
-4. [Venture Global and Marubeni Announce 20-Year LNG Sales and Purchase Agreement](https://www.saultstar.com/press-releases/business-wire/venture-global-and-marubeni-announce-20-year-lng-sales-and-purchase-agreement) — LNG | www.saultstar.com (GDELT index-only timestamp; unverified)
-5. [President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant](https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-544191) — Power & Electricity | en.apa.az (GDELT index-only timestamp; unverified)
-6. [Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt](https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm) — LNG | www.finanznachrichten.de (GDELT index-only timestamp; unverified)
-7. [PEMEX's oil exports decline as nation boosts domestic refining capacity](https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity) — Oil & Energy | www.hydrocarbonprocessing.com (GDELT index-only timestamp; unverified)
-8. [Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent](https://investinglive.com/commodities/oil-price-forecast-for-christmas-eve-wti-sellers-push-harder-but-gain-just-one-cent) — Oil & Energy | investinglive.com (GDELT index-only timestamp; unverified)
-9. [Oil prices retreat, but Middle East supply threats remain   News.az](https://news.az/news/oil-prices-retreat-but-middle-east-supply-threats-remain) — Oil & Energy | news.az (GDELT index-only timestamp; unverified)
-10. [US Energy Department proposes rule to restrict foreign equipment on power grid](https://kfgo.com/2026/12/23/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid) — Power & Electricity | kfgo.com (GDELT index-only timestamp; unverified)
-11. [How batteries transformed Australia’s power grid (in one year)](https://www.afr.com/policy/energy-and-climate/how-batteries-transformed-australia-s-power-grid-in-one-year-20260423-p5zqkr) — Power & Electricity | www.afr.com (GDELT index-only timestamp; unverified)
-12. [Montana PSC allows NorthWestern Energy to raise rates to pay for gas-fired power plant](https://missoulian.com/news/local/business/article_7171917c-7030-417f-8daf-275336262d21.html) — Natural Gas | missoulian.com (GDELT index-only timestamp; unverified)
-13. [Russisches LNG erzeugt Torschlusspanik in der EU: Käufe steigen vor Importstopp drastisch](https://www.wa.de/wirtschaft/eu-importstopp-fuer-russisches-lng-gaskaeufe-steigen-rasant-zr-94653530.html) — LNG | www.wa.de (GDELT index-only timestamp; unverified)
+1. [Western oil firms’ profits likely to top $200bn this year amid Iran war - AOL](https://www.aol.co.uk/articles/western-oil-firms-profits-likely-070055000.html) — Geopolitics | www.aol.co.uk (GDELT index-only timestamp; unverified)
+2. [Saudi forces down missile, drones as Houthis claim hits on energy sites](https://thefrontierpost.com/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites) — Geopolitics | thefrontierpost.com (GDELT index-only timestamp; unverified)
+3. [IRGC downs 60th US MQ-9 drone over Jask, destroys fourth US unmanned surface vessel in Hormuz](https://www.presstv.co.uk/Detail/2026/12/24/783943/irgc-downs-60th-us-mq-9-drone-over-jask-destroys-fourth-us-unmanned-surface-vessel-in-hormuz) — Geopolitics | www.presstv.co.uk (GDELT index-only timestamp; unverified)
+4. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - AOL](https://www.aol.com/articles/3-renewable-energy-stocks-built-003502000.html) — Power & Electricity | www.aol.com (GDELT index-only timestamp; unverified)
+5. [3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain   The Motley Fool](https://www.fool.com/investing/2026/12/24/3-renewable-energy-stocks-built-for-a-world-of-ai-power-demand-and-grid-strain?source=iedfolrf0000001) — Power & Electricity | www.fool.com (GDELT index-only timestamp; unverified)
+6. [President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant](https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-544191) — Power & Electricity | en.apa.az (GDELT index-only timestamp; unverified)
+7. [Venture Global Inc.: Venture Global und Marubeni geben Abschluss eines LNG-Kaufvertrags mit einer Laufzeit von 20 Jahren bekannt](https://www.finanznachrichten.de/nachrichten-2026-12/70466542-venture-global-inc-venture-global-und-marubeni-geben-abschluss-eines-lng-kaufvertrags-mit-einer-laufzeit-von-20-jahren-bekannt-004.htm) — LNG | www.finanznachrichten.de (GDELT index-only timestamp; unverified)
+8. [PEMEX's oil exports decline as nation boosts domestic refining capacity](https://www.hydrocarbonprocessing.com/news/2026/12/pemexs-oil-exports-decline-as-nation-boosts-domestic-refining-capacity) — Oil & Energy | www.hydrocarbonprocessing.com (GDELT index-only timestamp; unverified)
+9. [Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent](https://investinglive.com/commodities/oil-price-forecast-for-christmas-eve-wti-sellers-push-harder-but-gain-just-one-cent) — Oil & Energy | investinglive.com (GDELT index-only timestamp; unverified)
+10. [Oil prices retreat, but Middle East supply threats remain   News.az](https://news.az/news/oil-prices-retreat-but-middle-east-supply-threats-remain) — Oil & Energy | news.az (GDELT index-only timestamp; unverified)
+11. [Russisches LNG erzeugt Torschlusspanik in der EU: Käufe steigen vor Importstopp drastisch](https://www.wa.de/wirtschaft/eu-importstopp-fuer-russisches-lng-gaskaeufe-steigen-rasant-zr-94653530.html) — LNG | www.wa.de (GDELT index-only timestamp; unverified)
+12. [Business-Liveticker: Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa   FAZ](https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-botschafter-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa-faz-200452404.html) — LNG | www.faz.net (GDELT index-only timestamp; unverified)
+13. ['Huge amount of energy': Enbridge to pump $300M into Dawn Hub natural gas reservoir](https://www.theobserver.ca/news/huge-amount-of-energy-enbridge-to-pump-300m-into-dawn-hub-natural-gas-reservoir) — Natural Gas | www.theobserver.ca (GDELT index-only timestamp; unverified)
 14. [XRG to acquire 10.67pc stake in Browse gas project from Woodside](https://tradearabia.com:443/News/491756/XRG-to-acquire-10.67pc-stake-in-Browse-gas-project-from-Woodside) — Natural Gas | tradearabia.com (GDELT index-only timestamp; unverified)
 
 ## Direct publisher-dated counts by beat
 
 | Beat | Direct RSS | GDELT index |
 |---|---:|---:|
-| Natural Gas | 1 | 3 |
-| LNG | 4 | 11 |
-| Power & Electricity | 12 | 58 |
-| Oil & Energy | 3 | 55 |
+| Natural Gas | 0 | 3 |
+| LNG | 1 | 7 |
+| Power & Electricity | 9 | 55 |
+| Oil & Energy | 2 | 39 |
 | Infrastructure & Investment | 0 | 0 |
-| Geopolitics | 2 | 35 |
+| Geopolitics | 2 | 32 |
 
 ## Feed liveness
 
 | Feed | Publisher links (24h) | Latest item age (h) | Consecutive failures | Activity |
 |---|---:|---:|---:|---|
-| Carbon Brief | 0 | 153.2 | 0 | recent_publisher_activity |
-| EIA Today in Energy | 0 | 79.4 | 0 | recent_publisher_activity |
-| Offshore Technology | 0 | 10.1 | 0 | recent_publisher_activity |
-| Renewable Energy World | 0 | 21.6 | 0 | recent_publisher_activity |
-| Utility Dive News | 0 | 6.5 | 0 | recent_publisher_activity |
-| World Nuclear News | 0 | 29.3 | 0 | recent_publisher_activity |
-| Baird Maritime | 1 | ? | 0 | publisher_item_date_unknown |
-| Power Technology | 1 | 12.1 | 0 | recent_publisher_activity |
-| gCaptain Maritime | 1 | 8.1 | 0 | recent_publisher_activity |
-| CleanTechnica | 2 | 3.0 | 0 | recent_publisher_activity |
-| Energy Connects | 2 | 9.0 | 0 | recent_publisher_activity |
-| Oil & Gas 360 | 2 | 22.8 | 0 | recent_publisher_activity |
-| OilPrice.com News | 5 | 1.4 | 0 | recent_publisher_activity |
-| pv magazine Global | 8 | 7.2 | 0 | recent_publisher_activity |
+| Baird Maritime | 0 | ? | 0 | publisher_item_date_unknown |
+| Carbon Brief | 0 | 158.5 | 0 | recent_publisher_activity |
+| CleanTechnica | 0 | 1.5 | 0 | recent_publisher_activity |
+| EIA Today in Energy | 0 | 84.7 | 0 | recent_publisher_activity |
+| Offshore Technology | 0 | 15.5 | 0 | recent_publisher_activity |
+| Oil & Gas 360 | 0 | 28.2 | 0 | recent_publisher_activity |
+| Renewable Energy World | 0 | 26.9 | 0 | recent_publisher_activity |
+| Utility Dive News | 0 | 11.8 | 0 | recent_publisher_activity |
+| World Nuclear News | 0 | 34.6 | 0 | recent_publisher_activity |
+| Energy Connects | 1 | 14.3 | 0 | recent_publisher_activity |
+| Power Technology | 1 | 17.5 | 0 | recent_publisher_activity |
+| gCaptain Maritime | 1 | 13.4 | 0 | recent_publisher_activity |
+| OilPrice.com News | 3 | 6.7 | 0 | recent_publisher_activity |
+| pv magazine Global | 8 | 12.5 | 0 | recent_publisher_activity |
 
 ## Interpretation
 

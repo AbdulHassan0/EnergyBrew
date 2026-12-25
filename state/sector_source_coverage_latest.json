@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T21:20:52.366697+00:00",
+  "generated_utc": "2026-12-25T02:39:12.137875+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-24T18:20:19+00:00",
+      "newest_publisher_item_utc": "2026-12-25T01:08:23+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 18,
-      "eligible_editorial_feed_entries_48h": 9,
+      "feed_links_48h": 15,
+      "eligible_editorial_feed_entries_48h": 7,
       "error": null
     },
     "Oil & Gas 360": {
@@ -115,8 +115,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-23T22:30:16+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 9,
-      "eligible_editorial_feed_entries_48h": 8,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 7,
       "error": null
     },
     "World Nuclear News": {
@@ -142,8 +142,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T13:14:33+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 6,
+      "feed_links_48h": 8,
+      "eligible_editorial_feed_entries_48h": 5,
       "error": null
     },
     "Baird Maritime": {
@@ -158,27 +158,19 @@
   },
   "beat_health": {
     "Natural Gas": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
-      "observed_sources": [
-        "OilPrice.com News"
-      ],
-      "independent_editorial_publisher_count": 1,
-      "independent_editorial_publishers": [
-        "OilPrice.com News"
-      ],
-      "independent_editorial_domain_count": 1,
-      "independent_editorial_domains": [
-        "oilprice.com"
-      ],
-      "distinct_editorial_events_24h": 1,
+      "status": "no_recent_qualified_direct_story",
+      "publisher_dated_leads_24h": 0,
+      "observed_source_count": 0,
+      "observed_sources": [],
+      "independent_editorial_publisher_count": 0,
+      "independent_editorial_publishers": [],
+      "independent_editorial_domain_count": 0,
+      "independent_editorial_domains": [],
+      "distinct_editorial_events_24h": 0,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [
-        "oilprice.com"
-      ],
+      "distinct_domains": [],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "EIA Today in Energy",
@@ -190,56 +182,33 @@
         "EIA Today in Energy",
         "Energy Connects",
         "Offshore Technology",
-        "Oil & Gas 360"
+        "Oil & Gas 360",
+        "OilPrice.com News"
       ],
-      "candidate_links": [
-        {
-          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-24T01:00:00+00:00",
-          "category": "Natural Gas",
-          "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        }
-      ],
+      "candidate_links": [],
       "coverage_proven": false
     },
     "LNG": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
-      "observed_source_count": 4,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
       "observed_sources": [
-        "Baird Maritime",
-        "Oil & Gas 360",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_publisher_count": 4,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "Baird Maritime",
-        "Oil & Gas 360",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "independent_editorial_domain_count": 4,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "bairdmaritime.com",
-        "gcaptain.com",
-        "oilandgas360.com",
-        "oilprice.com"
+        "gcaptain.com"
       ],
-      "distinct_editorial_events_24h": 4,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "gcaptain.com",
-        "oilprice.com",
-        "www.bairdmaritime.com",
-        "www.oilandgas360.com"
+        "gcaptain.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -250,8 +219,11 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
+        "Baird Maritime",
         "Energy Connects",
-        "Offshore Technology"
+        "Offshore Technology",
+        "Oil & Gas 360",
+        "OilPrice.com News"
       ],
       "candidate_links": [
         {
@@ -264,78 +236,37 @@
           "original_collector_observation_utc": "2026-12-24T21:20:52.366697+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Woodside ships first Scarborough LNG cargo to Japan",
-          "url": "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-24T01:59:44+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
-          "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-23T23:00:00+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Asia-Europe LNG competition to keep market tight despite 2027 supply gains",
-          "url": "https://www.oilandgas360.com/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-23T22:30:16+00:00",
-          "category": "LNG",
-          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 13,
-      "observed_source_count": 5,
+      "publisher_dated_leads_24h": 10,
+      "observed_source_count": 3,
       "observed_sources": [
-        "CleanTechnica",
-        "Energy Connects",
         "OilPrice.com News",
         "Power Technology",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 4,
+      "independent_editorial_publisher_count": 3,
       "independent_editorial_publishers": [
-        "CleanTechnica",
         "OilPrice.com News",
         "Power Technology",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 4,
+      "independent_editorial_domain_count": 3,
       "independent_editorial_domains": [
-        "cleantechnica.com",
         "oilprice.com",
         "power-technology.com",
         "pv-magazine.com"
       ],
-      "distinct_editorial_events_24h": 12,
+      "distinct_editorial_events_24h": 10,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
-        "cleantechnica.com",
         "oilprice.com",
-        "www.energyconnects.com",
         "www.power-technology.com",
         "www.pv-magazine.com"
       ],
@@ -352,6 +283,8 @@
       ],
       "missing_target_sources": [
         "Carbon Brief",
+        "CleanTechnica",
+        "Energy Connects",
         "Renewable Energy World",
         "Utility Dive News",
         "World Nuclear News"
@@ -472,32 +405,28 @@
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 3,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 2,
       "observed_sources": [
-        "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "oilandgas360.com",
         "oilprice.com",
         "power-technology.com"
       ],
-      "distinct_editorial_events_24h": 3,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "oilprice.com",
-        "www.oilandgas360.com",
         "www.power-technology.com"
       ],
       "configured_daily_source_targets": [
@@ -514,6 +443,7 @@
         "EIA Today in Energy",
         "Energy Connects",
         "Offshore Technology",
+        "Oil & Gas 360",
         "gCaptain Maritime"
       ],
       "candidate_links": [
@@ -536,17 +466,6 @@
           "published_utc": "2026-12-24T06:45:14+00:00",
           "category": "Oil & Energy",
           "original_collector_observation_utc": "2026-12-24T11:40:58.771346+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions",
-          "url": "https://www.oilandgas360.com/goldman-sachs-says-middle-east-oil-exports-withstand-hormuz-disruptions",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-23T21:30:20+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-24T02:44:29.502647+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -675,12 +594,13 @@
     }
   },
   "beat_gaps": {
-    "Natural Gas": "single_publisher_dependency",
+    "Natural Gas": "no_recent_qualified_direct_story",
+    "LNG": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 280,
+    "not_eligible_timestamped_editorial": 268,
     "outside_pubdate_window": 229
   },
   "independently_verified_source_facts": 0,

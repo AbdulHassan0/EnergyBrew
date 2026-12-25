@@ -1,16 +1,16 @@
 # EnergyBrew six-field source diversity audit
 
-As of 2026-12-24T21:20:52.366697+00:00 (UTC). Research only; no editorial approval.
+As of 2026-12-25T02:39:12.137875+00:00 (UTC). Research only; no editorial approval.
 **insufficient_for_six_field_daily_brief**
 
 Daily feeds: 14; reference-only: 13; parked rate-limited: 1
 
 | Beat | Qualified links/24h | Original sources | Independent editorial publishers | Distinct editorial events | Possible reposts | Gate |
 |---|---:|---:|---:|---:|---:|---|
-| Natural Gas | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
-| LNG | 4 | 4 | 4 | 4 | 0 | publisher_diverse_research_only |
-| Power & Electricity | 13 | 5 | 4 | 12 | 0 | publisher_diverse_research_only |
-| Oil & Energy | 3 | 3 | 3 | 3 | 0 | publisher_diverse_research_only |
+| Natural Gas | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
+| LNG | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
+| Power & Electricity | 10 | 3 | 3 | 10 | 0 | publisher_diverse_research_only |
+| Oil & Energy | 2 | 2 | 2 | 2 | 0 | publisher_diverse_research_only |
 | Infrastructure & Investment | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
 | Geopolitics | 3 | 2 | 1 | 2 | 0 | single_publisher_dependency |
 
@@ -30,9 +30,9 @@ A sector with zero qualifying links is an OBSERVED GAP, not proof that no major 
 | Power Technology | True | 2 | 2026-12-24T09:12:19+00:00 |
 | pv magazine Global | True | 9 | 2026-12-24T14:09:41+00:00 |
 | Carbon Brief | True | 0 | 2026-12-18T12:10:52+00:00 |
-| CleanTechnica | True | 9 | 2026-12-24T18:20:19+00:00 |
-| Oil & Gas 360 | True | 8 | 2026-12-23T22:30:16+00:00 |
+| CleanTechnica | True | 7 | 2026-12-25T01:08:23+00:00 |
+| Oil & Gas 360 | True | 7 | 2026-12-23T22:30:16+00:00 |
 | World Nuclear News | True | 3 | 2026-12-23T16:05:56+00:00 |
 | Energy Connects | True | 4 | 2026-12-24T12:21:35+00:00 |
-| gCaptain Maritime | True | 6 | 2026-12-24T13:14:33+00:00 |
+| gCaptain Maritime | True | 5 | 2026-12-24T13:14:33+00:00 |
 | Baird Maritime | True | 0 | unavailable |
