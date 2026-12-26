@@ -1,6 +1,6 @@
 # EnergyBrew six-field source diversity audit
 
-As of 2026-12-26T02:25:03.616781+00:00 (UTC). Research only; no editorial approval.
+As of 2026-12-26T11:04:48.400242+00:00 (UTC). Research only; no editorial approval.
 **insufficient_for_six_field_daily_brief**
 
 Daily feeds: 14; reference-only: 13; parked rate-limited: 1
@@ -27,12 +27,12 @@ A sector with zero qualifying links is an OBSERVED GAP, not proof that no major 
 | Utility Dive News | True | 0 | 2026-12-24T14:52:44+00:00 |
 | Renewable Energy World | True | 0 | 2026-12-23T23:42:46+00:00 |
 | Offshore Technology | True | 1 | 2026-12-24T12:22:51+00:00 |
-| Power Technology | True | 1 | 2026-12-24T09:12:19+00:00 |
-| pv magazine Global | True | 8 | 2026-12-25T08:30:00+00:00 |
+| Power Technology | True | 0 | 2026-12-24T09:12:19+00:00 |
+| pv magazine Global | True | 1 | 2026-12-25T08:30:00+00:00 |
 | Carbon Brief | True | 0 | 2026-12-18T12:10:52+00:00 |
-| CleanTechnica | True | 2 | 2026-12-26T02:13:17+00:00 |
+| CleanTechnica | True | 1 | 2026-12-26T03:46:00+00:00 |
 | Oil & Gas 360 | True | 0 | 2026-12-23T22:30:16+00:00 |
 | World Nuclear News | True | 0 | 2026-12-23T16:05:56+00:00 |
-| Energy Connects | True | 3 | 2026-12-25T12:00:27+00:00 |
+| Energy Connects | True | 2 | 2026-12-25T12:00:27+00:00 |
 | gCaptain Maritime | True | 1 | 2026-12-24T13:14:33+00:00 |
 | Baird Maritime | True | 0 | unavailable |

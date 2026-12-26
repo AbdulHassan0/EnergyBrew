@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T02:25:03.616781+00:00",
+  "generated_utc": "2026-12-26T11:04:48.400242+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -70,7 +70,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T12:22:51+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 3,
+      "feed_links_48h": 2,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -78,9 +78,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T09:12:19+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "pv magazine Global": {
@@ -88,8 +88,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-25T08:30:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 10,
-      "eligible_editorial_feed_entries_48h": 8,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Carbon Brief": {
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-26T02:13:17+00:00",
+      "newest_publisher_item_utc": "2026-12-26T03:46:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 8,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 7,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Oil & Gas 360": {
@@ -134,7 +134,7 @@
       "newest_publisher_item_utc": "2026-12-25T12:00:27+00:00",
       "published_within_48h": true,
       "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 3,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "gCaptain Maritime": {
@@ -419,8 +419,8 @@
     "Geopolitics": "no_recent_qualified_direct_story"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 210,
-    "outside_pubdate_window": 196
+    "not_eligible_timestamped_editorial": 208,
+    "outside_pubdate_window": 189
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
