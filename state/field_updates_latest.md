@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 2b9bd2b27f81885f981dd12f5c4285c6d81097ff
+News snapshot: f37c2503befbabd27905560d8ae36b6e6d0435d4
 
 ## Natural Gas
 
@@ -13,7 +13,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Power & Electricity
 
-- [Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause](https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause) — Energy Connects; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## Oil & Energy
 
