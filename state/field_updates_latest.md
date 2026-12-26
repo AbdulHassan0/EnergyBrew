@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 2fe978570c80327cc30bae75370b6d3878061939
+News snapshot: d4d077565894c6e36a12351dc71b762472ab3728
 
 ## Natural Gas
 
@@ -25,6 +25,6 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
-- [Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions](https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.

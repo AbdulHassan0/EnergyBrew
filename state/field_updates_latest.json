@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-25T21:56:31.299656+00:00",
-  "snapshot_sha": "2fe978570c80327cc30bae75370b6d3878061939",
+  "generated_utc": "2026-12-26T02:25:52.091931+00:00",
+  "snapshot_sha": "d4d077565894c6e36a12351dc71b762472ab3728",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
@@ -20,32 +20,12 @@
       "first_collector_observed_utc": "2026-12-25T11:38:19.937997+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 52,
+      "priority_score": 49,
       "sector_signals": [
         "material_capacity",
         "sector_priority_3"
       ],
       "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-      "category": "Geopolitics",
-      "original_primary_sector": "Geopolitics",
-      "source": "OilPrice.com News",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "oilprice.com",
-      "observed_time_utc": "2026-12-24T16:00:00+00:00",
-      "first_collector_observed_utc": "2026-12-24T21:20:52.366697+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 92,
-      "sector_signals": [],
-      "agent": "geopolitics",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
@@ -68,7 +48,7 @@
         "first_collector_observed_utc": "2026-12-25T11:38:19.937997+00:00",
         "time_basis": "specialist_publisher_rss_timestamp",
         "publisher_time_verified": true,
-        "priority_score": 52,
+        "priority_score": 49,
         "sector_signals": [
           "material_capacity",
           "sector_priority_3"
@@ -80,28 +60,7 @@
     ],
     "Oil & Energy": [],
     "Infrastructure & Investment": [],
-    "Geopolitics": [
-      {
-        "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-        "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-        "category": "Geopolitics",
-        "original_primary_sector": "Geopolitics",
-        "source": "OilPrice.com News",
-        "source_class": "specialist_publisher",
-        "aggregator_publisher_hint_unverified": null,
-        "origin": "official_rss",
-        "domain": "oilprice.com",
-        "observed_time_utc": "2026-12-24T16:00:00+00:00",
-        "first_collector_observed_utc": "2026-12-24T21:20:52.366697+00:00",
-        "time_basis": "specialist_publisher_rss_timestamp",
-        "publisher_time_verified": true,
-        "priority_score": 92,
-        "sector_signals": [],
-        "agent": "geopolitics",
-        "source_facts_verified": false,
-        "editorial_status": "unapproved_research_lead"
-      }
-    ]
+    "Geopolitics": []
   },
   "per_category_counts": {
     "Natural Gas": 0,
@@ -109,7 +68,7 @@
     "Power & Electricity": 1,
     "Oil & Energy": 0,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 1
+    "Geopolitics": 0
   },
   "agent_activity": {
     "Natural Gas": {
@@ -165,12 +124,15 @@
       ]
     },
     "Geopolitics": {
-      "publisher_dated": 1,
+      "publisher_dated": 0,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": []
+      "gaps": [
+        "no_qualifying_publisher_dated_story",
+        "direct_source_coverage_incomplete"
+      ]
     }
   },
   "summary_count": 0,
@@ -178,14 +140,14 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "www.energyconnects.com": 1,
-    "oilprice.com": 1
+    "www.energyconnects.com": 1
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
     "LNG",
     "Oil & Energy",
-    "Infrastructure & Investment"
+    "Infrastructure & Investment",
+    "Geopolitics"
   ]
 }
