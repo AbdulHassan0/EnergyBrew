@@ -1,6 +1,6 @@
 # EnergyBrew — targeted missing-source research
 
-2026-12-26T02:56:39.597198+00:00 UTC
+2026-12-26T11:37:41.518467+00:00 UTC
 Names below are **unverified Google publisher hints**, not licensed direct feeds.
 Google headlines already matching original direct RSS events are removed from opportunity counts.
 Nothing here fills a direct publisher coverage gap by itself.
@@ -9,109 +9,108 @@ Nothing here fills a direct publisher coverage gap by itself.
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| NewsBreak: Local News & Alerts | 7 | not_assessed |
-| EnergyNow.com | 6 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
 | energynews.pro | 5 | not_assessed |
-| ინტერპრესნიუსი | 2 | not_assessed |
-| Anadolu Ajansı | 1 | not_assessed |
-| Apa.az | 1 | not_assessed |
+| NewsBreak: Local News & Alerts | 5 | not_assessed |
+| Anadolu Ajansı | 3 | not_assessed |
 | Bend Bulletin | 1 | not_assessed |
-| Construction World | 1 | not_assessed |
-| Dosya Haber | 1 | not_assessed |
-| Eleven Media Group Co., Ltd | 1 | not_assessed |
-| frontnews.ge | 1 | not_assessed |
-| Gas Compression Magazine | 1 | not_assessed |
-| Georgia Today | 1 | not_assessed |
-| Hromadske | 1 | not_assessed |
-| KSLA | 1 | not_assessed |
+| Britannica | 1 | not_assessed |
+| Kashmir Despatch | 1 | not_assessed |
+| kashmirdespatch.com | 1 | not_assessed |
+| LEADERSHIP Newspapers | 1 | not_assessed |
+| MaxPreps | 1 | not_assessed |
+| News On AIR | 1 | not_assessed |
+| Report.az | 1 | not_assessed |
+| SOVA | 1 | not_assessed |
+| Startup Fortune | 1 | not_assessed |
+| The Libya Observer | 1 | not_assessed |
+| thekabultribune.com | 1 | not_assessed |
 
 ## LNG
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow.com | 6 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
 | energynews.pro | 3 | not_assessed |
-| Oil & Gas Middle East | 2 | not_assessed |
 | The Peninsula Qatar | 2 | not_assessed |
-| Bol News | 1 | not_assessed |
-| Daily Beirut | 1 | not_assessed |
-| IntelliNews | 1 | not_assessed |
-| LNG Prime | 1 | Blocked for direct automated collection pending permission |
+| 24NewsHD | 1 | not_assessed |
+| Africa News Agency | 1 | not_assessed |
+| EnergyNow.com | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
+| JPT Homepage | 1 | not_assessed |
+| Minute Mirror | 1 | not_assessed |
 | Nikkei Asia | 1 | not_assessed |
 | Offshore Engineer Magazine | 1 | not_assessed |
-| Rigzone | 1 | not_assessed |
-| Simply Wall St | 1 | not_assessed |
+| samaa tv | 1 | not_assessed |
+| Startup Fortune | 1 | not_assessed |
 | TechnoSports Media Group | 1 | not_assessed |
-| The Voice of Africa | 1 | not_assessed |
+| ThePrint | 1 | not_assessed |
 | Urban Acres | 1 | not_assessed |
+| Yahoo Finance | 1 | not_assessed |
 
 ## Power & Electricity
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| oEnergetice.cz | 3 | not_assessed |
-| Anadolu Ajansı | 2 | not_assessed |
-| DD News | 2 | not_assessed |
+| Daily Times Of Bangladesh | 2 | not_assessed |
 | NewzTodays | 2 | not_assessed |
-| 90.5 WESA | 1 | not_assessed |
-| Al Jazeera | 1 | not_assessed |
-| ANTARA News | 1 | not_assessed |
+| oEnergetice.cz | 2 | not_assessed |
+| African Manager | 1 | not_assessed |
+| Anadolu Ajansı | 1 | not_assessed |
 | AzerNews | 1 | not_assessed |
 | Balkan Green Energy News | 1 | not_assessed |
-| Bugün Kıbrıs | 1 | not_assessed |
 | cnhinews.com | 1 | not_assessed |
 | Construction Review | 1 | not_assessed |
-| Daily Times Of Bangladesh | 1 | not_assessed |
 | Decode Civils | 1 | not_assessed |
-| Devdiscourse | 1 | not_assessed |
+| El Cronista | 1 | not_assessed |
+| Energy News Network | 1 | not_assessed |
+| IDNFinancials | 1 | not_assessed |
+| Jagonews24 | 1 | not_assessed |
+| Manila Bulletin | 1 | not_assessed |
 
 ## Oil & Energy
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| EnergyNow.com | 4 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
 | Oil & Gas Middle East | 2 | not_assessed |
-| Big News Network.com | 1 | not_assessed |
 | Caspian Post | 1 | not_assessed |
 | CitiNewsroom.com | 1 | not_assessed |
 | Crux Investor | 1 | not_assessed |
 | Daily Excelsior | 1 | not_assessed |
-| energynews.pro | 1 | not_assessed |
-| ET Auto | 1 | not_assessed |
+| ET Manufacturing | 1 | not_assessed |
 | Global Banking & Finance Review | 1 | not_assessed |
-| Kun.uz | 1 | not_assessed |
-| Moneycontrol.com | 1 | not_assessed |
+| https://thefact.ng/ | 1 | not_assessed |
+| Indian Masterminds | 1 | not_assessed |
+| Minute Mirror | 1 | not_assessed |
 | MyJoyOnline | 1 | not_assessed |
-| PSU India | 1 | not_assessed |
-| Report.az | 1 | not_assessed |
+| NewsGhana | 1 | not_assessed |
+| The Express Tribune | 1 | not_assessed |
+| The News International | 1 | not_assessed |
+| Vietnam.vn | 1 | not_assessed |
 
 ## Infrastructure & Investment
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| Deccan Herald | 1 | not_assessed |
-| EnergyNow.com | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
-| ET EnergyWorld | 1 | not_assessed |
-| Offshore Energy | 1 | not_assessed |
+| Arise News | 1 | not_assessed |
+| Castanet Kamloops | 1 | not_assessed |
+| CGTN | 1 | not_assessed |
+| Indian Masterminds | 1 | not_assessed |
+| JPT Homepage | 1 | not_assessed |
 | Offshore Engineer Magazine | 1 | not_assessed |
-| Solarbytes | 1 | not_assessed |
+| PropNewsTime | 1 | not_assessed |
 | Thailand Business News | 1 | not_assessed |
-| The Voice of Africa | 1 | not_assessed |
 
 ## Geopolitics
 
 | Unverified publisher hint | Relevant indexed event leads/24h | Permission/feed status |
 |---|---:|---|
-| DD News | 3 | not_assessed |
-| Bangladesh Sangbad Sangstha (BSS) | 1 | not_assessed |
-| Daily Mirror - Sri Lanka | 1 | not_assessed |
+| BBC | 1 | not_assessed |
+| EnergyNow.com | 1 | Google index hints frequently point to EnergyNow-branded news/press releases; independent original newsroom re |
 | Free Malaysia Today | 1 | not_assessed |
-| Global Times | 1 | not_assessed |
+| GK Today | 1 | not_assessed |
+| Indian Masterminds | 1 | not_assessed |
 | Manila Bulletin | 1 | not_assessed |
 | MY.UA | 1 | not_assessed |
-| NewzTodays | 1 | not_assessed |
+| Press Information Bureau | 1 | not_assessed |
 | SolarQuarter | 1 | not_assessed |
-| The Nation Newspaper | 1 | not_assessed |
 | The New Voice of Ukraine | 1 | not_assessed |
 | Vietnam.vn | 1 | not_assessed |
 
