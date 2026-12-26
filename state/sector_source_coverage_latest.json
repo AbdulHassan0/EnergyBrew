@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T11:04:48.400242+00:00",
+  "generated_utc": "2026-12-26T20:11:42.446467+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,18 +41,18 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-25T22:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-26T20:00:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Utility Dive News": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T14:52:44+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -69,9 +69,9 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T12:22:51+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Power Technology": {
@@ -88,8 +88,8 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-25T08:30:00+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 1,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Carbon Brief": {
@@ -104,9 +104,9 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-26T03:46:00+00:00",
+      "newest_publisher_item_utc": "2026-12-26T19:20:01+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 7,
+      "feed_links_48h": 6,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -131,19 +131,19 @@
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-25T12:00:27+00:00",
+      "newest_publisher_item_utc": "2026-12-26T13:49:43+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 4,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-24T13:14:33+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "Baird Maritime": {
@@ -189,19 +189,25 @@
       "coverage_proven": false
     },
     "LNG": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
+      "status": "agency_only_no_independent_journalism",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "Energy Connects"
+      ],
       "independent_editorial_publisher_count": 0,
       "independent_editorial_publishers": [],
       "independent_editorial_domain_count": 0,
       "independent_editorial_domains": [],
       "distinct_editorial_events_24h": 0,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
-      "distinct_domains": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
+      "distinct_domains": [
+        "www.energyconnects.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
@@ -212,36 +218,51 @@
       ],
       "missing_target_sources": [
         "Baird Maritime",
-        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-26T13:49:43+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-26T20:11:42.446467+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     },
     "Power & Electricity": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
+      "status": "publisher_diverse_research_only",
+      "publisher_dated_leads_24h": 2,
+      "observed_source_count": 2,
       "observed_sources": [
-        "CleanTechnica"
+        "CleanTechnica",
+        "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "CleanTechnica"
+        "CleanTechnica",
+        "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 1,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "cleantechnica.com"
+        "cleantechnica.com",
+        "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 1,
+      "distinct_editorial_events_24h": 2,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "cleantechnica.com"
+        "cleantechnica.com",
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "Utility Dive News",
@@ -257,7 +278,6 @@
       "missing_target_sources": [
         "Carbon Brief",
         "Energy Connects",
-        "OilPrice.com News",
         "Power Technology",
         "Renewable Energy World",
         "Utility Dive News",
@@ -265,6 +285,17 @@
         "pv magazine Global"
       ],
       "candidate_links": [
+        {
+          "title": "The Hidden Cost of the World’s Nuclear Revival",
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-26T20:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-26T20:11:42.446467+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
           "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight",
@@ -280,27 +311,19 @@
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "single_publisher_dependency",
-      "publisher_dated_leads_24h": 1,
-      "observed_source_count": 1,
-      "observed_sources": [
-        "OilPrice.com News"
-      ],
-      "independent_editorial_publisher_count": 1,
-      "independent_editorial_publishers": [
-        "OilPrice.com News"
-      ],
-      "independent_editorial_domain_count": 1,
-      "independent_editorial_domains": [
-        "oilprice.com"
-      ],
-      "distinct_editorial_events_24h": 1,
+      "status": "no_recent_qualified_direct_story",
+      "publisher_dated_leads_24h": 0,
+      "observed_source_count": 0,
+      "observed_sources": [],
+      "independent_editorial_publisher_count": 0,
+      "independent_editorial_publishers": [],
+      "independent_editorial_domain_count": 0,
+      "independent_editorial_domains": [],
+      "distinct_editorial_events_24h": 0,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [
-        "oilprice.com"
-      ],
+      "distinct_domains": [],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "EIA Today in Energy",
@@ -316,21 +339,10 @@
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
+        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [
-        {
-          "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-          "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-25T20:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-25T21:22:17.555591+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        }
-      ],
+      "candidate_links": [],
       "coverage_proven": false
     },
     "Infrastructure & Investment": {
@@ -375,19 +387,25 @@
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
+      "status": "agency_only_no_independent_journalism",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "Energy Connects"
+      ],
       "independent_editorial_publisher_count": 0,
       "independent_editorial_publishers": [],
       "independent_editorial_domain_count": 0,
       "independent_editorial_domains": [],
       "distinct_editorial_events_24h": 0,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 0,
-      "official_primary_sources": [],
-      "distinct_domains": [],
+      "official_primary_source_count": 1,
+      "official_primary_sources": [
+        "Energy Connects"
+      ],
+      "distinct_domains": [
+        "www.energyconnects.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
@@ -400,27 +418,37 @@
       "missing_target_sources": [
         "Baird Maritime",
         "Carbon Brief",
-        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+          "source": "Energy Connects",
+          "domain": "www.energyconnects.com",
+          "published_utc": "2026-12-26T13:49:43+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2026-12-26T20:11:42.446467+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     }
   },
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
-    "LNG": "no_recent_qualified_direct_story",
-    "Power & Electricity": "single_publisher_dependency",
-    "Oil & Energy": "single_publisher_dependency",
+    "LNG": "agency_only_no_independent_journalism",
+    "Oil & Energy": "no_recent_qualified_direct_story",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
-    "Geopolitics": "no_recent_qualified_direct_story"
+    "Geopolitics": "agency_only_no_independent_journalism"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 208,
-    "outside_pubdate_window": 189
+    "not_eligible_timestamped_editorial": 204,
+    "outside_pubdate_window": 188
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,

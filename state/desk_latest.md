@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-26T11:05:33.133942+00:00
-Distinct relevant URLs in retained data: **1730**
+Generated (UTC): 2026-12-26T20:12:03.461731+00:00
+Distinct relevant URLs in retained data: **1731**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **2**
+Specialist-publisher timestamped links within 24h: **3**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **2**
 Discovery publisher dates verified: **0**
@@ -15,7 +15,7 @@ Discovery publisher dates verified: **0**
 
 Publisher-dated priority leads: **0** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
-Company-claim leads kept separate: **1**.
+Company-claim leads kept separate: **0**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
@@ -51,13 +51,13 @@ The research questions identify facts to check in the original source.
 ## Discovery-only leads requiring verification
 
 1. [Qatar turns to US gas as Iran conflict disrupts LNG exports](https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports) — Geopolitics | INDEX TIME ONLY
-2. [Houthis say airstrikes targeted 2 Red Sea ports in Yemen](https://article.wn.com/view/2026/12/26/Houthis_say_airstrikes_targeted_2_Red_Sea_ports_in_Yemen) — Geopolitics | INDEX TIME ONLY
-3. [Libya resumes oil flows to largest refinery](http://www.bignewsnetwork.com/news/279524593/libya-resumes-oil-flows-to-largest-refinery) — Oil & Energy | INDEX TIME ONLY
-4. [NTPC Renewable Energy Ltd commissions second part capacity of 6 . 3 MW Jamjodhpur Wind Energy Project](https://www.equitybulls.com/news/381249/ntpc-renewable-energy-ltd-commissions-second-part-capacity) — Power & Electricity | INDEX TIME ONLY
-5. [Kazakhstan boosts oil exports to Egypt nearly 6-fold](https://www.trend.az/casia/kazakhstan/4261767.html) — Oil & Energy | INDEX TIME ONLY
-6. [Essex Fire and planners agree condition for battery storage / Braintree and Witham Times](https://www.braintreeandwithamtimes.co.uk/news/26844288.essex-fire-planners-agree-condition-battery-storage) — Power & Electricity | INDEX TIME ONLY
+2. [Two ships catch fire after projectile strikes in Strait of Hormuz](https://canadianinquirer.net/2026/12/21/two-ships-catch-fire-after-projectile-strikes-in-strait-of-hormuz) — Geopolitics | INDEX TIME ONLY
+3. [Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project](https://www.worldoil.com/news/2026/11/26/ibom-lng-hires-afreximbank-to-help-raise-1-5-billion-for-nigeria-lng-project) — LNG | INDEX TIME ONLY
+4. [Pakistan invites bids for fresh LNG cargo by Dec 28](https://www.samaa.tv/2087362916-pakistan-invites-bids-for-fresh-lng-cargo-by-dec-28) — LNG | INDEX TIME ONLY
+5. [Oil prices rise, markets narrow odds for Fed hike](https://www.digbycourier.ca/oil-prices-rise-markets-narrow-odds-for-fed-hike) — Oil & Energy | INDEX TIME ONLY
+6. [Proteste contro Data Center e Bess nel Bresciano: il bilancio dell’affollata assemblea pubblica chiamata dalla Loggia a Fornaci](https://www.infoaut.org/crisi-climatica/proteste-contro-data-center-e-bess-nel-bresciano-il-bilancio-dellaffollata-assemblea-pubblica-chiamata-dalla-loggia-a-fornaci) — Power & Electricity | INDEX TIME ONLY
 
-Issuer announcements held for separate review: **1**.
+Issuer announcements held for separate review: **0**.
 Date-only regulatory leads held for separate review: **0**.
 
 ## Official statistical product updates (NOT market news)
@@ -66,10 +66,11 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**459** source-linked leads withheld from the public research shortlist.
+**474** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=290, low_commercial_impact=28, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=141
+Hold reasons: energy_market_exposure_inferred=304, low_commercial_impact=26, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=143
 
+- [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Iran's Oil Blockade Could Reignite the War, DBS Warns](https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html) — Geopolitics | speculative_geopolitical_headline
 - [European Gas Drops as US Rules Out Immediate Strike on Iran](https://www.energyconnects.com/news/utilities/2026/december/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran) — Geopolitics | energy_market_exposure_inferred
 - [VIDEO / US aircraft disables bulk carrier in Gulf of Oman over Iran blockade breach](https://www.bairdmaritime.com/security/incidents/acts-of-war/us-disables-ken-g-iran) — Geopolitics | energy_market_exposure_inferred
@@ -80,20 +81,19 @@ Hold reasons: energy_market_exposure_inferred=290, low_commercial_impact=28, pro
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.heraldseries.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire](https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256) — Geopolitics | energy_market_exposure_inferred
-- [Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire](https://mobile.naharnet.com/stories/en/324635-russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.eastlondonadvertiser.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.dunfermlinepress.com/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russia-Ukraine war: Explosions heard in Kyiv after Christmas ceasefire ends_ peace talks deadlocked](https://article.wn.com/view/2026/12/26/RussiaUkraine_war_Explosions_heard_in_Kyiv_after_Christmas_c) — Geopolitics | energy_market_exposure_inferred
-- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / WHP 580](https://whp580.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.london-now.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.clactonandfrintongazette.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.hexham-courant.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles and drones pummel Ukraine as Christmas truce ends](https://www.wjcl.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles and drones pummel Ukraine as Christmas truce ends](https://www.wesh.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles and drones pummel Ukraine as Christmas truce ends](https://www.gulfcoastnewsnow.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279) — Geopolitics | energy_market_exposure_inferred
-- [Why Israel postponed its strike on Iran](https://www.jns.org/opinion/amit-segal/why-israel-postponed-its-strike-on-iran) — Geopolitics | energy_market_exposure_inferred
+- [Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires](https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine…Russia War… Morning…Day Number 1,768…Merry Christmas?…Let the Civilian Bombing Resume…](https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume) — Geopolitics | energy_market_exposure_inferred
+- [Russia launches deadly missile attack on Ukraine hours after Christmas ceasefire ends](https://www.oann.com/newsroom/russia-launches-deadly-missile-attack-on-ukraine-hours-after-christmas-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
+- [Russia resumes attacks on Ukraine hours after Christmas ceasefire expires](https://canadianinquirer.net/2026/12/26/russia-resumes-attacks-on-ukraine-hours-after-christmas-ceasefire-expires) — Geopolitics | energy_market_exposure_inferred
+- [Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched](https://article.wn.com/view/2026/12/26/iran_threatens_to_turn_us_8217s_ai_infrastructure_8216into_a) — Geopolitics | energy_market_exposure_inferred
+- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.bordertelegraph.com/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
+- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / The Patriot KEIB AM 1150](https://patriotla.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
+- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / NewsRadio 560 WHYN](https://whyn.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
+- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.bromsgroveadvertiser.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
+- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.ledburyreporter.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
+- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.ealingtimes.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
+- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / NewsRadio 1000 KTOK](https://ktok.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
+- [Taiwan to remove Chinese drones and components from government supply chains by 2028](http://www.chinanationalnews.com/news/279526049/taiwan-to-remove-chinese-drones-and-components-from-government-supply-chains-by-2028) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
