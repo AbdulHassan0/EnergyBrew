@@ -16,8 +16,8 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "a055d8ca9c6a79c98c1aeb9cd953254d4b1c2a98",
-  "generated_utc": "2026-12-26T02:38:44.464029+00:00",
+  "snapshot_sha": "2b9bd2b27f81885f981dd12f5c4285c6d81097ff",
+  "generated_utc": "2026-12-26T02:57:00.831408+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -57,29 +57,6 @@
       "domain": "news.google.com",
       "observed_time_utc": "2026-12-25T09:23:58+00:00",
       "first_collector_observed_utc": "2026-12-25T12:06:49.027672+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 81,
-      "sector_signals": [
-        "commodity_price",
-        "sector_priority_2"
-      ],
-      "agent": "natural_gas",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "Natural gas prices to rise, minimum tariff set at 65 tetri per cubic meter",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmtMZlpIMnlGQjIzU05fX1RNLXV1V0lBNmtoY0NhbkFZblZNUzRiQUxXOTY0aUVsVXpGRUlpZTJSQkYweTVsajh1bW96bHpRQTJIblJZUU8xVWNnWW5ydlZOcGxMNTBrbGQxOXY4VHUwU2VoOGl6YzlCYi1tMkdFMDRQR1FfaGRGS2luWVVDSFZoMDJ3VHg4a3JPNkhsTW8?oc=5",
-      "category": "Natural Gas",
-      "original_primary_sector": "Natural Gas",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Georgia Today",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-25T08:55:55+00:00",
-      "first_collector_observed_utc": "2026-12-25T21:55:50.048731+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
       "priority_score": 81,
@@ -136,6 +113,29 @@
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Natural gas prices to rise, minimum tariff set at 65 tetri per cubic meter",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmtMZlpIMnlGQjIzU05fX1RNLXV1V0lBNmtoY0NhbkFZblZNUzRiQUxXOTY0aUVsVXpGRUlpZTJSQkYweTVsajh1bW96bHpRQTJIblJZUU8xVWNnWW5ydlZOcGxMNTBrbGQxOXY4VHUwU2VoOGl6YzlCYi1tMkdFMDRQR1FfaGRGS2luWVVDSFZoMDJ3VHg4a3JPNkhsTW8?oc=5",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Georgia Today",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-25T08:55:55+00:00",
+      "first_collector_observed_utc": "2026-12-25T21:55:50.048731+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 78,
+      "sector_signals": [
+        "commodity_price",
+        "sector_priority_2"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -145,41 +145,41 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-25T22:00:00+00:00",
-      "publication_age_hours": 4.6,
+      "publication_age_hours": 5.0,
       "last_success_utc": "2026-12-26T02:25:03.616781+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "publication_age_hours": 108.6,
+      "publication_age_hours": 109.0,
       "last_success_utc": "2026-12-26T02:25:03.616781+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-24T12:22:51+00:00",
-      "publication_age_hours": 38.3,
+      "publication_age_hours": 38.6,
       "last_success_utc": "2026-12-26T02:25:03.616781+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-23T22:30:16+00:00",
-      "publication_age_hours": 52.1,
+      "publication_age_hours": 52.4,
       "last_success_utc": "2026-12-26T02:25:03.616781+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.5,
       "newest_feed_published_utc": "2026-12-25T12:00:27+00:00",
-      "publication_age_hours": 14.6,
+      "publication_age_hours": 14.9,
       "last_success_utc": "2026-12-26T02:25:03.616781+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -295,13 +295,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2026-12-25T02:39:13.913283+00:00",
       "last_success_utc": "2026-12-01T07:01:46.393806+00:00",
-      "hours_since_success": 595.6,
+      "hours_since_success": 595.9,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-12-21T11:59:00.071108+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 610.9,
+      "hours_since_success": 611.2,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -312,10 +312,10 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-26T09:22:19.537313+00:00",
-  "sector_leads_examined": 243,
+  "sector_leads_examined": 246,
   "excluded_reason_counts": {
-    "outside_research_window": 199,
-    "below_materiality_threshold": 36,
+    "outside_research_window": 190,
+    "below_materiality_threshold": 47,
     "editorial_review_required": 1,
     "insufficient_origin_evidence": 2
   },
