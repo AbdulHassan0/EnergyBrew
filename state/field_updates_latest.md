@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 3e01cbbb8f5f709d343a134bf1d6606ef2891bec
+News snapshot: 87af6a701a1438c9fdc75cec0dcc8ba76a50225a
 
 ## Natural Gas
 
@@ -13,7 +13,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Power & Electricity
 
-- [The Hidden Cost of the World’s Nuclear Revival](https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
 
 ## Oil & Energy
 
