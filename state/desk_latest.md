@@ -2,8 +2,8 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-27T01:41:33.123551+00:00
-Distinct relevant URLs in retained data: **1721**
+Generated (UTC): 2026-12-27T11:15:36.297810+00:00
+Distinct relevant URLs in retained data: **1657**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
 Specialist-publisher timestamped links within 24h: **5**
@@ -36,6 +36,8 @@ The research questions identify facts to check in the original source.
   - Verify: Verify the incident and whether operations or energy flows were actually affected.
 - [LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping](https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping) — incident_reported | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: Verify the incident and whether operations or energy flows were actually affected.
+- [World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid) — operational_recovery_report | headline figures: none | gdelt_gal_rss_provider_time_unverified
+  - Verify: Which asset resumed, at what operating level, and when was service restored?
 - [U.S. crude oil, gasoline and distillate inventories rise, EIA reports](https://www.oilandgas360.com/u-s-crude-oil-gasoline-and-distillate-inventories-rise-eia-reports) — reported_data_change | headline figures: none | specialist_publisher_rss_timestamp
   - Verify: What data release, period, baseline, units and revisions support the change?
 - [U.S. crude oil inventories increase by 0.8 million barrels](https://www.oilandgas360.com/crude-inventories-12-18) — reported_data_change | headline figures: none | specialist_publisher_rss_timestamp
@@ -51,12 +53,12 @@ The research questions identify facts to check in the original source.
 
 ## Discovery-only leads requiring verification
 
-1. [Qatar turns to US gas as Iran conflict disrupts LNG exports](https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports) — Geopolitics | INDEX TIME ONLY
-2. [Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture](https://www.foreignpolicyjournal.com/2026/12/26/cubas-cobalt-reserves-fuel-marjorie-taylor-greenes-theory-that-ai-race-with-china-is-driving-trumps-military-posture) — Geopolitics | INDEX TIME ONLY
+1. [U.S. Relocates Nearly 20 Military Tanker Planes to Florida Within 24 Hours, AFP Analysis Reveals](https://www.cubaheadlines.com/articles/349231) — Geopolitics | INDEX TIME ONLY
+2. [Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns](https://nypost.com/2026/12/26/world-news/iran-may-be-forced-to-draft-budget-without-oil-revenue-as-trump-blockade-bites) — Geopolitics | INDEX TIME ONLY
 3. [Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project](https://www.worldoil.com/news/2026/11/26/ibom-lng-hires-afreximbank-to-help-raise-1-5-billion-for-nigeria-lng-project) — LNG | INDEX TIME ONLY
-4. [LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation](http://www.dallassun.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation) — LNG | INDEX TIME ONLY
-5. [World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid) — Power & Electricity | INDEX TIME ONLY
-6. [Oil prices rise, markets narrow odds for Fed hike](https://www.digbycourier.ca/oil-prices-rise-markets-narrow-odds-for-fed-hike) — Oil & Energy | INDEX TIME ONLY
+4. [World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid) — Power & Electricity | INDEX TIME ONLY
+5. [Oil prices, foreign fund flows and IIP data to steer markets this week](https://www.rediff.com/business/report/oil-prices-foreign-investment-and-iip-data-to-drive-stock-markets-this-week/20261227.htm) — Oil & Energy | INDEX TIME ONLY
+6. [Nigeria's $2.5bn UTM FLNG project reaches final investment decision](https://tradearabia.com:443/News/491714/Nigeria-s-$2.5bn-UTM-FLNG-project-reaches-final-investment-decision) — Infrastructure & Investment | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
@@ -67,9 +69,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**477** source-linked leads withheld from the public research shortlist.
+**469** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=310, low_commercial_impact=25, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=140
+Hold reasons: energy_market_exposure_inferred=308, low_commercial_impact=25, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=134
 
 - [Russian LNG Rushes To Make It To EU Before Looming Import Ban](https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
@@ -83,6 +85,11 @@ Hold reasons: energy_market_exposure_inferred=310, low_commercial_impact=25, pro
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- [Russia’s War Dead In Ukraine: It's Not Entirely What You Think It Is](https://www.rferl.org/a/russia-ukraine-regions-war-statistics/33926668.html) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine fears Russia planning large-scale attack between ceasefires](https://www.brisbanetimes.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine fears Russia planning large-scale attack between ceasefires](https://www.theage.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html) — Geopolitics | energy_market_exposure_inferred
+- [Russia pounds Ukraine with missiles shortly after Christmas ceasefire ends](https://www.business-standard.com/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine's Zelensky and India's Modi meet face-to-face in Japan for the first time since the Russian invasion.](https://www.digbycourier.ca/ukraines-zelensky-and-indias-modi-meet-face-to-face-in-japan-for-the-first-time-since-the-russian-invasion) — Geopolitics | energy_market_exposure_inferred
 - [Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft](https://www.israelnationalnews.com/news/439618) — Geopolitics | energy_market_exposure_inferred
 - [As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones? / ZeroHedge](https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones) — Geopolitics | energy_market_exposure_inferred
 - [UK PM calls for frozen Russian assets to be used to fund Ukraine war effort](https://www.nzherald.co.nz/world/uk-pm-wants-to-release-frozen-russian-assets-to-fund-ukraine-war-effort/UEJ6IUTPJNCHFOWSGXEVXMLKSM) — Geopolitics | energy_market_exposure_inferred
@@ -90,11 +97,6 @@ Hold reasons: energy_market_exposure_inferred=310, low_commercial_impact=25, pro
 - [Aftermath of Russian attack on Ukraine after Christmas truce ends](https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html) — Geopolitics | energy_market_exposure_inferred
 - [Russia and Ukraine launch mutual attacks post-ceasefire](https://www.newcastleherald.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire) — Geopolitics | energy_market_exposure_inferred
 - [A Ukrainian apartment complex in Dnipro was destroyed by a Russian missile attack](https://www.digbycourier.ca/a-ukrainian-apartment-complex-in-dnipro-was-destroyed-by-a-russian-missile-attack) — Geopolitics | energy_market_exposure_inferred
-- [Russia resumes strikes against Ukrainian targets after ceasefire expires](http://www.russiaherald.com/news/279526481/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires) — Geopolitics | energy_market_exposure_inferred
-- [Israel Strikes Iran, Airspace Closes Across Middle East as Emirates, Qatar Airways and Etihad Reroute Flights](https://eturbonews.com/israel-strikes-iran-airspace-closures-emirates-qatar-etihad-itb-berlin) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine launch mutual attacks post-ceasefire](https://www.westernadvocate.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire) — Geopolitics | energy_market_exposure_inferred
-- [Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires](https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine…Russia War… Morning…Day Number 1,768…Merry Christmas?…Let the Civilian Bombing Resume…](https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -160,10 +162,10 @@ Hold reasons: energy_market_exposure_inferred=310, low_commercial_impact=25, pro
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-25T00:46:00+00:00). Editorial status: **unapproved**.
 29. **[President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant](https://en.apa.az/official-news/president-ilham-aliyev-and-first-lady-mehriban-aliyeva-attended-inauguration-of-bilasuvar-solar-power-plant-544191)** — Power & Electricity | global_discovery | score 84
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-24T11:32:00+00:00). Editorial status: **unapproved**.
-30. **[Nigeria’s National Grid Collapses Twice In 24 Hours As Electricity Allocation Falls To 20MW / Naija247news](https://naija247news.com/nigerias-national-grid-collapses-twice-in-24-hours-as-electricity-allocation-falls-to-20mw)** — Power & Electricity | global_discovery | score 84
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-20T05:01:00+00:00). Editorial status: **unapproved**.
-31. **[Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity)** — Power & Electricity | official_rss | score 63
+30. **[Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?](https://www.renewableenergyworld.com/energy-business/renewable-energy-is-getting-cheaper-why-doesnt-that-always-mean-cheaper-electricity)** — Power & Electricity | official_rss | score 63
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T11:00:00+00:00). Editorial status: **unapproved**.
+31. **[World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid)** — Power & Electricity | global_discovery | score 78
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-26T20:46:00+00:00). Editorial status: **unapproved**.
 32. **[Laos weighs 3.28 GW solar project with 6.56 GWh of storage](https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage)** — Infrastructure & Investment | official_rss | score 30
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-22T11:30:00+00:00). Editorial status: **unapproved**.
 

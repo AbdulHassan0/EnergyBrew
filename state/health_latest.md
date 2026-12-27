@@ -1,16 +1,16 @@
 # EnergyBrew Newsroom Collection Health
 
-Audit time: 2026-12-27T01:41:41.063182+00:00
+Audit time: 2026-12-27T11:15:47.958244+00:00
 Status: **critical**
 Official feeds connected: **14/14**
 Timestamped high-signal editorial leads (24h): **5** / target 12 (agency: 0, grid operator: 0, specialist RSS: 5)
-GDELT links first seen (24h): **163**, of which **157** headline-score as high signal
+GDELT links first seen (24h): **142**, of which **138** headline-score as high signal
 GDELT publisher-verified times: **0** (requires a separate check)
-Company/newswire release leads (last 24h feed date): **3**
+Company/newswire release leads (last 24h feed date): **4**
 Company release provider status: **ok**
 FERC official newsroom: **not_run**; publication DATE only; retained links: **0**; first collected in last 24h: **0**
 Rolling GAL latest sample: **ok** (recent success: True)
-Rolling GAL 24h potential sampling coverage upper bound: **13.54%**; continuity adequate: **False**
+Rolling GAL 24h potential sampling coverage upper bound: **12.5%**; continuity adequate: **False**
 Company release publication times and issuer claims independently verified: **0**
 
 ## Missing coverage
@@ -29,6 +29,6 @@ Company release publication times and issuer claims independently verified: **0*
 - No observed high-signal stories in: Natural Gas, LNG, Infrastructure & Investment
 - GDELT DOC query API is degraded or rate limited; recent GAL poll does not establish continuous coverage
 - A missed rolling GAL sample interval was observed
-- Rolling GAL 24h sampling continuity weak: at most 13.54% of windows potentially sampled; at least 1245.0 minutes unobserved
+- Rolling GAL 24h sampling continuity weak: at most 12.5% of windows potentially sampled; at least 1260.0 minutes unobserved
 
 These are coverage observations, not proof of article correctness or licensing.

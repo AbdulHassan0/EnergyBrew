@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T01:40:26.076082+00:00",
+  "generated_utc": "2026-12-27T11:15:08.058323+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -87,8 +87,8 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-25T08:30:00+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -104,10 +104,10 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-26T22:39:09+00:00",
+      "newest_publisher_item_utc": "2026-12-27T04:48:11+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
-      "eligible_editorial_feed_entries_48h": 1,
+      "feed_links_48h": 9,
+      "eligible_editorial_feed_entries_48h": 2,
       "error": null
     },
     "Oil & Gas 360": {
@@ -131,18 +131,18 @@
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-26T13:49:43+00:00",
+      "newest_publisher_item_utc": "2026-12-26T23:00:39+00:00",
       "published_within_48h": true,
       "feed_links_48h": 3,
-      "eligible_editorial_feed_entries_48h": 2,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-26T22:27:35+00:00",
+      "newest_publisher_item_utc": "2026-12-27T01:25:47+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 3,
+      "feed_links_48h": 4,
       "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
@@ -302,6 +302,17 @@
       ],
       "candidate_links": [
         {
+          "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+          "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-27T04:48:11+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-27T11:15:08.058323+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
           "title": "The Hidden Cost of the World’s Nuclear Revival",
           "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
           "source": "OilPrice.com News",
@@ -309,17 +320,6 @@
           "published_utc": "2026-12-26T20:00:00+00:00",
           "category": "Power & Electricity",
           "original_collector_observation_utc": "2026-12-26T20:11:42.446467+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-          "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight",
-          "source": "CleanTechnica",
-          "domain": "cleantechnica.com",
-          "published_utc": "2026-12-26T02:13:17+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-26T02:25:03.616781+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -498,8 +498,8 @@
     "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 204,
-    "outside_pubdate_window": 188
+    "not_eligible_timestamped_editorial": 205,
+    "outside_pubdate_window": 189
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
