@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-27T11:15:36.297810+00:00
-Distinct relevant URLs in retained data: **1657**
+Generated (UTC): 2026-12-27T20:46:10.051702+00:00
+Distinct relevant URLs in retained data: **1639**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **5**
+Specialist-publisher timestamped links within 24h: **3**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **2**
 Discovery publisher dates verified: **0**
@@ -53,12 +53,12 @@ The research questions identify facts to check in the original source.
 
 ## Discovery-only leads requiring verification
 
-1. [U.S. Relocates Nearly 20 Military Tanker Planes to Florida Within 24 Hours, AFP Analysis Reveals](https://www.cubaheadlines.com/articles/349231) — Geopolitics | INDEX TIME ONLY
-2. [Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns](https://nypost.com/2026/12/26/world-news/iran-may-be-forced-to-draft-budget-without-oil-revenue-as-trump-blockade-bites) — Geopolitics | INDEX TIME ONLY
-3. [Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project](https://www.worldoil.com/news/2026/11/26/ibom-lng-hires-afreximbank-to-help-raise-1-5-billion-for-nigeria-lng-project) — LNG | INDEX TIME ONLY
-4. [World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid) — Power & Electricity | INDEX TIME ONLY
-5. [Oil prices, foreign fund flows and IIP data to steer markets this week](https://www.rediff.com/business/report/oil-prices-foreign-investment-and-iip-data-to-drive-stock-markets-this-week/20261227.htm) — Oil & Energy | INDEX TIME ONLY
-6. [Nigeria's $2.5bn UTM FLNG project reaches final investment decision](https://tradearabia.com:443/News/491714/Nigeria-s-$2.5bn-UTM-FLNG-project-reaches-final-investment-decision) — Infrastructure & Investment | INDEX TIME ONLY
+1. [Gulf markets fall as tanker attacks, Saudi-Houthi tensions weigh](https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh) — Geopolitics | INDEX TIME ONLY
+2. [US Moves at Least 22 Tanker Planes to Florida as Trump Weighs Possible Military Action Against Cuba](https://www.ibtimes.co.uk/us-tanker-aircraft-moved-florida-cuba-action-1841135) — Geopolitics | INDEX TIME ONLY
+3. [Wall Street Sees Brent Crude Returning to $70s Next Year — But Diesel and Jet Fuel May Climb Higher](https://peakoil.com/business/wall-street-sees-brent-crude-returning-to-70s-next-year-but-diesel-and-jet-fuel-may-climb-higher) — Oil & Energy | INDEX TIME ONLY
+4. [LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation](http://www.dallassun.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation) — LNG | INDEX TIME ONLY
+5. [Nigeria's $2.5bn UTM FLNG project reaches final investment decision](https://tradearabia.com:443/News/491714/Nigeria-s-$2.5bn-UTM-FLNG-project-reaches-final-investment-decision) — Infrastructure & Investment | INDEX TIME ONLY
+6. [China's plan for solar and battery capacity has no targets or quotas](https://thenextweb.com/news/china-solar-battery-capacity-controls-2027) — Power & Electricity | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
@@ -69,9 +69,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**469** source-linked leads withheld from the public research shortlist.
+**491** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=308, low_commercial_impact=25, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=134
+Hold reasons: energy_market_exposure_inferred=322, low_commercial_impact=27, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=139
 
 - [Russian LNG Rushes To Make It To EU Before Looming Import Ban](https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
@@ -81,22 +81,22 @@ Hold reasons: energy_market_exposure_inferred=308, low_commercial_impact=25, pro
 - [Iran Turns to Caspian Trade Route as US Tries to Expand Blockade](https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade) — Geopolitics | energy_market_exposure_inferred
 - [Iran War Deepens China’s Dependence on U.S. Ethane](https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html) — Geopolitics | energy_market_exposure_inferred
 - [China Becomes Even More Dependent on US Ethane Due to Iran War](https://www.energyconnects.com/news/oil/2026/december/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war) — Geopolitics | energy_market_exposure_inferred
-- [Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz](https://pt.euronews.com/2026/12/20/ataque-de-drone-trava-fluxo-de-petroleo-no-iraque-guardas-da-revolucao-do-irao-relatam-exp) — Geopolitics | translation_and_source_review
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
-- [Russia’s War Dead In Ukraine: It's Not Entirely What You Think It Is](https://www.rferl.org/a/russia-ukraine-regions-war-statistics/33926668.html) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine fears Russia planning large-scale attack between ceasefires](https://www.brisbanetimes.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine fears Russia planning large-scale attack between ceasefires](https://www.theage.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia pounds Ukraine with missiles shortly after Christmas ceasefire ends](https://www.business-standard.com/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html) — Geopolitics | energy_market_exposure_inferred
-- [Ukraine's Zelensky and India's Modi meet face-to-face in Japan for the first time since the Russian invasion.](https://www.digbycourier.ca/ukraines-zelensky-and-indias-modi-meet-face-to-face-in-japan-for-the-first-time-since-the-russian-invasion) — Geopolitics | energy_market_exposure_inferred
-- [Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft](https://www.israelnationalnews.com/news/439618) — Geopolitics | energy_market_exposure_inferred
-- [As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones? / ZeroHedge](https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones) — Geopolitics | energy_market_exposure_inferred
-- [UK PM calls for frozen Russian assets to be used to fund Ukraine war effort](https://www.nzherald.co.nz/world/uk-pm-wants-to-release-frozen-russian-assets-to-fund-ukraine-war-effort/UEJ6IUTPJNCHFOWSGXEVXMLKSM) — Geopolitics | energy_market_exposure_inferred
-- [Russia strikes Ukraine as ceasefire ends / ABC News Top Stories - ABC listen](https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-ukraine-russia-pilot-strike-mary-fowler-cleary/107538784) — Geopolitics | energy_market_exposure_inferred
-- [Aftermath of Russian attack on Ukraine after Christmas truce ends](https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine launch mutual attacks post-ceasefire](https://www.newcastleherald.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire) — Geopolitics | energy_market_exposure_inferred
-- [A Ukrainian apartment complex in Dnipro was destroyed by a Russian missile attack](https://www.digbycourier.ca/a-ukrainian-apartment-complex-in-dnipro-was-destroyed-by-a-russian-missile-attack) — Geopolitics | energy_market_exposure_inferred
+- [White House Warns Chip Export Bill Makes Chinese Attack on Taiwan “Inevitable”](https://www.inewsgr.com/330/White-House-Warns-Chip-Export-Bill-Makes-Chinese-Attack-on-Taiwan-Inevitable.htm) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 12 in Ukraine as European nations report drone incursions](https://thefrontierpost.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-incursions) — Geopolitics | energy_market_exposure_inferred
+- [US and Israeli officials remain uncertain about Iran's involvement in the Hamas attack](https://www.southerngazette.ca/us-and-israeli-officials-remain-uncertain-about-irans-involvement-in-the-hamas-attack) — Geopolitics | energy_market_exposure_inferred
+- [Russia and Ukraine exchange strikes as ceasefire ends](https://www.perthnow.com.au/news/conflict/russia-and-ukraine-exchange-strikes-as-ceasefire-ends-c-23344774) — Geopolitics | energy_market_exposure_inferred
+- [Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions](https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions](https://www.cp24.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries](https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions](https://www.pilotonline.com/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
+- [Russia and Ukraine exchange strikes as ceasefire ends](https://www.newcastleherald.com.au/story/9414336/russia-and-ukraine-exchange-strikes-as-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
+- [Secret US Air Force study exposes Iran war preparedness failures, raises concerns over future conflicts: Report](https://www.hindustantimes.com/world-news/us-news/secret-us-air-force-study-exposes-iran-war-preparedness-failures-raises-concerns-over-future-conflicts-report-101798389489605.html) — Geopolitics | energy_market_exposure_inferred
+- [Russian strikes in Ukraine kill 12 as drone crashes in Moldova - Jowhar News Leader / Somali News](https://jowhar.com/russian-strikes-in-ukraine-kill-12-as-drone-crashes-in-moldova-2) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - myMotherLode.com](https://mymotherlode.com/news/world/11416781/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions.html) — Geopolitics | energy_market_exposure_inferred
+- [Russian Attacks Kill 12 in Ukraine as European Nations Report Drone Crashes and Incursions](https://www.military.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
