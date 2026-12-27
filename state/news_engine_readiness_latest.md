@@ -1,22 +1,22 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-26T20:50:35.443540+00:00
+UTC evidence time: 2026-12-27T01:43:15.533950+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.65, "scan_state": "healthy"} |
-| seven day operating pilot | PASS | {"good_runs": 21, "distinct_days": 8, "before_0630_CT_days": 5} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.05, "scan_state": "healthy"} |
+| seven day operating pilot | PASS | {"good_runs": 21, "distinct_days": 7, "before_0630_CT_days": 5} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
-| sector lng | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "agency_only_n |
+| sector lng | **BLOCKED** | {"qualified_links": 2, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
 | sector power and electricity | PASS | {"qualified_links": 2, "distinct_editorial_outlets": 2, "distinct_independent_domains": 2, "distinct_editorial_events": 2, "possible_reposts": 0, "status": "publisher_div |
-| sector oil and energy | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
+| sector oil and energy | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 0, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "no_recent_qua |
-| sector geopolitics | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "agency_only_n |
-| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-26T20:11:42.446467+00:00", "coverage_utc": "2026-12-26T20:11:42.446467+00:00"} |
-| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.02, "index_only": true} |
-| multi source research shortlist | **BLOCKED** | {"selected": 1, "unique_urls": 1, "same_event_pairs": 0, "largest_domain_share": 1.0} |
+| sector geopolitics | **BLOCKED** | {"qualified_links": 2, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
+| coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-27T01:40:26.076082+00:00", "coverage_utc": "2026-12-27T01:40:26.076082+00:00"} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 4.9, "index_only": true} |
+| multi source research shortlist | **BLOCKED** | {"selected": 2, "unique_urls": 2, "same_event_pairs": 0, "largest_domain_share": 1.0} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
 ## Current gaps
