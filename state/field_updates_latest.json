@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-26T20:49:37.088712+00:00",
-  "snapshot_sha": "8566c3717df5416a2c1c9b80a8ee55da813881f5",
+  "generated_utc": "2026-12-27T01:41:56.889539+00:00",
+  "snapshot_sha": "916de132f8130fb531fb7f16e88edfd6b546f7a8",
   "status": "six_field_research_not_publishable",
   "target_read_minutes": 5,
   "editorial_word_budget_max": 650,
@@ -25,6 +25,29 @@
         "sector_priority_3"
       ],
       "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+      "category": "Oil & Energy",
+      "original_primary_sector": "Oil & Energy",
+      "source": "OilPrice.com News",
+      "source_class": "specialist_publisher",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "official_rss",
+      "domain": "oilprice.com",
+      "observed_time_utc": "2026-12-27T00:00:00+00:00",
+      "first_collector_observed_utc": "2026-12-27T01:40:26.076082+00:00",
+      "time_basis": "specialist_publisher_rss_timestamp",
+      "publisher_time_verified": true,
+      "priority_score": 85,
+      "sector_signals": [
+        "material_capacity",
+        "sector_priority_3"
+      ],
+      "agent": "oil",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
     }
@@ -56,7 +79,31 @@
         "editorial_status": "unapproved_research_lead"
       }
     ],
-    "Oil & Energy": [],
+    "Oil & Energy": [
+      {
+        "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+        "category": "Oil & Energy",
+        "original_primary_sector": "Oil & Energy",
+        "source": "OilPrice.com News",
+        "source_class": "specialist_publisher",
+        "aggregator_publisher_hint_unverified": null,
+        "origin": "official_rss",
+        "domain": "oilprice.com",
+        "observed_time_utc": "2026-12-27T00:00:00+00:00",
+        "first_collector_observed_utc": "2026-12-27T01:40:26.076082+00:00",
+        "time_basis": "specialist_publisher_rss_timestamp",
+        "publisher_time_verified": true,
+        "priority_score": 85,
+        "sector_signals": [
+          "material_capacity",
+          "sector_priority_3"
+        ],
+        "agent": "oil",
+        "source_facts_verified": false,
+        "editorial_status": "unapproved_research_lead"
+      }
+    ],
     "Infrastructure & Investment": [],
     "Geopolitics": []
   },
@@ -64,7 +111,7 @@
     "Natural Gas": 0,
     "LNG": 0,
     "Power & Electricity": 1,
-    "Oil & Energy": 0,
+    "Oil & Energy": 1,
     "Infrastructure & Investment": 0,
     "Geopolitics": 0
   },
@@ -72,7 +119,7 @@
     "Natural Gas": {
       "publisher_dated": 0,
       "discovery_review": 5,
-      "issuer_claims_review": 0,
+      "issuer_claims_review": 1,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
       "gaps": [
@@ -83,7 +130,7 @@
     "LNG": {
       "publisher_dated": 0,
       "discovery_review": 5,
-      "issuer_claims_review": 0,
+      "issuer_claims_review": 1,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
       "gaps": [
@@ -100,15 +147,12 @@
       "gaps": []
     },
     "Oil & Energy": {
-      "publisher_dated": 0,
+      "publisher_dated": 1,
       "discovery_review": 5,
       "issuer_claims_review": 0,
       "regulatory_review": 0,
       "official_data_product_updates": 0,
-      "gaps": [
-        "no_qualifying_publisher_dated_story",
-        "direct_source_coverage_incomplete"
-      ]
+      "gaps": []
     },
     "Infrastructure & Investment": {
       "publisher_dated": 0,
@@ -138,13 +182,12 @@
   "publication_approved": false,
   "no_single_story_category_cap": true,
   "publisher_domain_concentration": {
-    "oilprice.com": 1
+    "oilprice.com": 2
   },
   "publisher_concentration_warning": null,
   "missing_primary_beats": [
     "Natural Gas",
     "LNG",
-    "Oil & Energy",
     "Infrastructure & Investment",
     "Geopolitics"
   ]

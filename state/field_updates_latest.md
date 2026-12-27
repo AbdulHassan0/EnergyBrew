@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 8566c3717df5416a2c1c9b80a8ee55da813881f5
+News snapshot: 916de132f8130fb531fb7f16e88edfd6b546f7a8
 
 ## Natural Gas
 
@@ -17,7 +17,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Oil & Energy
 
-No qualifying publisher-dated leads in observed data. This is not proof of no sector news.
+- [Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset](https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
