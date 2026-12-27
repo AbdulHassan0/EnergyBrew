@@ -2,25 +2,26 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-26T20:12:03.461731+00:00
-Distinct relevant URLs in retained data: **1731**
+Generated (UTC): 2026-12-27T01:41:33.123551+00:00
+Distinct relevant URLs in retained data: **1721**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **3**
+Specialist-publisher timestamped links within 24h: **5**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **2**
 Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **0** / 18 maximum.
+Publisher-dated priority leads: **1** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
-Company-claim leads kept separate: **0**.
+Company-claim leads kept separate: **1**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
 
-No primary publisher-dated focus leads qualified; do not fill with stale or unverified headlines.
+1. **[Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset](https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html)** — Oil & Energy | OilPrice.com News | specialist_publisher_rss_timestamp
+   - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
 
@@ -51,13 +52,13 @@ The research questions identify facts to check in the original source.
 ## Discovery-only leads requiring verification
 
 1. [Qatar turns to US gas as Iran conflict disrupts LNG exports](https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports) — Geopolitics | INDEX TIME ONLY
-2. [Two ships catch fire after projectile strikes in Strait of Hormuz](https://canadianinquirer.net/2026/12/21/two-ships-catch-fire-after-projectile-strikes-in-strait-of-hormuz) — Geopolitics | INDEX TIME ONLY
+2. [Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture](https://www.foreignpolicyjournal.com/2026/12/26/cubas-cobalt-reserves-fuel-marjorie-taylor-greenes-theory-that-ai-race-with-china-is-driving-trumps-military-posture) — Geopolitics | INDEX TIME ONLY
 3. [Ibom LNG hires Afreximbank to help raise $1.5 billion for Nigeria LNG project](https://www.worldoil.com/news/2026/11/26/ibom-lng-hires-afreximbank-to-help-raise-1-5-billion-for-nigeria-lng-project) — LNG | INDEX TIME ONLY
-4. [Pakistan invites bids for fresh LNG cargo by Dec 28](https://www.samaa.tv/2087362916-pakistan-invites-bids-for-fresh-lng-cargo-by-dec-28) — LNG | INDEX TIME ONLY
-5. [Oil prices rise, markets narrow odds for Fed hike](https://www.digbycourier.ca/oil-prices-rise-markets-narrow-odds-for-fed-hike) — Oil & Energy | INDEX TIME ONLY
-6. [Proteste contro Data Center e Bess nel Bresciano: il bilancio dell’affollata assemblea pubblica chiamata dalla Loggia a Fornaci](https://www.infoaut.org/crisi-climatica/proteste-contro-data-center-e-bess-nel-bresciano-il-bilancio-dellaffollata-assemblea-pubblica-chiamata-dalla-loggia-a-fornaci) — Power & Electricity | INDEX TIME ONLY
+4. [LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation](http://www.dallassun.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation) — LNG | INDEX TIME ONLY
+5. [World's Largest Nuclear Plant Approved To Reopen, Yet Only One Of Seven Reactors Is On The Grid / ZeroHedge](https://www.zerohedge.com/energy/worlds-largest-nuclear-plant-approved-reopen-yet-only-one-seven-reactors-grid) — Power & Electricity | INDEX TIME ONLY
+6. [Oil prices rise, markets narrow odds for Fed hike](https://www.digbycourier.ca/oil-prices-rise-markets-narrow-odds-for-fed-hike) — Oil & Energy | INDEX TIME ONLY
 
-Issuer announcements held for separate review: **0**.
+Issuer announcements held for separate review: **1**.
 Date-only regulatory leads held for separate review: **0**.
 
 ## Official statistical product updates (NOT market news)
@@ -66,10 +67,11 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**474** source-linked leads withheld from the public research shortlist.
+**477** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=304, low_commercial_impact=26, promotional_or_generic_marketing=1, speculative_geopolitical_headline=6, translation_and_source_review=143
+Hold reasons: energy_market_exposure_inferred=310, low_commercial_impact=25, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=140
 
+- [Russian LNG Rushes To Make It To EU Before Looming Import Ban](https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Iran's Oil Blockade Could Reignite the War, DBS Warns](https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html) — Geopolitics | speculative_geopolitical_headline
 - [European Gas Drops as US Rules Out Immediate Strike on Iran](https://www.energyconnects.com/news/utilities/2026/december/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran) — Geopolitics | energy_market_exposure_inferred
@@ -81,19 +83,18 @@ Hold reasons: energy_market_exposure_inferred=304, low_commercial_impact=26, pro
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- [Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft](https://www.israelnationalnews.com/news/439618) — Geopolitics | energy_market_exposure_inferred
+- [As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones? / ZeroHedge](https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones) — Geopolitics | energy_market_exposure_inferred
+- [UK PM calls for frozen Russian assets to be used to fund Ukraine war effort](https://www.nzherald.co.nz/world/uk-pm-wants-to-release-frozen-russian-assets-to-fund-ukraine-war-effort/UEJ6IUTPJNCHFOWSGXEVXMLKSM) — Geopolitics | energy_market_exposure_inferred
+- [Russia strikes Ukraine as ceasefire ends / ABC News Top Stories - ABC listen](https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-ukraine-russia-pilot-strike-mary-fowler-cleary/107538784) — Geopolitics | energy_market_exposure_inferred
+- [Aftermath of Russian attack on Ukraine after Christmas truce ends](https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html) — Geopolitics | energy_market_exposure_inferred
+- [Russia and Ukraine launch mutual attacks post-ceasefire](https://www.newcastleherald.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire) — Geopolitics | energy_market_exposure_inferred
+- [A Ukrainian apartment complex in Dnipro was destroyed by a Russian missile attack](https://www.digbycourier.ca/a-ukrainian-apartment-complex-in-dnipro-was-destroyed-by-a-russian-missile-attack) — Geopolitics | energy_market_exposure_inferred
+- [Russia resumes strikes against Ukrainian targets after ceasefire expires](http://www.russiaherald.com/news/279526481/russia-resumes-strikes-against-ukrainian-targets-after-ceasefire-expires) — Geopolitics | energy_market_exposure_inferred
+- [Israel Strikes Iran, Airspace Closes Across Middle East as Emirates, Qatar Airways and Etihad Reroute Flights](https://eturbonews.com/israel-strikes-iran-airspace-closures-emirates-qatar-etihad-itb-berlin) — Geopolitics | energy_market_exposure_inferred
+- [Russia and Ukraine launch mutual attacks post-ceasefire](https://www.westernadvocate.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire) — Geopolitics | energy_market_exposure_inferred
 - [Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires](https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583) — Geopolitics | energy_market_exposure_inferred
 - [Ukraine…Russia War… Morning…Day Number 1,768…Merry Christmas?…Let the Civilian Bombing Resume…](https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume) — Geopolitics | energy_market_exposure_inferred
-- [Russia launches deadly missile attack on Ukraine hours after Christmas ceasefire ends](https://www.oann.com/newsroom/russia-launches-deadly-missile-attack-on-ukraine-hours-after-christmas-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russia resumes attacks on Ukraine hours after Christmas ceasefire expires](https://canadianinquirer.net/2026/12/26/russia-resumes-attacks-on-ukraine-hours-after-christmas-ceasefire-expires) — Geopolitics | energy_market_exposure_inferred
-- [Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched](https://article.wn.com/view/2026/12/26/iran_threatens_to_turn_us_8217s_ai_infrastructure_8216into_a) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.bordertelegraph.com/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / The Patriot KEIB AM 1150](https://patriotla.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / NewsRadio 560 WHYN](https://whyn.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.bromsgroveadvertiser.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.ledburyreporter.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Russian missiles hit Ukrainian capital as Christmas truce ends](https://www.ealingtimes.co.uk/news/national/26847567.russian-missiles-hit-ukrainian-capital-christmas-truce-ends) — Geopolitics | energy_market_exposure_inferred
-- [Fresh Attacks Reported As Ukraine-Russia Ceasefire Ends / NewsRadio 1000 KTOK](https://ktok.iheart.com/content/2026-12-26-fresh-attacks-reported-as-ukraine-russia-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Taiwan to remove Chinese drones and components from government supply chains by 2028](http://www.chinanationalnews.com/news/279526049/taiwan-to-remove-chinese-drones-and-components-from-government-supply-chains-by-2028) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
