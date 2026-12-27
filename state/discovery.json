@@ -2042,30 +2042,6 @@
       "first_collector_observed_utc": "2026-12-21T00:21:23.639048+00:00"
     },
     {
-      "url": "https://news.az/news/what-does-the-reported-houthi-attack-on-jeddah-mean-for-regional-energy-security",
-      "title": "What does the reported Houthi attack on Jeddah mean for regional energy security? | News.az",
-      "domain": "news.az",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 90,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_hook:energy",
-        "geopolitical_event:attack",
-        "world_context:houthi"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
       "url": "https://www.samaa.tv/2087362916-pakistan-invites-bids-for-fresh-lng-cargo-by-dec-28",
       "title": "Pakistan invites bids for fresh LNG cargo by Dec 28",
       "domain": "www.samaa.tv",
@@ -2812,6 +2788,30 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-12-23T20:55:38.329308+00:00"
+    },
+    {
+      "url": "https://www.israelnationalnews.com/news/439724",
+      "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
+      "domain": "www.israelnationalnews.com",
+      "gdelt_first_seen_utc": "2026-12-27T23:17:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 68,
+      "category": "Geopolitics",
+      "relevance_evidence": [
+        "energy_market_exposure:inferred_high_risk_region",
+        "geopolitical_event:strike",
+        "world_context:iran/israel"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-12-27T23:31:26.059757+00:00"
     },
     {
       "url": "https://www.the-messenger.com/news/world/image_8c4863b4-14f3-5a6a-9faa-b387ce7f492b.html",
@@ -10552,30 +10552,6 @@
       ],
       "status": "discovery_only_requires_publisher_verification",
       "first_collector_observed_utc": "2026-12-21T00:21:23.639048+00:00"
-    },
-    {
-      "url": "https://www.the-messenger.com/news/world/article_13a0ed69-6064-55eb-9cdf-e198e4ffe831.html",
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
-      "domain": "www.the-messenger.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 68,
-      "category": "Geopolitics",
-      "relevance_evidence": [
-        "energy_market_exposure:inferred_high_risk_region",
-        "geopolitical_event:attacks",
-        "world_context:russia/ukraine"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
     },
     {
       "url": "https://www.rediff.com/business/report/oil-prices-foreign-investment-and-iip-data-to-drive-stock-markets-this-week/20261227.htm",
@@ -20095,10 +20071,10 @@
       "first_collector_observed_utc": "2026-12-21T01:21:20.789788+00:00"
     },
     {
-      "url": "https://blueprint.ng/nigeria-s-mineral-sector-experiences-boost-with-lithium-refinery",
-      "title": "Nigeria 's mineral sector experiences boost with lithium refinery - Blueprint Newspapers Limited",
-      "domain": "blueprint.ng",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
+      "url": "https://www.aol.com/articles/forget-nuscale-bwx-technologies-smarter-225002000.html",
+      "title": "Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027 - AOL",
+      "domain": "www.aol.com",
+      "gdelt_first_seen_utc": "2026-12-27T23:17:00+00:00",
       "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
       "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
       "publisher_published_utc": null,
@@ -20108,126 +20084,35 @@
       "topics": [
         "gal_rolling_sample"
       ],
-      "relevance_score": 30,
+      "relevance_score": 27,
+      "category": "Power & Electricity",
+      "relevance_evidence": [
+        "nuclear"
+      ],
+      "status": "discovery_only_requires_publisher_verification",
+      "first_collector_observed_utc": "2026-12-27T23:31:26.059757+00:00"
+    },
+    {
+      "url": "https://www.wfsb.com/2026/12/27/heating-oil-spill-under-investigation-mystic-middle-school",
+      "title": "Heating oil spill under investigation at Stonington School Administration Building",
+      "domain": "www.wfsb.com",
+      "gdelt_first_seen_utc": "2026-12-27T23:17:00+00:00",
+      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+      "publisher_published_utc": null,
+      "published_time_verified": false,
+      "discovery_provider": "GDELT GAL RSS",
+      "discovery_topic": "gal_rolling_sample",
+      "topics": [
+        "gal_rolling_sample"
+      ],
+      "relevance_score": 27,
       "category": "Oil & Energy",
       "relevance_evidence": [
-        "refinery"
+        "oil"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "https://abc7amarillo.com/news/local/commissioners-table-tax-break-for-wind-solar-project-near-palo-duro-canyon-edge-sunrise-solar-and-serenity-wind-judge-christy-dyer",
-      "title": "Commissioners table tax break for wind-solar project near Palo Duro Canyon edge",
-      "domain": "abc7amarillo.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Infrastructure & Investment",
-      "relevance_evidence": [
-        "solar project"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "https://eturbonews.com/iran-blackout-open-letter-violence-against-civilians",
-      "title": "Iran Blackout: Iranian Woman’s Open Letter on Violence Against Civilians",
-      "domain": "eturbonews.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "blackout"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00",
-      "discovery_providers": [
-        "GDELT GAL RSS"
-      ]
-    },
-    {
-      "url": "https://thecitizen.com/2026/12/11/a-ban-is-not-a-pause-cowetas-data-center-debate",
-      "title": "A Ban Is Not a Pause: Coweta’s Data Center Debate | The Citizen",
-      "domain": "thecitizen.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "data center"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "https://ziare.com/cristian-busoi/energie-electrica-tarife-distributie-2054840",
-      "title": "Ministrul Energiei, despre creșterea tarifului pentru distribuția curentului electric: „Este pe deplin justificat. Uneori, chiar dacă exagerat, se vorbește despre blackout”",
-      "domain": "ziare.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "blackout"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "https://www.topky.sk/cl/10/9553217/Dva-znepokojujuce-pripady-v-Bratislavskom-kraji--Vyhrazky-smrtou-partnerke-aj-nasilie-na-starej-mame",
-      "title": "Dva znepokojujúce prípady v Bratislavskom kraji: Vyhrážky smrťou partnerke aj násilie na starej mame",
-      "domain": "www.topky.sk",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 30,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "smr"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
+      "first_collector_observed_utc": "2026-12-27T23:31:26.059757+00:00"
     },
     {
       "url": "https://www.whec.com/top-news/nys-expands-empower-program-to-help-homeowners-and-renters-cut-energy-bills",
@@ -30671,10 +30556,10 @@
       "first_collector_observed_utc": "2026-12-21T00:21:23.639048+00:00"
     },
     {
-      "url": "https://www.ecoportal.net/en/antarctica-solar-panels-cling-to-a-wall/49775",
-      "title": "At Antarctica’s Casey Station, 105 solar panels cling to a building wall like a giant sun-catching billboard, keeping their faces clear of drifting snow while harvesting sunlight from the low Antarctic Sun",
-      "domain": "www.ecoportal.net",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
+      "url": "https://www.tnp.no/norway/economy/2710-gasoline-prices-peak-tax-deduction-is-required",
+      "title": "Gasoline Prices Peak, Tax Deduction is Required. - The Nordic Page",
+      "domain": "www.tnp.no",
+      "gdelt_first_seen_utc": "2026-12-27T23:17:00+00:00",
       "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
       "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
       "publisher_published_utc": null,
@@ -30684,57 +30569,13 @@
       "topics": [
         "gal_rolling_sample"
       ],
-      "relevance_score": 27,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "solar"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "http://www.iraqsun.com/news/279515309/oil-tanker-attacked-by-unidentified-drone-in-iraqi-waters",
-      "title": "Oil tanker attacked by unidentified drone in Iraqi waters",
-      "domain": "www.iraqsun.com",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 27,
+      "relevance_score": 24,
       "category": "Oil & Energy",
       "relevance_evidence": [
-        "oil"
+        "gasoline"
       ],
       "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
-    },
-    {
-      "url": "https://larepublica.pe/ciencia/2026/12/20/la-nasa-recupero-una-capsula-del-tiempo-de-4500-millones-de-anos-muestras-de-un-asteroide-arrojan-luz-sobre-el-sistema-solar-primitivo-1680560",
-      "title": "La NASA recuperó una ‘cápsula del tiempo’ de 4.500 millones de años: muestras de un asteroide arrojan luz sobre el sistema solar primitivo",
-      "domain": "larepublica.pe",
-      "gdelt_first_seen_utc": "2026-12-20T23:16:00+00:00",
-      "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-      "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-      "publisher_published_utc": null,
-      "published_time_verified": false,
-      "discovery_provider": "GDELT GAL RSS",
-      "discovery_topic": "gal_rolling_sample",
-      "topics": [
-        "gal_rolling_sample"
-      ],
-      "relevance_score": 27,
-      "category": "Power & Electricity",
-      "relevance_evidence": [
-        "solar"
-      ],
-      "status": "discovery_only_requires_publisher_verification",
-      "first_collector_observed_utc": "2026-12-20T23:26:05.356865+00:00"
+      "first_collector_observed_utc": "2026-12-27T23:31:26.059757+00:00"
     },
     {
       "url": "https://www.pr-inside.com/mntk-shareholder-alert-montauk-renewables-inc-securities-class-action-r5257550.htm",
@@ -31686,18 +31527,6 @@
   ],
   "provider_cooldown_until_utc": "2026-12-28T02:45:46.591766+00:00",
   "gal_runs": [
-    {
-      "run_utc": "2026-12-19T23:15:09.829760+00:00",
-      "completed_utc": "2026-12-19T23:15:13.886117+00:00",
-      "status": "ok",
-      "raw_feed_items": 2676,
-      "high_signal_items": 42,
-      "new_unique_links": 42,
-      "feed_newest_index_utc": "2026-12-19T23:02:00+00:00",
-      "feed_index_lag_minutes": 13.2,
-      "feed_payload_sha256": "4281f10931be7baf",
-      "identical_payload_to_previous_success": false
-    },
     {
       "run_utc": "2026-12-20T00:10:03.103941+00:00",
       "completed_utc": "2026-12-20T00:10:09.408718+00:00",
@@ -32812,6 +32641,18 @@
       "feed_newest_index_utc": "2026-12-27T22:16:00+00:00",
       "feed_index_lag_minutes": 5.1,
       "feed_payload_sha256": "7d508c883caeefab",
+      "identical_payload_to_previous_success": false
+    },
+    {
+      "run_utc": "2026-12-27T23:31:21.940764+00:00",
+      "completed_utc": "2026-12-27T23:31:26.059757+00:00",
+      "status": "ok",
+      "raw_feed_items": 2655,
+      "high_signal_items": 4,
+      "new_unique_links": 4,
+      "feed_newest_index_utc": "2026-12-27T23:17:00+00:00",
+      "feed_index_lag_minutes": 14.4,
+      "feed_payload_sha256": "76cfbc3a5ca3419f",
       "identical_payload_to_previous_success": false
     }
   ],
