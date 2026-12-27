@@ -1,15 +1,15 @@
 # GDELT Global Article List — sampled backup
 
-Run: 2026-12-27T15:16:11.296969+00:00
+Run: 2026-12-27T18:13:35.956337+00:00
 Status: **ok**
-RSS entries examined: **3167**
-Latest GDELT index timestamp: **2026-12-27T15:02:00+00:00**
-Index lag (minutes): **14.2**
+RSS entries examined: **3461**
+Latest GDELT index timestamp: **2026-12-27T18:02:00+00:00**
+Index lag (minutes): **11.6**
 Upstream feed stale: **False**
-High-signal sampled entries: **26**
+High-signal sampled entries: **16**
 Minutes since previous scheduled sample: **None**
 Potential gap in rolling feed sampling: **False**
-New unique URLs in research state: **26**
+New unique URLs in research state: **16**
 Identical to prior successful feed payload: **False**
 Previously stored non-article pages removed: **0**
 Previously stored scores corrected: **0**
