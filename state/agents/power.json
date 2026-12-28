@@ -20,8 +20,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "8563d15a70f00ec7fe4fc0ac3dc13b0762f8f7ef",
-  "generated_utc": "2026-12-28T02:23:38.769673+00:00",
+  "snapshot_sha": "d65111a5e49f816e626072d0f51a1484823cc242",
+  "generated_utc": "2026-12-28T02:48:01.878039+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
@@ -43,6 +43,28 @@
       "priority_score": 98,
       "sector_signals": [
         "sector_priority_3"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "AI-Driven electricity demand is reshaping the U.S. power grid",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iTUd4aHpMcG4wQWNCaE43SmozRTFwX2hJUDdVZ0k4cWQ2TW9mRUR5aDZxSUFnTFpiWXZITkxRaE1kMDNOUEZEb3dpSy1NZFRBaXBTVFExM29pRmkwUFRZMFB6S2FUY0NPNEE?oc=5",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Inspenet",
+      "origin": "global_discovery",
+      "domain": "news.google.com",
+      "observed_time_utc": "2026-12-27T19:50:21+00:00",
+      "first_collector_observed_utc": "2026-12-28T02:47:33.629511+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "publisher_time_verified": false,
+      "priority_score": 94,
+      "sector_signals": [
+        "sector_priority_2"
       ],
       "agent": "power",
       "source_facts_verified": false,
@@ -84,7 +106,7 @@
       "first_collector_observed_utc": "2026-12-27T21:25:14.452015+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 82,
+      "priority_score": 79,
       "sector_signals": [
         "sector_priority_3"
       ],
@@ -125,28 +147,6 @@
           "note": "Possible same event; NOT independent corroboration"
         }
       ]
-    },
-    {
-      "title": "Germany Passes 3 Million Battery Storage Systems",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nbVZwbl9xT291SEhnWElMQ1lwNjFGX1o1Rk9wak1mYW80SUhaSUtRRE5lSlVuSVJqQWlBZmlXcklQTW1ueTZvVEQ3TUdMcDd4M0RIOWE5WkszYmczbXdtWEZjeTlybjRIX0E?oc=5",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "ESG News",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-27T17:44:56+00:00",
-      "first_collector_observed_utc": "2026-12-27T21:25:14.452015+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
-      "publisher_time_verified": false,
-      "priority_score": 61,
-      "sector_signals": [
-        "material_capacity"
-      ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
     }
   ],
   "discovery_duplicates_already_in_direct_rss_suppressed": 0,
@@ -156,73 +156,73 @@
   "source_health": {
     "Utility Dive News": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T14:52:44+00:00",
-      "publication_age_hours": 83.5,
+      "publication_age_hours": 83.9,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-23T23:42:46+00:00",
-      "publication_age_hours": 98.7,
+      "publication_age_hours": 99.1,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-24T09:12:19+00:00",
-      "publication_age_hours": 89.2,
+      "publication_age_hours": 89.6,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "pv magazine Global": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-25T08:30:00+00:00",
-      "publication_age_hours": 65.9,
+      "publication_age_hours": 66.3,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-23T16:05:56+00:00",
-      "publication_age_hours": 106.3,
+      "publication_age_hours": 106.7,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-27T20:43:00+00:00",
-      "publication_age_hours": 5.7,
+      "publication_age_hours": 6.1,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
-      "publication_age_hours": 230.2,
+      "publication_age_hours": 230.6,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-27T00:00:00+00:00",
-      "publication_age_hours": 26.4,
+      "publication_age_hours": 26.8,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.2,
+      "last_success_age_hours": 0.6,
       "newest_feed_published_utc": "2026-12-26T23:00:39+00:00",
-      "publication_age_hours": 27.4,
+      "publication_age_hours": 27.8,
       "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -271,23 +271,23 @@
     "data_centers": {
       "last_attempt_utc": "2026-12-27T11:15:09.506259+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 944.0,
+      "hours_since_success": 944.5,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
       "last_attempt_utc": "2026-12-26T11:04:50.217163+00:00",
       "last_success_utc": "2026-12-26T11:04:50.217163+00:00",
-      "hours_since_success": 39.3,
+      "hours_since_success": 39.7,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-28T02:45:46.591766+00:00",
-  "sector_leads_examined": 913,
+  "sector_leads_examined": 907,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 66,
-    "outside_research_window": 818,
-    "insufficient_origin_evidence": 3,
-    "editorial_review_required": 11
+    "below_materiality_threshold": 60,
+    "outside_research_window": 815,
+    "editorial_review_required": 12,
+    "insufficient_origin_evidence": 2
   },
   "potential_same_event_duplicates": 0,
   "gaps": [
