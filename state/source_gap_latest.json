@@ -1,30 +1,31 @@
 {
-  "generated_utc": "2026-12-28T02:13:20.394495+00:00",
+  "generated_utc": "2026-12-28T13:22:37.187460+00:00",
   "status": "source_gap_triage_not_a_verified_recall_score",
-  "publisher_dated_direct_rss_links_24h": 1,
+  "publisher_dated_direct_rss_links_24h": 18,
   "publisher_dated_direct_source_classes_24h": {
-    "specialist_publisher": 1
+    "specialist_publisher": 18
   },
-  "gdelt_observed_unique_urls_24h": 108,
+  "gdelt_observed_unique_urls_24h": 140,
   "gdelt_publisher_date_verified": 0,
   "cross_origin_classifications": {
-    "discovery_only_needs_source_verification": 108
+    "discovery_only_needs_source_verification": 139,
+    "exact_direct_publisher_link": 1
   },
   "direct_publisher_category_counts_24h": {
-    "Natural Gas": 0,
-    "LNG": 0,
-    "Power & Electricity": 1,
-    "Oil & Energy": 0,
-    "Infrastructure & Investment": 0,
+    "Natural Gas": 1,
+    "LNG": 3,
+    "Power & Electricity": 6,
+    "Oil & Energy": 7,
+    "Infrastructure & Investment": 1,
     "Geopolitics": 0
   },
   "indexed_candidate_category_counts_24h": {
     "Natural Gas": 1,
-    "LNG": 1,
-    "Power & Electricity": 29,
-    "Oil & Energy": 16,
-    "Infrastructure & Investment": 2,
-    "Geopolitics": 59
+    "LNG": 4,
+    "Power & Electricity": 45,
+    "Oil & Energy": 22,
+    "Infrastructure & Investment": 1,
+    "Geopolitics": 67
   },
   "high_priority_discovery_only_leads_for_review": [
     {
@@ -72,22 +73,55 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Oil prices, foreign fund flows and IIP data to steer markets this week",
-      "url": "https://www.rediff.com/business/report/oil-prices-foreign-investment-and-iip-data-to-drive-stock-markets-this-week/20261227.htm",
-      "domain": "www.rediff.com",
+      "title": "Petrolio quasi fermo: Wti a 81,13 dollari e Brent a 90,77 - SoldiOnline.it",
+      "url": "https://www.soldionline.it/notizie/forex-commodities/petrolio-quasi-fermo-wti-a-8113-dollari-e-brent-a-9077",
+      "domain": "www.soldionline.it",
       "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-27T08:01:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-28T09:46:00+00:00",
+      "relevance_score": 66,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Setback for micro-nuclear energy plant plans",
+      "url": "https://nuclear-news.net/2026/12/28/4-b1-setback-for-micro-nuclear-energy-plant-plans",
+      "domain": "nuclear-news.net",
+      "category": "Power & Electricity",
+      "gdelt_first_seen_utc": "2026-12-28T09:46:00+00:00",
       "relevance_score": 60,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "The price of oil and gas saw wild fluctuations in 2026",
-      "url": "https://www.klcc.org/npr-business-money/2026-12-27/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-      "domain": "www.klcc.org",
+      "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+      "url": "https://www.tdtnews.com/news/nation_world/article_b36c7b78-4238-50ab-82ef-13865da7796f.html",
+      "domain": "www.tdtnews.com",
       "category": "Oil & Energy",
-      "gdelt_first_seen_utc": "2026-12-27T15:01:00+00:00",
+      "gdelt_first_seen_utc": "2026-12-28T09:47:00+00:00",
+      "relevance_score": 60,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Eagle Nuclear Energy Enters into Definitive Agreement to Acquire Noble Plains Uranium",
+      "url": "https://www.recorder.ca/press-releases/globe-newswire/eagle-nuclear-energy-enters-into-definitive-agreement-to-acquire-noble-plains-uranium",
+      "domain": "www.recorder.ca",
+      "category": "Power & Electricity",
+      "gdelt_first_seen_utc": "2026-12-28T13:17:00+00:00",
+      "relevance_score": 60,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Akkuyu NPP could feed first electricity into grid by March 2027 - Latest News",
+      "url": "https://www.hurriyetdailynews.com/akkuyu-npp-could-feed-first-electricity-into-grid-by-march-2027-231110",
+      "domain": "www.hurriyetdailynews.com",
+      "category": "Power & Electricity",
+      "gdelt_first_seen_utc": "2026-12-28T11:47:00+00:00",
       "relevance_score": 57,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
@@ -105,56 +139,23 @@
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Mirzoyan: Armenia could purchase natural gas from Azerbaijan",
-      "url": "https://en.apa.az/cis-countries/mirzoyan-armenia-could-purchase-natural-gas-from-azerbaijan-544738",
-      "domain": "en.apa.az",
-      "category": "Natural Gas",
-      "gdelt_first_seen_utc": "2026-12-27T12:31:00+00:00",
-      "relevance_score": 39,
+      "title": "Vietnam Breaks Ground on $1.14 Billion LNG Import Terminal | OilPrice.com",
+      "url": "https://oilprice.com/Company-News/Vietnam-Breaks-Ground-on-114-Billion-LNG-Import-Terminal.html",
+      "domain": "oilprice.com",
+      "category": "LNG",
+      "gdelt_first_seen_utc": "2026-12-28T09:46:00+00:00",
+      "relevance_score": 45,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
     },
     {
-      "title": "Nigeria's $2.5bn UTM FLNG project reaches final investment decision",
-      "url": "https://tradearabia.com:443/News/491714/Nigeria-s-$2.5bn-UTM-FLNG-project-reaches-final-investment-decision",
-      "domain": "tradearabia.com",
-      "category": "Infrastructure & Investment",
-      "gdelt_first_seen_utc": "2026-12-27T11:02:00+00:00",
-      "relevance_score": 36,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "Electricity surcharge: Fact vs Fiction?",
-      "url": "https://www.guardian.co.tt/opinion/electricity-surcharge-fact-vs-fiction-6.2.2738086.4d7df70955",
-      "domain": "www.guardian.co.tt",
-      "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-12-27T08:01:00+00:00",
-      "relevance_score": 33,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "PRESIDENT RUTO: GOVERNMENT TO REVIEW ELECTRICITY TARIFFS",
-      "url": "https://www.president.go.ke/president-ruto-government-to-review-electricity-tariffs",
-      "domain": "www.president.go.ke",
-      "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-12-27T08:01:00+00:00",
-      "relevance_score": 33,
-      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
-      "editorial_status": "unverified_research_lead_not_approved",
-      "requires_original_publisher_verification": true
-    },
-    {
-      "title": "PSOTT calls for six-month delay in electricity surcharge rollout",
-      "url": "https://www.guardian.co.tt/news/psott-calls-for-sixmonth-delay-in-electricity-surcharge-rollout-6.2.2738126.9753642ed0",
-      "domain": "www.guardian.co.tt",
-      "category": "Power & Electricity",
-      "gdelt_first_seen_utc": "2026-12-27T12:31:00+00:00",
-      "relevance_score": 33,
+      "title": "Russia Shifts LNG Focus to New Markets as Europe Closes Door",
+      "url": "https://aogdigital.com/news/545359-russia-shifts-lng-focus-to-new-markets-as-europe-closes-door",
+      "domain": "aogdigital.com",
+      "category": "LNG",
+      "gdelt_first_seen_utc": "2026-12-28T11:47:00+00:00",
+      "relevance_score": 45,
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
@@ -169,46 +170,47 @@
       "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
       "editorial_status": "unverified_research_lead_not_approved",
       "requires_original_publisher_verification": true
+    },
+    {
+      "title": "Africa-Atlantic Gas Pipeline Completes Study Program – The North Africa Post",
+      "url": "https://northafricapost.com/102536-africa-atlantic-gas-pipeline-completes-study-program.html",
+      "domain": "northafricapost.com",
+      "category": "Natural Gas",
+      "gdelt_first_seen_utc": "2026-12-28T13:17:00+00:00",
+      "relevance_score": 30,
+      "timestamp_basis": "GDELT_index_first_seen_not_publisher_date",
+      "editorial_status": "unverified_research_lead_not_approved",
+      "requires_original_publisher_verification": true
     }
   ],
   "additional_links_suppressed_as_possible_same_event_in_review": 0,
   "feed_liveness": [
     {
-      "source": "Baird Maritime",
-      "feed_url": "https://www.bairdmaritime.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-28T01:56:06+00:00",
-      "hours_since_newest_publisher_item": 0.3,
-      "timestamped_article_links_24h": 0,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
       "source": "Carbon Brief",
       "feed_url": "https://www.carbonbrief.org/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
       "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
-      "hours_since_newest_publisher_item": 230.0,
+      "hours_since_newest_publisher_item": 241.2,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "no_publisher_item_in_7d"
     },
     {
-      "source": "EIA Today in Energy",
-      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
-      "hours_since_newest_publisher_item": 156.2,
+      "source": "CleanTechnica",
+      "feed_url": "https://cleantechnica.com/feed/",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T04:02:38+00:00",
+      "hours_since_newest_publisher_item": 9.3,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
-      "source": "Energy Connects",
-      "feed_url": "https://www.energyconnects.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-26T23:00:39+00:00",
-      "hours_since_newest_publisher_item": 27.2,
+      "source": "EIA Today in Energy",
+      "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-21T14:00:00+00:00",
+      "hours_since_newest_publisher_item": 167.4,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -216,9 +218,9 @@
     {
       "source": "Offshore Technology",
       "feed_url": "https://www.offshore-technology.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-24T12:22:51+00:00",
-      "hours_since_newest_publisher_item": 85.8,
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T07:44:51+00:00",
+      "hours_since_newest_publisher_item": 5.6,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -226,19 +228,9 @@
     {
       "source": "Oil & Gas 360",
       "feed_url": "https://www.oilandgas360.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
       "newest_feed_published_utc": "2026-12-23T22:30:16+00:00",
-      "hours_since_newest_publisher_item": 99.7,
-      "timestamped_article_links_24h": 0,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "OilPrice.com News",
-      "feed_url": "https://oilprice.com/rss.xml",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-27T00:00:00+00:00",
-      "hours_since_newest_publisher_item": 26.2,
+      "hours_since_newest_publisher_item": 110.9,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -246,9 +238,9 @@
     {
       "source": "Power Technology",
       "feed_url": "https://www.power-technology.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
       "newest_feed_published_utc": "2026-12-24T09:12:19+00:00",
-      "hours_since_newest_publisher_item": 89.0,
+      "hours_since_newest_publisher_item": 100.2,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -256,9 +248,9 @@
     {
       "source": "Renewable Energy World",
       "feed_url": "https://www.renewableenergyworld.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-23T23:42:46+00:00",
-      "hours_since_newest_publisher_item": 98.5,
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T11:00:00+00:00",
+      "hours_since_newest_publisher_item": 2.4,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -266,9 +258,9 @@
     {
       "source": "Utility Dive News",
       "feed_url": "https://www.utilitydive.com/feeds/news/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
       "newest_feed_published_utc": "2026-12-24T14:52:44+00:00",
-      "hours_since_newest_publisher_item": 83.3,
+      "hours_since_newest_publisher_item": 94.5,
       "timestamped_article_links_24h": 0,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
@@ -276,40 +268,60 @@
     {
       "source": "World Nuclear News",
       "feed_url": "https://world-nuclear-news.org/rss",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
       "newest_feed_published_utc": "2026-12-23T16:05:56+00:00",
-      "hours_since_newest_publisher_item": 106.1,
+      "hours_since_newest_publisher_item": 117.3,
       "timestamped_article_links_24h": 0,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Energy Connects",
+      "feed_url": "https://www.energyconnects.com/feed/",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T03:09:05+00:00",
+      "hours_since_newest_publisher_item": 10.2,
+      "timestamped_article_links_24h": 2,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "gCaptain Maritime",
       "feed_url": "https://gcaptain.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-27T18:21:24+00:00",
-      "hours_since_newest_publisher_item": 7.9,
-      "timestamped_article_links_24h": 0,
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T09:37:21+00:00",
+      "hours_since_newest_publisher_item": 3.8,
+      "timestamped_article_links_24h": 2,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "Baird Maritime",
+      "feed_url": "https://www.bairdmaritime.com/feed/",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T09:47:15+00:00",
+      "hours_since_newest_publisher_item": 3.6,
+      "timestamped_article_links_24h": 3,
+      "consecutive_failures": 0,
+      "activity": "recent_publisher_activity"
+    },
+    {
+      "source": "OilPrice.com News",
+      "feed_url": "https://oilprice.com/rss.xml",
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T12:30:00+00:00",
+      "hours_since_newest_publisher_item": 0.9,
+      "timestamped_article_links_24h": 5,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     },
     {
       "source": "pv magazine Global",
       "feed_url": "https://www.pv-magazine.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-25T08:30:00+00:00",
-      "hours_since_newest_publisher_item": 65.7,
-      "timestamped_article_links_24h": 0,
-      "consecutive_failures": 0,
-      "activity": "recent_publisher_activity"
-    },
-    {
-      "source": "CleanTechnica",
-      "feed_url": "https://cleantechnica.com/feed/",
-      "last_success_utc": "2026-12-28T02:13:09.329916+00:00",
-      "newest_feed_published_utc": "2026-12-27T20:43:00+00:00",
-      "hours_since_newest_publisher_item": 5.5,
-      "timestamped_article_links_24h": 1,
+      "last_success_utc": "2026-12-28T13:21:58.963023+00:00",
+      "newest_feed_published_utc": "2026-12-28T13:00:00+00:00",
+      "hours_since_newest_publisher_item": 0.4,
+      "timestamped_article_links_24h": 6,
       "consecutive_failures": 0,
       "activity": "recent_publisher_activity"
     }
