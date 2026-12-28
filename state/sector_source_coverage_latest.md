@@ -1,6 +1,6 @@
 # EnergyBrew six-field source diversity audit
 
-As of 2026-12-27T20:45:44.997121+00:00 (UTC). Research only; no editorial approval.
+As of 2026-12-28T02:13:09.329916+00:00 (UTC). Research only; no editorial approval.
 **insufficient_for_six_field_daily_brief**
 
 Daily feeds: 14; reference-only: 13; parked rate-limited: 1
@@ -8,11 +8,11 @@ Daily feeds: 14; reference-only: 13; parked rate-limited: 1
 | Beat | Qualified links/24h | Original sources | Independent editorial publishers | Distinct editorial events | Possible reposts | Gate |
 |---|---:|---:|---:|---:|---:|---|
 | Natural Gas | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
-| LNG | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
+| LNG | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
 | Power & Electricity | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
-| Oil & Energy | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
+| Oil & Energy | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
 | Infrastructure & Investment | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
-| Geopolitics | 1 | 1 | 1 | 1 | 0 | single_publisher_dependency |
+| Geopolitics | 0 | 0 | 0 | 0 | 0 | no_recent_qualified_direct_story |
 
 Qualified feeds are **not proof of complete coverage**. The gate counts independent editorial newsrooms separately from agency/official-primary sources and HTTP connectivity. EIA agency releases cannot act as a second independent newsroom.
 Routine EIA data product notifications, slow reference feeds, GDELT index-only finds and company claims are excluded.
@@ -30,9 +30,9 @@ A sector with zero qualifying links is an OBSERVED GAP, not proof that no major 
 | Power Technology | True | 0 | 2026-12-24T09:12:19+00:00 |
 | pv magazine Global | True | 0 | 2026-12-25T08:30:00+00:00 |
 | Carbon Brief | True | 0 | 2026-12-18T12:10:52+00:00 |
-| CleanTechnica | True | 2 | 2026-12-27T20:25:37+00:00 |
+| CleanTechnica | True | 2 | 2026-12-27T20:43:00+00:00 |
 | Oil & Gas 360 | True | 0 | 2026-12-23T22:30:16+00:00 |
 | World Nuclear News | True | 0 | 2026-12-23T16:05:56+00:00 |
 | Energy Connects | True | 1 | 2026-12-26T23:00:39+00:00 |
 | gCaptain Maritime | True | 1 | 2026-12-27T18:21:24+00:00 |
-| Baird Maritime | True | 0 | unavailable |
+| Baird Maritime | True | 0 | 2026-12-28T01:56:06+00:00 |

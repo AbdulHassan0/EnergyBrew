@@ -2,11 +2,11 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-27T20:46:10.051702+00:00
-Distinct relevant URLs in retained data: **1639**
+Generated (UTC): 2026-12-28T02:13:17.181445+00:00
+Distinct relevant URLs in retained data: **1627**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **0**
-Specialist-publisher timestamped links within 24h: **3**
+Specialist-publisher timestamped links within 24h: **1**
 Grid-operator original timestamped links within 24h: **0**
 Likely duplicate links suppressed in the selection: **2**
 Discovery publisher dates verified: **0**
@@ -15,7 +15,7 @@ Discovery publisher dates verified: **0**
 
 Publisher-dated priority leads: **1** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
-Company-claim leads kept separate: **1**.
+Company-claim leads kept separate: **0**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
 
 ## Publisher-dated priority leads
@@ -53,14 +53,14 @@ The research questions identify facts to check in the original source.
 
 ## Discovery-only leads requiring verification
 
-1. [Gulf markets fall as tanker attacks, Saudi-Houthi tensions weigh](https://dailypioneer.com/business/gulf-markets-fall-as-tanker-attacks-saudi-houthi-tensions-weigh) — Geopolitics | INDEX TIME ONLY
-2. [US Moves at Least 22 Tanker Planes to Florida as Trump Weighs Possible Military Action Against Cuba](https://www.ibtimes.co.uk/us-tanker-aircraft-moved-florida-cuba-action-1841135) — Geopolitics | INDEX TIME ONLY
+1. [U.S.–Iran Ceasefire Sparks Tourism Hopes as Flights Resume and Shipping Routes Reopen](https://eturbonews.com/us-iran-ceasefire-tourism-aviation-shipping-middle-east) — Geopolitics | INDEX TIME ONLY
+2. [Strait of Hormuz: Why are vessels under attack as commercial traffic remains low? - The Economic Times](https://economictimes.indiatimes.com/world/us/strait-of-hormuz-why-are-vessels-under-attack-as-commercial-traffic-remains-low/articleshow/137091089.cms) — Geopolitics | INDEX TIME ONLY
 3. [Wall Street Sees Brent Crude Returning to $70s Next Year — But Diesel and Jet Fuel May Climb Higher](https://peakoil.com/business/wall-street-sees-brent-crude-returning-to-70s-next-year-but-diesel-and-jet-fuel-may-climb-higher) — Oil & Energy | INDEX TIME ONLY
-4. [LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation](http://www.dallassun.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation) — LNG | INDEX TIME ONLY
+4. [A vast outback oil field promises to ease Australia’s fuel crisis](https://www.afr.com/companies/energy/a-vast-outback-oil-field-promises-to-ease-australia-s-fuel-crisis-20261228-p61cu1) — Oil & Energy | INDEX TIME ONLY
 5. [Nigeria's $2.5bn UTM FLNG project reaches final investment decision](https://tradearabia.com:443/News/491714/Nigeria-s-$2.5bn-UTM-FLNG-project-reaches-final-investment-decision) — Infrastructure & Investment | INDEX TIME ONLY
-6. [China's plan for solar and battery capacity has no targets or quotas](https://thenextweb.com/news/china-solar-battery-capacity-controls-2027) — Power & Electricity | INDEX TIME ONLY
+6. [Oman LNG begins electrical works for shared liquefaction unit project](https://tradearabia.com:443/News/491702/Oman-LNG-begins-electrical-works-for-shared-liquefaction-unit-project) — LNG | INDEX TIME ONLY
 
-Issuer announcements held for separate review: **1**.
+Issuer announcements held for separate review: **0**.
 Date-only regulatory leads held for separate review: **0**.
 
 ## Official statistical product updates (NOT market news)
@@ -69,9 +69,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**491** source-linked leads withheld from the public research shortlist.
+**494** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=322, low_commercial_impact=27, promotional_or_generic_marketing=1, speculative_geopolitical_headline=7, translation_and_source_review=139
+Hold reasons: energy_market_exposure_inferred=326, low_commercial_impact=28, promotional_or_generic_marketing=1, speculative_geopolitical_headline=8, translation_and_source_review=137
 
 - [Russian LNG Rushes To Make It To EU Before Looming Import Ban](https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
@@ -84,6 +84,12 @@ Hold reasons: energy_market_exposure_inferred=322, low_commercial_impact=27, pro
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
 - [Crude oil imports fall 6.2%, but import bill surges 54% / Peak Oil News and Message Boards](https://peakoil.com/consumption/crude-oil-imports-fall-6-2-but-import-bill-surges-54) — Oil & Energy | low_commercial_impact
 - [Analisi Tecnica: Brent Crude Oil del 18/12/2026](https://www.teleborsa.it/News/2026/12/21/analisi-tecnica-brent-crude-oil-del-18-12-2026-71_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- [Russian drone strikes on Ukraine's Kyiv kill one; four dead in other regions](https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo) — Geopolitics | energy_market_exposure_inferred
+- [Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions](https://www.asiaone.com:443/world/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
+- [Iran denounces Israeli strike that eliminated Hezbollah commander](https://www.israelnationalnews.com/news/439724) — Geopolitics | energy_market_exposure_inferred
+- [Russia Ukraine War Robots Evacuation](https://www.the-messenger.com/news/world/image_8c4863b4-14f3-5a6a-9faa-b387ce7f492b.html) — Geopolitics | energy_market_exposure_inferred
+- [Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says](https://kesq.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says) — Geopolitics | energy_market_exposure_inferred
+- [Suspected Russian drone enters Polish airspace and crashes as officials blame possible Ukrainian electronic interference](https://www.latintimes.com/suspected-russian-drone-crashes-poland-603507) — Geopolitics | energy_market_exposure_inferred
 - [White House Warns Chip Export Bill Makes Chinese Attack on Taiwan “Inevitable”](https://www.inewsgr.com/330/White-House-Warns-Chip-Export-Bill-Makes-Chinese-Attack-on-Taiwan-Inevitable.htm) — Geopolitics | energy_market_exposure_inferred
 - [Russian attacks kill 12 in Ukraine as European nations report drone incursions](https://thefrontierpost.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-incursions) — Geopolitics | energy_market_exposure_inferred
 - [US and Israeli officials remain uncertain about Iran's involvement in the Hamas attack](https://www.southerngazette.ca/us-and-israeli-officials-remain-uncertain-about-irans-involvement-in-the-hamas-attack) — Geopolitics | energy_market_exposure_inferred
@@ -91,12 +97,6 @@ Hold reasons: energy_market_exposure_inferred=322, low_commercial_impact=27, pro
 - [Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions](https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html) — Geopolitics | energy_market_exposure_inferred
 - [Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions](https://www.cp24.com/news/world/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
 - [Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries](https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over) — Geopolitics | energy_market_exposure_inferred
-- [Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions](https://www.pilotonline.com/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine exchange strikes as ceasefire ends](https://www.newcastleherald.com.au/story/9414336/russia-and-ukraine-exchange-strikes-as-ceasefire-ends) — Geopolitics | energy_market_exposure_inferred
-- [Secret US Air Force study exposes Iran war preparedness failures, raises concerns over future conflicts: Report](https://www.hindustantimes.com/world-news/us-news/secret-us-air-force-study-exposes-iran-war-preparedness-failures-raises-concerns-over-future-conflicts-report-101798389489605.html) — Geopolitics | energy_market_exposure_inferred
-- [Russian strikes in Ukraine kill 12 as drone crashes in Moldova - Jowhar News Leader / Somali News](https://jowhar.com/russian-strikes-in-ukraine-kill-12-as-drone-crashes-in-moldova-2) — Geopolitics | energy_market_exposure_inferred
-- [Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions - myMotherLode.com](https://mymotherlode.com/news/world/11416781/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions.html) — Geopolitics | energy_market_exposure_inferred
-- [Russian Attacks Kill 12 in Ukraine as European Nations Report Drone Crashes and Incursions](https://www.military.com/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
