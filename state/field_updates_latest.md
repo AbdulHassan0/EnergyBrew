@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: c8ed98ba2a72e66ae4d3789a64e20db30dbc8b7c
+News snapshot: c63302b16709ddfd1070c940fca0583d5bd9238f
 
 ## Natural Gas
 
@@ -27,7 +27,7 @@ News snapshot: c8ed98ba2a72e66ae4d3789a64e20db30dbc8b7c
 - [Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Iraq Trucks Crude to Syria as Hormuz Attacks Mount](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Russia’s oil and gas revenues expected to reach six-year low despite rising crude prices](https://www.oilandgas360.com/russias-oil-and-gas-revenues-expected-to-reach-six-year-low-despite-rising-crude-prices) — Oil & Gas 360; specialist_publisher_rss_timestamp
-- [Oil prices hold steady despite U.S. military action in Cuba](https://www.oilandgas360.com/oil-prices-hold-steady-despite-u-s-military-action-in-cuba) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [Oil prices decline as markets weigh Gulf shipping risks](https://www.oilandgas360.com/oil-prices-decline-as-markets-weigh-gulf-shipping-risks) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
 
