@@ -1,20 +1,20 @@
 # EnergyBrew collection reliability and volume
 
-Generated: 2026-12-30T11:59:19.356738+00:00
+Generated: 2026-12-30T22:13:19.401963+00:00
 Status: **degraded**
 Seven-day pilot complete: **False**
-Observed history span: **7.83 days**
+Observed history span: **7.99 days**
 RSS scans: **23** (above 80% feed quorum: 23, all feeds connected: 23, below quorum: 0)
-Sources whose newest publisher item is within seven days: **12** / 14
+Sources whose newest publisher item is within seven days: **13** / 14
 RSS transient retries in retained scan history: **0**; recovered source events: **0**
-GDELT GAL samples: **88** (successful: 88, degraded: 0, repeated payload fingerprints: 8)
+GDELT GAL samples: **87** (successful: 87, degraded: 0, repeated payload fingerprints: 7)
 GDELT intervals longer than 15 minutes: **30**
-Past 24h GAL potential sampling window covered (upper bound): **11.46%**
-Past 24h certainly unobserved time: **1275.0 minutes**
-Longest unobserved span in 24h: **320.8 minutes**
-Past 7d GAL potential sampling window covered (upper bound): **10.55%**
+Past 24h GAL potential sampling window covered (upper bound): **10.64%**
+Past 24h certainly unobserved time: **1286.9 minutes**
+Longest unobserved span in 24h: **275.9 minutes**
+Past 7d GAL potential sampling window covered (upper bound): **10.4%**
 Potential coverage is NOT proof of complete news indexing or publication-time accuracy.
-Gap from seven-day window start to first GAL sample: **217.4 min**
+Gap from seven-day window start to first GAL sample: **182.9 min**
 Age of latest successful GAL sample: **0.1 min**
 
 | UTC day | Official scans | GAL samples | Timestamped agency | Specialist RSS | Grid operator | High-signal agency | GDELT first-seen URLs | Release-feed URLs |
@@ -25,26 +25,26 @@ Age of latest successful GAL sample: **0.1 min**
 | 2026-12-27 | 3 | 13 | 0 | 11 | 0 | 0 | 137 | 2 |
 | 2026-12-28 | 2 | 8 | 0 | 69 | 0 | 0 | 126 | 19 |
 | 2026-12-29 | 3 | 10 | 1 | 85 | 0 | 1 | 161 | 19 |
-| 2026-12-30 | 2 | 6 | 0 | 50 | 0 | 0 | 97 | 10 |
+| 2026-12-30 | 3 | 9 | 1 | 82 | 0 | 1 | 191 | 15 |
 
 ## Feed content age — independent of network connectivity
 
 | Feed | Most recent item in feed | Age (h) | Publication activity |
 |---|---|---:|---|
-| Carbon Brief | 2026-12-18T12:10:52+00:00 | 287.8 | no_publication_in_7d |
-| Utility Dive News | 2026-12-24T14:52:44+00:00 | 141.1 | publication_within_7d |
-| EIA Today in Energy | 2026-12-29T14:00:00+00:00 | 22.0 | publication_within_7d |
-| Oil & Gas 360 | 2026-12-29T22:30:02+00:00 | 13.5 | publication_within_7d |
-| Energy Connects | 2026-12-30T06:01:09+00:00 | 6.0 | publication_within_7d |
-| Power Technology | 2026-12-30T09:21:00+00:00 | 2.6 | publication_within_7d |
-| Baird Maritime | 2026-12-30T10:06:58+00:00 | 1.9 | publication_within_7d |
-| Offshore Technology | 2026-12-30T10:07:00+00:00 | 1.9 | publication_within_7d |
-| gCaptain Maritime | 2026-12-30T10:06:55+00:00 | 1.9 | publication_within_7d |
-| OilPrice.com News | 2026-12-30T10:45:00+00:00 | 1.2 | publication_within_7d |
-| Renewable Energy World | 2026-12-30T11:00:00+00:00 | 1.0 | publication_within_7d |
-| pv magazine Global | 2026-12-30T11:15:00+00:00 | 0.7 | publication_within_7d |
-| CleanTechnica | 2026-12-30T11:39:57+00:00 | 0.3 | publication_within_7d |
-| World Nuclear News | 2026-12-30T17:56:45+00:00 | -6.0 | future_dated_anomaly |
+| Carbon Brief | 2026-12-18T12:10:52+00:00 | 298.0 | no_publication_in_7d |
+| Utility Dive News | 2026-12-24T14:52:44+00:00 | 151.3 | publication_within_7d |
+| Power Technology | 2026-12-30T09:21:00+00:00 | 12.9 | publication_within_7d |
+| Offshore Technology | 2026-12-30T10:07:00+00:00 | 12.1 | publication_within_7d |
+| Renewable Energy World | 2026-12-30T11:00:00+00:00 | 11.2 | publication_within_7d |
+| EIA Today in Energy | 2026-12-30T14:00:00+00:00 | 8.2 | publication_within_7d |
+| Energy Connects | 2026-12-30T14:01:28+00:00 | 8.2 | publication_within_7d |
+| pv magazine Global | 2026-12-30T16:50:00+00:00 | 5.4 | publication_within_7d |
+| World Nuclear News | 2026-12-30T17:56:45+00:00 | 4.3 | publication_within_7d |
+| Baird Maritime | 2026-12-30T18:13:28+00:00 | 4.0 | publication_within_7d |
+| OilPrice.com News | 2026-12-30T20:00:00+00:00 | 2.2 | publication_within_7d |
+| gCaptain Maritime | 2026-12-30T20:16:30+00:00 | 1.9 | publication_within_7d |
+| Oil & Gas 360 | 2026-12-30T20:30:27+00:00 | 1.7 | publication_within_7d |
+| CleanTechnica | 2026-12-30T22:01:56+00:00 | 0.2 | publication_within_7d |
 
 Some regulator and testimony feeds are naturally intermittent; an old item does not imply collection failure.
 
@@ -56,9 +56,8 @@ Some regulator and testimony feeds are naturally intermittent; an old item does 
 - None in latest state
 
 ## Warnings
-- 69 observed GAL intervals exceeded 15 minutes
-- 1 identical GAL payload re-polls received no additional time-coverage credit
-- 24h GAL sampled-window coverage upper bound is 11.46% (1275.0 min not sampled)
+- 68 observed GAL intervals exceeded 15 minutes
+- 24h GAL sampled-window coverage upper bound is 10.64% (1286.9 min not sampled)
 - Seven-day GAL pilot start has an unobserved index window
 - Seven-day operating pilot is not yet complete
 
