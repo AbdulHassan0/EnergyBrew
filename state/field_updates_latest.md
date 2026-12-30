@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: f03f8702caa1b8f9a6352c8694c9789d27a7f432
+News snapshot: ed38d67d428f94d59a1bd7af20aeb822afaa1697
 
 ## Natural Gas
 
@@ -24,8 +24,8 @@ News snapshot: f03f8702caa1b8f9a6352c8694c9789d27a7f432
 ## Oil & Energy
 
 - [Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Iraq Trucks Crude to Syria as Hormuz Attacks Mount](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries](https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [From oil prices to artificial intelligence, what will drive energy investment in 2027?](https://www.oilandgas360.com/from-oil-prices-to-artificial-intelligence-what-will-drive-energy-investment-in-2027) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
