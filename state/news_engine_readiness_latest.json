@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-29T22:42:26.436741+00:00",
+  "as_of_utc": "2026-12-30T02:51:49.194521+00:00",
   "status": "BLOCKED_NEWS_ENGINE_NOT_PROVEN",
   "technical_gate_passed": false,
   "remaining_blocker_count": 5,
@@ -11,7 +11,7 @@
         "connected": 14,
         "configured": 14,
         "expected": 14,
-        "age_hours": 0.44,
+        "age_hours": 0.03,
         "scan_state": "healthy"
       },
       "required": "14 healthy feeds and scan age <= 12 hours",
@@ -22,7 +22,7 @@
       "pass": false,
       "observed": {
         "good_runs": 20,
-        "distinct_days": 8,
+        "distinct_days": 7,
         "before_0630_CT_days": 4
       },
       "required": "10 successful scans across 5 days, including 5 distinct pre-06:30 Central scan days",
@@ -85,10 +85,10 @@
       "id": "sector_oil_and_energy",
       "pass": true,
       "observed": {
-        "qualified_links": 15,
+        "qualified_links": 16,
         "distinct_editorial_outlets": 4,
         "distinct_independent_domains": 4,
-        "distinct_editorial_events": 14,
+        "distinct_editorial_events": 15,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -113,10 +113,10 @@
       "id": "sector_geopolitics",
       "pass": true,
       "observed": {
-        "qualified_links": 11,
+        "qualified_links": 10,
         "distinct_editorial_outlets": 3,
         "distinct_independent_domains": 3,
-        "distinct_editorial_events": 10,
+        "distinct_editorial_events": 9,
         "possible_reposts": 0,
         "status": "publisher_diverse_research_only"
       },
@@ -127,8 +127,8 @@
       "id": "coverage_snapshot_matches_scan",
       "pass": true,
       "observed": {
-        "source_scan_utc": "2026-12-29T22:16:14.294902+00:00",
-        "coverage_utc": "2026-12-29T22:16:14.294902+00:00"
+        "source_scan_utc": "2026-12-30T02:49:57.386603+00:00",
+        "coverage_utc": "2026-12-30T02:49:57.386603+00:00"
       },
       "required": "Coverage report from same validated source scan",
       "failure_reason": null
@@ -138,7 +138,7 @@
       "pass": false,
       "observed": {
         "sector_queries_connected": 3,
-        "age_hours": 0.02,
+        "age_hours": 4.18,
         "index_only": true
       },
       "required": "Six recent, index-only secondary discovery queries; no editorial promotion",
@@ -148,10 +148,10 @@
       "id": "multi_source_research_shortlist",
       "pass": true,
       "observed": {
-        "selected": 18,
-        "unique_urls": 18,
+        "selected": 17,
+        "unique_urls": 17,
         "same_event_pairs": 0,
-        "largest_domain_share": 0.278
+        "largest_domain_share": 0.294
       },
       "required": "One event once, no more than 50% from one domain, publisher-dated only",
       "failure_reason": null
@@ -192,10 +192,10 @@
       "status": "publisher_diverse_research_only"
     },
     "Oil & Energy": {
-      "qualified_links": 15,
+      "qualified_links": 16,
       "distinct_editorial_outlets": 4,
       "distinct_independent_domains": 4,
-      "distinct_editorial_events": 14,
+      "distinct_editorial_events": 15,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     },
@@ -208,10 +208,10 @@
       "status": "no_recent_qualified_direct_story"
     },
     "Geopolitics": {
-      "qualified_links": 11,
+      "qualified_links": 10,
       "distinct_editorial_outlets": 3,
       "distinct_independent_domains": 3,
-      "distinct_editorial_events": 10,
+      "distinct_editorial_events": 9,
       "possible_reposts": 0,
       "status": "publisher_diverse_research_only"
     }
