@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 10f8c420097d0a02a855e123beb4fae4c9aefcfe
+News snapshot: b191611d9b3d40361dcb2895dbcdf1d84556df9a
 
 ## Natural Gas
 
@@ -36,7 +36,7 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 - [US crude buildup trumps war fears as oil prices tumble](https://www.bairdmaritime.com/shipping/tankers/us-crude-buildup-trumps-war-fears-as-oil-prices-tumble) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks](https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
