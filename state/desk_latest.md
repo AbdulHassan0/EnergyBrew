@@ -2,8 +2,8 @@
 
 **Research links only. Not fact-checked, approved, or ready for publication.**
 
-Generated (UTC): 2026-12-29T22:16:29.354247+00:00
-Distinct relevant URLs in retained data: **1441**
+Generated (UTC): 2026-12-30T02:50:18.060635+00:00
+Distinct relevant URLs in retained data: **1413**
 Selected diverse research leads: **32**
 Publisher-timestamped official leads within 24h: **1**
 Specialist-publisher timestamped links within 24h: **40**
@@ -13,7 +13,7 @@ Discovery publisher dates verified: **0**
 
 ## Compact editorial focus (source triage only)
 
-Publisher-dated priority leads: **12** / 18 maximum.
+Publisher-dated priority leads: **11** / 18 maximum.
 Discovery-only links needing original publisher checks: **6**.
 Company-claim leads kept separate: **2**.
 No source text is available here to write evidence-backed summaries; none is auto-generated.
@@ -22,27 +22,25 @@ No source text is available here to write evidence-backed summaries; none is aut
 
 1. **[Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project](https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project)** — LNG | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-2. **[Drone Attack Kills Indian Seafarer in Strait of Hormuz](https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
+2. **[Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens](https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens)** — Geopolitics | gCaptain Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-3. **[Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html)** — Geopolitics | OilPrice.com News | specialist_publisher_rss_timestamp
+3. **[Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices)** — Geopolitics | Baird Maritime | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-4. **[Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices)** — Geopolitics | Baird Maritime | specialist_publisher_rss_timestamp
+4. **[Russia Sends LNG Ship Across Arctic East as EU Import Ban Nears](https://www.energyconnects.com/news/gas-lng/2026/december/russia-sends-lng-ship-across-arctic-east-as-eu-import-ban-nears)** — Geopolitics | Energy Connects | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-5. **[Russia Sends LNG Ship Across Arctic East as EU Import Ban Nears](https://www.energyconnects.com/news/gas-lng/2026/december/russia-sends-lng-ship-across-arctic-east-as-eu-import-ban-nears)** — Geopolitics | Energy Connects | specialist_publisher_rss_timestamp
+5. **[U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026](https://www.eia.gov/todayinenergy/detail.php?id=68664)** — Natural Gas | EIA Today in Energy | publisher_feed_publication_time
    - Research lead only; original facts and two-sentence summary still require review.
-6. **[Russia’s oil and gas revenues expected to reach six-year low despite rising crude prices](https://www.oilandgas360.com/russias-oil-and-gas-revenues-expected-to-reach-six-year-low-despite-rising-crude-prices)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
+6. **[Natural gas prices approach two-month low amid bearish demand outlook](https://www.oilandgas360.com/natural-gas-prices-approach-two-month-low-amid-bearish-demand-outlook)** — Natural Gas | Oil & Gas 360 | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-7. **[U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026](https://www.eia.gov/todayinenergy/detail.php?id=68664)** — Natural Gas | EIA Today in Energy | publisher_feed_publication_time
+7. **[Argentina Set to Resume Oil Imports Despite Record Production](https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html)** — Oil & Energy | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
-8. **[Natural gas prices approach two-month low amid bearish demand outlook](https://www.oilandgas360.com/natural-gas-prices-approach-two-month-low-amid-bearish-demand-outlook)** — Natural Gas | Oil & Gas 360 | specialist_publisher_rss_timestamp
+8. **[From oil prices to artificial intelligence, what will drive energy investment in 2027?](https://www.oilandgas360.com/from-oil-prices-to-artificial-intelligence-what-will-drive-energy-investment-in-2027)** — Oil & Energy | Oil & Gas 360 | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 9. **[Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem](https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html)** — Power & Electricity | OilPrice.com News | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 10. **[Inch Cape offshore wind farm delivers first power to UK grid](https://www.power-technology.com/news/inch-cape-offshore-wind-farm-first-power)** — Power & Electricity | Power Technology | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 11. **[New Fortress Energy restarts LNG production off Mexico after turbine replacement](https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/altamira-lng-production-restart)** — LNG | Baird Maritime | specialist_publisher_rss_timestamp
-   - Research lead only; original facts and two-sentence summary still require review.
-12. **[Mercuria Set to Bring First Oil Imports to Argentina Since 2018](https://www.energyconnects.com/news/oil/2026/december/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018)** — Oil & Energy | Energy Connects | specialist_publisher_rss_timestamp
    - Research lead only; original facts and two-sentence summary still require review.
 
 ## Market-intelligence screening (headline-only)
@@ -72,11 +70,11 @@ The research questions identify facts to check in the original source.
 ## Discovery-only leads requiring verification
 
 1. [Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency](https://www.hydrocarbonprocessing.com/news/2026/12/petroecuador-resumes-crude-oil-exports-from-esmeraldas-refinery-after-emergency) — Oil & Energy | INDEX TIME ONLY
-2. [Seatrium secures S$3 billion contract for Mexico’s Amigo LNG project](https://www.businesstimes.com.sg/companies-markets/seatrium-secures-s3-billion-contract-mexicos-amigo-lng-project) — LNG | INDEX TIME ONLY
-3. [Iran War Adds Over £13 Billion to UK Fuel Costs, Sky News Says - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iran-war-adds-over-13-billion-to-uk-fuel) — Geopolitics | INDEX TIME ONLY
-4. [U.S. Says It Sank Iranian Mine-Laying Drone as More Ships Are Struck Near Strait of Hormuz](https://www.democracynow.org/2026/12/29/headlines/us_says_it_sank_iranian_mine_laying_drone_as_more_ships_are_struck_near_strait_of_hormuz) — Geopolitics | INDEX TIME ONLY
-5. [Russian oil exports beyond China, India remain limited in 2026 despite new market plans](https://www.hydrocarbonprocessing.com/news/2026/12/russian-oil-exports-beyond-china-india-remain-limited-in-2026-despite-new-market-plans) — Oil & Energy | INDEX TIME ONLY
-6. [The Stream, December 29, 2026: Kazakhstan’s Massive ‘Data Center Valley’ Project Deepens Reliance on Water-Intensive Coal Plants](https://www.circleofblue.org/newsletter/the-stream-december-29-2026-kazakhstans-massive-data-center-valley-project-deepens-reliance-on-water-intensive-coal-plants) — Power & Electricity | INDEX TIME ONLY
+2. [Sensex Today / Stock Market Live: GIFT Nifty up, signals firm start for Sensex, Nifty; Asian markets fall, crude oil prices ease](https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-30-12-2026-live-liveblog-14113401.html) — Oil & Energy | INDEX TIME ONLY
+3. [Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba](http://www.sanantoniopost.com/news/279530087/crude-oil-gold-prices-fall-in-early-us-trade-amid-geopolitical-tensions-following-us-strike-on-cuba) — Geopolitics | INDEX TIME ONLY
+4. [Seatrium secures S$3 billion contract for Mexico’s Amigo LNG project](https://www.businesstimes.com.sg/companies-markets/seatrium-secures-s3-billion-contract-mexicos-amigo-lng-project) — LNG | INDEX TIME ONLY
+5. [Iran War Adds Over £13 Billion to UK Fuel Costs, Sky News Says - Islamic Invitation Turkey](https://www.islamicinvitationturkey.com/iran-war-adds-over-13-billion-to-uk-fuel) — Geopolitics | INDEX TIME ONLY
+6. [20MW/40MWh Battery Energy Storage System at Luwinga Substation, Mzuzu on Malawi24 Marketplace](https://malawi24.com/marketplace/listing/20mw-40mwh-battery-energy-storage-system-at-luwinga-substation) — Power & Electricity | INDEX TIME ONLY
 
 Issuer announcements held for separate review: **2**.
 Date-only regulatory leads held for separate review: **0**.
@@ -87,9 +85,9 @@ No recent official data product notifications observed.
 
 ## Held from the main shortlist (review watch only)
 
-**476** source-linked leads withheld from the public research shortlist.
+**468** source-linked leads withheld from the public research shortlist.
 These metadata links remain available for analysts; none is automatically discarded from the upstream collector.
-Hold reasons: energy_market_exposure_inferred=329, low_commercial_impact=23, speculative_geopolitical_headline=12, translation_and_source_review=120
+Hold reasons: energy_market_exposure_inferred=322, low_commercial_impact=23, speculative_geopolitical_headline=13, translation_and_source_review=120
 
 - [Russian LNG Rushes To Make It To EU Before Looming Import Ban](https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
 - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban) — Geopolitics | speculative_geopolitical_headline
@@ -101,20 +99,20 @@ Hold reasons: energy_market_exposure_inferred=329, low_commercial_impact=23, spe
 - [VIDEO / US aircraft disables bulk carrier in Gulf of Oman over Iran blockade breach](https://www.bairdmaritime.com/security/incidents/acts-of-war/us-disables-ken-g-iran) — Geopolitics | energy_market_exposure_inferred
 - [ðŸŽ¥U.S. forces destroy an Iranian sea drone in the Strait of Hormuz](https://salinapost.com/posts/a2ee3eba-d80b-41f2-b0d3-2bd2e60df3e6) — Geopolitics | translation_and_source_review
 - [Analisi Tecnica: Brent Crude Oil del 22/12/2026](https://www.teleborsa.it/News/2026/12/23/analisi-tecnica-brent-crude-oil-del-22-12-2026-63_TLB-AUTO.html) — Oil & Energy | low_commercial_impact
+- ["Just plain stupid": Zelenskyy slams Russia for expressing solidarity with Cuba while preparing fresh Ukraine strikes](https://news.webindia123.com/news/Articles/World/20261230/4538307.html) — Geopolitics | energy_market_exposure_inferred
+- [Iran Is Begging for Round Two as US Blockade Chokes Its Economy – The Lao Times](https://laotimes.com/iran-is-begging-for-round-two-as-us-blockade-chokes-its-economy) — Geopolitics | energy_market_exposure_inferred
+- [REPORT: Cuba Is Mulling A Military Strike Against U.S., With Help From Iran / NewsRadio 740 KTRH / KTRH Local Houston and Texas News](https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-29-report-cuba-is-mulling-a-military-strike-against-us-with-help-from-iran) — Geopolitics | energy_market_exposure_inferred
+- [Cuba weighs ‘military strike’ against US as Iran urges Havana to retaliate for Trump bombing drone facility](https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility) — Geopolitics | energy_market_exposure_inferred
+- [Russian base bombed after deep penetration by Ukrainian drone](https://www.digbycourier.ca/russian-base-bombed-after-deep-penetration-by-ukrainian-drone) — Geopolitics | energy_market_exposure_inferred
+- ["Was Cuba enriching uranium too?": Iranian leaders slam US strikes, draw parallel with Tehran](http://www.middleeaststar.com/news/279532513/was-cuba-enriching-uranium-too-iranian-leaders-slam-us-strikes-draw-parallel-with-tehran) — Geopolitics | energy_market_exposure_inferred
+- [Cuba Strikes Challenge U.S. Adversaries Iran, Russia and China](https://radio.foxnews.com/2026/12/29/cuba-strikes-challenge-u-s-adversaries-iran-russia-and-china) — Geopolitics | energy_market_exposure_inferred
+- [Russia-Ukraine War News: Prigozhin's Rebellion Questions Putin's Grip, Wagner Group's Future](https://www.digbycourier.ca/russia-ukraine-war-news-prigozhins-rebellion-questions-putins-grip-wagner-groups-future) — Geopolitics | energy_market_exposure_inferred
+- [Israeli intelligence informed US that Iran delivered drones to Cuba / The Jerusalem Post](https://www.jpost.com/israel-news/article-919751) — Geopolitics | energy_market_exposure_inferred
+- [Vance to meet Israeli adviser as US weighs renewed war on Iran / News.az](https://news.az/news/vance-to-meet-israeli-adviser-as-us-weighs-renewed-war-on-iran) — Geopolitics | energy_market_exposure_inferred
 - [Iran and US trade claims over control of strait as Yemen war rages on](https://morningstaronline.co.uk/article/iran-us-trade-claims-over-control-strait-yemen-war-rages) — Geopolitics | energy_market_exposure_inferred
 - [Trump says Russia, Ukraine to exchange 1,400 prisoners of war](https://www.samaa.tv/2087363073-trump-says-russia-ukraine-to-exchange-1-400-prisoners-of-war) — Geopolitics | energy_market_exposure_inferred
 - [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.newsshopper.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
 - [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.runcornandwidnesworld.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.harrowtimes.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [Russia, Ukraine will swap more POWs as Kyiv warns of major missile strike before ceasefire](https://www.adn.com/nation-world/2026/12/29/russia-ukraine-will-swap-more-pows-as-kyiv-warns-of-major-missile-strike-before-ceasefire) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.wandsworthguardian.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.hertsad.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [Russia Launches More Deadly Strikes on Ukraine as Putin Acknowledges Missile Strayed Over Finland](https://www.democracynow.org/2026/12/29/headlines/russia_launches_more_deadly_strikes_on_ukraine_as_putin_acknowledges_missile_strayed_over_finland) — Geopolitics | energy_market_exposure_inferred
-- [British journalist dies after Russian missile hits hotel in Ukraine](https://www.digbycourier.ca/british-journalist-dies-after-russian-missile-hits-hotel-in-ukraine) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.bracknellnews.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [Iran Security Chief: U.S. attack on Cuba exposes Washington’s desperation over war on Iran](https://wibailoutpeople.org/2026/12/29/iran-security-chief-u-s-attack-on-cuba-exposes-washingtons-desperation-over-war-on-iran) — Geopolitics | energy_market_exposure_inferred
-- [Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike](https://www.andoveradvertiser.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike) — Geopolitics | energy_market_exposure_inferred
-- [At least five people killed in Russian strikes on Ukraine’s Zaporizhzhia](https://cyprus-mail.com/2026/12/29/at-least-five-people-killed-in-russian-strikes-on-ukraines-zaporizhzhia) — Geopolitics | energy_market_exposure_inferred
 
 ## Extended research backlog (unapproved)
 
@@ -151,20 +149,20 @@ Hold reasons: energy_market_exposure_inferred=329, low_commercial_impact=23, spe
 16. **[Woodside ships first Scarborough LNG cargo to Japan](https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo)** — LNG | official_rss | score 87
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-24T01:59:44+00:00). Editorial status: **unapproved**.
    - 1 likely same-event publisher links preserved for review (not independent corroboration).
-17. **[Oil prices decline as markets weigh Gulf shipping risks](https://www.oilandgas360.com/oil-prices-decline-as-markets-weigh-gulf-shipping-risks)** — Oil & Energy | official_rss | score 60
+17. **[From oil prices to artificial intelligence, what will drive energy investment in 2027?](https://www.oilandgas360.com/from-oil-prices-to-artificial-intelligence-what-will-drive-energy-investment-in-2027)** — Oil & Energy | official_rss | score 60
+   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-29T22:30:02+00:00). Editorial status: **unapproved**.
+18. **[Oil prices decline as markets weigh Gulf shipping risks](https://www.oilandgas360.com/oil-prices-decline-as-markets-weigh-gulf-shipping-risks)** — Oil & Energy | official_rss | score 60
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-29T16:30:25+00:00). Editorial status: **unapproved**.
-18. **[Russia’s oil and gas revenues expected to reach six-year low despite rising crude prices](https://www.oilandgas360.com/russias-oil-and-gas-revenues-expected-to-reach-six-year-low-despite-rising-crude-prices)** — Oil & Energy | official_rss | score 84
-   - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-28T17:30:43+00:00). Editorial status: **unapproved**.
 19. **[Italy awards 12 GW of battery storage in record capacity auction](https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries)** — Power & Electricity | official_rss | score 84
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-23T13:00:00+00:00). Editorial status: **unapproved**.
-20. **[Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency](https://www.hydrocarbonprocessing.com/news/2026/12/petroecuador-resumes-crude-oil-exports-from-esmeraldas-refinery-after-emergency)** — Oil & Energy | global_discovery | score 100
+20. **[Sensex Today / Stock Market Live: GIFT Nifty up, signals firm start for Sensex, Nifty; Asian markets fall, crude oil prices ease](https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-30-12-2026-live-liveblog-14113401.html)** — Oil & Energy | global_discovery | score 100
+   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-30T02:31:00+00:00). Editorial status: **unapproved**.
+21. **[Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency](https://www.hydrocarbonprocessing.com/news/2026/12/petroecuador-resumes-crude-oil-exports-from-esmeraldas-refinery-after-emergency)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-29T20:16:00+00:00). Editorial status: **unapproved**.
-21. **[Kazakhstan's crude oil exports to France rise 23.5% in January-October](https://www.trend.az/casia/kazakhstan/4260828.html)** — Oil & Energy | global_discovery | score 100
+22. **[Kazakhstan's crude oil exports to France rise 23.5% in January-October](https://www.trend.az/casia/kazakhstan/4260828.html)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T16:17:00+00:00). Editorial status: **unapproved**.
-22. **[U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher](https://www.rttnews.com/3725296/u-s-crude-oil-inventories-unexpectedly-edge-modestly-higher.aspx)** — Oil & Energy | global_discovery | score 100
+23. **[U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher](https://www.rttnews.com/3725296/u-s-crude-oil-inventories-unexpectedly-edge-modestly-higher.aspx)** — Oil & Energy | global_discovery | score 100
    - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T16:17:00+00:00). Editorial status: **unapproved**.
-23. **[Kazakhstan's crude oil exports to Italy decline 16.6% by volume](https://www.trend.az/casia/kazakhstan/4260733.html)** — Oil & Energy | global_discovery | score 100
-   - Timestamp basis: gdelt_gal_rss_provider_time_unverified (2026-12-23T15:32:00+00:00). Editorial status: **unapproved**.
 24. **[Inch Cape offshore wind farm delivers first power to UK grid](https://www.power-technology.com/news/inch-cape-offshore-wind-farm-first-power)** — Power & Electricity | official_rss | score 51
    - Timestamp basis: specialist_publisher_rss_timestamp (2026-12-29T08:45:09+00:00). Editorial status: **unapproved**.
 25. **[New Fortress Energy restarts LNG production off Mexico after turbine replacement](https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/altamira-lng-production-restart)** — LNG | official_rss | score 45

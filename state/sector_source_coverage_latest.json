@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T22:16:14.294902+00:00",
+  "generated_utc": "2026-12-30T02:49:57.386603+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,10 +41,10 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-29T22:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-30T00:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 8,
+      "eligible_editorial_feed_entries_48h": 9,
       "error": null
     },
     "Utility Dive News": {
@@ -113,10 +113,10 @@
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-29T21:30:24+00:00",
+      "newest_publisher_item_utc": "2026-12-29T22:30:02+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 13,
-      "eligible_editorial_feed_entries_48h": 10,
+      "feed_links_48h": 14,
+      "eligible_editorial_feed_entries_48h": 11,
       "error": null
     },
     "World Nuclear News": {
@@ -133,14 +133,14 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-29T12:02:22+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 4,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 3,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "gCaptain Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-29T20:36:10+00:00",
+      "newest_publisher_item_utc": "2026-12-29T23:55:41+00:00",
       "published_within_48h": true,
       "feed_links_48h": 12,
       "eligible_editorial_feed_entries_48h": 9,
@@ -149,10 +149,10 @@
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-29T18:14:05+00:00",
+      "newest_publisher_item_utc": "2026-12-30T02:40:38+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
-      "eligible_editorial_feed_entries_48h": 2,
+      "feed_links_48h": 2,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     }
   },
@@ -526,7 +526,7 @@
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 15,
+      "publisher_dated_leads_24h": 16,
       "observed_source_count": 5,
       "observed_sources": [
         "Baird Maritime",
@@ -549,7 +549,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 14,
+      "distinct_editorial_events_24h": 15,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -576,6 +576,39 @@
         "Offshore Technology"
       ],
       "candidate_links": [
+        {
+          "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-29T23:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-30T02:49:57.386603+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "From oil prices to artificial intelligence, what will drive energy investment in 2027?",
+          "url": "https://www.oilandgas360.com/from-oil-prices-to-artificial-intelligence-what-will-drive-energy-investment-in-2027",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-29T22:30:02+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-30T02:49:57.386603+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "API Sees US Crude Inventories Surging",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-29T22:19:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-30T02:49:57.386603+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Russia struggles to diversify oil exports beyond China and India in 2026",
           "url": "https://www.oilandgas360.com/russia-struggles-to-diversify-oil-exports-beyond-china-and-india-in-2026",
@@ -652,39 +685,6 @@
           "original_collector_observation_utc": "2026-12-29T22:16:14.294902+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-29T12:30:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-29T12:46:37.839612+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-29T09:45:00+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-29T12:46:37.839612+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-          "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
-          "source": "gCaptain Maritime",
-          "domain": "gcaptain.com",
-          "published_utc": "2026-12-29T08:56:22+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-29T12:46:37.839612+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -732,7 +732,7 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 11,
+      "publisher_dated_leads_24h": 10,
       "observed_source_count": 4,
       "observed_sources": [
         "Baird Maritime",
@@ -752,7 +752,7 @@
         "gcaptain.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 10,
+      "distinct_editorial_events_24h": 9,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 1,
       "official_primary_sources": [
@@ -899,7 +899,7 @@
   },
   "excluded_reason_counts": {
     "not_eligible_timestamped_editorial": 161,
-    "outside_pubdate_window": 125
+    "outside_pubdate_window": 122
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,

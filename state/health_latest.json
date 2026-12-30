@@ -1,11 +1,11 @@
 {
-  "audit_utc": "2026-12-29T22:16:41.910007+00:00",
+  "audit_utc": "2026-12-30T02:50:26.610822+00:00",
   "status": "degraded",
   "official_feeds_connected": 14,
   "official_feeds_checked": 14,
   "rss_scan_state": "healthy",
   "rss_connection_ratio": 1.0,
-  "official_rss_last_run_utc": "2026-12-29T22:16:14.294902+00:00",
+  "official_rss_last_run_utc": "2026-12-30T02:49:57.386603+00:00",
   "timestamped_editorial_leads_24h": 41,
   "official_agency_editorial_leads_24h": 1,
   "specialist_publisher_editorial_leads_24h": 40,
@@ -15,17 +15,17 @@
     "Natural Gas": 1,
     "LNG": 5,
     "Power & Electricity": 13,
-    "Oil & Energy": 11,
+    "Oil & Energy": 12,
     "Infrastructure & Investment": 0,
-    "Geopolitics": 11
+    "Geopolitics": 10
   },
   "unobserved_beats": [
     "Infrastructure & Investment"
   ],
   "event_driven_beats_with_no_observed_stories": [],
-  "geopolitical_energy_leads_24h": 11,
-  "research_first_seen_links_24h": 144,
-  "research_high_signal_links_24h": 144,
+  "geopolitical_energy_leads_24h": 10,
+  "research_first_seen_links_24h": 179,
+  "research_high_signal_links_24h": 179,
   "research_publisher_dates_verified": 0,
   "company_announcement_links_24h": 18,
   "company_announcement_feed_status": "ok",
@@ -37,19 +37,19 @@
   "rolling_gal_status": "ok",
   "rolling_gal_recent_healthy": true,
   "rolling_gal_sampling_gap": true,
-  "rolling_gal_24h_coverage_upper_bound_pct": 8.33,
-  "rolling_gal_24h_unobserved_minutes_at_least": 1320.0,
+  "rolling_gal_24h_coverage_upper_bound_pct": 10.42,
+  "rolling_gal_24h_unobserved_minutes_at_least": 1290.0,
   "rolling_gal_24h_longest_unobserved_minutes": 381.2,
   "rolling_gal_24h_continuity_adequate": false,
   "compound_news_discovery_blind_spot": false,
-  "discovery_latest_status": "provider_cooldown",
-  "discovery_latest_run_utc": "2026-12-29T22:16:16.572209+00:00",
+  "discovery_latest_status": "degraded",
+  "discovery_latest_run_utc": "2026-12-30T02:49:59.292837+00:00",
   "critical": [],
   "warnings": [
     "No observed high-signal stories in: Infrastructure & Investment",
     "GDELT DOC query API is degraded or rate limited; recent GAL poll does not establish continuous coverage",
     "A missed rolling GAL sample interval was observed",
-    "Rolling GAL 24h sampling continuity weak: at most 8.33% of windows potentially sampled; at least 1320.0 minutes unobserved"
+    "Rolling GAL 24h sampling continuity weak: at most 10.42% of windows potentially sampled; at least 1290.0 minutes unobserved"
   ],
   "limitations": [
     "No result proves zero market stories or comprehensive industry coverage.",
