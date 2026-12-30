@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: bd9f384a360ebf80c37b981236d0192abe2fd045
+News snapshot: f03f8702caa1b8f9a6352c8694c9789d27a7f432
 
 ## Natural Gas
 
@@ -10,8 +10,8 @@ News snapshot: bd9f384a360ebf80c37b981236d0192abe2fd045
 ## LNG
 
 - [Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports](https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Russia Sends LNG Ship Across Arctic East as EU Import Ban Nears](https://www.energyconnects.com/news/gas-lng/2026/december/russia-sends-lng-ship-across-arctic-east-as-eu-import-ban-nears) — Energy Connects; specialist_publisher_rss_timestamp
 - [Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms](https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms) — gCaptain Maritime; specialist_publisher_rss_timestamp
+- [Russia Sends LNG Ship Across Arctic East as EU Import Ban Nears](https://www.energyconnects.com/news/gas-lng/2026/december/russia-sends-lng-ship-across-arctic-east-as-eu-import-ban-nears) — Energy Connects; specialist_publisher_rss_timestamp
 - [Analysts Question Cuba's Threat to U.S. Oil and LNG Exports](https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
@@ -24,8 +24,8 @@ News snapshot: bd9f384a360ebf80c37b981236d0192abe2fd045
 ## Oil & Energy
 
 - [Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Iraq Trucks Crude to Syria as Hormuz Attacks Mount](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html) — OilPrice.com News; specialist_publisher_rss_timestamp
+- [Fresh Hormuz tanker attacks fail to lift oil prices](https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices) — Baird Maritime; specialist_publisher_rss_timestamp
 - [From oil prices to artificial intelligence, what will drive energy investment in 2027?](https://www.oilandgas360.com/from-oil-prices-to-artificial-intelligence-what-will-drive-energy-investment-in-2027) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
