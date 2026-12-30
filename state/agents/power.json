@@ -20,8 +20,8 @@
     "data_centers",
     "renewables_nuclear"
   ],
-  "snapshot_sha": "89b95b856a648b03cf8a360548d4eb1344a01091",
-  "generated_utc": "2026-12-30T22:13:51.229741+00:00",
+  "snapshot_sha": "10f8c420097d0a02a855e123beb4fae4c9aefcfe",
+  "generated_utc": "2026-12-30T22:29:11.210645+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [
     {
@@ -38,7 +38,7 @@
       "first_collector_observed_utc": "2026-12-30T11:59:03.245865+00:00",
       "time_basis": "specialist_publisher_rss_timestamp",
       "publisher_time_verified": true,
-      "priority_score": 92,
+      "priority_score": 89,
       "sector_signals": [],
       "agent": "power",
       "source_facts_verified": false,
@@ -196,28 +196,6 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "NRG Energy stock climbs on new Texas data center deal with major hyperscaler - AOL",
-      "url": "https://www.aol.com/articles/nrg-energy-stock-climbs-texas-154707000.html",
-      "category": "Power & Electricity",
-      "original_primary_sector": "Power & Electricity",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.aol.com",
-      "observed_time_utc": "2026-12-30T16:17:00+00:00",
-      "first_collector_observed_utc": "2026-12-30T16:37:10.117534+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 67,
-      "sector_signals": [
-        "sector_priority_3"
-      ],
-      "agent": "power",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
       "title": "Renewable energy accounts for 20.8% of Azerbaijan's electricity generation in 2026",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lRnY2ekIzeS1wWjhocWxCVnU4Rkt4c1JEM2k4S09nbE1TZm1xVUVRVnZkTE03dHpUc2ZHNC03N3lSN0FJZDczazVuaG8xX0QtUnVZM0RDNA?oc=5",
       "category": "Power & Electricity",
@@ -234,6 +212,28 @@
       "priority_score": 64,
       "sector_signals": [
         "sector_priority_2"
+      ],
+      "agent": "power",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "NRG Energy stock climbs on new Texas data center deal with major hyperscaler - AOL",
+      "url": "https://www.aol.com/articles/nrg-energy-stock-climbs-texas-154707000.html",
+      "category": "Power & Electricity",
+      "original_primary_sector": "Power & Electricity",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.aol.com",
+      "observed_time_utc": "2026-12-30T16:17:00+00:00",
+      "first_collector_observed_utc": "2026-12-30T16:37:10.117534+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 64,
+      "sector_signals": [
+        "sector_priority_3"
       ],
       "agent": "power",
       "source_facts_verified": false,
@@ -313,73 +313,73 @@
   "source_health": {
     "Utility Dive News": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-24T14:52:44+00:00",
-      "publication_age_hours": 151.4,
+      "publication_age_hours": 151.6,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Renewable Energy World": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T11:00:00+00:00",
-      "publication_age_hours": 11.2,
+      "publication_age_hours": 11.5,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Power Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T09:21:00+00:00",
-      "publication_age_hours": 12.9,
+      "publication_age_hours": 13.1,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "pv magazine Global": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T16:50:00+00:00",
-      "publication_age_hours": 5.4,
+      "publication_age_hours": 5.7,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "World Nuclear News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T17:56:45+00:00",
-      "publication_age_hours": 4.3,
+      "publication_age_hours": 4.5,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "CleanTechnica": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T22:01:56+00:00",
-      "publication_age_hours": 0.2,
+      "publication_age_hours": 0.5,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-18T12:10:52+00:00",
-      "publication_age_hours": 298.0,
+      "publication_age_hours": 298.3,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T20:00:00+00:00",
-      "publication_age_hours": 2.2,
+      "publication_age_hours": 2.5,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.0,
+      "last_success_age_hours": 0.3,
       "newest_feed_published_utc": "2026-12-30T14:01:28+00:00",
-      "publication_age_hours": 8.2,
+      "publication_age_hours": 8.5,
       "last_success_utc": "2026-12-30T22:12:47.866577+00:00",
       "rate_limit_cooldown_until_utc": null
     }
@@ -428,21 +428,21 @@
     "data_centers": {
       "last_attempt_utc": "2026-12-27T11:15:09.506259+00:00",
       "last_success_utc": "2026-11-18T18:20:59.758419+00:00",
-      "hours_since_success": 1011.9,
+      "hours_since_success": 1012.1,
       "state": "old_query_success"
     },
     "renewables_nuclear": {
       "last_attempt_utc": "2026-12-26T11:04:50.217163+00:00",
       "last_success_utc": "2026-12-26T11:04:50.217163+00:00",
-      "hours_since_success": 107.2,
+      "hours_since_success": 107.4,
       "state": "old_query_success"
     }
   },
   "global_discovery_cooldown_until_utc": "2026-12-31T10:12:49.537441+00:00",
   "sector_leads_examined": 711,
   "excluded_reason_counts": {
-    "below_materiality_threshold": 125,
-    "outside_research_window": 532,
+    "below_materiality_threshold": 124,
+    "outside_research_window": 533,
     "editorial_review_required": 8,
     "insufficient_origin_evidence": 4
   },
