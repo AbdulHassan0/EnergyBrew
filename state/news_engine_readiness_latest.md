@@ -1,11 +1,11 @@
 # EnergyBrew news-engine release gate
 
 **BLOCKED_NEWS_ENGINE_NOT_PROVEN** — no newsletter sent; no product-phase advancement.
-UTC evidence time: 2026-12-30T12:18:13.579974+00:00
+UTC evidence time: 2026-12-30T12:47:22.153665+00:00
 
 | Validation | Result | Observed |
 |---|---|---|
-| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.32, "scan_state": "healthy"} |
+| live ingestion | PASS | {"connected": 14, "configured": 14, "expected": 14, "age_hours": 0.81, "scan_state": "healthy"} |
 | seven day operating pilot | **BLOCKED** | {"good_runs": 20, "distinct_days": 8, "before_0630_CT_days": 4} |
 | five day source to research handoff | **BLOCKED** | {"validated_handoffs": 0, "distinct_chicago_mornings": 0, "invalid_or_conflicting_receipts": 0} |
 | sector natural gas | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 0, "distinct_independent_domains": 0, "distinct_editorial_events": 0, "possible_reposts": 0, "status": "agency_only_n |
@@ -15,7 +15,7 @@ UTC evidence time: 2026-12-30T12:18:13.579974+00:00
 | sector infrastructure and investment | **BLOCKED** | {"qualified_links": 1, "distinct_editorial_outlets": 1, "distinct_independent_domains": 1, "distinct_editorial_events": 1, "possible_reposts": 0, "status": "single_publis |
 | sector geopolitics | PASS | {"qualified_links": 10, "distinct_editorial_outlets": 3, "distinct_independent_domains": 3, "distinct_editorial_events": 9, "possible_reposts": 0, "status": "publisher_di |
 | coverage snapshot matches scan | PASS | {"source_scan_utc": "2026-12-30T11:59:03.245865+00:00", "coverage_utc": "2026-12-30T11:59:03.245865+00:00"} |
-| independent index blindspot watch | **BLOCKED** | {"sector_queries_connected": 0, "age_hours": 8.83, "index_only": true} |
+| independent index blindspot watch | PASS | {"sector_queries_connected": 6, "age_hours": 0.03, "index_only": true} |
 | multi source research shortlist | PASS | {"selected": 16, "unique_urls": 16, "same_event_pairs": 0, "largest_domain_share": 0.312} |
 | real headline regression tests | PASS | {"tests_run_and_passed_in_this_collector_job": true} |
 
@@ -24,7 +24,6 @@ UTC evidence time: 2026-12-30T12:18:13.579974+00:00
 - five_day_source_to_research_handoff: Actual matched publisher-to-research morning handoffs are not yet proven across five distinct days. A collector HTTP success alone does not count.
 - sector_natural_gas: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
 - sector_infrastructure_and_investment: Distinct direct newsroom sources and events are unproven; syndicated repeats and index-only leads do not count.
-- independent_index_blindspot_watch: Cannot establish broad secondary energy-headline discovery beyond subscribed RSS.
 
 **Always require independent verification of facts, publisher rights review, editorial approval and explicit user authorization to change scope.**
 Google index links cannot fill publisher-diversity requirements.
