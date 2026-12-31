@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T22:12:47.866577+00:00",
+  "generated_utc": "2026-12-31T02:49:58.650786+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-30T20:00:00+00:00",
+      "newest_publisher_item_utc": "2026-12-31T00:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 9,
@@ -104,16 +104,16 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-30T22:01:56+00:00",
+      "newest_publisher_item_utc": "2026-12-31T01:33:40+00:00",
       "published_within_48h": true,
       "feed_links_48h": 22,
-      "eligible_editorial_feed_entries_48h": 0,
+      "eligible_editorial_feed_entries_48h": 1,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-30T20:30:27+00:00",
+      "newest_publisher_item_utc": "2026-12-30T22:00:11+00:00",
       "published_within_48h": true,
       "feed_links_48h": 12,
       "eligible_editorial_feed_entries_48h": 9,
@@ -149,10 +149,10 @@
     "Baird Maritime": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-30T18:13:28+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 2,
-      "eligible_editorial_feed_entries_48h": 1,
+      "newest_publisher_item_utc": null,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     }
   },
@@ -317,10 +317,11 @@
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 16,
-      "observed_source_count": 7,
+      "publisher_dated_leads_24h": 17,
+      "observed_source_count": 8,
       "observed_sources": [
         "Baird Maritime",
+        "CleanTechnica",
         "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
@@ -328,9 +329,10 @@
         "gCaptain Maritime",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 7,
+      "independent_editorial_publisher_count": 8,
       "independent_editorial_publishers": [
         "Baird Maritime",
+        "CleanTechnica",
         "Oil & Gas 360",
         "OilPrice.com News",
         "Power Technology",
@@ -338,9 +340,10 @@
         "gCaptain Maritime",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 7,
+      "independent_editorial_domain_count": 8,
       "independent_editorial_domains": [
         "bairdmaritime.com",
+        "cleantechnica.com",
         "gcaptain.com",
         "oilandgas360.com",
         "oilprice.com",
@@ -348,11 +351,12 @@
         "pv-magazine.com",
         "world-nuclear-news.org"
       ],
-      "distinct_editorial_events_24h": 16,
+      "distinct_editorial_events_24h": 17,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
+        "cleantechnica.com",
         "gcaptain.com",
         "oilprice.com",
         "www.bairdmaritime.com",
@@ -374,12 +378,22 @@
       ],
       "missing_target_sources": [
         "Carbon Brief",
-        "CleanTechnica",
         "Energy Connects",
         "Renewable Energy World",
         "Utility Dive News"
       ],
       "candidate_links": [
+        {
+          "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
+          "url": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law",
+          "source": "CleanTechnica",
+          "domain": "cleantechnica.com",
+          "published_utc": "2026-12-31T01:10:40+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2026-12-31T02:49:58.650786+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
           "url": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power",
@@ -478,24 +492,13 @@
           "original_collector_observation_utc": "2026-12-30T11:59:03.245865+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
-          "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2026-12-30T09:15:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2026-12-30T11:59:03.245865+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 18,
+      "publisher_dated_leads_24h": 17,
       "observed_source_count": 6,
       "observed_sources": [
         "Baird Maritime",
@@ -519,7 +522,7 @@
         "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 16,
+      "distinct_editorial_events_24h": 15,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 2,
       "official_primary_sources": [
@@ -547,6 +550,28 @@
         "Offshore Technology"
       ],
       "candidate_links": [
+        {
+          "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+          "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2026-12-31T00:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-31T02:49:58.650786+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "From oil supply disruptions to AI investment, the forces that shaped 2026",
+          "url": "https://www.oilandgas360.com/from-oil-supply-disruptions-to-ai-investment-the-forces-that-shaped-2026",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-30T22:00:11+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2026-12-31T02:49:58.650786+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "China’s oil purchases could support crude prices in 2027, complicating OPEC+ strategy",
           "url": "https://www.oilandgas360.com/chinas-oil-purchases-could-support-crude-prices-in-2027-complicating-opec-strategy",
@@ -630,28 +655,6 @@
           "source": "Baird Maritime",
           "domain": "www.bairdmaritime.com",
           "published_utc": "2026-12-30T10:01:46+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-30T11:59:03.245865+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-          "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria",
-          "source": "gCaptain Maritime",
-          "domain": "gcaptain.com",
-          "published_utc": "2026-12-30T09:59:04+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-30T11:59:03.245865+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "South Korean coast guard books tanker’s third mate after collision and oil spill",
-          "url": "https://www.bairdmaritime.com/security/incidents/accidents/new-challenge-third-mate-booked",
-          "source": "Baird Maritime",
-          "domain": "www.bairdmaritime.com",
-          "published_utc": "2026-12-30T09:51:20+00:00",
           "category": "Oil & Energy",
           "original_collector_observation_utc": "2026-12-30T11:59:03.245865+00:00",
           "source_facts_verified": false,
@@ -830,8 +833,8 @@
     "Infrastructure & Investment": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 160,
-    "outside_pubdate_window": 110
+    "not_eligible_timestamped_editorial": 158,
+    "outside_pubdate_window": 107
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
