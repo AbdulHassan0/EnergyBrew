@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 6f7c5ddce3a5728f847ad7d3eecd1b7cfc5d3cdb
+News snapshot: 7c5f3748bb6ea202bc168cb9aa696a3049d81933
 
 ## Natural Gas
 
@@ -9,17 +9,17 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## LNG
 
+- [Excelerate to deploy two FSRUs in succession at Colombia's Puerto Bahia LNG terminal](https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/excelerate-puerto-bahia-lng-fsrus) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports](https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Analysts Question Cuba's Threat to U.S. Oil and LNG Exports](https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [Seatrium secures $2.3bn Amigo LNG EPCIC contract in Mexico](https://www.offshore-technology.com/news/seatrium-2-3bn-amigo-lng-epcic-contract-mexico) — Offshore Technology; specialist_publisher_rss_timestamp
-- [Sea trials completed for China's first LNG-fuelled asphalt carrier](https://www.bairdmaritime.com/shipping/tankers/baoying-68-asphalt-carrier-trials) — Baird Maritime; specialist_publisher_rss_timestamp
+- [Russia's Biggest Arctic LNG Plant Slows Before EU Ban](https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Power & Electricity
 
 - [Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage) — pv magazine Global; specialist_publisher_rss_timestamp
+- [India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout](https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout) — CleanTechnica; specialist_publisher_rss_timestamp
 - [Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire](https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [India’s commissioned grid-scale battery storage reaches 21 GWh](https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh) — pv magazine Global; specialist_publisher_rss_timestamp
-- [NRG Energy advances $3.2 billion Texas power project to meet AI demand](https://www.oilandgas360.com/nrg-energy-advances-3-2-billion-texas-power-project-to-meet-ai-demand) — Oil & Gas 360; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
@@ -34,9 +34,9 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Geopolitics
 
+- [China’s LNG Imports Set For Eight-Year Low as War Curbs Demand](https://www.energyconnects.com/news/gas-lng/2026/december/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand) — Energy Connects; specialist_publisher_rss_timestamp
+- [Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [US crude buildup trumps war fears as oil prices tumble](https://www.bairdmaritime.com/shipping/tankers/us-crude-buildup-trumps-war-fears-as-oil-prices-tumble) — Baird Maritime; specialist_publisher_rss_timestamp
 - [Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks](https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks) — gCaptain Maritime; specialist_publisher_rss_timestamp
-- [Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html) — OilPrice.com News; specialist_publisher_rss_timestamp
-- [Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 GDELT index-only, issuer claims and date-only regulatory actions remain in separate agent review queues.
