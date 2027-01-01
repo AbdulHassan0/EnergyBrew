@@ -226,6 +226,30 @@
     "first_collector_observed_utc": "2026-12-29T20:30:08.203246+00:00"
   },
   {
+    "url": "https://www.foreignpolicyjournal.com/2027/01/01/more-cargo-flows-past-cuba-than-through-hormuz-and-washingtons-strikes-just-put-that-on-wall-streets-radar",
+    "title": "More Cargo Flows Past Cuba Than Through Hormuz, And Washington's Strikes Just Put That On Wall Street's Radar",
+    "domain": "www.foreignpolicyjournal.com",
+    "gdelt_first_seen_utc": "2027-01-01T20:32:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 90,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_hook:hormuz",
+      "geopolitical_event:strikes",
+      "world_context:hormuz"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
+  },
+  {
     "url": "https://mobile.naharnet.com/stories/en/324738-russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire",
     "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
     "domain": "mobile.naharnet.com",
@@ -247,7 +271,10 @@
       "world_context:russia"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.qatar-tribune.com/article/272417/latest-news/two-indian-seafarers-reported-missing-after-liberian-flagged-tanker-attacked-near-strait-of-hormuz",
@@ -271,7 +298,10 @@
       "world_context:strait of hormuz"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://news.az/news/kyiv-family-welcomes-2027-after-electricity-returns-amid-russian-attacks",
@@ -2629,54 +2659,6 @@
     "first_collector_observed_utc": "2026-12-26T00:05:18.381036+00:00"
   },
   {
-    "url": "https://redstate.com/streiff/2026/12/24/us-blockade-crushes-irans-crude-exports-to-zero-as-the-regimes-cash-flow-dies-n2210848",
-    "title": "US Blockade Crushes Iran\u2019s Crude Exports to Zero As the Regime\u2019s Cash Flow Dies",
-    "domain": "redstate.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 90,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_hook:crude",
-      "geopolitical_event:blockade",
-      "world_context:iran"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://peakoil.com/publicpolicy/irans-oil-blockade-could-reignite-the-war-dbs-warns",
-    "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 90,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_hook:oil",
-      "geopolitical_event:blockade",
-      "world_context:iran"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
     "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article",
     "title": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
     "domain": "www.rigzone.com",
@@ -3101,6 +3083,78 @@
     "first_collector_observed_utc": "2026-12-31T10:38:42.816347+00:00"
   },
   {
+    "url": "https://www.azernews.az/region/270266.html",
+    "title": "More than 20 US warships deployed in operations linked to Iran blockade",
+    "domain": "www.azernews.az",
+    "gdelt_first_seen_utc": "2027-01-01T20:32:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:blockade",
+      "world_context:iran/united states"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
+  },
+  {
+    "url": "https://wcyb.com/news/nation-world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violation-01-01-2027",
+    "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violation",
+    "domain": "wcyb.com",
+    "gdelt_first_seen_utc": "2027-01-01T20:31:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
+  },
+  {
+    "url": "https://www.ketv.com/article/ukraine-russian-accusations-new-years-ceasefire-violations/74826586",
+    "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+    "domain": "www.ketv.com",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 68,
+    "category": "Geopolitics",
+    "relevance_evidence": [
+      "energy_market_exposure:inferred_high_risk_region",
+      "geopolitical_event:attacks",
+      "world_context:russia/ukraine"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
     "url": "https://www.southwalesargus.co.uk/news/national/26859339.ukraine-condemns-russian-attacks-sides-accused-ceasefire-violations",
     "title": "Ukraine condemns Russian attacks as both sides accused of ceasefire violations",
     "domain": "www.southwalesargus.co.uk",
@@ -3122,7 +3176,10 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.ealingtimes.co.uk/news/national/26859339.ukraine-condemns-russian-attacks-sides-accused-ceasefire-violations",
@@ -3146,7 +3203,10 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.naharnet.com/stories/en/324767-iran-to-host-regional-summit-as-us-weighs-new-attacks",
@@ -3170,7 +3230,10 @@
       "world_context:iran/united states"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.enfieldindependent.co.uk/news/national/26859339.ukraine-condemns-russian-attacks-sides-accused-ceasefire-violations",
@@ -3194,7 +3257,10 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://mobile.naharnet.com/stories/en/324767-iran-to-host-regional-summit-as-us-weighs-new-attacks",
@@ -3218,7 +3284,10 @@
       "world_context:iran/united states"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.kyivpost.com/post/94329",
@@ -3242,7 +3311,10 @@
       "world_context:iran/united states"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.kyivpost.com/post/94331",
@@ -3266,7 +3338,10 @@
       "world_context:russia/ukraine"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.ibtimes.com/iran-denies-supplying-cuba-drones-trump-intelligence-briefing-3811482",
@@ -3290,7 +3365,10 @@
       "world_context:iran/israel"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.southerngazette.ca/ukraine-war-vitali-klitschko-says-kiev-suffered-from-new-massive-russian-drone-strike",
@@ -9815,174 +9893,6 @@
     ]
   },
   {
-    "url": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas",
-    "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce - National | Globalnews.ca",
-    "domain": "globalnews.ca",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:attack",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://news.az/news/russian-strikes-kill-two-in-ukraine-amid-mutual-truce-violation-claims",
-    "title": "Russian strikes kill two in Ukraine amid mutual truce violation claims | News.az",
-    "domain": "news.az",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:strikes",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-    "domain": "www.foxnews.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:war",
-      "world_context:iran/united states"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000",
-    "title": "Eisenkot: Israel, U.S. to establish forum to discuss long-term Iran war goals",
-    "domain": "www.haaretz.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:war",
-      "world_context:iran/israel"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning",
-    "title": "Iran threatens US data centers and aircraft carriers in new war warning",
-    "domain": "www.bankingnews.gr",
-    "gdelt_first_seen_utc": "2026-12-25T14:47:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:war",
-      "world_context:iran/united states"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning%20title=",
-    "title": "Iran threatens US data centers and aircraft carriers in new war warning",
-    "domain": "www.bankingnews.gr",
-    "gdelt_first_seen_utc": "2026-12-25T14:46:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:war",
-      "world_context:iran/united states"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.kyivpost.com/post/93944",
-    "title": "Putin Tells Russian Business Elites Ukraine War Is About Centuries of Survival",
-    "domain": "www.kyivpost.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 68,
-    "category": "Geopolitics",
-    "relevance_evidence": [
-      "energy_market_exposure:inferred_high_risk_region",
-      "geopolitical_event:war",
-      "world_context:russia/ukraine"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
     "url": "https://cyprusnews.eu/business-news/sta-89-to-brent-kai-sta-8070-to-wti-pou-pige-to-petrelaio-tin-paramoni",
     "title": "\u03a3\u03c4\u03b1 $89 \u03c4\u03bf Brent \u03ba\u03b1\u03b9 \u03c3\u03c4\u03b1 $80,70 \u03c4\u03bf WTI. \u03a0\u03bf\u03cd \u03c0\u03ae\u03b3\u03b5 \u03c4\u03bf \u03c0\u03b5\u03c4\u03c1\u03ad\u03bb\u03b1\u03b9\u03bf \u03c4\u03b7\u03bd \u03c0\u03b1\u03c1\u03b1\u03bc\u03bf\u03bd\u03ae",
     "domain": "cyprusnews.eu",
@@ -10050,6 +9960,52 @@
     ],
     "status": "discovery_only_requires_publisher_verification",
     "first_collector_observed_utc": "2026-12-28T09:53:00.502288+00:00"
+  },
+  {
+    "url": "https://www.ibtimes.com.au/us-strike-cuba-wall-street-travel-stocks-1882213",
+    "title": "How Did the Cuba Attack Affect the Stock Market Today? Dow Slips, Cruise Stocks Sink and Oil Prices Fall",
+    "domain": "www.ibtimes.com.au",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 60,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil",
+      "oil prices"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
+    "url": "https://www.rediff.com/business/report/stock-markets-2027-opening-sensex-nifty-decline-on-crude-oil-rally/20270101.htm",
+    "title": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+    "domain": "www.rediff.com",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 60,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil",
+      "oil prices"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
   },
   {
     "url": "https://www.journalgazette.net/business/markets-slides-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_bb0661f8-f5ff-5a51-9b0c-eb265cac67a1.html",
@@ -12786,10 +12742,10 @@
     "first_collector_observed_utc": "2026-12-26T05:41:23.835107+00:00"
   },
   {
-    "url": "https://www.rigzone.com/news/texas_upstream_oil_jobs_count_holds_steady-25-dec-2026-185393-article",
-    "title": "Texas Upstream Oil Jobs Count Holds Steady",
-    "domain": "www.rigzone.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
+    "url": "https://www.vg.hu/nemzetkozi-gazdasag/2027/01/orosz-lng-szankcio-europa-kina",
+    "title": "Eur\u00f3pa lemondott az orosz LNG-r\u0151l, \u00c1zsia lehet a d\u00f6nt\u00e9s nagy nyertese: kider\u00fclt, hov\u00e1 k\u00fcldheti Putyin a g\u00e1zt - Vil\u00e1ggazdas\u00e1g",
+    "domain": "www.vg.hu",
+    "gdelt_first_seen_utc": "2027-01-01T20:32:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -12799,14 +12755,57 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 48,
-    "category": "Oil & Energy",
+    "relevance_score": 45,
+    "category": "LNG",
     "relevance_evidence": [
-      "oil",
-      "upstream"
+      "lng"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
+  },
+  {
+    "url": "https://www.thelocal.it/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "domain": "www.thelocal.it",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 45,
+    "category": "LNG",
+    "relevance_evidence": [
+      "lng"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
+    "url": "https://www.thelocal.fr/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "domain": "www.thelocal.fr",
+    "gdelt_first_seen_utc": "2027-01-01T16:46:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 45,
+    "category": "LNG",
+    "relevance_evidence": [
+      "lng"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
   },
   {
     "url": "https://www.vajma.info/cikk/gazdasag/11338/Matol-teljes-tilalom-vonatkozik-az-orosz-LNG-behozatalara-az-Europai-Unioban.html",
@@ -12828,7 +12827,10 @@
       "lng"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://444.hu/2027/01/01/matol-nem-johet-orosz-lng-az-europai-unioba",
@@ -12850,7 +12852,10 @@
       "lng"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.rigzone.com/news/wire/china_lng_imports_set_for_8year_low-01-jan-2027-185450-article",
@@ -14103,6 +14108,72 @@
     "first_collector_observed_utc": "2026-12-26T13:43:16.361756+00:00"
   },
   {
+    "url": "https://www.intelligencer.ca/press-releases/globe-newswire/direct-energy-regulated-services-announces-natural-gas-rates-for-january-2027",
+    "title": "Direct Energy Regulated Services Announces Natural Gas Rates for January 2027",
+    "domain": "www.intelligencer.ca",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 39,
+    "category": "Natural Gas",
+    "relevance_evidence": [
+      "natural gas"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
+    "url": "https://www.elliotlakestandard.ca/press-releases/globe-newswire/direct-energy-regulated-services-announces-natural-gas-rates-for-january-2027",
+    "title": "Direct Energy Regulated Services Announces Natural Gas Rates for January 2027",
+    "domain": "www.elliotlakestandard.ca",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 39,
+    "category": "Natural Gas",
+    "relevance_evidence": [
+      "natural gas"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
+    "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/direct-energy-regulated-services-announces-natural-gas-rates-for-january-2027",
+    "title": "Direct Energy Regulated Services Announces Natural Gas Rates for January 2027",
+    "domain": "www.owensoundsuntimes.com",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 39,
+    "category": "Natural Gas",
+    "relevance_evidence": [
+      "natural gas"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
     "url": "https://jowhar.com/eus-ban-on-russian-natural-gas-imports-officially-takes-effect",
     "title": "EU\u2019s Ban on Russian Natural Gas Imports Officially Takes Effect - Jowhar News Leader | Somali News",
     "domain": "jowhar.com",
@@ -14345,6 +14416,28 @@
     "first_collector_observed_utc": "2026-12-27T11:15:35.383921+00:00"
   },
   {
+    "url": "https://en.dailypakistan.com.pk/01-Jan-2027/electricity-tariff-to-rise-in-2027-as-nepra-fixes-new-base-rate",
+    "title": "Electricity Tariff to Rise in 2027 as NEPRA fixes New Base Rate",
+    "domain": "en.dailypakistan.com.pk",
+    "gdelt_first_seen_utc": "2027-01-01T20:31:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 33,
+    "category": "Power & Electricity",
+    "relevance_evidence": [
+      "electricity"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
+  },
+  {
     "url": "https://www.alwihdainfo.com/tchad-mahamat-idriss-deby-revient-sur-la-victoire-arbitrale-face-a-savannah-energy-et-exxonmobil",
     "title": "Tchad : Mahamat Idriss D\u00e9by revient sur la victoire arbitrale face \u00e0 Savannah Energy et ExxonMobil",
     "domain": "www.alwihdainfo.com",
@@ -14364,7 +14457,10 @@
       "exxonmobil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.wbrz.com/news/north-baton-rouge-residents-reported-shaking-windows-during-exxonmobil-flaring",
@@ -15177,10 +15273,10 @@
     "first_collector_observed_utc": "2026-12-26T00:05:18.381036+00:00"
   },
   {
-    "url": "https://bdnews24.com/world/americas/847a3md8m0",
-    "title": "Winter storm leaves over 250,000 US homes, businesses without electricity",
-    "domain": "bdnews24.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
+    "url": "https://www.manchesterjournal.com/statenews/vermont-lawmakers-will-try-again-to-pass-data-center-regulations/5711610",
+    "title": "Vermont lawmakers will try again to pass data center regulations",
+    "domain": "www.manchesterjournal.com",
+    "gdelt_first_seen_utc": "2027-01-01T20:32:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -15190,19 +15286,19 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 33,
+    "relevance_score": 30,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "electricity"
+      "data center"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
   },
   {
-    "url": "https://www.ghanamma.com/2026/12/25/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting-29",
-    "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
+    "url": "https://www.foreignpolicyjournal.com/2027/01/01/nuscale-power-nyse-smr-trades-below-its-own-cash-pile-yet-remains-far-from-a-recovery",
+    "title": "NuScale Power (NYSE: SMR) Trades Below Its Own Cash Pile Yet Remains Far From A Recovery",
+    "domain": "www.foreignpolicyjournal.com",
+    "gdelt_first_seen_utc": "2027-01-01T20:31:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -15212,123 +15308,13 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 33,
+    "relevance_score": 30,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "electricity"
+      "smr"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting-25",
-    "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 33,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "electricity"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting-24",
-    "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 33,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "electricity"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting-3",
-    "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:46:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 33,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "electricity"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.premiumtimesng.com/promoted/934746-energy-reforms-jigawa-signs-%E2%82%A61-billion-cng-deal-inaugurates-electricity-commission.html",
-    "title": "Energy Reforms: Jigawa signs \u20a61 billion CNG deal, inaugurates electricity commission",
-    "domain": "www.premiumtimesng.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 33,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "electricity"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/kpandai-chiefs-and-residents-demand-roads-hospital-electricity-water-projects-at-town-hall-meeting-2",
-    "title": "Kpandai: Chiefs and residents demand roads, hospital, electricity, water projects at town hall meeting \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 33,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "electricity"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
   },
   {
     "url": "https://www.mcall.com/2027/01/01/lehigh-valley-top-commercial-deals-2026",
@@ -15350,7 +15336,10 @@
       "data center"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://allafrica.com/stories/202612310056.html",
@@ -15372,7 +15361,10 @@
       "refinery"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.leprogres.fr/economie/2026/12/30/data-center-geant-l-etat-donne-son-feu-vert-aucun-pompage-autorise-dans-les-nappes",
@@ -15394,7 +15386,10 @@
       "data center"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.texarkanagazette.com/news/2026/dec/28/texas-lawmakers-take-aim-at-data-center-boom",
@@ -18124,10 +18119,10 @@
     "first_collector_observed_utc": "2026-12-26T00:31:30.748449+00:00"
   },
   {
-    "url": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery",
-    "title": "COPEC urges gov't to modernise TOR, backs refinery\u2019s long-term recovery - MyJoyOnline",
-    "domain": "www.myjoyonline.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
+    "url": "https://www.equaltimes.org/as-coal-mines-close-silesia-s",
+    "title": "As coal mines close, Silesia's miners face an uncertain future",
+    "domain": "www.equaltimes.org",
+    "gdelt_first_seen_utc": "2027-01-01T20:31:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -18137,19 +18132,41 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
+    "relevance_score": 27,
+    "category": "Power & Electricity",
     "relevance_evidence": [
-      "refinery"
+      "coal"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
+    "first_collector_observed_utc": "2027-01-01T20:41:11.766413+00:00"
   },
   {
-    "url": "https://www.ghanamma.com/2026/12/25/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery-3",
-    "title": "COPEC urges gov't to modernise TOR, backs refinery's long-term recovery \u2013 Ghanamma.com",
+    "url": "https://www.tnp.no/norway/economy/3568-norwegian-oil-giant-acquires-managed-pressure-operations-mpo",
+    "title": "Norwegian Oil Giant Acquires Managed Pressure Operations (MPO) - The Nordic Page",
+    "domain": "www.tnp.no",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
+    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
+    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
+    "publisher_published_utc": null,
+    "published_time_verified": false,
+    "discovery_provider": "GDELT GAL RSS",
+    "discovery_topic": "gal_rolling_sample",
+    "topics": [
+      "gal_rolling_sample"
+    ],
+    "relevance_score": 27,
+    "category": "Oil & Energy",
+    "relevance_evidence": [
+      "oil"
+    ],
+    "status": "discovery_only_requires_publisher_verification",
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
+  },
+  {
+    "url": "https://www.ghanamma.com/2027/01/01/abandon-your-plan-to-build-1450mw-gas-plant-and-invest-in-2000mw-solar-energy-to-make-power-affordable-bawumia-urges-govt-75",
+    "title": "Abandon Your Plan To Build 1450MW Gas Plant And Invest In 2000MW Solar Energy To Make Power Affordable \u2013 Bawumia Urges Govt \u2013 Ghanamma.com",
     "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -18159,19 +18176,19 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
+    "relevance_score": 27,
+    "category": "Power & Electricity",
     "relevance_evidence": [
-      "refinery"
+      "solar"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
   },
   {
-    "url": "https://www.ghanamma.com/2026/12/25/modernise-tor-into-first-class-refinery-for-2027-and-beyond-copec-to-government-11",
-    "title": "Modernise TOR into first-class refinery for 2027 and beyond \u2013 COPEC to government \u2013 Ghanamma.com",
+    "url": "https://www.ghanamma.com/2027/01/01/bawumia-and-solar-energy-a-consistent-vision-for-cheaper-power-82",
+    "title": "Bawumia And Solar Energy: A Consistent Vision For Cheaper Power \u2013 Ghanamma.com",
     "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
+    "gdelt_first_seen_utc": "2027-01-01T16:47:00+00:00",
     "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
     "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
     "publisher_published_utc": null,
@@ -18181,233 +18198,13 @@
     "topics": [
       "gal_rolling_sample"
     ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "refinery"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://www.riotimesonline.com/sentuo-refinery-ebid-50-million-ghana",
-    "title": "Sentuo Refinery in Ghana Gets US$50 Million",
-    "domain": "www.riotimesonline.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "refinery"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/modernise-tor-into-first-class-refinery-for-2027-and-beyond-copec-to-government-8",
-    "title": "Modernise TOR into first-class refinery for 2027 and beyond \u2013 COPEC to government \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "refinery"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://www.ghanamma.com/2026/12/25/modernise-tor-into-first-class-refinery-for-2027-and-beyond-copec-to-government-7",
-    "title": "Modernise TOR into first-class refinery for 2027 and beyond \u2013 COPEC to government \u2013 Ghanamma.com",
-    "domain": "www.ghanamma.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "refinery"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.24sata.hr/news/bih-vlasnik-restorana-prije-pozara-dobivao-prijetnje-smrcu-pojavile-se-lazne-osmrtnice-1178273",
-    "title": "BiH: Vlasnik restorana prije po\u017eara dobivao prijetnje smr\u0107u. Pojavile se la\u017ene osmrtnice",
-    "domain": "www.24sata.hr",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
+    "relevance_score": 27,
     "category": "Power & Electricity",
     "relevance_evidence": [
-      "smr"
+      "solar"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.thereminder.ca/model-estimates-us-data-center-pollution-would-have-caused-650-premature-deaths",
-    "title": "Model estimates US data center pollution would have caused 650 premature deaths - The Reminder",
-    "domain": "www.thereminder.ca",
-    "gdelt_first_seen_utc": "2026-12-25T14:47:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.aol.com/articles/trump-encourages-data-center-operators-120000000.html",
-    "title": "Trump encourages data center operators to build in red states like Louisiana, Alabama and West Virginia - AOL",
-    "domain": "www.aol.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:46:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html",
-    "title": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the \u20b917,200 cr deal; what did leadership say? | Company Business News",
-    "domain": "www.livemint.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Infrastructure & Investment",
-    "relevance_evidence": [
-      "energy acquisition"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "http://www.cleacuisine.fr/miso-tempeh-et-tofu-fermente",
-    "title": "Miso, tempeh et tofu ferment\u00e9 \u2013 Clea cuisine",
-    "domain": "www.cleacuisine.fr",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "miso"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "https://hn24.hnonline.sk/hn24/96320292-danube-data-center-investor-chce-v-areali-priemyselneho-parku-v-sturove-vybudovat-datove-centrum",
-    "title": "Danube Data Center: Investor chce v are\u00e1li priemyseln\u00e9ho parku v \u0160t\u00farove vybudova\u0165 d\u00e1tov\u00e9 centrum",
-    "domain": "hn24.hnonline.sk",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "data center"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "https://www.kyivpost.com/opinion/93151",
-    "title": "Ukraine: The People Behind the Blackout Headlines",
-    "domain": "www.kyivpost.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:31:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 30,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "blackout"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
+    "first_collector_observed_utc": "2027-01-01T16:56:43.370026+00:00"
   },
   {
     "url": "https://dunyanews.tv/en/Pakistan/991372-pakistan-india-exchange-nuclear-installation-and-prisoner-lists-under",
@@ -18429,7 +18226,10 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.tnp.no/norway/economy/1586-budget-for-2010-more-oil-money",
@@ -18451,7 +18251,10 @@
       "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://arynews.tv/pakistan-india-exchange-lists-of-prisoners-nuclear-installations",
@@ -18473,7 +18276,10 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://markets.financialcontent.com/stocks/quote?Symbol=321%3A986504",
@@ -18495,7 +18301,10 @@
       "williams companies"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.ghanamma.com/2027/01/01/abandon-your-plan-to-build-1450mw-gas-plant-and-invest-in-2000mw-solar-energy-to-make-power-affordable-bawumia-urges-govt-59",
@@ -18517,7 +18326,10 @@
       "solar"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://aa.com.tr/en/asia-pacific/pakistan-india-exchange-lists-of-nuclear-installations-and-facilities/4177944",
@@ -18539,7 +18351,10 @@
       "nuclear"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://thestarphoenix.com/news/saskatchewan-news/from-farms-to-oil-to-airline-seats-saskatchewan-stories-that-resonated-in-2026",
@@ -18561,7 +18376,10 @@
       "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.bigissue.com/news/social-justice/disabled-families-energy-bills-soar-price-cap",
@@ -18583,7 +18401,10 @@
       "energy bills"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.ghanamma.com/2027/01/01/bawumia-and-solar-energy-a-consistent-vision-for-cheaper-power-66",
@@ -18605,7 +18426,10 @@
       "solar"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.wbaltv.com/article/north-avenue-shooting-suspects-victims-identified-baltimore/74826367",
@@ -18627,7 +18451,10 @@
       "bpd"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00"
+    "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.ghanamma.com/2027/01/01/abandon-your-plan-to-build-1450mw-gas-plant-and-invest-in-2000mw-solar-energy-to-make-power-affordable-bawumia-urges-govt-42",
@@ -19705,7 +19532,10 @@
       "oil"
     ],
     "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-31T12:59:22.162320+00:00"
+    "first_collector_observed_utc": "2026-12-31T12:59:22.162320+00:00",
+    "discovery_providers": [
+      "GDELT GAL RSS"
+    ]
   },
   {
     "url": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia",
@@ -25289,446 +25119,6 @@
     ],
     "status": "discovery_only_requires_publisher_verification",
     "first_collector_observed_utc": "2026-12-26T00:05:18.381036+00:00"
-  },
-  {
-    "url": "https://www.gdnonline.com:443/Details/1416770",
-    "title": "Middle East Business: XRG to acquire 10.67pc stake in Browse gas project from Woodside",
-    "domain": "www.gdnonline.com:443",
-    "gdelt_first_seen_utc": "2026-12-25T21:17:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Natural Gas",
-    "relevance_evidence": [
-      "gas project"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://pina.com.fj/2022/04/04/tuvalu-ratifies-the-comprehensive-nuclear-test-ban-treaty",
-    "title": "Tuvalu ratifies the Comprehensive Nuclear-Test-Ban Treaty",
-    "domain": "pina.com.fj",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "nuclear"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://www.zawya.com/en/capital-markets/energy/alkhorayef-petroleum-in-talks-with-advisors-to-list-on-saudi-bourse-report-3202780",
-    "title": "Alkhorayef Petroleum in talks with advisors to list on Saudi bourse: Report",
-    "domain": "www.zawya.com",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "petroleum"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "http://www.australiannews.net/news/279525011/enoc-expands-aviation-fuel-partnership-with-china-aviation-oil-hong-kong-across-asia-pacific",
-    "title": "ENOC expands aviation fuel partnership with China Aviation Oil Hong Kong across Asia-Pacific",
-    "domain": "www.australiannews.net",
-    "gdelt_first_seen_utc": "2026-12-25T21:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T21:22:40.994737+00:00"
-  },
-  {
-    "url": "https://www.aol.com/articles/1-bold-prediction-ge-vernova-192002000.html",
-    "title": "1 Bold Prediction for GE Vernova in 2027 - AOL",
-    "domain": "www.aol.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "ge vernova"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "http://www.chinanationalnews.com/news/279525011/enoc-expands-aviation-fuel-partnership-with-china-aviation-oil-hong-kong-across-asia-pacific",
-    "title": "ENOC expands aviation fuel partnership with China Aviation Oil Hong Kong across Asia-Pacific",
-    "domain": "www.chinanationalnews.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://whbl.com/2026/12/25/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
-    "title": "At least five workers killed in coal mine explosion in India\u2019s Meghalaya, local media reported",
-    "domain": "whbl.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "coal"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://www.tahlequahdailypress.com/opinion/guest-editorial-nuclear-power-plants-are-safe-until-they-aren-t/article_c2594211-7f50-4ace-874a-c656f2ceec16.html",
-    "title": "GUEST EDITORIAL: Nuclear power plants are safe until they aren\u2019t",
-    "domain": "www.tahlequahdailypress.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:16:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "nuclear"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:30:08.988882+00:00"
-  },
-  {
-    "url": "https://thesun.ng/rivers-fubara-assures-air-force-of-support-to-secure-oil-gas-assets",
-    "title": "Rivers: Fubara assures Air Force of support to secure oil, gas assets",
-    "domain": "thesun.ng",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://peakoil.com/publicpolicy/beyond-hormuz-the-chokepoints-still-holding-global-energy-hostage",
-    "title": "Beyond Hormuz: The Chokepoints Still Holding Global Energy Hostage | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.azernews.az/oil_and_gas/269926.html",
-    "title": "Oil market faces wide range of price scenarios for 2027",
-    "domain": "www.azernews.az",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://peakoil.com/generalideas/the-power-of-coordination-a-cornerstone-for-responding-to-energy-shocks",
-    "title": "The power of coordination: A cornerstone for responding to energy shocks | Peak Oil News and Message Boards",
-    "domain": "peakoil.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://oilprice.com/Energy/Energy-General/The-Literary-Rebellion-That-Helped-End-Soviet-Nuclear-Testing.html",
-    "title": "The Literary Rebellion That Helped End Soviet Nuclear Testing | OilPrice.com",
-    "domain": "oilprice.com",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "nuclear"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://www.losandes.com.ar/economia/petroleo-mendoza-acumula-8-caida-la-produccion-y-hace-su-apuesta-vaca-muerta-n6019120",
-    "title": "Petr\u00f3leo: Mendoza acumula 8% de ca\u00edda en la producci\u00f3n y hace su apuesta por Vaca Muerta",
-    "domain": "www.losandes.com.ar",
-    "gdelt_first_seen_utc": "2026-12-25T20:01:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "vaca muerta"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T20:13:47.679393+00:00"
-  },
-  {
-    "url": "https://wcbm.com/national-headline/check-your-stocking-trump-imposes-100-tariff-on-this-type-of-coal",
-    "title": "Check Your Stocking: Trump Imposes '100% Tariff' on This Type of Coal",
-    "domain": "wcbm.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:47:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "coal"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.oneindia.com/india/fresh-horror-in-meghalaya-explosion-at-illegal-coal-mine-several-workers-feared-trapped-8300063.html",
-    "title": "Fresh Horror In Meghalaya: Explosion At Illegal Coal Mine, Several Workers Feared Trapped",
-    "domain": "www.oneindia.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:47:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "coal"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.prensa-latina.cu/2026/12/25/petrobras-retoma-inversiones-y-amplia-negocios-estrategicos",
-    "title": "Petrobras retoma inversiones y ampl\u00eda negocios estrat\u00e9gicos - Noticias Prensa Latina",
-    "domain": "www.prensa-latina.cu",
-    "gdelt_first_seen_utc": "2026-12-25T14:47:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "petrobras"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:58:44.539030+00:00"
-  },
-  {
-    "url": "https://www.rigzone.com/news/wire/chinese_oil_company_expands_in_peru-25-dec-2026-185386-article",
-    "title": "Chinese Oil Company Expands in Peru",
-    "domain": "www.rigzone.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70443495-jpmorgan-stuft-siemens-energy-auf-overweight-322.htm",
-    "title": "JPMORGAN stuft Siemens Energy auf 'Overweight'",
-    "domain": "www.finanznachrichten.de",
-    "gdelt_first_seen_utc": "2026-12-25T14:32:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Power & Electricity",
-    "relevance_evidence": [
-      "siemens energy"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
-  },
-  {
-    "url": "https://www.prokerala.com/news/articles/a1853560.html",
-    "title": "Govt targeting 26,000 hectares of oil palm next year: Assam Minister",
-    "domain": "www.prokerala.com",
-    "gdelt_first_seen_utc": "2026-12-25T14:31:00+00:00",
-    "index_timestamp_source": "GDELT GAL RSS pubDate: provider timestamp; could be publisher-supplied or index-observed, not independently verified",
-    "gdelt_timestamp_semantics": "provider_pubdate_origin_unverified",
-    "publisher_published_utc": null,
-    "published_time_verified": false,
-    "discovery_provider": "GDELT GAL RSS",
-    "discovery_topic": "gal_rolling_sample",
-    "topics": [
-      "gal_rolling_sample"
-    ],
-    "relevance_score": 27,
-    "category": "Oil & Energy",
-    "relevance_evidence": [
-      "oil"
-    ],
-    "status": "discovery_only_requires_publisher_verification",
-    "first_collector_observed_utc": "2026-12-25T14:41:21.454242+00:00"
   },
   {
     "url": "https://orissadiary.com/paradip-port-authority-achieved-a-significant-milestone-with-the-addition-of-436188-mt-of-gasoline-cargo-during-fy-2026-27",
