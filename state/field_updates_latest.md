@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 0c35ed7ab4084afa6f1d142b6556f1e5f579ba4b
+News snapshot: dd8bce09ea4baa880fc4af0a0237610a63c29ef9
 
 ## Natural Gas
 
@@ -21,8 +21,8 @@ News snapshot: 0c35ed7ab4084afa6f1d142b6556f1e5f579ba4b
 
 ## Oil & Energy
 
-- [Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [U.S. oil and gas stocks rally in a volatile year for crude markets](https://www.oilandgas360.com/u-s-oil-and-gas-stocks-rally-in-a-volatile-year-for-crude-markets) — Oil & Gas 360; specialist_publisher_rss_timestamp
+- [Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 - [How Exxon and Chevron Could Rewrite Iraq’s Oil Future](https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment
