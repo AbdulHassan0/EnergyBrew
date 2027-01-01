@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T21:56:59.180077+00:00",
+  "generated_utc": "2027-01-01T02:51:45.367322+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,7 +41,7 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-31T16:00:00+00:00",
+      "newest_publisher_item_utc": "2027-01-01T00:00:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 15,
       "eligible_editorial_feed_entries_48h": 6,
@@ -104,7 +104,7 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-31T20:38:01+00:00",
+      "newest_publisher_item_utc": "2027-01-01T02:33:52+00:00",
       "published_within_48h": true,
       "feed_links_48h": 21,
       "eligible_editorial_feed_entries_48h": 3,
@@ -113,7 +113,7 @@
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-31T21:30:08+00:00",
+      "newest_publisher_item_utc": "2026-12-31T22:30:03+00:00",
       "published_within_48h": true,
       "feed_links_48h": 11,
       "eligible_editorial_feed_entries_48h": 9,
@@ -142,7 +142,7 @@
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-31T13:09:26+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 12,
+      "feed_links_48h": 11,
       "eligible_editorial_feed_entries_48h": 6,
       "error": null
     },
@@ -209,12 +209,11 @@
     },
     "LNG": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 5,
-      "observed_source_count": 4,
+      "publisher_dated_leads_24h": 4,
+      "observed_source_count": 3,
       "observed_sources": [
         "Baird Maritime",
         "CleanTechnica",
-        "Energy Connects",
         "gCaptain Maritime"
       ],
       "independent_editorial_publisher_count": 3,
@@ -231,15 +230,12 @@
       ],
       "distinct_editorial_events_24h": 4,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
         "cleantechnica.com",
         "gcaptain.com",
-        "www.bairdmaritime.com",
-        "www.energyconnects.com"
+        "www.bairdmaritime.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -250,6 +246,7 @@
         "Baird Maritime"
       ],
       "missing_target_sources": [
+        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
         "OilPrice.com News"
@@ -298,24 +295,13 @@
           "original_collector_observation_utc": "2026-12-31T12:28:47.117279+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-31T02:12:25+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-31T12:28:47.117279+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 12,
+      "publisher_dated_leads_24h": 11,
       "observed_source_count": 3,
       "observed_sources": [
         "CleanTechnica",
@@ -334,7 +320,7 @@
         "power-technology.com",
         "pv-magazine.com"
       ],
-      "distinct_editorial_events_24h": 12,
+      "distinct_editorial_events_24h": 11,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
@@ -523,6 +509,28 @@
       ],
       "candidate_links": [
         {
+          "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2027-01-01T00:00:00+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2027-01-01T02:51:45.367322+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "U.S. oil and gas stocks rally in a volatile year for crude markets",
+          "url": "https://www.oilandgas360.com/u-s-oil-and-gas-stocks-rally-in-a-volatile-year-for-crude-markets",
+          "source": "Oil & Gas 360",
+          "domain": "www.oilandgas360.com",
+          "published_utc": "2026-12-31T22:30:03+00:00",
+          "category": "Oil & Energy",
+          "original_collector_observation_utc": "2027-01-01T02:51:45.367322+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
           "title": "U.S. refiners outperform in 2026 as strong fuel margins support earnings",
           "url": "https://www.oilandgas360.com/u-s-refiners-outperform-in-2026-as-strong-fuel-margins-support-earnings",
           "source": "Oil & Gas 360",
@@ -576,28 +584,6 @@
           "original_collector_observation_utc": "2026-12-31T12:28:47.117279+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-          "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2026-12-31T00:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-31T02:49:58.650786+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "From oil supply disruptions to AI investment, the forces that shaped 2026",
-          "url": "https://www.oilandgas360.com/from-oil-supply-disruptions-to-ai-investment-the-forces-that-shaped-2026",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-30T22:00:11+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2026-12-31T02:49:58.650786+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -645,10 +631,9 @@
     },
     "Geopolitics": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 4,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 3,
+      "observed_source_count": 2,
       "observed_sources": [
-        "Energy Connects",
         "OilPrice.com News",
         "gCaptain Maritime"
       ],
@@ -664,14 +649,11 @@
       ],
       "distinct_editorial_events_24h": 3,
       "likely_republished_editorial_links_24h": 0,
-      "official_primary_source_count": 1,
-      "official_primary_sources": [
-        "Energy Connects"
-      ],
+      "official_primary_source_count": 0,
+      "official_primary_sources": [],
       "distinct_domains": [
         "gcaptain.com",
-        "oilprice.com",
-        "www.energyconnects.com"
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -685,6 +667,7 @@
       "missing_target_sources": [
         "Baird Maritime",
         "Carbon Brief",
+        "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360"
       ],
@@ -721,17 +704,6 @@
           "original_collector_observation_utc": "2026-12-31T12:28:47.117279+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-          "source": "Energy Connects",
-          "domain": "www.energyconnects.com",
-          "published_utc": "2026-12-31T02:12:25+00:00",
-          "category": "Geopolitics",
-          "original_collector_observation_utc": "2026-12-31T12:28:47.117279+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
@@ -742,8 +714,8 @@
     "Infrastructure & Investment": "no_recent_qualified_direct_story"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 169,
-    "outside_pubdate_window": 132
+    "not_eligible_timestamped_editorial": 170,
+    "outside_pubdate_window": 134
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
