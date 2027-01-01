@@ -16,32 +16,11 @@
     "gas_pipelines",
     "energy_policy"
   ],
-  "snapshot_sha": "dd8bce09ea4baa880fc4af0a0237610a63c29ef9",
-  "generated_utc": "2027-01-01T03:45:32.188556+00:00",
+  "snapshot_sha": "c4840fa61f98ca7835abb8998e6b16afc9eac6e1",
+  "generated_utc": "2027-01-01T12:56:52.961283+00:00",
   "status": "independent_metadata_research_only_unapproved",
-  "publisher_dated_candidates": [
-    {
-      "title": "Weekly Gas Storage: Inventories decrease by 79 Bcf",
-      "url": "https://www.oilandgas360.com/weekly-gas-storage-12-25",
-      "category": "Natural Gas",
-      "original_primary_sector": "Natural Gas",
-      "source": "Oil & Gas 360",
-      "source_class": "specialist_publisher",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "official_rss",
-      "domain": "www.oilandgas360.com",
-      "observed_time_utc": "2026-12-31T17:30:02+00:00",
-      "first_collector_observed_utc": "2026-12-31T21:56:59.180077+00:00",
-      "time_basis": "specialist_publisher_rss_timestamp",
-      "publisher_time_verified": true,
-      "priority_score": 47,
-      "sector_signals": [],
-      "agent": "natural_gas",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    }
-  ],
-  "publisher_dated_count": 1,
+  "publisher_dated_candidates": [],
+  "publisher_dated_count": 0,
   "index_only_review": [
     {
       "title": "Natural Gas Storage Glut Deepens, Sub-$2 Spring Prices in Sight",
@@ -57,7 +36,30 @@
       "first_collector_observed_utc": "2026-12-31T22:37:53.490733+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 101,
+      "priority_score": 95,
+      "sector_signals": [
+        "commodity_price",
+        "sector_priority_2"
+      ],
+      "agent": "natural_gas",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Oklahoma Ranks Third in U.S. for High Natural Gas Prices | NewsRadio 1000 KTOK | KTOK TOP STORIES",
+      "url": "https://ktok.iheart.com/featured/ktok-top-stories/content/2026-12-31-oklahoma-ranks-third-in-us-for-high-natural-gas-prices",
+      "category": "Natural Gas",
+      "original_primary_sector": "Natural Gas",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "ktok.iheart.com",
+      "observed_time_utc": "2027-01-01T01:01:00+00:00",
+      "first_collector_observed_utc": "2027-01-01T01:29:42.078055+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 84,
       "sector_signals": [
         "commodity_price",
         "sector_priority_2"
@@ -80,7 +82,7 @@
       "first_collector_observed_utc": "2026-12-31T22:37:53.490733+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 89,
+      "priority_score": 83,
       "sector_signals": [
         "material_capacity",
         "sector_priority_2"
@@ -90,24 +92,21 @@
       "editorial_status": "unapproved_research_lead"
     },
     {
-      "title": "Oklahoma Ranks Third in U.S. for High Natural Gas Prices | NewsRadio 1000 KTOK | KTOK TOP STORIES",
-      "url": "https://ktok.iheart.com/featured/ktok-top-stories/content/2026-12-31-oklahoma-ranks-third-in-us-for-high-natural-gas-prices",
+      "title": "EU ban on Russian liquefied natural gas imports takes effect",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1BYLTJSWUhkLTlsd0R5eDgxbTJGWmJMYkNoejVHZ25yaEd4RmozWjBIT3hlei01blZBWE5uVmFmVGtiS0tWOGFFTU91UkVRM1EwUnE2UGprTmx5Y3FzbG12Mk04WWJQUWxCc0ZZX3VON0lmOTJpQm15SmNTMXl0MmlWWGdEWVpXSGd6emlyb3RvcEU?oc=5",
       "category": "Natural Gas",
-      "original_primary_sector": "Natural Gas",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
+      "original_primary_sector": "LNG",
+      "source": "Google News RSS Search",
+      "source_class": "third_party_search_index",
+      "aggregator_publisher_hint_unverified": "Yahoo",
       "origin": "global_discovery",
-      "domain": "ktok.iheart.com",
-      "observed_time_utc": "2027-01-01T01:01:00+00:00",
-      "first_collector_observed_utc": "2027-01-01T01:29:42.078055+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "domain": "news.google.com",
+      "observed_time_utc": "2027-01-01T03:33:00+00:00",
+      "first_collector_observed_utc": "2027-01-01T03:45:03.178198+00:00",
+      "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 87,
-      "sector_signals": [
-        "commodity_price",
-        "sector_priority_2"
-      ],
+      "priority_score": 81,
+      "sector_signals": [],
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
@@ -126,25 +125,28 @@
       "first_collector_observed_utc": "2026-12-31T22:37:53.490733+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 87,
+      "priority_score": 81,
       "sector_signals": [],
       "agent": "natural_gas",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
-    },
+    }
+  ],
+  "discovery_duplicates_already_in_direct_rss_suppressed": 0,
+  "issuer_claims_review": [
     {
-      "title": "CPC cuts natural gas prices for power generation",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bFRjMnlwSXZtbGFsMllMMU83YWZIaFlUQUJqaE05eWJnMXJrdUJlM1lVOU5ScG9QV19YVmQ2SHRSYl9GUDI5M0JZSEdoWl9lZ0NCM2k4aXF2ZVpydWlCNzFwM25DZkRiUFJUWTBiSlI1Xy05THc?oc=5",
+      "title": "PG&E Electric and Natural Gas Prices Decreasing in January 2027",
+      "url": "https://pressreach.com/pge-electric-and-natural-gas-prices-decreasing-in-january-2027",
       "category": "Natural Gas",
       "original_primary_sector": "Natural Gas",
-      "source": "Google News RSS Search",
-      "source_class": "third_party_search_index",
-      "aggregator_publisher_hint_unverified": "Taipei Times",
-      "origin": "global_discovery",
-      "domain": "news.google.com",
-      "observed_time_utc": "2026-12-31T16:00:00+00:00",
-      "first_collector_observed_utc": "2026-12-31T22:37:53.490733+00:00",
-      "time_basis": "google_news_search_feed_time_not_original_publication",
+      "source": "Press Release Feed",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "company_announcement",
+      "domain": "pressreach.com",
+      "observed_time_utc": "2027-01-01T06:30:18+00:00",
+      "first_collector_observed_utc": "2027-01-01T12:56:29.805241+00:00",
+      "time_basis": "third_party_release_feed_date_unverified",
       "publisher_time_verified": false,
       "priority_score": 84,
       "sector_signals": [
@@ -156,49 +158,47 @@
       "editorial_status": "unapproved_research_lead"
     }
   ],
-  "discovery_duplicates_already_in_direct_rss_suppressed": 0,
-  "issuer_claims_review": [],
   "regulatory_date_only_review": [],
   "official_data_product_updates": [],
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.9,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2027-01-01T00:00:00+00:00",
-      "publication_age_hours": 3.8,
-      "last_success_utc": "2027-01-01T02:51:45.367322+00:00",
+      "publication_age_hours": 12.9,
+      "last_success_utc": "2027-01-01T12:56:18.627901+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "EIA Today in Energy": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.9,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-30T14:00:00+00:00",
-      "publication_age_hours": 37.8,
-      "last_success_utc": "2027-01-01T02:51:45.367322+00:00",
+      "publication_age_hours": 46.9,
+      "last_success_utc": "2027-01-01T12:56:18.627901+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.9,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-31T08:35:44+00:00",
-      "publication_age_hours": 19.2,
-      "last_success_utc": "2027-01-01T02:51:45.367322+00:00",
+      "publication_age_hours": 28.4,
+      "last_success_utc": "2027-01-01T12:56:18.627901+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.9,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-31T22:30:03+00:00",
-      "publication_age_hours": 5.3,
-      "last_success_utc": "2027-01-01T02:51:45.367322+00:00",
+      "publication_age_hours": 14.4,
+      "last_success_utc": "2027-01-01T12:56:18.627901+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 0.9,
-      "newest_feed_published_utc": "2026-12-31T04:26:38+00:00",
-      "publication_age_hours": 23.3,
-      "last_success_utc": "2027-01-01T02:51:45.367322+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2026-12-31T21:43:00+00:00",
+      "publication_age_hours": 15.2,
+      "last_success_utc": "2027-01-01T12:56:18.627901+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -313,13 +313,13 @@
     "us_natural_gas": {
       "last_attempt_utc": "2027-01-01T02:51:47.764528+00:00",
       "last_success_utc": "2026-12-27T01:40:27.394084+00:00",
-      "hours_since_success": 122.1,
+      "hours_since_success": 131.3,
       "state": "old_query_success"
     },
     "gas_pipelines": {
       "last_attempt_utc": "2026-12-30T22:12:49.537441+00:00",
       "last_success_utc": "2026-11-30T15:42:38.985293+00:00",
-      "hours_since_success": 756.0,
+      "hours_since_success": 765.2,
       "state": "old_query_success"
     },
     "energy_policy": {
@@ -330,15 +330,17 @@
     }
   },
   "global_discovery_cooldown_until_utc": "2027-01-01T14:51:47.764528+00:00",
-  "sector_leads_examined": 294,
+  "sector_leads_examined": 296,
   "excluded_reason_counts": {
-    "outside_research_window": 209,
-    "below_materiality_threshold": 52,
-    "editorial_review_required": 1,
-    "insufficient_origin_evidence": 1
+    "below_materiality_threshold": 42,
+    "outside_research_window": 230,
+    "insufficient_origin_evidence": 3
   },
   "potential_same_event_duplicates": 0,
-  "gaps": [],
+  "gaps": [
+    "no_qualifying_publisher_dated_story",
+    "direct_source_coverage_incomplete"
+  ],
   "model_used": false,
   "summaries_written": 0,
   "source_text_available": false,
