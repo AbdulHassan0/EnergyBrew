@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-31T22:37:53.490733+00:00",
-  "completed_utc": "2026-12-31T22:38:02.428080+00:00",
+  "run_utc": "2027-01-01T03:45:03.178198+00:00",
+  "completed_utc": "2027-01-01T03:45:11.996221+00:00",
   "status": "source_research_only",
   "feeds_connected": 6,
   "feeds_configured": 6,
-  "urls_new_to_state": 164,
+  "urls_new_to_state": 48,
   "stored_index_urls": 1200,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
-      "links": 70,
-      "high_signal": 60,
+      "links": 75,
+      "high_signal": 64,
       "publisher_hints": 51
     },
     "LNG": {
@@ -23,19 +23,19 @@
       "publisher_hints": 41
     },
     "Oil & Energy": {
-      "links": 49,
-      "high_signal": 36,
-      "publisher_hints": 41
+      "links": 51,
+      "high_signal": 38,
+      "publisher_hints": 39
     },
     "Infrastructure & Investment": {
-      "links": 38,
-      "high_signal": 26,
+      "links": 37,
+      "high_signal": 28,
       "publisher_hints": 32
     },
     "Geopolitics": {
-      "links": 47,
-      "high_signal": 18,
-      "publisher_hints": 43
+      "links": 49,
+      "high_signal": 19,
+      "publisher_hints": 41
     }
   },
   "source_checks": [
@@ -52,16 +52,16 @@
     {
       "beat": "LNG",
       "connected": true,
-      "url_count": 40,
-      "high_signal": 36,
+      "url_count": 42,
+      "high_signal": 40,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Power & Electricity",
       "connected": true,
-      "url_count": 49,
-      "high_signal": 37,
+      "url_count": 48,
+      "high_signal": 36,
       "rejected": {},
       "http_status": 200
     },
@@ -78,16 +78,16 @@
     {
       "beat": "Infrastructure & Investment",
       "connected": true,
-      "url_count": 31,
-      "high_signal": 25,
+      "url_count": 33,
+      "high_signal": 27,
       "rejected": {},
       "http_status": 200
     },
     {
       "beat": "Geopolitics",
       "connected": true,
-      "url_count": 50,
-      "high_signal": 20,
+      "url_count": 52,
+      "high_signal": 22,
       "rejected": {},
       "http_status": 200
     }
