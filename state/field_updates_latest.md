@@ -1,7 +1,7 @@
 # EnergyBrew: six independent energy-sector research updates
 
 Research only; nothing has been fact-checked, approved or sent.
-News snapshot: 00bd3d947d1f58d5e57d99a2277224bd1c52f80e
+News snapshot: f789454e1c2e9f34172255da1c2a7489e01c1278
 
 ## Natural Gas
 
@@ -13,12 +13,11 @@ No qualifying publisher-dated leads in observed data. This is not proof of no se
 
 ## Power & Electricity
 
+- [Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum](https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum) — pv magazine Global; specialist_publisher_rss_timestamp
 - [Mexico selects 11 solar projects in second renewable energy tender](https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender) — pv magazine Global; specialist_publisher_rss_timestamp
-- [South Korean investors buy into Australian solar park with 220 MWh BESS](https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess) — pv magazine Global; specialist_publisher_rss_timestamp
 
 ## Oil & Energy
 
-- [U.S. oil and gas stocks rally in a volatile year for crude markets](https://www.oilandgas360.com/u-s-oil-and-gas-stocks-rally-in-a-volatile-year-for-crude-markets) — Oil & Gas 360; specialist_publisher_rss_timestamp
 - [Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance](https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html) — OilPrice.com News; specialist_publisher_rss_timestamp
 
 ## Infrastructure & Investment

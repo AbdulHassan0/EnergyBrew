@@ -18,33 +18,78 @@
     "geo_energy_sanctions",
     "geo_energy_conflict"
   ],
-  "snapshot_sha": "00bd3d947d1f58d5e57d99a2277224bd1c52f80e",
-  "generated_utc": "2027-01-02T02:55:28.417152+00:00",
+  "snapshot_sha": "f789454e1c2e9f34172255da1c2a7489e01c1278",
+  "generated_utc": "2027-01-02T11:37:36.202447+00:00",
   "status": "independent_metadata_research_only_unapproved",
   "publisher_dated_candidates": [],
   "publisher_dated_count": 0,
   "index_only_review": [
     {
-      "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
-      "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+      "title": "'India appeals for peace': BJP's Pratul Shah Deo warns of oil supply disruption amid US-Israel strikes on Iran",
+      "url": "https://www.prokerala.com/news/articles/a1856412.html",
       "category": "Geopolitics",
       "original_primary_sector": "Geopolitics",
       "source": "GDELT GAL RSS",
       "source_class": "unclassified",
       "aggregator_publisher_hint_unverified": null,
       "origin": "global_discovery",
-      "domain": "www.foxnews.com",
-      "observed_time_utc": "2027-01-01T22:16:00+00:00",
-      "first_collector_observed_utc": "2027-01-01T22:30:31.071618+00:00",
+      "domain": "www.prokerala.com",
+      "observed_time_utc": "2027-01-02T08:16:00+00:00",
+      "first_collector_observed_utc": "2027-01-02T08:34:05.484535+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 100,
+      "priority_score": 115,
       "sector_signals": [
-        "material_capacity"
+        "supply_change",
+        "sector_priority_3"
       ],
       "agent": "geopolitics",
       "source_facts_verified": false,
       "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "U.S. military says it’s dropped what’s dubbed the `mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+      "url": "https://www.cp24.com/news/world/2027/01/02/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.cp24.com",
+      "observed_time_utc": "2027-01-02T08:16:00+00:00",
+      "first_collector_observed_utc": "2027-01-02T08:34:05.484535+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 97,
+      "sector_signals": [
+        "sector_priority_1"
+      ],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead",
+      "potential_same_event_links": [
+        {
+          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+          "url": "https://www.kait8.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
+          "note": "Possible same event; NOT independent corroboration"
+        },
+        {
+          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+          "url": "https://www.kwtx.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
+          "note": "Possible same event; NOT independent corroboration"
+        },
+        {
+          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+          "url": "https://www.sandiegouniontribune.com/2027/01/01/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz",
+          "note": "Possible same event; NOT independent corroboration"
+        },
+        {
+          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
+          "url": "https://www.wfsb.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
+          "note": "Possible same event; NOT independent corroboration"
+        }
+      ]
     },
     {
       "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
@@ -60,10 +105,32 @@
       "first_collector_observed_utc": "2027-01-01T22:40:52.076296+00:00",
       "time_basis": "google_news_search_feed_time_not_original_publication",
       "publisher_time_verified": false,
-      "priority_score": 99,
+      "priority_score": 96,
       "sector_signals": [
         "commodity_price",
         "sector_priority_3"
+      ],
+      "agent": "geopolitics",
+      "source_facts_verified": false,
+      "editorial_status": "unapproved_research_lead"
+    },
+    {
+      "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+      "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+      "category": "Geopolitics",
+      "original_primary_sector": "Geopolitics",
+      "source": "GDELT GAL RSS",
+      "source_class": "unclassified",
+      "aggregator_publisher_hint_unverified": null,
+      "origin": "global_discovery",
+      "domain": "www.foxnews.com",
+      "observed_time_utc": "2027-01-01T22:16:00+00:00",
+      "first_collector_observed_utc": "2027-01-01T22:30:31.071618+00:00",
+      "time_basis": "gdelt_gal_rss_provider_time_unverified",
+      "publisher_time_verified": false,
+      "priority_score": 94,
+      "sector_signals": [
+        "material_capacity"
       ],
       "agent": "geopolitics",
       "source_facts_verified": false,
@@ -83,67 +150,6 @@
       "first_collector_observed_utc": "2027-01-01T22:20:10.177193+00:00",
       "time_basis": "gdelt_gal_rss_provider_time_unverified",
       "publisher_time_verified": false,
-      "priority_score": 97,
-      "sector_signals": [
-        "sector_priority_1"
-      ],
-      "agent": "geopolitics",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead"
-    },
-    {
-      "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
-      "url": "https://www.kait8.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
-      "category": "Geopolitics",
-      "original_primary_sector": "Geopolitics",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.kait8.com",
-      "observed_time_utc": "2027-01-02T02:46:00+00:00",
-      "first_collector_observed_utc": "2027-01-02T02:50:43.743387+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
-      "priority_score": 97,
-      "sector_signals": [
-        "sector_priority_1"
-      ],
-      "agent": "geopolitics",
-      "source_facts_verified": false,
-      "editorial_status": "unapproved_research_lead",
-      "potential_same_event_links": [
-        {
-          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
-          "url": "https://www.kwtx.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
-          "note": "Possible same event; NOT independent corroboration"
-        },
-        {
-          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
-          "url": "https://www.sandiegouniontribune.com/2027/01/01/us-military-says-its-dropped-whats-dubbed-the-mother-of-all-bombs-on-an-iranian-island-in-the-strait-of-hormuz",
-          "note": "Possible same event; NOT independent corroboration"
-        },
-        {
-          "title": "US military says it’s dropped what’s dubbed the ‘mother of all bombs’ on an Iranian island in the Strait of Hormuz",
-          "url": "https://www.wfsb.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up",
-          "note": "Possible same event; NOT independent corroboration"
-        }
-      ]
-    },
-    {
-      "title": "Two Indian seafarers reported missing after Liberian-flagged tanker attacked near Strait of Hormuz",
-      "url": "https://www.qatar-tribune.com/article/272417/latest-news/two-indian-seafarers-reported-missing-after-liberian-flagged-tanker-attacked-near-strait-of-hormuz",
-      "category": "Geopolitics",
-      "original_primary_sector": "Geopolitics",
-      "source": "GDELT GAL RSS",
-      "source_class": "unclassified",
-      "aggregator_publisher_hint_unverified": null,
-      "origin": "global_discovery",
-      "domain": "www.qatar-tribune.com",
-      "observed_time_utc": "2027-01-01T12:46:00+00:00",
-      "first_collector_observed_utc": "2027-01-01T12:53:50.461116+00:00",
-      "time_basis": "gdelt_gal_rss_provider_time_unverified",
-      "publisher_time_verified": false,
       "priority_score": 91,
       "sector_signals": [
         "sector_priority_1"
@@ -160,58 +166,58 @@
   "source_health": {
     "OilPrice.com News": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
-      "newest_feed_published_utc": "2027-01-01T22:00:00+00:00",
-      "publication_age_hours": 4.9,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2027-01-02T09:42:39+00:00",
+      "publication_age_hours": 1.9,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Offshore Technology": {
-      "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
+      "state": "connected_but_no_recent_publications",
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-31T08:35:44+00:00",
-      "publication_age_hours": 42.3,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "publication_age_hours": 51.0,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Oil & Gas 360": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
-      "newest_feed_published_utc": "2026-12-31T22:30:03+00:00",
-      "publication_age_hours": 28.4,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2027-01-01T22:30:16+00:00",
+      "publication_age_hours": 13.1,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Carbon Brief": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2027-01-01T06:00:00+00:00",
-      "publication_age_hours": 20.9,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "publication_age_hours": 29.6,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Energy Connects": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
-      "newest_feed_published_utc": "2026-12-31T21:43:00+00:00",
-      "publication_age_hours": 29.2,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "last_success_age_hours": 0.0,
+      "newest_feed_published_utc": "2027-01-01T09:59:13+00:00",
+      "publication_age_hours": 25.6,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "gCaptain Maritime": {
       "state": "recent_publisher_activity",
-      "last_success_age_hours": 4.6,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": "2026-12-31T13:09:26+00:00",
-      "publication_age_hours": 37.8,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "publication_age_hours": 46.5,
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     },
     "Baird Maritime": {
       "state": "connected_but_no_recent_publications",
-      "last_success_age_hours": 4.6,
+      "last_success_age_hours": 0.0,
       "newest_feed_published_utc": null,
       "publication_age_hours": null,
-      "last_success_utc": "2027-01-01T22:19:48.044794+00:00",
+      "last_success_utc": "2027-01-02T11:36:47.176340+00:00",
       "rate_limit_cooldown_until_utc": null
     }
   },
@@ -273,28 +279,28 @@
     "geo_energy_shipping": {
       "last_attempt_utc": "2026-12-27T20:45:46.591766+00:00",
       "last_success_utc": "2026-12-07T15:41:10.387302+00:00",
-      "hours_since_success": 611.2,
+      "hours_since_success": 619.9,
       "state": "old_query_success"
     },
     "geo_energy_sanctions": {
       "last_attempt_utc": "2026-12-26T11:04:50.217163+00:00",
       "last_success_utc": "2026-12-16T04:47:02.940106+00:00",
-      "hours_since_success": 406.1,
+      "hours_since_success": 414.8,
       "state": "old_query_success"
     },
     "geo_energy_conflict": {
       "last_attempt_utc": "2027-01-01T02:51:47.764528+00:00",
       "last_success_utc": "2026-11-19T02:38:38.764393+00:00",
-      "hours_since_success": 1056.3,
+      "hours_since_success": 1065.0,
       "state": "old_query_success"
     }
   },
-  "global_discovery_cooldown_until_utc": "2027-01-02T10:19:49.463678+00:00",
-  "sector_leads_examined": 577,
+  "global_discovery_cooldown_until_utc": "2027-01-02T23:36:48.508831+00:00",
+  "sector_leads_examined": 701,
   "excluded_reason_counts": {
-    "outside_research_window": 422,
-    "insufficient_origin_evidence": 5,
-    "editorial_review_required": 130,
+    "editorial_review_required": 259,
+    "outside_research_window": 415,
+    "insufficient_origin_evidence": 3,
     "below_materiality_threshold": 1
   },
   "potential_same_event_duplicates": 0,
