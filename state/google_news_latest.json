@@ -1,100 +1,98 @@
 {
-  "run_utc": "2027-01-02T03:22:58.504111+00:00",
-  "completed_utc": "2027-01-02T03:22:58.525385+00:00",
-  "status": "failed_or_cooldown",
-  "feeds_connected": 0,
+  "run_utc": "2027-01-02T12:07:19.344723+00:00",
+  "completed_utc": "2027-01-02T12:07:27.983276+00:00",
+  "status": "source_research_only",
+  "feeds_connected": 6,
   "feeds_configured": 6,
-  "urls_new_to_state": 0,
+  "urls_new_to_state": 170,
   "stored_index_urls": 1200,
   "index_leads_by_sector_24h": {
     "Natural Gas": {
-      "links": 45,
-      "high_signal": 42,
-      "publisher_hints": 31
+      "links": 52,
+      "high_signal": 43,
+      "publisher_hints": 33
     },
     "LNG": {
-      "links": 41,
-      "high_signal": 33,
+      "links": 50,
+      "high_signal": 42,
       "publisher_hints": 33
     },
     "Power & Electricity": {
-      "links": 41,
-      "high_signal": 29,
-      "publisher_hints": 34
+      "links": 52,
+      "high_signal": 26,
+      "publisher_hints": 39
     },
     "Oil & Energy": {
-      "links": 49,
-      "high_signal": 32,
-      "publisher_hints": 29
+      "links": 59,
+      "high_signal": 41,
+      "publisher_hints": 30
     },
     "Infrastructure & Investment": {
-      "links": 5,
-      "high_signal": 2,
-      "publisher_hints": 5
+      "links": 14,
+      "high_signal": 9,
+      "publisher_hints": 10
     },
     "Geopolitics": {
-      "links": 14,
-      "high_signal": 5,
-      "publisher_hints": 13
+      "links": 44,
+      "high_signal": 17,
+      "publisher_hints": 40
     }
   },
   "source_checks": [
     {
       "beat": "Natural Gas",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 60,
+      "high_signal": 50,
+      "rejected": {
+        "beat_cap": 1
+      },
+      "http_status": 200
     },
     {
       "beat": "LNG",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 47,
+      "high_signal": 39,
+      "rejected": {},
+      "http_status": 200
     },
     {
       "beat": "Power & Electricity",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 59,
+      "high_signal": 31,
+      "rejected": {
+        "non_article": 1
+      },
+      "http_status": 200
     },
     {
       "beat": "Oil & Energy",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 57,
+      "high_signal": 45,
+      "rejected": {},
+      "http_status": 200
     },
     {
       "beat": "Infrastructure & Investment",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 18,
+      "high_signal": 12,
+      "rejected": {},
+      "http_status": 200
     },
     {
       "beat": "Geopolitics",
-      "connected": false,
-      "url_count": 0,
-      "high_signal": 0,
-      "skipped_upstream_cooldown": true,
-      "error": "Provider cooldown; no request attempted",
-      "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00"
+      "connected": true,
+      "url_count": 46,
+      "high_signal": 19,
+      "rejected": {},
+      "http_status": 200
     }
   ],
-  "provider_cooldown_until_utc": "2027-01-02T06:40:52.076296+00:00",
+  "provider_cooldown_until_utc": null,
   "publisher_publication_dates_verified": 0,
   "independent_publisher_stories_verified": 0,
   "newsletter_eligible": 0,
