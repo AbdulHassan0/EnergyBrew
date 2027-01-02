@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T22:19:48.044794+00:00",
+  "generated_utc": "2027-01-02T11:36:47.176340+00:00",
   "status": "insufficient_for_six_field_daily_brief",
   "feed_connection_successes": 14,
   "daily_feeds_configured": 14,
@@ -41,10 +41,10 @@
     "OilPrice.com News": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2027-01-01T22:00:00+00:00",
+      "newest_publisher_item_utc": "2027-01-02T09:42:39+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 9,
-      "eligible_editorial_feed_entries_48h": 4,
+      "feed_links_48h": 8,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Utility Dive News": {
@@ -69,8 +69,8 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-31T08:35:44+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
       "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
@@ -78,15 +78,15 @@
       "connected": true,
       "last_http_status": 200,
       "newest_publisher_item_utc": "2026-12-31T09:06:46+00:00",
-      "published_within_48h": true,
-      "feed_links_48h": 1,
-      "eligible_editorial_feed_entries_48h": 1,
+      "published_within_48h": false,
+      "feed_links_48h": 0,
+      "eligible_editorial_feed_entries_48h": 0,
       "error": null
     },
     "pv magazine Global": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2027-01-01T15:00:00+00:00",
+      "newest_publisher_item_utc": "2027-01-02T10:30:00+00:00",
       "published_within_48h": true,
       "feed_links_48h": 10,
       "eligible_editorial_feed_entries_48h": 9,
@@ -104,18 +104,18 @@
     "CleanTechnica": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2027-01-01T21:30:18+00:00",
+      "newest_publisher_item_utc": "2027-01-02T04:58:50+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 15,
-      "eligible_editorial_feed_entries_48h": 5,
+      "feed_links_48h": 13,
+      "eligible_editorial_feed_entries_48h": 3,
       "error": null
     },
     "Oil & Gas 360": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-31T22:30:03+00:00",
+      "newest_publisher_item_utc": "2027-01-01T22:30:16+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 6,
+      "feed_links_48h": 7,
       "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
@@ -131,9 +131,9 @@
     "Energy Connects": {
       "connected": true,
       "last_http_status": 200,
-      "newest_publisher_item_utc": "2026-12-31T21:43:00+00:00",
+      "newest_publisher_item_utc": "2027-01-01T09:59:13+00:00",
       "published_within_48h": true,
-      "feed_links_48h": 5,
+      "feed_links_48h": 6,
       "eligible_editorial_feed_entries_48h": 4,
       "error": null
     },
@@ -223,32 +223,28 @@
     },
     "Power & Electricity": {
       "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 11,
-      "observed_source_count": 3,
+      "publisher_dated_leads_24h": 6,
+      "observed_source_count": 2,
       "observed_sources": [
-        "Carbon Brief",
         "CleanTechnica",
         "pv magazine Global"
       ],
-      "independent_editorial_publisher_count": 3,
+      "independent_editorial_publisher_count": 2,
       "independent_editorial_publishers": [
-        "Carbon Brief",
         "CleanTechnica",
         "pv magazine Global"
       ],
-      "independent_editorial_domain_count": 3,
+      "independent_editorial_domain_count": 2,
       "independent_editorial_domains": [
-        "carbonbrief.org",
         "cleantechnica.com",
         "pv-magazine.com"
       ],
-      "distinct_editorial_events_24h": 11,
+      "distinct_editorial_events_24h": 6,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
         "cleantechnica.com",
-        "www.carbonbrief.org",
         "www.pv-magazine.com"
       ],
       "configured_daily_source_targets": [
@@ -263,6 +259,7 @@
         "Energy Connects"
       ],
       "missing_target_sources": [
+        "Carbon Brief",
         "Energy Connects",
         "OilPrice.com News",
         "Power Technology",
@@ -271,6 +268,28 @@
         "World Nuclear News"
       ],
       "candidate_links": [
+        {
+          "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+          "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2027-01-02T10:30:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2027-01-02T11:36:47.176340+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
+        {
+          "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+          "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum",
+          "source": "pv magazine Global",
+          "domain": "www.pv-magazine.com",
+          "published_utc": "2027-01-02T09:00:00+00:00",
+          "category": "Power & Electricity",
+          "original_collector_observation_utc": "2027-01-02T11:36:47.176340+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        },
         {
           "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
           "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage",
@@ -314,101 +333,31 @@
           "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
-        },
-        {
-          "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
-          "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T10:45:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Mexico selects 11 solar projects in second renewable energy tender",
-          "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T10:00:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
-          "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T09:15:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
-          "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T08:30:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
-          "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T07:45:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Chile grid restrictions could increase renewable curtailment by 20%",
-          "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
-          "source": "pv magazine Global",
-          "domain": "www.pv-magazine.com",
-          "published_utc": "2027-01-01T07:15:00+00:00",
-          "category": "Power & Electricity",
-          "original_collector_observation_utc": "2027-01-01T12:56:18.627901+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
         }
       ],
       "coverage_proven": false
     },
     "Oil & Energy": {
-      "status": "publisher_diverse_research_only",
-      "publisher_dated_leads_24h": 3,
-      "observed_source_count": 2,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
       "observed_sources": [
-        "Oil & Gas 360",
         "OilPrice.com News"
       ],
-      "independent_editorial_publisher_count": 2,
+      "independent_editorial_publisher_count": 1,
       "independent_editorial_publishers": [
-        "Oil & Gas 360",
         "OilPrice.com News"
       ],
-      "independent_editorial_domain_count": 2,
+      "independent_editorial_domain_count": 1,
       "independent_editorial_domains": [
-        "oilandgas360.com",
         "oilprice.com"
       ],
-      "distinct_editorial_events_24h": 3,
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
       "distinct_domains": [
-        "oilprice.com",
-        "www.oilandgas360.com"
+        "oilprice.com"
       ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
@@ -424,6 +373,7 @@
         "EIA Today in Energy",
         "Energy Connects",
         "Offshore Technology",
+        "Oil & Gas 360",
         "gCaptain Maritime"
       ],
       "candidate_links": [
@@ -435,28 +385,6 @@
           "published_utc": "2027-01-01T18:00:00+00:00",
           "category": "Oil & Energy",
           "original_collector_observation_utc": "2027-01-01T22:19:48.044794+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
-          "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-          "source": "OilPrice.com News",
-          "domain": "oilprice.com",
-          "published_utc": "2027-01-01T00:00:00+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2027-01-01T02:51:45.367322+00:00",
-          "source_facts_verified": false,
-          "editorial_approved": false
-        },
-        {
-          "title": "U.S. oil and gas stocks rally in a volatile year for crude markets",
-          "url": "https://www.oilandgas360.com/u-s-oil-and-gas-stocks-rally-in-a-volatile-year-for-crude-markets",
-          "source": "Oil & Gas 360",
-          "domain": "www.oilandgas360.com",
-          "published_utc": "2026-12-31T22:30:03+00:00",
-          "category": "Oil & Energy",
-          "original_collector_observation_utc": "2027-01-01T02:51:45.367322+00:00",
           "source_facts_verified": false,
           "editorial_approved": false
         }
@@ -505,19 +433,27 @@
       "coverage_proven": false
     },
     "Geopolitics": {
-      "status": "no_recent_qualified_direct_story",
-      "publisher_dated_leads_24h": 0,
-      "observed_source_count": 0,
-      "observed_sources": [],
-      "independent_editorial_publisher_count": 0,
-      "independent_editorial_publishers": [],
-      "independent_editorial_domain_count": 0,
-      "independent_editorial_domains": [],
-      "distinct_editorial_events_24h": 0,
+      "status": "single_publisher_dependency",
+      "publisher_dated_leads_24h": 1,
+      "observed_source_count": 1,
+      "observed_sources": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_publisher_count": 1,
+      "independent_editorial_publishers": [
+        "OilPrice.com News"
+      ],
+      "independent_editorial_domain_count": 1,
+      "independent_editorial_domains": [
+        "oilprice.com"
+      ],
+      "distinct_editorial_events_24h": 1,
       "likely_republished_editorial_links_24h": 0,
       "official_primary_source_count": 0,
       "official_primary_sources": [],
-      "distinct_domains": [],
+      "distinct_domains": [
+        "oilprice.com"
+      ],
       "configured_daily_source_targets": [
         "OilPrice.com News",
         "Offshore Technology",
@@ -533,22 +469,34 @@
         "Energy Connects",
         "Offshore Technology",
         "Oil & Gas 360",
-        "OilPrice.com News",
         "gCaptain Maritime"
       ],
-      "candidate_links": [],
+      "candidate_links": [
+        {
+          "title": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
+          "source": "OilPrice.com News",
+          "domain": "oilprice.com",
+          "published_utc": "2027-01-02T09:09:29+00:00",
+          "category": "Geopolitics",
+          "original_collector_observation_utc": "2027-01-02T11:36:47.176340+00:00",
+          "source_facts_verified": false,
+          "editorial_approved": false
+        }
+      ],
       "coverage_proven": false
     }
   },
   "beat_gaps": {
     "Natural Gas": "no_recent_qualified_direct_story",
     "LNG": "no_recent_qualified_direct_story",
+    "Oil & Energy": "single_publisher_dependency",
     "Infrastructure & Investment": "no_recent_qualified_direct_story",
-    "Geopolitics": "no_recent_qualified_direct_story"
+    "Geopolitics": "single_publisher_dependency"
   },
   "excluded_reason_counts": {
-    "not_eligible_timestamped_editorial": 170,
-    "outside_pubdate_window": 156
+    "not_eligible_timestamped_editorial": 175,
+    "outside_pubdate_window": 165
   },
   "independently_verified_source_facts": 0,
   "newsletter_sent": false,
